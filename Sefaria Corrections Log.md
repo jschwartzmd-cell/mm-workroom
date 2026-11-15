@@ -834,3 +834,136 @@ Modified: final MM/2025-11-10 — תחנון, נפילת אפים, and the Origi
 - **Other (non-Sefaria) corrections made in the HTML (from the bilingual recording):** lead "best known for his books" removed; "my older son Amir" → "my son Amir, or my older children as they grow up"; Keep Focus card is "at עבדים היינו" not "at דיינו"; "bribing you this one time" → "once a year"; "שאלות לשמה" → the rewards are שלא לשמה; frog bought at שבועות time, not חנוכה; the anecdote of the mother who left at 10 PM is the speaker's own mother (first seder with her in ~15 years; leaving her boss after 30 years); staff inscription.
 - **Omissions restored in the Sefer Edition only:** the Targum ("show your child"), the sheloshim anecdote (wife's brother, 18, Frisch), the ADD haggadah, Chad Gadya pictures, the snake stick, the TSA plastic knife, Rabbi Willig on the doorposts, the haggadah line on the afikoman.
 - **Total:** 7 substantive body corrections plus note rewrites (fn1, fn3, fn7, fn9, fn13, fn14); ~9 verified (Ex 13:8; Mishnah 10:5; Rambam 7:6; Ex 7:12; Shabbos 97a content; Pesachim 116a in part; SA 472:9; Ex 20:2/Deut 5:6; Ps 136:1; Bnei Brak account; RH 2a); ~9 UNCERTAIN/not checkable. Sofer-over-Plaud: no Sofer .docx exists for this date; the bilingual Plaud file (AUDIO-2026-03-18-23-11-46.txt) was authoritative over the Sofer .txt and the summary. Hebrew date 29 Adar 5786 is computed. Modified: final MM/2026-03-18 — Preparing and Leading the פסח Seder — Rabbi Yechiel Spero (Guest שיעור at Rabbi Ephrati's Shul).html (original backed up at ~/tmpbuild/backup/2026-03-18-final-MM-original.html)
+
+---
+
+## 2026-11-15 — ברכות ההפטרה, יקום פורקן, and the מי שברך — False Prophets, the Exilarch, and the Tosafos Yom Tov
+
+- **fn1 (yahrzeits: Maharsha, Rav Baruch Ber, Rav Aharon Kotler)** — **UNCERTAIN**: not a Sefaria matter. Sofer.ai and Plaud transcript both have מהרש״א; the Plaud summary's "Maharshal" is wrong and was not followed.
+- **fn2 (Mishnah Megillah ch. 4)** — **VERIFIED** (partly): 4:3 (haftarah needs ten) and 4:5 (המפטיר בנביא). Blessing texts are not in the Mishnah.
+- **fn3 (Soferim 13:9–14, 14:1; Tur OC 284; Avudraham)** — **VERIFIED**: Soferim 14:1 "כדי לקיים ברכת שבע כנגד ז׳ קוראים"; Tur 284 "ותקנו למפטיר ז׳ ברכות כנגד ז׳ שקראו בתורה". Five blessings = five books is **UNCERTAIN** (not in the Tur text retrieved; Avudraham not retrieved).
+- **fn4 (Miami Beach shtiebel, Parshas HaMan)** — **UNCERTAIN**: oral history. Sofer has "Krasna", Plaud has "Kerestir"; Kerestir used and flagged.
+- **fn5 (Rambam Tefillah 12:15; Kesef Mishneh)** — **VERIFIED**: "אשר בחר בנביאים טובים כלומר לאפוקי נביאי השקר"; one blessing before, four after.
+- **fn6 (Iggeres Teiman)** — **VERIFIED**: the letter to Yemen about a man claiming to be the Messiah.
+- **fn7 (Hamburger, משיחי השקר ומתנגדיהם; Rashba teshuvah)** — **UNCERTAIN**: not on Sefaria.
+- **fn8 (Levush, אמת = Torah)** — **UNCERTAIN**: not retrieved.
+- **fn9 (Taanis 9a)** — **VERIFIED**: R' Yochanan, "מי איכא מידי דכתיבי בכתובי דלא רמיזי באורייתא". Note: the Gemara speaks of Kesuvim, and the Rav applies it to Nevi'im.
+- **fn10 (Sanhedrin 100b; Mishnah Sanhedrin 10:1)** — **VERIFIED**: Rav Yosef forbids Ben Sira but teaches its good parts; R' Akiva on ספרים החיצונים.
+- **fn11 (Megillah 14a)** — **VERIFIED**: prophets double the number who left Egypt; only prophecy needed for generations was written.
+- **fn12 (Shrine of the Book, Isaiah Scroll, Essenes)** — **UNCERTAIN**: the Rav's report; not checkable on Sefaria.
+- **fn13 (Soferim 13:9, הבוחר בתורה ובמשה עבדו)** — **VERIFIED**.
+- **fn14 (Tosafos Pesachim 104b; Soferim 13:10–11; Berachos 46)** — **VERIFIED**: Tos. 104b ד״ה חוץ מברכה הסמוכה לחברתה, "ויש הפסק במחזורים... ונראה דכולה ברכה אחת היא... לפי שהיו רגילים כל הציבור להפסיק שם ולומר שבח"; Soferim 13:10 "ומיד עומדין העם ואומרים נאמן אתה". Tosafos says מחזורים, not siddurim. Berachos 46a parallel **UNCERTAIN**: Tosafos 46a (ד״ה כל הברכות) as retrieved has no reference to the haftarah.
+- **fn15 (Machzor Vitry; Avudraham on amen)** — **UNCERTAIN**: not retrieved.
+- **fn16 (רחם על ציון / תנקום נקם; Soferim 13:12)** — **UNCERTAIN**: Soferim 13:12 (Vilna) reads "ולעלובת נפש תושיע", with no תנקום. The censorship claim is the Rav's and is not located.
+- **fn17 (Sotah 47a; Sanhedrin 43a; cf. 107b)** — **VERIFIED**: Yehoshua ben Perachya/Yeshu (Sotah 47a, Sanhedrin 107b); "On Passover Eve they hung..." (Sanhedrin 43a). Sofer has Sanhedrin מ״ג; the Plaud summary's "107" is the parallel and was not used.
+- **fn18 (SA OC 284:4; Mishnah Megillah 4:5; Or Avraham / Tosafos Rid)** — **VERIFIED**: "קטן יכול להפטיר"; Mishnah 4:5 on a minor maftir. Soferim's word תינוק was not found in chapters 12–14. Or Avraham is **UNCERTAIN**.
+- **fn19 (Darkei Moshe, ברוך הוא וברוך שמו)** — **UNCERTAIN**: not in Darkei Moshe OC 124 as retrieved.
+- **fn20 (Sotah 33a; MB 101:15–19)** — **VERIFIED**: Rav Yehuda / R' Yochanan, angels do not attend to Aramaic; MB 101:19 "מה דאומרים יקום פורקן ובריך שמיה בצבור".
+- **fn21 (Sanhedrin 5a; Tosafos ד״ה דהכא שבט והתם מחוקק)** — **CORRECTED**: the Rav said daf ו׳; the Gemara ("אלו ראשי גליות שבבבל שרודין את ישראל בשבט") and the Tosafos ("ראש גולה מזכרים ונשיא שבא״י מנקבות", citing the Yerushalmi) are on 5a. "House of David" is the Rav's gloss. Rashi 5a has nothing on this.
+- **fn22 (Russian siddur, Tsar)** — **UNCERTAIN**: private item. The Rav was unsure of the Tsar's number and the empress's name.
+- **fn23 (MB 101:19; Sha'ar Ephraim)** — **VERIFIED** for MB: "אם מתפלל בביתו אין יכול לאמר שום יקום פורקן". Sha'ar Ephraim is **UNCERTAIN**.
+- **fn24 (Sefer Chassidim, mazikim on Shabbos)** — **UNCERTAIN**: not located. SA OC 288 was checked and has no explicit ban on sadness (fasting/weeping only).
+- **fn25 (Pesachim 112b)** — **CORRECTED** (detail): the Rav said "Wednesday nights"; the Gemara's לילי רביעיות is Tuesday night (Sefaria: "neither on Tuesday nights nor on Shabbat nights"). The Shabbos night part is **VERIFIED**.
+- **fn26 (Berachos 6b, אגרא דכלה / דפרקא)** — **VERIFIED**: R' Zeira (פרקא) and Abaye (כלה).
+- **fn27 (Rema OC 284:7, Yekum Purkan)** — **VERIFIED**: "ונוהגים לומר יקום פורקן ואין בזה משום איסור תחינה בשבת". The two reasons are the Rav's; MB 284 has no comment on this.
+- **fn28 (Rema OC 284:7, העוסקים בצרכי צבור)** — **VERIFIED**. The Gaonic origin is **UNCERTAIN**.
+- **fn29 (Tosafos Yom Tov biography; holy-miser legend)** — **UNCERTAIN**: not checkable.
+- **fn30 (Megillas Eivah)** — **UNCERTAIN**: not retrieved.
+- **fn31 (Be'er HaGolah YD 334, cheramim)** — **UNCERTAIN**: not retrieved.
+- **fn32 (Berachos 3a)** — **VERIFIED**: "shakes His head and says: Happy is the king who is thus praised in his house."
+- **fn33 (Tosafos Yom Tov's Mi Sheberach; Emunas Yisrael)** — **UNCERTAIN**: not on Sefaria. The author of Emunas Yisrael is not named.
+- **Total:** 33 footnotes. 17 VERIFIED (fully or partly: fn2, 3, 5, 6, 9, 10, 11, 13, 14, 17, 18, 20, 23, 26, 27, 28, 32; fn2, 3, 14, 18, 23, 28 only partly), 2 CORRECTED (fn21 Sanhedrin 6→5a with Tosafos wording; fn25 Wednesday→Tuesday night), 14 UNCERTAIN/not checkable (fn1, 4, 7, 8, 12, 15, 16, 19, 22, 24, 29, 30, 31, 33). Sofer-over-Plaud: Maharsha (not Maharshal); Sanhedrin 43 (not 107); "Habiba" not "Aviva" (name omitted in the text); Krasna/Kerestir flagged. Hebrew date 5 Kislev 5787 is computed. Created: final MM/2026-11-15 — ברכות ההפטרה, יקום פורקן, and the מי שברך — False Prophets, the Exilarch, and the Tosafos Yom Tov.html (+ .docx)
+- **Post-review fixes (from the Shiur Review, checked against the Sofer transcript):** two-blessing/amen exchange restored (ברכה הסמוכה לחברתה); shtiebel name per Sofer (Krasna; Plaud has Kerastir/Kerestir — uncertain); Bavel/חו"ל exchange re-attributed; "גם טוב" restored in the Tosafos Yom Tov's closing; Tosafos Yom Tov dates 1578/9–1654; Tsar left unnamed (no Nicholas III); Megillas Eivah attribution hedged; chuppah line and 'cue' / בל תוסיף attributions corrected. Mirrored in the Hebrew twin.
+
+---
+
+## 2026-01-04 — פיטום הקטרת
+
+- **fn1 (סדור שער השמים, של"ה)** — **UNCERTAIN**: Shaar HaShamayim plea not checked. **CORRECTED** (body): the Shelah's teacher is the מהר"ם מלובלין per the bilingual recording (summary/HTML had "מהר"ל of Lublin").
+- **fn2 (Zohar II Vayakhel 218b; III 224b)** — **UNCERTAIN**: Zohar passages not retrieved.
+- **fn3 (Kaf HaChaim OC 132)** — **UNCERTAIN**: not checked. Related **VERIFIED**: Rema, Shulchan Arukh OC 132:2 ("some write" it should be said from the written text, "ולא בעל פה").
+- **fn4 (Yoma 26a; HTML body "Yoma 44a")** — **VERIFIED** (Yoma 26a: Mishnah, only priests new to the incense take part in the lottery; Gemara, "because it brings wealth"). **CORRECTED** (body): Rav's "דף מ"ד" kept as his citation, passage given as 26a; Yoma 44a (Sefaria) is about the incense's atonement for slander, not the lottery.
+- **fn5 (Taanit 27b; Megillah 31b)** — **VERIFIED** (Taanit 27b "I will ascribe them credit as though they had sacrificed them"; Megillah 31b "I will deem it as if they sacrificed an offering"; added Menachot 110a, Reish Lakish). **CORRECTED**: the Hebrew quotation "בזמן שבית המקדש קיים…" is not the wording of these passages; removed.
+- **fn6 (Numbers 17:11-13)** — **VERIFIED** (17:11-13; 14,700 at 17:14, ref extended).
+- **fn7 (Shabbat 89a)** — **VERIFIED** (89a: angels' questions incl. jealousy, parents, business; "even the Angel of Death gave him something", Num 17:12). **CORRECTED**: dialogue opens at 88b ("what is one born of a woman doing here among us", "Grasp My throne of glory"); ref now 88b–89a; the word "secret" is the shiur's. Body: added "is there jealousy among you".
+- **fn8 (Seder Rav Amram Gaon)** — **UNCERTAIN**: not checked.
+- **fn9 (Beit Yosef OC 132, Mahari Abuhav)** — **CORRECTED**: discussion is in Beit Yosef OC **133** (Sefaria Hebrew, VERIFIED): "רבינו הגדול מהר"י א[בוהב]" says to recite only from a written text lest a spice be omitted; BY answers liability is for the actual burning / entering without need (Rashi), not for omission in recitation; omission custom quoted from Orchos Chaim (Baal Halachos). "Only במזיד" not in passage (Rav's). Body: "his great teacher"/"his own רבי" → "this great רבי… רבינו הגדול" (BY b. 1488 was not his student); bracketed clarification added.
+- **fn10 (Keritot 6a; Rambam Klei HaMikdash 2)** — **VERIFIED** (Keritot 6a: "חיסר אחת מכל סממניה – חייב מיתה"). Rambam **UNCERTAIN**.
+- **fn11 (Rema OC end of 132)** — **CORRECTED**: SA OC 132:2 Rema reads "ולכן נהגו שלא לאומרו בחול" (hurry to work, may skip a spice), not "ולכן נמנעו במדינות אלו לאמרה"; i.e., omitted on weekdays only. Unverified Mishnah Berurah remark removed. Body: siman 132; weekday wording added; Maharash = R' Shalom of Wiener Neustadt (not "מוינא"); niggun ואני בבואי מפדן (not "ואני בעב ימי פדון").
+- **fn12 (Shulchan Arukh OC 132, Mechaber)** — **CORRECTED** (body + note): SA 132:2 has no ruling by the Mechaber to print Pitum after davening; the recording credits the של"ה. Heading and paragraph re-attributed.
+- **fn13 (Taz OC 132)** — **VERIFIED** (Turei Zahav OC 132: "התפלה היא במקום הקרבת איברים"; "אין לך דבר קודם לתמיד של שחר אלא קטורת"). **CORRECTED** (body + note): Taz's own practice is "לומר פרשת קטורת קודם ברוך שאמר", not "before שמונה עשרה". Yaavetz **UNCERTAIN**.
+- **fn14 (Meir Nesivim)** — **UNCERTAIN**: not checked.
+- **fn15 (Ribak)** — **CORRECTED** (body + note): recording has "ריב"א יקר" = R' Yehudah ben Yakar; "ריב"ק (רבינו יצחק בן קיימי)" was a Plaud-summary error. Body adds the Rav's קוה אל ה' / אין קדוש כה' framing. Passage **UNCERTAIN**.
+- **fn16 (Rambam, Hilchos Tefillah)** — **UNCERTAIN**: Rambam's Order of Prayer could not be read on Sefaria.
+- **fn17 (Sefer Raziel HaMalach)** — **UNCERTAIN**: not checkable on Sefaria. **CORRECTED** (body): X-cross stringency is the Steipler's, as related by R' Chaim Kanievsky.
+- **fn18 (Meiri Berachos 46a; Biur Halachah 46)** — **CORRECTED** (body + note): recording attributes the 100-berachos reason to the מחזור ויטרי; Meiri/Biur Halachah references unsupported, removed. Machzor Vitry **UNCERTAIN**. "No time on weekdays" reason restated as the Rav's (BY/Mahari Abuhav), noted as parallel to the Rema on Pitum.
+- **fn19 (Maharia Assad, siman 1; Niddah 73a)** — **VERIFIED** (Niddah 73a: "Anyone who studies halakhot every day… Do not read halikhot but halakhot"). **CORRECTED** (body): restored Rav's point "לו = ל"ו" (36 tractates with Gemara); work named יהודה יעלה. Teshuvah **UNCERTAIN**.
+- **fn20 (Berachos 64a; Nazir 66b; Yoma 87b; Tamid 33b; Isaiah 54:13)** — **VERIFIED** Berakhot 64a, Nazir 66b, Yevamot 122b, Keritot 28b all close with "Torah scholars increase peace in the world" (Isa 54:13). **CORRECTED** (body + note): Yoma 87b and Tamid 33b do not contain it; mnemonic בני"ך = ברכות, נזיר, יבמות, כריתות (recording).
+- **Other (non-Sefaria) corrections in HTML (from the bilingual recording):** invented name of the Rav's father ("ר' אריה יהודה הכהן", from the Plaud summary's misreading of "הריני כפרת משכבו") removed; Asher midrash: "letters of אשר = משנה" → Gen 49:20 שמנה = משנה (**VERIFIED** verse; source מדרש תלפיות per Rav); סיכום "גמרא in יומא" → Taanit 2a (**VERIFIED**: service of the heart = prayer); Zevachim "begins Monday January 12" → siyum next Monday; Anim Zemiros "שטיקעלע commotion"/kiddush line replaced by the Rav's account; colophon notes the Sefaria check.
+- **Total:** 39 text replacements in the final-MM HTML (25 body, 13 notes rewritten, 1 colophon); 14 VERIFIED (Yoma 26a, Taanit 27b, Megillah 31b, Menachot 110a, Num 17:11-14, Shabbat 88b–89a, Keritot 6a, Beit Yosef OC 133, SA OC 132:2 Rema, Taz OC 132, Niddah 73a, Berakhot 64a/Nazir 66b/Yevamot 122b/Keritot 28b, Gen 49:20, Taanit 2a); ~11 UNCERTAIN/not located (Zohar, Kaf HaChaim, Shaar HaShamayim, Rav Amram, Meir Nesivim, R' Yehudah b. Yakar, Rambam, Raziel, Machzor Vitry, Yehudah Ya'aleh, Midrash Talpiyos). Transcript: bilingual AUDIO-2026-01-04-13-04-20.txt authoritative over the Plaud transcript and summary (nearly every HTML error traced to the summary). Hebrew date 15 Teves 5786 is computed. Modified: final MM/2026-01-04 — פיטום הקטרת.html (original backed up at ~/tmpbuild/bf_2026-01-04/2026-01-04-final-MM-original.html)
+
+---
+
+## 2026-01-11 — תפילת עלינו לשבח
+
+- **fn1 (Seder Rav Amram; Rav Saadyah Gaon)** — **UNCERTAIN**: not on Sefaria/not checked; the Rav's claim (no daily Aleinu) retained as his.
+- **fn2 (Rambam, Seder HaTefillah, end of Sefer Ahavah)** — **UNCERTAIN**: Sefaria text could not be retrieved; draft's "appears only in his Rosh HaShanah Malchuyos" unchecked.
+- **fn3 (SA OC 132)** — **VERIFIED** / **CORRECTED** (body + note): SA OC 132:2 — the Mechaber's two seifim end with קדושה דסדרא; "ואומרים אחר סיום התפלה עלינו לשבח מעומד" is the Rema's (citing the Kol Bo, not the Tur), as are the pause before ואנחנו כורעים [Tur], Kaddish Yasom and פטום הקטורת. Draft credited אין כאלוקינו/פיטום הקטרת/קדיש to the Mechaber.
+- **fn4–fn5 (Machzor Vitry; Rokeach; Orchos Chaim; Pirkei DeRabbi Eliezer)** — **UNCERTAIN**: not checked; the Rav says the PRE passage is absent from printed editions.
+- **fn6 (PRE on standing)** — **UNCERTAIN**: note-academic flag stands.
+- **fn7 (Maaseh Rav / Halichos Shlomo on bowing)** — **UNCERTAIN**: not checked. (Megillah 22b, Levi's kidah, **VERIFIED** and added in the Sefer Edition.)
+- **fn8 (MB "65:14"; "61:28")** — **CORRECTED**: SA OC 65:2 **VERIFIED** ("קרא ק"ש ונכנס לב"ה ומצא צבור שקורין ק"ש צריך לקרות עמהם"); MB 65:9 **VERIFIED** ("וה"ה שאר דבר שהצבור אומרים כגון תהלה לדוד או עלינו קורא עמהם שכן דרך ארץ"). Removed invented reasons ("segulah of three daily recitals", etc.). Rav cited siman 66; Magen Avraham/Machatzis HaShekel not checked.
+- **fn9 (Yehoshua 6)** — **VERIFIED** (6:4 seven priests with seven ram's horns; 6:15; 6:20; 6:26 curse). **CORRECTED** (body): "six or seven" kohanim → seven. Added Berachos 54b (**VERIFIED**: the wall of Jericho "swallowed up in its place").
+- **fn10 (Sanhedrin)** — **VERIFIED** Mishnah Sanhedrin 6:2 (Achan: "אמנה אנכי חטאתי"; whoever confesses has a share in the World to Come) and Yehoshua 7:19–21 (בני שים נא כבוד; אדרת שנער). **CORRECTED** (body): "דף מ״ה" → "פרק ו׳, דף מ״ג ע״ב–מ״ד" (Rav said מ״ד).
+- **fn11 (Chida, forward and backward)** — **UNCERTAIN**: not located; guessed works left as unverified.
+- **fn12 (Bamidbar 13:16; "Targum Onkelos")** — Bamidbar 13:16 **VERIFIED**. **CORRECTED** (body + note): humility is in Targum Yonasan ("וכדי חמא משה ענוותנותיה", **VERIFIED**; it is Moshe who sees); Onkelos checked, no mention of humility (error from Plaud summary; primary transcript says תרגום יונתן).
+- **fn13 (Apter Rav, Ohev Yisrael)** — **UNCERTAIN**: not checked.
+- **fn14 (Seder HaYom)** — **UNCERTAIN**: not checked.
+- **fn15 ("Netziv, Haamek She'alah/Davar")** — **CORRECTED** (body + note): recording credits the objection to the "מקור חיים" ("from the נתיבות"); Netziv came from the Plaud summary. Identity of the Mekor Chaim **UNCERTAIN**.
+- **fn16 (The Making of a Gadol)** — **UNCERTAIN** (not checked). **CORRECTED** (body + note, from primary transcript): "רב שאול הלוי בעלסקי" → "רב ישראל הלוי בעלסקי" (Plaud files have "Shaul" — flagged as open question); internal "see fn 1 of file 49" removed.
+- **fn17 (gematria)** — **CORRECTED** (body + note): primary has וריק (6+200+10+100 = 316 = ישו) and original nusach "לאל לא יושיע" (30+1+30+30+1 = 92 = מחמד); draft had ריק/אל לא and its note declared the Rav's figures wrong. Arithmetic checked.
+- **fn18 (YD "159" + Taz)** — **CORRECTED** (body + note): Taz YD 179 s.k. 5 **VERIFIED** ("דכיון דמזכיר שם שמים על הרקיקה הוי בזיון … ועל כן אין להקשות ממה שנוהגין ברקיקה קודם ואנחנו כורעים"); YD 159 is Hilchos Ribbis. Removed unsupported "central discussion in Bach OC 132".
+- **fn19 (Maharil, Sefer Minhagim)** — **UNCERTAIN**: not checked.
+- **fn20 (Maaseh Rav, כסא כבודו)** — **VERIFIED** ("בעלינו הנוסח וכסא כבודו בשמים כו'"); printed note on יקרו = 316 **not located** (arithmetic 316 checked).
+- **fn21 (Bach "OC 132")** — **CORRECTED** (body + note): Bach OC 133 **VERIFIED** ("הטעם הוא לתקוע בלבנו קודם שנפטרים לבתינו יחוד מלכות שמים"; business with the nations, "לא נפנה לבבינו אל האלילים"); Tur OC 133 **VERIFIED** ("ואומר עלינו לשבח…"). Removed claim that the Bach is the basis of the Rema's psak (anachronistic) and that the ascent rationale is the Bach's (it is the Rav's elaboration).
+- **fn22 ("חמשה סידורי תפילה")** — **CORRECTED** (body + note): recording attributes saying Aleinu once (not between Mincha and Maariv) to the חתם סופר, with the MB citing the Arizal for saying it after every tefillah; Kol Bo for no Aleinu after Shabbos Shacharis; Skver/Vizhnitz say it. "Chamishah Siddurei Tefillah" came from the Plaud summary. Sources **UNCERTAIN**.
+- **Total:** ~12 corrections in the final-MM HTML (27 text replacements: 16 body, 11 notes rewritten — fn3, 8, 9, 10, 12, 15, 16, 17, 18, 21, 22); 15 VERIFIED (SA OC 132:2 Rema; SA OC 65:2; MB 65:9; Yehoshua 6:4/15/20/26; Yehoshua 7:19–21; Mishnah Sanhedrin 6:2; Bamidbar 13:16; Targum Yonasan Bamidbar 13:16; Taz YD 179:5; Tur OC 133; Bach OC 133; Maaseh Rav; Megillah 22b; Berachos 54b); ~12 UNCERTAIN/not checked. Transcript: bilingual Sofer-style AUDIO-2026-01-11-14-37-49.txt authoritative over the Plaud transcript and summary (most draft errors traced to the summary). Hebrew date 22 Teves 5786 is computed. Modified: final MM/2026-01-11 — תפילת עלינו לשבח.html (original backed up at ~/tmpbuild/bf_2026-01-11/finalMM-original.html)
+
+---
+
+## 2026-02-01 — עלינו לשבח, אל תירא, and the שש זכירות
+
+- **fn1 (סידורי תימן; Mitchell First, Hakirah 2011)** — **UNCERTAIN**: not a Sefaria item; article not checked. **CORRECTED** (body): the example word "תכן שבת רצה קרבנותיה / לאל אשר שבת" was invented; the Rav's example is כוננו ידיך (the שירה). "Written extensively / most manuscripts" reduced to the Rav's report (Yemenite siddurim only; the Rav has never seen a כף). "וולומבסקי" → Willemasky.
+- **fn2 (ב"ח או"ח קל"ב; חתם סופר; משנה ברורה)** — **VERIFIED** Mishnah Berurah 132:7 (no עלינו after מנחה when מעריב is said close to it; מגן גבורים citing סדר היום). **CORRECTED** (note): the Bach on OC 132 on Sefaria mentions עלינו only in passing and does not give the "descent to the world / leaving shul" reasoning; Chasam Sofer **UNCERTAIN**. Body: "I have not been to a shul that omits it" corrected (participant: Breuer's do).
+- **fn3 (ספר הנצחון)** — **UNCERTAIN** (not checked). **CORRECTED** (body): the "Rishonim … ימח שמו וזכרו" claim (from the Plaud summary) removed; the ע-spelling answer restored to R' Yom Tov Lipmann in the debate; added Rav Kamenetsky → Rav Yisrael Belsky, the מוחמד allusion, Rav Tzadok HaKohen.
+- **fn4 (Rokeach)** — **UNCERTAIN**.
+- **fn5 (Friedrich I, 1703)** — **UNCERTAIN**; unsupported "building on the 1399 statutes of the Holy Roman Empire" removed.
+- **fn6 ("יושבי שלו")** — **CORRECTED** (body + note): primary transcript has רב יוסף בער סולובייצ'יק ("Yoshvei Shalu" is the Plaud summary's mis-hearing of "Yosef Ber"); invented supporting sources (סדר היום, בית יוסף) removed; written source **UNCERTAIN**.
+- **fn7 (Maharil; ט"ז יו"ד קנ"ט)** — **CORRECTED**: Shulchan Arukh YD 159 (Sefaria) concerns lending at interest; siman removed. Maharil/Taz **UNCERTAIN**. Body: "contemporary פוסקים discouraged it" (not in recording) removed; Chabad and Vizhnitz.
+- **fn8 (R' Ephraim of Bonn, 1171)** — **UNCERTAIN** (chronicle not on Sefaria). Body hedged: "in the era of the Crusades"; city not recalled by the Rav (usually Blois).
+- **fn9 (MB "קונטרס אחרון" 132)** — **CORRECTED**: **VERIFIED** Mishnah Berurah 132:8 (regular commentary, no Kuntres Acharon): say עלינו באימה וביראה, the heavenly host hears, and the פמליא של מעלה answers "אשרי העם שככה לו" — not "ברוך הוא וברוך שמו" (the Rav's recollection, noted in body).
+- **fn10 (Rav Hai Gaon)** — **UNCERTAIN**.
+- **fn11 (Proverbs 3:25)** — **VERIFIED**.
+- **fn12 (Isaiah 8:10)** — **VERIFIED**.
+- **fn13 (Isaiah 46:4; 46:7)** — **VERIFIED**.
+- **fn14 (Taz OC 132)** — **VERIFIED** ("עוד אני נוהג לומר בכל יום בשעה שאומר הש"ץ שים שלום ג' פסוקי' אלו"). **CORRECTED**: the Taz found the custom in Provence (פרובינצ'), not "France".
+- **fn15 (Kitzur Shelah)** — **UNCERTAIN**; internal cross-reference "file 46, fn 9" removed.
+- **fn16 (Esther Rabbah 7:13; Bava Batra 12b)** — **VERIFIED** (Mordechai and the three children; BB 12b:3 R' Yochanan, prophecy given to fools and children). Rav said "Bava Basra daf 10".
+- **fn17 (שש זכירות)** — **VERIFIED** Deuteronomy 9:7 (Egel), Micah 6:5 (Balak, among the Chida's additions), Deut 8:18 (quoted by the Rav as another). **CORRECTED** (body list): sixth item "The מן" → חטא העגל (Rav's self-correction).
+- **fn18 (Shaar HaKavanos / Arizal)** — **UNCERTAIN**; body "the Arizal brings only four" hedged — the Rav gives it via the Chida.
+- **fn19 (Eruvin 53b–54a)** — **VERIFIED** (53b:25; 54a:1). **CORRECTED**: garbled quotation ("בריה דר' אלעזר … היה לומד בלחישה") replaced with the Gemara's text.
+- **fn20 (Rambam Talmud Torah 3:12; Eruvin 54a)** — **VERIFIED** (study aloud is retained; 54a:3 "למוציאיהם בפה").
+- **fn21 (Chemdas Yamim)** — **UNCERTAIN**. **CORRECTED** (body + note): "רבינו יונה טייב brings לדוד" is a Plaud-summary mis-hearing of "רבים וטובים say it"; removed.
+- **fn22 (Minchas Elazar)** — **UNCERTAIN**. **CORRECTED** (body + note): invented "his grandfather, the מנחת ברוך" removed; the Rav was addressing a participant, grandson of the Munkatcher Rav; Shem Shlomo claim removed.
+- **fn23 (Rambam, Perek Chelek)** — **VERIFIED** (Rambam on Mishnah Sanhedrin 10:1: thirteen principles; one who rejects one leaves the category of Israel).
+- **fn24 (Maharshal; "ר' משה מתוטוטש/מתת"ש")** — **CORRECTED**: R' Moshe Mat, author of מטה משה (primary transcript); ים של שלמה citation not from the shiur; passage **UNCERTAIN**.
+- **fn25 (Berakhot 12a)** — **VERIFIED** (12a:5, abolished "due to the grievance of the heretics"); Yerushalmi not checked.
+- **fn26 (Rambam Teshuvah 3:6–8)** — **VERIFIED**.
+- **fn27 (R' Dovid Cohen, "מסעת כפי")** — **CORRECTED**: title משאת כפי (Sofer text); "now in Lakewood" is Plaud-only, hedged. **UNCERTAIN** (not checked).
+- **fn28 (SA OC 307:16)** — **VERIFIED** ("כגון ספר עמנואל"; forbidden on weekdays too; Rema more lenient for Hebrew works). Quoted Hebrew in note is a paraphrase (flagged).
+- **fn29 (Nefesh HaRav)** — **UNCERTAIN**; **CORRECTED**: the unsupported list of three titles (נפש הרב, בעקבי הצאן, דברי הרב) replaced with the Rav's "three volumes, Nefesh HaRav is one". Body: the Pope/white-yarmulke line is a participant's quip, not Rav Soloveitchik's; the Rav's "full disclosure" restored.
+- **fn30 (Ramban Deut 12:30)** — **VERIFIED** (not to worship Hashem in the manner the nations worship their gods).
+- **Other (non-Sefaria) corrections in HTML:** bris reason (the Rav: "I do not know"; suggestions are participants', incl. ר' יוסי); "last week" → two weeks ago for the gematria; colophon notes the Sefaria check.
+- **Total:** 41 text replacements in the final-MM HTML (24 body, 17 notes) plus 12 verification annotations; 18 VERIFIED (MB 132:7, MB 132:8, Taz OC 132, Prov 3:25, Isa 8:10, Isa 46:4/7, Esther Rabbah 7:13, Bava Batra 12b, Deut 9:7, Micah 6:5, Deut 8:18, Eruvin 53b–54a, Rambam TT 3:12, Rambam Perek Chelek, Berakhot 12a, Rambam Teshuvah 3:6–8, SA OC 307:16, Ramban Deut 12:30); ~14 UNCERTAIN/not located. Transcript: the bilingual Sofer-style AUDIO-2026-02-01-10-50-01.txt was authoritative over the Plaud transcript and summary (the summary was the source of most errors). Hebrew date 14 Shevat 5786 is computed. Modified: final MM/2026-02-01 — עלינו לשבח, אל תירא, and the שש זכירות.html (original backed up at ~/tmpbuild/bf_2026-02-01/2026-02-01-final-MM-original.html)
+
+---

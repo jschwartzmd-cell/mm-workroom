@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Pitum HaKetores — The Segulah of Wealth, the Mahari Abuhav’s Caution, and the Close of Shacharis — Sefer Edition</title>
+<style>
+  :root{
+    --blue:#1e3a8a;
+    --blue-soft:#2c5282;
+    --gold:#b8860b;
+    --gold-soft:#d4a017;
+    --ink:#1a1a1a;
+    --paper:#fdfaf3;
+    --rule:#c9a227;
+  }
+  *{box-sizing:border-box}
+  body{
+    font-family:"Georgia","Iowan Old Style","Times New Roman",serif;
+    background:var(--paper);
+    color:var(--ink);
+    max-width:820px;
+    margin:40px auto;
+    padding:0 28px 60px 28px;
+    line-height:1.7;
+    font-size:17px;
+  }
+  header.title{
+    text-align:center;
+    border-top:3px double var(--gold);
+    border-bottom:3px double var(--gold);
+    padding:22px 10px;
+    margin-bottom:36px;
+    background:linear-gradient(180deg,rgba(184,134,11,0.05),rgba(30,58,138,0.05));
+  }
+  header.title h1{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:isolate;
+    text-align:center;
+    color:var(--blue);
+    font-size:30px;
+    line-height:1.35;
+    margin:0 0 8px 0;
+    font-weight:700;
+  }
+  header.title .english-title{
+    font-family:"Georgia","Times New Roman",serif;
+    color:var(--gold);
+    font-size:15px;
+    font-style:italic;
+    margin-top:4px;
+  }
+  header.title .sub{
+    color:var(--gold);
+    font-size:14px;
+    font-style:italic;
+    letter-spacing:0.5px;
+    margin-top:6px;
+  }
+  header.title .date{
+    margin-top:10px;
+    color:var(--blue-soft);
+    font-size:13px;
+  }
+  .dedication{
+    text-align:center;
+    font-style:italic;
+    color:var(--blue-soft);
+    font-size:15px;
+    margin-bottom:34px;
+    padding:10px 0;
+    border-bottom:1px solid var(--rule);
+  }
+  h2{
+    color:var(--blue);
+    font-size:22px;
+    margin-top:40px;
+    margin-bottom:6px;
+    padding-bottom:6px;
+    border-bottom:2px solid var(--gold);
+    font-variant:small-caps;
+    letter-spacing:0.4px;
+  }
+  h3{
+    color:var(--gold);
+    font-size:18px;
+    margin-top:26px;
+    margin-bottom:4px;
+    font-style:italic;
+  }
+  .lead{
+    font-style:italic;
+    color:#444;
+    border-left:3px solid var(--gold);
+    padding:4px 14px;
+    margin:18px 0 26px 0;
+    background:rgba(184,134,11,0.04);
+  }
+  .heb{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:isolate;
+    color:var(--blue);
+  }
+  .heb-inline{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:embed;
+  }
+  em.term{font-style:italic;color:#2a2a2a;}
+  blockquote{
+    border-left:4px solid var(--blue);
+    background:rgba(30,58,138,0.04);
+    margin:18px 0;
+    padding:10px 18px;
+    color:#222;
+  }
+  blockquote .heb{font-size:19px;line-height:1.9;}
+  blockquote .trans{margin-top:8px;font-style:italic;color:#444;}
+  blockquote .source{margin-top:6px;font-size:13.5px;color:var(--gold);font-style:normal;}
+  .pullquote{
+    border:1px solid var(--gold);
+    padding:14px 18px;
+    margin:18px 0;
+    background:rgba(184,134,11,0.06);
+    border-radius:4px;
+  }
+  ul,ol{margin:8px 0 14px 22px;}
+  li{margin:4px 0;}
+  .mareh{
+    margin-top:50px;
+    border-top:3px double var(--gold);
+    padding-top:18px;
+  }
+  .mareh h2{text-align:center;border-bottom:none;margin-top:0;}
+  .mareh ol{margin:0 0 0 24px;list-style:decimal;}
+  .mareh li{margin:12px 0;padding-left:4px;}
+  .mareh li .short{font-weight:600;color:var(--blue);}
+  .mareh li .expanded{color:#2a2a2a;}
+  .mareh li .backref{color:var(--gold);text-decoration:none;margin-left:6px;font-size:0.85em;}
+  .mareh li .backref:hover{text-decoration:underline;}
+  .footnote-ref{color:var(--gold);text-decoration:none;font-size:0.85em;vertical-align:super;}
+  .footnote-ref:hover{text-decoration:underline;}
+  .divider{text-align:center;color:var(--gold);margin:30px 0;letter-spacing:8px;}
+  footer{margin-top:50px;text-align:center;color:#666;font-size:13px;font-style:italic;}
+  @media print{
+    body{max-width:none;margin:0;padding:18mm;font-size:12pt;}
+    .mareh{page-break-before:always;}
+    a.footnote-ref{color:#000;}
+  }
+
+  table.syn{width:100%;border-collapse:collapse;font-size:14px;margin:18px 0}
+  table.syn th{background:var(--blue);color:#fff;padding:7px 8px;text-align:left;font-size:12.5px}
+  table.syn td{padding:7px 8px;border-bottom:1px solid #e4dcc8;vertical-align:top}
+  .callout{background:#fbf4dd;border:1px solid var(--gold-soft);border-radius:6px;padding:12px 18px;margin:22px 0}
+  .callout .label{display:block;font-variant:small-caps;letter-spacing:.12em;color:var(--gold);font-size:.85rem;margin-bottom:6px}
+  .openq ol{margin:0 0 0 24px}
+  .dedication{text-align:center;font-style:italic;color:var(--blue-soft);font-size:15px;margin-bottom:30px;padding:10px 0;border-bottom:1px solid var(--rule)}
+  .confirm{color:#8a1c1c;font-style:normal;font-size:.88em}
+  em.term{font-style:italic}
+  blockquote .heb strong{color:var(--gold)}
+</style>
+</head>
+<body>
+
+<header class="title">
+  <h1 dir="rtl">פיטום הקטורת — סגולת העושר, חששו של מהר״י אבוהב, וחתימת תפילת שחרית</h1>
+  <div class="english-title"><em>Pitum HaKetores</em> &mdash; The Segulah of Wealth, the Mahari Abuhav’s Caution, and the Close of Shacharis</div>
+  <div class="sub">Studies in the Order of Prayer (<span class="heb-inline">סדר התפילה</span>) &mdash; The End of the Morning Service</div>
+  <div class="date">15 Teves 5786 &nbsp;&middot;&nbsp; Sefer Edition</div>
+</header>
+
+<p class="dedication">This discourse was delivered <span class="heb-inline">לעילוי נשמת</span> <span class="heb-inline">רב משה בן רב בן ציון</span> and <span class="heb-inline">יהודית לביא בת רב שמעון</span>, the father and mother of Reb Chaim Yeshaya Schlachter, on the day of their yahrtzeit (<span class="heb-inline">יארצייט</span>), and <span class="heb-inline">לעילוי נשמת</span> <span class="heb-inline">רב אלתר חיים בן מרדכי יעקב</span>, the father of Reb Motti Hach. May they be advocates on high (<span class="heb-inline">מליץ יושר</span>), and may their families have much <em class="term">nachas</em> (<span class="heb-inline">נחת</span>).<a class="footnote-ref" id="ref1" href="#fn1">[1]</a></p>
+
+<p class="lead">At the very end of the morning service, after the Song of the Day (<span class="heb-inline">שיר של יום</span>), come <span class="heb-inline">קוה אל ה'</span>, <em class="term">Ein Kelokeinu</em> (<span class="heb-inline">אין כאלקינו</span>), the passage of the incense, <em class="term">Pitum HaKetores</em> (<span class="heb-inline">פיטום הקטורת</span>), and a few teachings of the Sages, before <em class="term">Aleinu</em> (<span class="heb-inline">עלינו</span>). This discourse is devoted to that closing passage. It asks why the incense is a <em class="term">segulah</em> (<span class="heb-inline">סגולה</span>) for wealth and a protection against plague; why, according to the Kabbalah, it is said both before and after prayer; why the Ashkenazic rite nevertheless omits it at the end on weekdays, a story that runs through the Mahari Abuhav, exiled from Toledo, and the Rema; and why it stands, against the order of the Temple service, after the Song of the Day. It ends with the texts that frame it: Ein Kelokeinu and its strange first source, the <em class="term">Sefer Raziel HaMalach</em> (<span class="heb-inline">ספר רזיאל המלאך</span>), and the closing teachings on the daily study of <em class="term">halachos</em> and on the peace that Torah scholars bring.</p>
+
+<h2>I. A Segulah That Can Be Relied Upon</h2>
+
+<p>The discourse opens lightly. The Song of the Day for Sunday, <span class="heb-inline">לדוד מזמור</span>, is said to be a segulah for livelihood (<span class="heb-inline">פרנסה</span>), and the custom attributed to Rav Mendele of Rimanov, to recite the portion of the manna (<span class="heb-inline">פרשת המן</span>) on the Tuesday of <span class="heb-inline">פרשת בשלח</span>, is another. The lecturer recalls the Satmar Rav’s remark on the latter: it is a segulah for livelihood “until nine o’clock; at nine o’clock, go to the office.”<a class="footnote-ref" id="ref2" href="#fn2">[2]</a></p>
+
+<p>The lecturer is not, by his own account, a great believer in segulos. There is one, however, on which he relies, because it rests on the Sages, on Rabbi Shimon bar Yochai in the holy Zohar (<span class="heb-inline">זוהר הקדוש</span>), and on Rishonim and Acharonim: that the daily recitation of Pitum HaKetores is a segulah for wealth (<span class="heb-inline">עשירות</span>). The Zohar, he says, states this in several places.<a class="footnote-ref" id="ref3" href="#fn3">[3]</a></p>
+
+<h2>II. The Segulah of Wealth</h2>
+
+<h3>The Lottery of the Incense</h3>
+
+<p>The reason is found in the Talmud. The priests in the Temple divided the daily service by a lottery (<span class="heb-inline">פייס</span>). For the incense, the Mishnah rules that only priests who had never offered it might take part: “new ones for the incense, come and cast lots” (<span class="heb-inline">חדשים לקטורת באו והפיסו</span>); and the Gemara explains, “because it makes rich” (<span class="heb-inline">מפני שמעשרת</span>). A priest who had once offered the incense had received its blessing, and was to give another his chance; in effect, a priest offered the incense only once in his life. The lecturer cited the passage as “Yoma 44”; it is found at Yoma 26a.<a class="footnote-ref" id="ref4" href="#fn4">[4]</a></p>
+
+<p>Today the incense cannot be offered. But there is a principle: one who recites the portion of the daily offering is regarded as though he had offered it (<span class="heb-inline">כל האומר פרשת התמיד כאילו הקריב קרבן תמיד</span>), as the verse says, <span class="heb-inline">ונשלמה פרים שפתינו</span>. The same applies to the incense: to recite its portion is, in measure, to offer it, and so to draw its blessing.<a class="footnote-ref" id="ref5" href="#fn5">[5]</a></p>
+
+<h3>The Steipler’s Answer</h3>
+
+<p>The lecturer recounts that a man once came to the Steipler (<span class="heb-inline">סטייפלער</span>) with a complaint: he had been <em class="term">sandak</em> (<span class="heb-inline">סנדק</span>), itself reputed to bring wealth like the incense, he had bought a lottery ticket, and someone far away had won it. The Steipler answered that <span class="heb-inline">עשירות</span> is not necessarily money; it may be wealth of the spirit.<a class="footnote-ref" id="ref6" href="#fn6">[6]</a></p>
+
+<h3>From a Scroll</h3>
+
+<p>Why do people recite Pitum HaKetores from a parchment? The <em class="term">Kaf HaChaim</em> (<span class="heb-inline">כף החיים</span>) of Rav Yaakov Chaim Sofer, one of the great Sefardic sages and an extraordinary work, writes that the segulah is to say it specifically from parchment (<span class="heb-inline">מתוך הקלף</span>), written in the square script (<span class="heb-inline">כתב אשורית</span>). Why, the lecturer says he does not know; “that is for the Kabbalists.” Many carry such a parchment in their tallis bag, and he recommends the purchase. The Rema, in the Shulchan Aruch, already records that “some write” the passage should be said from the written text and not by heart, because it stands in place of the offering.<a class="footnote-ref" id="ref7" href="#fn7">[7]</a></p>
+
+<h2>III. A Shield Against Plague</h2>
+
+<p>During the epidemic of recent years many who had not been careful to say Pitum HaKetores every day began to say it. The Zohar teaches that the incense is not only a segulah for wealth but a rescue from plague (<span class="heb-inline">מגפה</span>); one who says it twice a day has a promise that the plague will not touch him or anyone in his home.</p>
+
+<p>The source is a verse. After Korach and his company were swallowed, a plague broke out, and fourteen thousand seven hundred died. Moshe told Aharon: <span class="heb-inline">קח את המחתה</span>, take the fire pan, put fire on it from the altar, add incense, and go quickly to the congregation; and Aharon “stood between the dead and the living, and the plague was checked” (<span class="heb-inline">ויעמד בין המתים ובין החיים ותעצר המגפה</span>). The incense stopped the plague; the recitation of the incense, the lecturer says, does the same.<a class="footnote-ref" id="ref8" href="#fn8">[8]</a> The Zohar speaks of the incense more than of any other part of the prayers, and teaches that it removes the power of Samael (<span class="heb-inline">ס״מ</span>), the Angel of Death; it is therefore a great segulah to say it.</p>
+
+<h2>IV. The Meaning of the Word</h2>
+
+<p><span class="heb-inline">קטורת</span> means incense. But in Aramaic the root means to tie: “to tie a knot” is <span class="heb-inline">לקטור</span>. In the Talmud’s treatment of the Shabbos labor of tying (<span class="heb-inline">קושר</span>), the various knots are called by this root. The Zohar teaches, and the lecturer adds that we believe what the Zohar says whether we understand it or not, that when the incense is offered, or recited, it ties the hands of the accusers on high (<span class="heb-inline">מקטרגים</span>) and of Samael, and they can bring no accusation against Israel. That is the power of the passage, and that is why the Zohar says it must be said every day, before prayer and after it.<a class="footnote-ref" id="ref9" href="#fn9">[9]</a></p>
+
+<h2>V. Why Twice: The Klipos Before and After</h2>
+
+<p>Whoever says the offerings (<span class="heb-inline">קרבנות</span>) in the morning has already said the passage of the incense, the <span class="heb-inline">ברייתא</span>, and all its spices. Why say it again after prayer? The deeper explanation, the lecturer says, is “above my pay grade,” but he offers his understanding.</p>
+
+<p>The <span class="heb-inline">קליפות</span>, literally “peels,” are the holy sparks that have fallen through sin. A person sins with the strength and life that the Holy One gives him; when he speaks evil, he uses breath, which is a portion of the divine (<span class="heb-inline">חלק אלוה ממעל</span>), and misdirects it, and the sparks fall. The work of the Kabbalah, its very alphabet, is to raise them again, through <em class="term">mitzvos</em>, prayer, Torah study, and good deeds. The onion is the image: it is nothing but peels. That is why, at the table (<span class="heb-inline">טיש</span>) of a Chassidic Rebbe on Shabbos morning, the Rebbe himself cuts the onion for the egg-and-onion dish (<span class="heb-inline">איי צביבל</span>); to raise the klipos is a great service.</p>
+
+<p>When a person is about to pray, the klipos he has caused to fall, which have no life without holiness, become eager to cling to his prayer and draw nourishment from it as it rises through the worlds. Prayer is a service, “the service of the heart” (<span class="heb-inline">עבודה שבלב</span>, Taanis 2a), and its purpose is to raise them, not to let them feed on it.<a class="footnote-ref" id="ref10" href="#fn10">[10]</a> The incense before prayer ties them so that they cannot. After prayer, the divine abundance (<span class="heb-inline">שפע</span>) descends in answer; and again the klipos seek to draw on it, and the incense at the end binds them, a “tying” whose hands are behind its back.</p>
+
+<h2>VI. The Gift of the Angel of Death</h2>
+
+<p>The Talmud relates that when Moshe ascended to receive the Torah, the angels protested: “What is one born of a woman doing among us?” The Holy One told him, “Hold on to My Throne of Glory and answer them.” The lecturer reads the phrase as a father holds his child’s hand to give him confidence. Moshe answered: is there envy among you? Have you an evil inclination? Have you a father and mother to honor? The Torah is not for you. Convinced, the angels gave him gifts, as the verse says, <span class="heb-inline">לקחת מתנות באדם</span> — not riches but powers; and even the Angel of Death gave him something: the secret of the incense. That is how Moshe knew, at Korach’s plague, to send Aharon with the incense.<a class="footnote-ref" id="ref11" href="#fn11">[11]</a></p>
+
+<p>The lecturer raises a question: was there then no incense before the Angel of Death gave it to Moshe? The angel is as old as the world; he was already at work with Adam. A participant suggests the Talmud’s principle of the neighbor’s right of first purchase (<span class="heb-inline">דינא דבר מצרא</span>), a homily the world repeats on the angels’ claim to the Torah.</p>
+
+<h2>VII. Once a Day or Twice: The History of the Custom</h2>
+
+<h3>Rav Amram Gaon</h3>
+
+<p>All of this is according to Kabbalah. According to the plain sense, why say the incense twice? In the <em class="term">Siddur of Rav Amram Gaon</em> (<span class="heb-inline">סדר רב עמרם גאון</span>) the incense is said specifically after prayer, between the Song of the Day and Aleinu; it seems that most early authorities did not say it with the morning offerings at all.<a class="footnote-ref" id="ref12" href="#fn12">[12]</a> Today the rites differ: Nusach Ashkenaz says it with the offerings but not at the end; Nusach Sefard, and the Sefardim, say it before and after.</p>
+
+<h3>The Shelah and the Gate of Heaven</h3>
+
+<p>Here, the lecturer says, is another example of how much the Kabbalah has shaped the siddur: Rabbi Shimon bar Yochai, the Arizal and Rav Chaim Vital, the holy Shelah, and later the Baal Shem Tov, the Vilna Gaon, and the Kabbalists after them, all changed the order of the prayers. The Shelah, <em class="term">Rabbeinu Yeshayah HaLevi Horowitz</em> (<span class="heb-inline">ר' ישעיה הלוי הורוויץ</span>), was a disciple of the Maharam of Lublin (<span class="heb-inline">מהר״ם מלובלין</span>), wrote the <em class="term">Shnei Luchos HaBris</em> (<span class="heb-inline">שני לוחות הברית</span>), whose initials give him his name, and is buried in Tiberias, not far from the Rambam. When he came to the Land of Israel, it was the week of <span class="heb-inline">ויצא</span>, and at his first aliyah to the Torah there he was called to the verse <span class="heb-inline">אין זה כי אם בית אלהים וזה שער השמים</span>. He took it as a sign, and named his siddur <em class="term">Shaar HaShamayim</em>, the Gate of Heaven, for prayer is the way to heaven; and <span class="heb-inline">השמים</span> has the numerical value of his name, <span class="heb-inline">ישעיה</span>.<a class="footnote-ref" id="ref13" href="#fn13">[13]</a></p>
+
+<p>In that siddur he wrote a plea: “Please tell all the printers of siddurim” — for in his day the siddurim had the incense only after prayer — “to do as I have done,” and to print it both before and after, because of the greatness he had found for it in the Zohar, whose segulah is for one who says it twice. The lecturer adds that those who say the offerings before Minchah should say the incense with them, for another passage of the Zohar teaches that it is to be said before Minchah as well.</p>
+
+
+<h2>VIII. The Mahari Abuhav, the Beis Yosef, and the Rema</h2>
+
+<h3>The Mahari Abuhav</h3>
+
+<p>Why, in early times, was it said only once? The <em class="term">Beis Yosef</em> (<span class="heb-inline">בית יוסף</span>) brings a reason from the Mahari Abuhav (<span class="heb-inline">מהר״י אבוהב</span>), whom anyone who learns the Beis Yosef on the Tur meets in almost every second paragraph of <em class="term">Orach Chaim</em>. Rabbeinu Yitzchak Abuhav was born in Toledo, Spain, where the Beis Yosef too was born. He was the leading sage of his generation (<span class="heb-inline">גדול הדור</span>) and head of a yeshivah in Toledo, where, the lecturer remarks, there is still a Jewish quarter to see. In 1492 the Jews were expelled from Spain; many stayed as <em class="term">anusim</em> (<span class="heb-inline">אנוסים</span>), but he, at about fifty-nine or sixty, went with many others to Portugal. As the leader of his generation he had dealings with the king of Portugal, and pleaded with him to give the Jews a place to live in peace. But the anguish (<span class="heb-inline">עגמת נפש</span>) of the expulsion was too great for him, and he died seven months later, in 1493, and is buried, the lecturer believes, somewhere in Portugal. The Beis Yosef, born, he thinks, in 1488, was five years old at his death; expelled from Spain as a child, he too went to Portugal; and he remembered that in his city of Toledo the Mahari Abuhav had been the leader of the generation. He revered him, called him <span class="heb-inline">רבינו הגדול</span>, and quotes him constantly.<a class="footnote-ref" id="ref14" href="#fn14">[14]</a></p>
+
+<p>The Mahari Abuhav’s concern rests on a line of the passage itself: <span class="heb-inline">חיסר אחת מכל סממניה חייב מיתה</span>, if the priest omitted one of the eleven spices, he is liable to death.<a class="footnote-ref" id="ref15" href="#fn15">[15]</a> One who rushes through the recitation and leaves out a spice — how severe a matter that might be. Therefore, as the lecturer presents it, the passage is not said too often, and must be said with great care. In the Beis Yosef as printed, the Mahari Abuhav draws from this the rule that it should be said only from a written text, and the custom of some places to omit it altogether is quoted from the <em class="term">Orchos Chaim</em>.</p>
+
+<h3>The Beis Yosef’s Objection</h3>
+
+<p>The Beis Yosef asks: why is the priest liable to death for a missing spice? Because the incense of which this is said is the incense brought on Yom Kippur into the Holy of Holies (<span class="heb-inline">לפני ולפנים</span>), the only time the High Priest entered there. If the incense was not fit, he entered the Holy of Holies for no purpose, and it is for entering without warrant that he is liable — not for the missing spice itself. What has that to do with one who recites the passage in the morning and, in haste, misses a word? And further, the lecturer adds, the liability is only for one who acts deliberately (<span class="heb-inline">במזיד</span>), not in error. So the Beis Yosef, though he reveres the Mahari Abuhav, here disagrees: one is only reciting, not offering, and there is no difficulty.</p>
+
+<h3>The Rema and the Maharil</h3>
+
+<p>The Rema (<span class="heb-inline">רמ״א</span>), however, in his gloss at the end of siman 132, agrees with the Mahari Abuhav. The Rema carried the traditions of the sages of Ashkenaz as well as those of Sefarad. The father of the customs of Ashkenaz is the Maharil (<span class="heb-inline">מהרי״ל</span>); the lecturer recalls visiting his grave in Worms some two years earlier, with the Rav, of blessed memory. From the Maharil, he says, come the melodies of the prayers of Shabbos and Yom Tov and of the Yom Kippur service, and the tune of <span class="heb-inline">ואני בבואי מפדן</span> that children in Chassidic yeshivos learn to sing at <em class="term">shalosh seudos</em>; for centuries the Ashkenazim have kept one <em class="term">nusach</em>. The Maharil’s teacher, the Maharash (<span class="heb-inline">מהר״ש</span>), Rabbi Shalom of Wiener Neustadt, who came from Vienna, taught him many of these customs, and he too writes that the incense is not said after prayer, because people are hurrying to work. That is a fact: at that point people are taking off their tefillin and rushing out; one who rushes may miss a spice; and so Ashkenaz does not say it at the end, but only before. The Rema’s own words are that the custom is not to say it <em>on weekdays</em> (<span class="heb-inline">ולכן נהגו שלא לאומרו בחול</span>), because people hurry to their work; on Shabbos, when no one is rushing, it is said.<a class="footnote-ref" id="ref16" href="#fn16">[16]</a></p>
+
+<p>The Shelah, however, was not so concerned, and asked that every siddur print the incense after prayer as well; and so today many who pray in Nusach Ashkenaz also say it at the end, all the more because the Zohar values it so highly.</p>
+
+<div class="callout"><span class="label">Only Kohanim?</span>A participant, Reb Nosson, asks: the incense could be brought only by priests; why does all Israel rush to recite it? The lecturer answers that today it cannot be brought at all, for there is no golden altar on which to burn it; but its recitation is <span class="heb-inline">כאילו</span>, as if it were offered — a re-enactment, as all the prayers stand in place of the offerings.</div>
+
+<h2>IX. Where Does It Belong?</h2>
+
+<h3>The Order of the Temple Service</h3>
+
+<p>Those who are learning <em class="term">Zevachim</em> (<span class="heb-inline">זבחים</span>) — the world was completing it in the daily page, with its siyum due the following week — know the morning order: first the daily offering (<span class="heb-inline">תמיד של שחר</span>), whose blood the priest threw on the altar (<span class="heb-inline">זריקה</span>); then the lighting of the Menorah; then the burning of the incense. If the morning prayer corresponds to the daily offering, the incense should come <em>after</em> it. Why is it said before prayer? Many authorities, the Taz and the Magen Avraham among them, ask this. The lecturer’s answer: the incense before prayer has nothing to do with the order of the service; it comes from the Zohar, according to the Kabbalah. By the plain order, it belongs at the end; it was added at the beginning.</p>
+
+<h3>The Taz</h3>
+
+<p>The Taz (<span class="heb-inline">ט״ז</span>), however, holds that it belongs before prayer. In the Temple the blood was thrown, then the incense burned, and only then were the limbs of the offering placed on the altar (<span class="heb-inline">הקרבת איברים</span>). To which does the Shemoneh Esrei of Shacharis correspond — to the throwing of the blood or to the offering of the limbs? It is a great debate among the Acharonim, which those who learn Zevachim will appreciate. The Taz holds that prayer stands in place of the offering of the limbs; therefore the incense, which came between, comes before it. In unusually personal language, which the lecturer notes is rare in his commentary, the Taz writes that he himself says the passage of the incense before <span class="heb-inline">ברוך שאמר</span>. Others disagree; the Yaavetz (<span class="heb-inline">יעב״ץ</span>), the lecturer thinks, writes in his siddur that Shacharis corresponds to the throwing of the blood.<a class="footnote-ref" id="ref17" href="#fn17">[17]</a></p>
+
+<h3>After the Song of the Day?</h3>
+
+<p>A further question: in Nusach Sefard the closing incense comes after the Song of the Day. But the Levites sang the Song of the Day at the pouring of the wine (<span class="heb-inline">ניסוך היין</span>) on the morning offering, after the offering of the limbs; the incense came before. If the order of the Temple is being re-enacted, something is off. So asks Rav Meir Margolios (<span class="heb-inline">ר' מאיר מרגליות</span>), a disciple of the Baal Shem Tov, in his responsa <em class="term">Meir Nesivim</em> (<span class="heb-inline">מאיר נתיבים</span>): “It is a great mistake.” He does not answer it.<a class="footnote-ref" id="ref18" href="#fn18">[18]</a> Some answer with the Kabbalistic reason: the closing incense is meant to keep the klipos from the abundance that descends after prayer, and so the prayer must end with it, even though by Halachah it would belong before the Song of the Day.</p>
+
+<h2>X. Kaveh El Hashem and Ein Kelokeinu</h2>
+
+<p>Before the incense we say <span class="heb-inline">קוה אל ה' חזק ויאמץ לבך וקוה אל ה'</span>, and then verses declaring that there is none but God — <span class="heb-inline">אין קדוש כה'</span>, from the prayer of Chana in Shmuel, and <span class="heb-inline">כי מי אלוה מבלעדי ה'</span> — which introduce <span class="heb-inline">אין כאלקינו, אין כאדונינו</span>. Why are they here? One of the Rishonim, Rabbi Yehudah ben Yakar (<span class="heb-inline">ריב״י יקר</span>), often quoted, who wrote a commentary on the order of prayer, explains: the incense is a segulah for wealth. One might think the wealth comes from the incense. It must be known that everything comes from the Holy One; the incense is only the channel. People sometimes confuse the secondary with the essential, the segulah with the One who gives the abundance, and worship, as it were, the incense. Therefore, before the incense: hope only in God. If He gave counsel, through the Zohar, to say the incense, the source is still He alone. And the same applies to Ein Kelokeinu: before the incense we repeat, over and over, that there is none like our God and no other power.<a class="footnote-ref" id="ref19" href="#fn19">[19]</a></p>
+
+<p>The Rambam, at the end of the Book of Love (<span class="heb-inline">ספר אהבה</span>), in the part of the <em class="term">Yad HaChazakah</em> devoted to prayer, writes, the lecturer reports, that Ein Kelokeinu has nothing to do with the incense: it is simply a beautiful praise, which the early generations placed at the end of prayer.<a class="footnote-ref" id="ref20" href="#fn20">[20]</a></p>
+
+<h2>XI. The Sefer Raziel HaMalach</h2>
+
+<p>Who wrote Ein Kelokeinu is unknown. Its earliest written source is the <em class="term">Sefer Raziel HaMalach</em>. There is a tradition in the Zohar that the angel Raziel taught Adam the secrets of the Torah; in Amsterdam, around 1700, a book appeared in print for the first time under that name, and many believed it to be the book of those secrets. Many still keep a copy under the pillow, especially of a woman expecting a child or of a newborn, as a segulah. (“I keep my pajamas under the pillow,” the lecturer remarks.) The book is the first Jewish book in which the Star of David appears.</p>
+
+<p>But it is controversial. Rabbi Nachman of Breslov, of all people, writes that this is not the book of Raziel; someone took the angel’s name and gathered material into it. Many tzaddikim objected that it mixes sources and is not clean, and the lecturer notes that it contains an X-shaped cross, an early Christian emblem. The Steipler, as Rav Chaim Kanievsky related, was so strict about this symbol that when a fork and knife lay crossed in an X on a table, he would separate them. Such a thing does not belong in a book of Kabbalah, and many rabbis have said not to look in it or keep it under the pillow. Nevertheless, it is the first source for Ein Kelokeinu; and if indeed the prayer comes from an angel’s teaching to Adam, it is very special, and even without that it is a special prayer.<a class="footnote-ref" id="ref21" href="#fn21">[21]</a></p>
+
+<h2>XII. Ein Before Mi</h2>
+
+<p>We say “there is none like our God” and only then “who is like our God?” The question should come first and then the answer. Indeed, early sources such as Raziel have <span class="heb-inline">מי כאלקינו</span> first. (A participant notes that <span class="heb-inline">מי כאלקינו</span> can also be read as an exclamation, “Who is like our God!”) But the Rishonim already instruct that <span class="heb-inline">אין</span> come first, and in this lies a lesson. There is nothing wrong with questions; the Rambam and all our great figures asked them, and “the bashful does not learn” (<span class="heb-inline">לא הביישן למד</span>). But before any question comes a declaration: there is none like the Holy One. First strengthen faith, then ask. And the correct order, <span class="heb-inline">אין, מי, נודה</span>, spells <span class="heb-inline">אמן</span>.</p>
+
+<h2>XIII. Ein Kelokeinu on Shabbos</h2>
+
+<p>Some who pray Nusach Ashkenaz say Ein Kelokeinu only on Shabbos. The <em class="term">Machzor Vitry</em> (<span class="heb-inline">מחזור ויטרי</span>) gives a reason. One must say a hundred blessings (<span class="heb-inline">מאה ברכות</span>) every day, and on Shabbos, with its shorter Amidah, many are missing; that is why people add blessings over food on Shabbos. Ein Kelokeinu makes up twenty: <span class="heb-inline">אין</span>, <span class="heb-inline">מי</span>, <span class="heb-inline">נודה</span>, <span class="heb-inline">ברוך</span>, <span class="heb-inline">אתה הוא</span> — five praises, each said four times.<a class="footnote-ref" id="ref22" href="#fn22">[22]</a> A participant adds a second reason, which the lecturer accepts and attributes to the Beis Yosef in the name of the Mahari Abuhav: during the week there is no time, but on Shabbos no one is rushing. In the lecturer’s rite it is said every day.</p>
+
+
+<h2>XIV. Anim Zemiros: A Memory</h2>
+
+<p>In Chassidic <em class="term">shtieblach</em> they sing <span class="heb-inline">אנעים זמירות</span>, a great thing, especially on Shabbos when no one rushes. As a child the lecturer would daven with his grandfather in Petach Tikva, in the shul <span class="heb-inline">בית הכנסת חפץ חיים</span>; his grandfather prayed in a religious-Zionist (<span class="heb-inline">דתי לאומי</span>, Mizrachi) shul, and the little children were honored with leading Anim Zemiros. It was a festival for him when he was given it. The congregation sang it in the Israeli pronunciation; he, a yeshivah boy from Bnei Brak, sang it in the Ashkenazic, to tease his grandfather, who did not like it much. “I still have regret” (<span class="heb-inline">חרטה</span>). The tune is the same; only the pronunciation differs. A participant notes that some shuls say it after Shacharis rather than after Musaf, because after Musaf everyone goes to Kiddush, and a holy song should not be said amid that. Where the tune comes from, the lecturer does not know.</p>
+
+<h2>XV. Ending With the Study of Halachos</h2>
+
+<h3>Ending With Good</h3>
+
+<p>The service ends with <span class="heb-inline">תנא דבי אליהו כל השונה הלכות בכל יום מובטח לו שהוא בן עולם הבא</span>: whoever studies <em class="term">halachos</em> every day is assured of the World to Come. This <span class="heb-inline">ברייתא</span> is the last passage of the Babylonian Talmud, placed there by Ravina and Rav Ashi.<a class="footnote-ref" id="ref23" href="#fn23">[23]</a> The simple reason: they wished to end with something good, as every completion must end with good. So it is with the Book of Lamentations, whose last verse, <span class="heb-inline">כי אם מאס מאסתנו קצפת עלינו עד מאד</span>, is followed by a repetition of the one before it, <span class="heb-inline">השיבנו ה' אליך ונשובה חדש ימינו כקדם</span>, so as not to end with a bad thing. And so the prayer ends with a good thing.</p>
+
+<h3>Rabbi Yehudah Assad: Thirty-Six</h3>
+
+<p>A deeper explanation comes from Rabbi Yehudah Assad (<span class="heb-inline">ר' יהודה אסאד</span>), a disciple of the Chasam Sofer, in the first responsum of his <em class="term">Yehudah Ya’aleh</em> (<span class="heb-inline">יהודה יעלה</span>). There are some sixty tractates in the Mishnah, more or less, depending on how they are combined; Gemara was written on only thirty-six. (Hence, the lecturer notes, the explanation given by the Tashbetz in his <em class="term">Magen Avos</em> that the heads of the Babylonian academies — Rav Amram, Rav Natronai, Rav Saadia, Rav Hai — were called <span class="heb-inline">גאון</span>, whose numerical value is sixty, because they mastered all sixty tractates. That is not the true reason; the title came from the academies, whose name, from a verse, was <span class="heb-inline">גאון יעקב</span>.) Ravina and Rav Ashi foresaw that people would say: “I learn Gemara; I need not learn the Mishnayos that have no Gemara.” So they hinted at the end of the Talmud: <em>whoever studies halachos</em> — plain rulings, like Mishnayos without reasons and dialectic — is assured of the World to Come, <span class="heb-inline">שנאמר הליכות עולם לו</span>: and <span class="heb-inline">לו</span> is ל״ו, thirty-six. “We wrote a Gemara on thirty-six tractates; but you must learn the Mishnayos of all of them.”<a class="footnote-ref" id="ref24" href="#fn24">[24]</a></p>
+
+<h3>A Mishnah a Day</h3>
+
+<p>It is a fine thing, the lecturer says, that some learn Mishnayos every day; the daily page of Gemara leaves many gaps between Mishnayos. He names two members of the congregation who do so, one with a small pocket edition and one with a <em class="term">Kehati</em>. Some learn a chapter a day. His own father, <span class="heb-inline">הריני כפרת משכבו</span>, would learn eighteen chapters of Mishnayos every morning; that is how he began his day. “How he had the time, I don’t know; he did not have a great livelihood, so I suppose he had time.” A participant notes that whoever says the offerings already says <span class="heb-inline">איזהו מקומן</span>, a chapter of Mishnah, every day.</p>
+
+<div class="callout"><span class="label">Asher at the Gates of Gehinnom</span>The verse in the previous week’s portion, <span class="heb-inline">ויחי</span>, says of Asher: <span class="heb-inline">מאשר שמנה לחמו והוא יתן מעדני מלך</span>. The Midrash, as the lecturer cites it from the <em class="term">Midrash Talpiyos</em>, teaches that Asher sits at the gates of Gehinnom, and when a Jew who deserves it arrives, Asher asks whether he learned Mishnah: <span class="heb-inline">שמנה</span> has the letters of <span class="heb-inline">משנה</span>. If he did, Asher pulls him out, and gives him <span class="heb-inline">מעדני מלך</span>, the delights of Eden (<span class="heb-inline">מעדני</span> being a term for Gan Eden). Rabbi Nachman of Breslov, the lecturer adds with a smile, is said to have spoken of other ways to be pulled out; the Midrash says: a Mishnah a day.<a class="footnote-ref" id="ref25" href="#fn25">[25]</a></div>
+
+<p>That is why the prayer ends this way: not to leave the synagogue at once, but to learn a Mishnah, a halachah, and so merit the World to Come.</p>
+
+<h2>XVI. Torah Scholars Increase Peace</h2>
+
+<p>The last words are <span class="heb-inline">תלמידי חכמים מרבים שלום בעולם</span>. The lecturer recalls the quip: how do we know the Sages had a sense of humor? Because they said that Torah scholars increase peace in the world — after all the disputes since Hillel and Shammai, for the sake of heaven. But the truth is that Torah brings peace, and the whole purpose of prayer is to make peace between Israel and their Father in heaven; we end by saying that we have prayed, and brought peace into the world.</p>
+
+<p>Four tractates end with this saying. The mnemonic is the word <span class="heb-inline">בניך</span> in the verse that the saying expounds, <span class="heb-inline">ורב שלום בניך</span>: <span class="heb-inline">ב</span>erachos, <span class="heb-inline">נ</span>azir, <span class="heb-inline">י</span>evamos, and <span class="heb-inline">כ</span>erisos.<a class="footnote-ref" id="ref26" href="#fn26">[26]</a></p>
+
+<div class="callout"><span class="label">The Close of Shacharis</span>The end of the morning service is thus built in layers. <span class="heb-inline">קוה אל ה'</span> and Ein Kelokeinu declare that all comes from God; the incense, said by the Kabbalists to bind the accusers and protect the abundance that prayer has brought down, carries the Zohar’s segulah of wealth and of protection, said twice in Nusach Sefard and, in Ashkenaz, once on weekdays for fear of haste; and the closing teachings send the worshipper out to learn halachah and Mishnah, and to bring peace.</div>
+
+<p>The discourse closes with the announcement that the next session will take up Aleinu, and with the saying of Rabbi Chananya ben Akashya, <span class="heb-inline">רבי חנניא בן עקשיא אומר רצה הקדוש ברוך הוא לזכות את ישראל</span>, followed by the Kaddish.</p>
+
+
+<section class="mareh">
+<h2><span class="heb">מראה מקומות</span> &nbsp;&middot;&nbsp; Mareh Mekomos</h2>
+<p style="text-align:center;font-style:italic;color:#555;font-size:14px;margin-bottom:18px;">Each note gives the source first, then the report or elaboration. Where a statement is the lecturer’s report, the note says so; Sefaria checks are marked Verified, Corrected, or Not located.</p>
+<ol>
+<li id="fn1">
+  <span class="short">The sponsors and the dedication.</span>
+  <span class="expanded"> The breakfast and study were sponsored by Reb Chaim Yeshaya Schlachter <span class="heb-inline">לעילוי נשמת</span> his father, <span class="heb-inline">רב משה בן רב בן ציון</span>, and his mother, <span class="heb-inline">יהודית לביא בת רב שמעון</span>, whose yahrtzeit it was; and by Reb Motti Hach <span class="heb-inline">לעילוי נשמת</span> his father, <span class="heb-inline">רב אלתר חיים בן מרדכי יעקב</span>. Names as given in the bilingual recording.</span>
+  <a class="backref" href="#ref1" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn2">
+  <span class="short">The Rimanover and the Satmar Rav.</span>
+  <span class="expanded"> The lecturer’s report. The custom of reciting <span class="heb-inline">פרשת המן</span> on the Tuesday of <span class="heb-inline">פרשת בשלח</span> is commonly attributed to Rav Mendel of Rimanov; the Satmar Rav’s remark is told as oral tradition. <strong>Not checked.</strong></span>
+  <a class="backref" href="#ref2" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn3">
+  <span class="short">The Zohar on the segulah of the incense.</span>
+  <span class="expanded"> The lecturer cites the Zohar “several times” for the segulah of wealth, for the protection against plague when said twice daily, and (in “a different place”) for saying it before Minchah. <strong>Not located:</strong> no Zohar passage was checked; the references formerly given in the shiur write-up (Zohar II, Vayakhel 218b; III, 224b) were not verified.</span>
+  <a class="backref" href="#ref3" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn4">
+  <span class="short"><span class="heb-inline">יומא כ״ו ע״א</span> — the lottery of the incense.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria, Yoma 26a): the Mishnah, “Let only those priests who are new to offering the incense come and participate in the lottery,” and the Gemara, “because it brings wealth to the one who performs it.” The lecturer cited “Yoma 44”; Yoma 44a (Sefaria) concerns the incense’s atonement (for slander) and the clearing of the area during its burning, not the lottery.</span>
+  <a class="backref" href="#ref4" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn5">
+  <span class="short">Reciting the offerings as if offering them.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): Taanis 27b, “When they read them before Me, I will ascribe them credit as though they had sacrificed them before Me”; Megillah 31b, “Whenever they read those portions, I will deem it as if they sacrificed an offering before Me”; Menachos 110a (Reish Lakish): one who engages in the Torah of the burnt offering is “as though he sacrificed a burnt offering.” The formula <span class="heb-inline">כל האומר פרשת התמיד כאילו הקריב קרבן תמיד</span> is the lecturer’s paraphrase; <span class="heb-inline">ונשלמה פרים שפתינו</span> is Hoshea 14:3.</span>
+  <a class="backref" href="#ref5" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn6">
+  <span class="short">The Steipler and the lottery ticket.</span>
+  <span class="expanded"> The lecturer’s report of an oral tradition. The bilingual recording makes clear that the questioner had been <span class="heb-inline">סנדק</span>, itself regarded as a segulah for wealth; the Plaud transcript and summary omit this. <strong>Not checked.</strong></span>
+  <a class="backref" href="#ref6" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn7">
+  <span class="short">The Kaf HaChaim; the Rema on reading from the text.</span>
+  <span class="expanded"> Rav Yaakov Chaim Sofer (1870–1939), <span class="heb-inline">כף החיים</span>. The lecturer: the segulah is to say it <span class="heb-inline">מתוך הקלף</span> in <span class="heb-inline">כתב אשורית</span>; “why, I do not know.” <strong>Not located:</strong> the Kaf HaChaim passage was not checked. <strong>Verified</strong> (Sefaria, Shulchan Aruch OC 132:2, Rema): “some write” that it should be said from the written text, <span class="heb-inline">ולא בעל פה</span>, because it stands in place of the offering.</span>
+  <a class="backref" href="#ref7" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn8">
+  <span class="short"><span class="heb-inline">במדבר י״ז:י״א–י״ד</span>.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): “Take the fire pan, and put on it fire from the altar. Add incense…”; Aharon “stood between the dead and the living until the plague was checked”; “Those who died of the plague came to fourteen thousand and seven hundred, aside from those who died on account of Korah.”</span>
+  <a class="backref" href="#ref8" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn9">
+  <span class="short">The incense as “tying”; Samael.</span>
+  <span class="expanded"> The Aramaic sense and its use in the Talmud’s treatment of the labor of tying are the lecturer’s; the Zohar’s teaching that the incense binds the accusers and removes the power of Samael is his report. <strong>Not located</strong> in the Zohar.</span>
+  <a class="backref" href="#ref9" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn10">
+  <span class="short"><span class="heb-inline">תענית ב׳ ע״א</span> — the service of the heart.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria, Taanis 2a): “Which is the service of God that is performed in the heart? You must say that this is referring to prayer,” on Deuteronomy 11:13. The lecturer cites it by page. (The shiur write-up had “Yoma”; corrected.)</span>
+  <a class="backref" href="#ref10" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn11">
+  <span class="short"><span class="heb-inline">שבת פ״ח ע״ב – פ״ט ע״א</span>.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): Shabbos 88b, “what is one born of a woman doing here among us?” and “Grasp My throne of glory … and provide them with an answer”; 89a, Moshe’s answers (“Is there jealousy among you … an evil inclination?”, “Do you have a father or a mother?”, “Do you conduct business with one another?”), the verse “you took gifts on account of man” (Tehillim 68:19), and “even the Angel of Death gave him something,” proven from “and he placed the incense, and he atoned for the people” (Bamidbar 17:12). The word “secret” is the lecturer’s.</span>
+  <a class="backref" href="#ref11" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn12">
+  <span class="short">Seder Rav Amram Gaon.</span>
+  <span class="expanded"> The lecturer: Rav Amram places the incense after prayer, between the Song of the Day and Aleinu, and “it seems most Rishonim” did not say it with the morning offerings. <strong>Not checked</strong> against the text.</span>
+  <a class="backref" href="#ref12" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn13">
+  <span class="short">The Shelah and the Siddur Shaar HaShamayim.</span>
+  <span class="expanded"> Rabbi Yeshayah HaLevi Horowitz (c. 1565–1630), <span class="heb-inline">שני לוחות הברית</span>; buried in Tiberias. The lecturer: a disciple of the <span class="heb-inline">מהר״ם מלובלין</span> (the Plaud summary and the shiur write-up had “Maharal”; corrected from the bilingual recording); his first aliyah in the Land of Israel in the week of <span class="heb-inline">ויצא</span> with Bereishis 28:17; <span class="heb-inline">השמים</span> = <span class="heb-inline">ישעיה</span> (both 395); and his plea to the printers. <strong>Not checked:</strong> the Shaar HaShamayim passage. The lecturer says the Shelah lived “in the 1500s”; his aliyah is usually dated to the 1620s.</span>
+  <a class="backref" href="#ref13" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn14">
+  <span class="short">The Mahari Abuhav.</span>
+  <span class="expanded"> Rabbi Yitzchak Abuhav (the second), c. 1433–1493, of Toledo; died in Portugal some months after the expulsion. Biography as the lecturer gave it (“I think,” “I forgot the name of the king”). The Beis Yosef’s birth year, 1488, is the lecturer’s (“I think”). The Beis Yosef was not his student; he calls him <span class="heb-inline">רבינו הגדול</span>.</span>
+  <a class="backref" href="#ref14" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn15">
+  <span class="short">The Beis Yosef, Orach Chaim 133; Kerisos 6a.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria, Kerisos 6a, Hebrew): <span class="heb-inline">חיסר אחת מכל סממניה – חייב מיתה</span>. <strong>Verified</strong> (Sefaria, Beis Yosef OC 133, Hebrew): the Beis Yosef cites <span class="heb-inline">רבינו הגדול מהר״י א[בוהב]</span> that the passage should be said only from a written text lest a spice be omitted; he answers that the liability concerns the actual burning, and, following Rashi, comes from entering without need or offering a strange incense, so that one who omits a spice in reciting is not liable; most communities did not follow the stricter practice. The custom of some places to omit the passage is cited there from the <span class="heb-inline">ארחות חיים</span> in the name of the <span class="heb-inline">בעל הלכות</span>. The point that liability is only <span class="heb-inline">במזיד</span> was not found in the passage and is the lecturer’s. (The shiur write-up cited “Beis Yosef 132”; corrected.)</span>
+  <a class="backref" href="#ref15" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn16">
+  <span class="short">The Rema, Orach Chaim 132:2; the Maharil and the Maharash.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria, Shulchan Aruch OC 132:2): the Rema’s gloss, <span class="heb-inline">ולכן נהגו שלא לאומרו בחול</span>, because people hurry to their work and may skip a spice; it is said after prayer, beginning with Ein Kelokeinu. (The shiur write-up quoted “ולכן נמנעו במדינות אלו לאמרה”; corrected.) The Maharil’s and Maharash’s statements, the melodies, and the visit to Worms are the lecturer’s. The Shulchan Aruch itself contains no instruction by the Mechaber to print the passage twice; the recording credits that to the Shelah.</span>
+  <a class="backref" href="#ref16" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn17">
+  <span class="short">The Taz, Orach Chaim 132.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria, Turei Zahav OC 132, Hebrew): <span class="heb-inline">אין לך דבר קודם לתמיד של שחר אלא קטורת בלבד</span>; <span class="heb-inline">התפלה היא במקום הקרבת איברים</span>; <span class="heb-inline">נהגתי בעצמי לומר פרשת קטורת קודם ברוך שאמר</span>. The Yaavetz’s view is the lecturer’s report (“I think”); <strong>not checked</strong>. The Magen Avraham’s question is the lecturer’s report.</span>
+  <a class="backref" href="#ref17" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn18">
+  <span class="short">Meir Nesivim.</span>
+  <span class="expanded"> Rabbi Meir Margolios of Ostroh (d. 1790), disciple of the Baal Shem Tov. The question and “it is a great mistake” are the lecturer’s report. <strong>Not checked.</strong></span>
+  <a class="backref" href="#ref18" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn19">
+  <span class="short">Rabbi Yehudah ben Yakar.</span>
+  <span class="expanded"> The bilingual recording has <span class="heb-inline">הריב״א יקר</span>; the Plaud summary’s “Rabbeinu Yitzchak ben Kaimi” is a transcription error. Rabbi Yehudah ben Yakar (12th–13th c.), teacher of the Ramban, wrote a commentary on the prayers. The explanation of <span class="heb-inline">קוה אל ה'</span> and Ein Kelokeinu as a corrective to segulah-worship is the lecturer’s report. <strong>Not located.</strong> The verses: Shmuel I 2:2; <span class="heb-inline">כי מי אלוה מבלעדי ה'</span> (Shmuel II 22:32; Tehillim 18:32).</span>
+  <a class="backref" href="#ref19" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn20">
+  <span class="short">The Rambam on Ein Kelokeinu.</span>
+  <span class="expanded"> The lecturer’s report of the Rambam “at the end of the Book of Love.” <strong>Not located:</strong> the Rambam’s order of prayers could not be read on Sefaria in this check.</span>
+  <a class="backref" href="#ref20" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn21">
+  <span class="short">Sefer Raziel HaMalach.</span>
+  <span class="expanded"> First printed in Amsterdam, 1701 (the lecturer: “1700”). The objections of Rabbi Nachman of Breslov, the X-shaped cross, the first appearance of the Star of David in a Jewish book, and the Steipler’s stringency (related by Rav Chaim Kanievsky; the shiur write-up gave it to Rav Chaim himself) are the lecturer’s reports. <strong>Not checked.</strong></span>
+  <a class="backref" href="#ref21" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn22">
+  <span class="short">The Machzor Vitry; a hundred blessings.</span>
+  <span class="expanded"> The bilingual recording attributes the reason to the <span class="heb-inline">מחזור ויטרי</span>; the Plaud summary and the shiur write-up gave it to the Meiri via the Biur Halachah, without support. <strong>Not located.</strong> The second reason (no rush on Shabbos), attributed by the lecturer to the Beis Yosef in the name of the Mahari Abuhav, is in Sefaria’s Rema (OC 132:2) the reason for omitting the <em>incense</em> on weekdays; the lecturer may have conflated the two.</span>
+  <a class="backref" href="#ref22" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn23">
+  <span class="short"><span class="heb-inline">נדה ע״ג ע״א</span>; Eichah 5:21–22.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria, Niddah 73a): “The school of Elijah taught: Anyone who studies halakhot every day is guaranteed that he is destined for the World-to-Come, as it is stated: ‘His ways [halikhot] are eternal’ (Habakkuk 3:6). Do not read the verse as halikhot; rather, read it as halakhot.” The custom of repeating the penultimate verse of Eichah is well known; the verses were not separately checked.</span>
+  <a class="backref" href="#ref23" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn24">
+  <span class="short">Rabbi Yehudah Assad, Yehudah Ya’aleh.</span>
+  <span class="expanded"> Rabbi Yehudah Assad (1794–1866), disciple of the Chasam Sofer. The reading <span class="heb-inline">לו</span> = 36 is the lecturer’s report of the first responsum. <strong>Not checked.</strong> The Tashbetz on <span class="heb-inline">גאון</span> = 60 (Magen Avos) and the <span class="heb-inline">גאון יעקב</span> etymology (Tehillim 47:5) are the lecturer’s.</span>
+  <a class="backref" href="#ref24" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn25">
+  <span class="short"><span class="heb-inline">בראשית מ״ט:כ׳</span>; Midrash Talpiyos.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria, Bereishis 49:20): <span class="heb-inline">מֵאָשֵׁר שְׁמֵנָה לַחְמוֹ וְהוּא יִתֵּן מַעֲדַנֵּי מֶלֶךְ</span>. The midrash (<span class="heb-inline">שמנה</span> = <span class="heb-inline">משנה</span>) is cited by the lecturer from the Midrash Talpiyos; <strong>not located</strong>. (The shiur write-up said the letters of “Asher” match “Mishnah”; corrected.)</span>
+  <a class="backref" href="#ref25" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn26">
+  <span class="short">Torah scholars increase peace.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): “Rabbi Elazar said that Rabbi Chanina said: Torah scholars increase peace in the world,” with Yeshayahu 54:13, read <span class="heb-inline">בוניך</span> for <span class="heb-inline">בניך</span>, closes Berachos 64a, Nazir 66b, Yevamos 122b and Kerisos 28b. Yoma 87b and Tamid 33b (listed in the shiur write-up) do not contain it. The lecturer recalled the fourth tractate only after consulting his notes.</span>
+  <a class="backref" href="#ref26" title="Return to text">&#x21A9;</a>
+</li>
+</ol>
+</section>
+
+<section class="mareh openq">
+<h2>Editorial Notes &nbsp;&middot;&nbsp; Open Questions</h2>
+<ol>
+<li>Which passages of the Zohar does the lecturer have in mind for the segulah of wealth, for saying the incense twice daily, and for saying it before Minchah (note 3)?</li>
+<li>Where does the Kaf HaChaim speak of reciting from parchment in the square script (note 7)?</li>
+<li>Is the point that liability for a missing spice is only for deliberate omission the Beis Yosef’s, or the lecturer’s own (note 15)?</li>
+<li>Where do the Maharil or the Maharash give the reason of haste, and is the Shabbos reason for Ein Kelokeinu that the lecturer attributes to the Beis Yosef really about Ein Kelokeinu or about the incense (notes 16, 22)?</li>
+<li>Where in the Machzor Vitry is the reason of the hundred blessings, and where does the Rambam say that Ein Kelokeinu is unrelated to the incense (notes 20, 22)?</li>
+<li>Where in the Meir Nesivim is the question on the incense after the Song of the Day, and where does the Yaavetz say that Shacharis corresponds to the throwing of the blood (notes 17, 18)?</li>
+<li>Where does Rabbi Nachman of Breslov reject the Sefer Raziel, and where does the commentary of Rabbi Yehudah ben Yakar treat <span class="heb-inline">קוה אל ה'</span> (notes 19, 21)?</li>
+<li>Is the Midrash Talpiyos the source of the Asher midrash, and does Rabbi Yehudah Assad’s first responsum read <span class="heb-inline">לו</span> as thirty-six (notes 24, 25)?</li>
+<li>Is the Shelah’s teacher the Maharam of Lublin, as the lecturer said (note 13)?</li>
+</ol>
+</section>
+
+<footer>
+  Sefer Edition of Rabbi Ephrati’s discourse on Pitum HaKetores and the close of Shacharis, 15 Teves 5786. The edition follows the bilingual recording where it differs from the Plaud transcript and summary; incorporates the corrections of the Shiur Review, the Editorial Review and the Sefaria check; presents the lecturer’s reports as reports; and records his uncertainties as he stated them.
+</footer>
+
+
+</body>
+</html>

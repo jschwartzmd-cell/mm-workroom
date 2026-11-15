@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Aleinu, Al Tira, and the Six Remembrances — The Prague Disputation, the Censored Line, and the Controversy over Ani Maamin and Yigdal — Sefer Edition</title>
+<style>
+  :root{
+    --blue:#1e3a8a;
+    --blue-soft:#2c5282;
+    --gold:#b8860b;
+    --gold-soft:#d4a017;
+    --ink:#1a1a1a;
+    --paper:#fdfaf3;
+    --rule:#c9a227;
+  }
+  *{box-sizing:border-box}
+  body{
+    font-family:"Georgia","Iowan Old Style","Times New Roman",serif;
+    background:var(--paper);
+    color:var(--ink);
+    max-width:820px;
+    margin:40px auto;
+    padding:0 28px 60px 28px;
+    line-height:1.7;
+    font-size:17px;
+  }
+  header.title{
+    text-align:center;
+    border-top:3px double var(--gold);
+    border-bottom:3px double var(--gold);
+    padding:22px 10px;
+    margin-bottom:36px;
+    background:linear-gradient(180deg,rgba(184,134,11,0.05),rgba(30,58,138,0.05));
+  }
+  header.title h1{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:isolate;
+    text-align:center;
+    color:var(--blue);
+    font-size:30px;
+    line-height:1.35;
+    margin:0 0 8px 0;
+    font-weight:700;
+  }
+  header.title .english-title{
+    font-family:"Georgia","Times New Roman",serif;
+    color:var(--gold);
+    font-size:15px;
+    font-style:italic;
+    margin-top:4px;
+  }
+  header.title .sub{
+    color:var(--gold);
+    font-size:14px;
+    font-style:italic;
+    letter-spacing:0.5px;
+    margin-top:6px;
+  }
+  header.title .date{
+    margin-top:10px;
+    color:var(--blue-soft);
+    font-size:13px;
+  }
+  .dedication{
+    text-align:center;
+    font-style:italic;
+    color:var(--blue-soft);
+    font-size:15px;
+    margin-bottom:34px;
+    padding:10px 0;
+    border-bottom:1px solid var(--rule);
+  }
+  h2{
+    color:var(--blue);
+    font-size:22px;
+    margin-top:40px;
+    margin-bottom:6px;
+    padding-bottom:6px;
+    border-bottom:2px solid var(--gold);
+    font-variant:small-caps;
+    letter-spacing:0.4px;
+  }
+  h3{
+    color:var(--gold);
+    font-size:18px;
+    margin-top:26px;
+    margin-bottom:4px;
+    font-style:italic;
+  }
+  .lead{
+    font-style:italic;
+    color:#444;
+    border-left:3px solid var(--gold);
+    padding:4px 14px;
+    margin:18px 0 26px 0;
+    background:rgba(184,134,11,0.04);
+  }
+  .heb{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:isolate;
+    color:var(--blue);
+  }
+  .heb-inline{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:embed;
+  }
+  em.term{font-style:italic;color:#2a2a2a;}
+  blockquote{
+    border-left:4px solid var(--blue);
+    background:rgba(30,58,138,0.04);
+    margin:18px 0;
+    padding:10px 18px;
+    color:#222;
+  }
+  blockquote .heb{font-size:19px;line-height:1.9;}
+  blockquote .trans{margin-top:8px;font-style:italic;color:#444;}
+  blockquote .source{margin-top:6px;font-size:13.5px;color:var(--gold);font-style:normal;}
+  .pullquote{
+    border:1px solid var(--gold);
+    padding:14px 18px;
+    margin:18px 0;
+    background:rgba(184,134,11,0.06);
+    border-radius:4px;
+  }
+  ul,ol{margin:8px 0 14px 22px;}
+  li{margin:4px 0;}
+  .mareh{
+    margin-top:50px;
+    border-top:3px double var(--gold);
+    padding-top:18px;
+  }
+  .mareh h2{text-align:center;border-bottom:none;margin-top:0;}
+  .mareh ol{margin:0 0 0 24px;list-style:decimal;}
+  .mareh li{margin:12px 0;padding-left:4px;}
+  .mareh li .short{font-weight:600;color:var(--blue);}
+  .mareh li .expanded{color:#2a2a2a;}
+  .mareh li .backref{color:var(--gold);text-decoration:none;margin-left:6px;font-size:0.85em;}
+  .mareh li .backref:hover{text-decoration:underline;}
+  .footnote-ref{color:var(--gold);text-decoration:none;font-size:0.85em;vertical-align:super;}
+  .footnote-ref:hover{text-decoration:underline;}
+  .divider{text-align:center;color:var(--gold);margin:30px 0;letter-spacing:8px;}
+  footer{margin-top:50px;text-align:center;color:#666;font-size:13px;font-style:italic;}
+  @media print{
+    body{max-width:none;margin:0;padding:18mm;font-size:12pt;}
+    .mareh{page-break-before:always;}
+    a.footnote-ref{color:#000;}
+  }
+
+  table.syn{width:100%;border-collapse:collapse;font-size:14px;margin:18px 0}
+  table.syn th{background:var(--blue);color:#fff;padding:7px 8px;text-align:left;font-size:12.5px}
+  table.syn td{padding:7px 8px;border-bottom:1px solid #e4dcc8;vertical-align:top}
+  .callout{background:#fbf4dd;border:1px solid var(--gold-soft);border-radius:6px;padding:12px 18px;margin:22px 0}
+  .callout .label{display:block;font-variant:small-caps;letter-spacing:.12em;color:var(--gold);font-size:.85rem;margin-bottom:6px}
+  .openq ol{margin:0 0 0 24px}
+  .dedication{text-align:center;font-style:italic;color:var(--blue-soft);font-size:15px;margin-bottom:30px;padding:10px 0;border-bottom:1px solid var(--rule)}
+  .confirm{color:#8a1c1c;font-style:normal;font-size:.88em}
+  em.term{font-style:italic}
+  blockquote .heb strong{color:var(--gold)}
+</style>
+</head>
+<body>
+
+<header class="title">
+  <h1 dir="rtl">עָלֵינוּ לְשַׁבֵּחַ, אַל תִּירָא וְשֵׁשׁ זְכִירוֹת: וִיכּוּחַ פְּרָאג, הַשּׁוּרָה הַמְּצֻנְזֶרֶת וּמַחְלֹקֶת אֲנִי מַאֲמִין וְיִגְדַּל</h1>
+  <div class="english-title"><em>Aleinu</em>, <em>Al Tira</em>, and the Six Remembrances &mdash; The Prague Disputation, the Censored Line, and the Controversy over <em>Ani Maamin</em> and <em>Yigdal</em></div>
+  <div class="sub">Studies in the <em class="term">Tefillos</em> (<span class="heb-inline">תפילות</span>) &mdash; The Close of Shacharis</div>
+  <div class="date">14 Shevat 5786 &nbsp;&middot;&nbsp; Sefer Edition</div>
+</header>
+
+<p class="lead">The last pages of the morning service gather texts of very different origin: <em class="term">Aleinu</em> (<span class="heb-inline">עלינו לשבח</span>), the three verses of <em class="term">Al Tira</em> (<span class="heb-inline">אל תירא</span>), the Six Remembrances (<span class="heb-inline">שש זכירות</span>), and, in many siddurim, the Thirteen Principles in the form of <em class="term">Ani Maamin</em> (<span class="heb-inline">אני מאמין</span>) and the hymn <em class="term">Yigdal</em> (<span class="heb-inline">יגדל</span>). This discourse, which supplements an earlier one on the authorship of Aleinu, asks of each how it came to stand where it stands. It recovers the original reading <span class="heb-inline">לתכן עולם</span>, "to establish the world," from the modern slogan of "repairing" it; traces the line <span class="heb-inline">שהם משתחוים להבל וריק</span> through a disputation in Prague, a martyrdom of eighty Jews, a medieval whisper and a Prussian decree; tells the Midrash of Mordechai and three schoolchildren behind Al Tira; weighs the Arizal's view that the Remembrances are fulfilled in the mind; follows the shadow of Sabbateanism over the custom of <span class="heb-inline">לדוד ה' אורי</span>; and closes with the reasons several great authorities gave for not reciting a creed, the last of them Rav Yosef Dov Soloveitchik's comparison with the catechism.</p>
+
+<h2>I. To Establish the World: <span class="heb-inline">לתכן עולם</span></h2>
+
+<p>In the second paragraph of Aleinu, <span class="heb-inline">על כן נקוה</span>, we pray <span class="heb-inline">לתקן עולם במלכות שדי</span>. The phrase has become the source, so it is often said, of the modern expression <em class="term">tikkun olam</em> (<span class="heb-inline">תיקון עולם</span>), used for social justice and the repair of society, chiefly in Reform and Conservative circles; the lecturer remarks that he has never heard a great Torah authority use it in that sense.<a class="footnote-ref" id="ref1" href="#fn1">[1]</a></p>
+
+<p>The derivation, he holds, is probably mistaken. Researchers into the early manuscripts and siddurim have found that the original word is <span class="heb-inline">לתכן</span>, with a <em>kaf</em>, and not <span class="heb-inline">לתקן</span>, with a <em>kuf</em>. <span class="heb-inline">לתקן</span> means to repair; <span class="heb-inline">לתכן</span> means to establish, to set firmly in place, the root of <span class="heb-inline">מקדש ה' כוננו ידיך</span> in the Song at the Sea. The prayer asks that the Holy One establish His sovereignty over the world, so that in the future no one will serve idols, which suits the surrounding words, <span class="heb-inline">להעביר גלולים מן הארץ והאלילים כרות יכרתון</span>. Professor Mitchell First of Teaneck, a scholar whose essays the lecturer admires, has written on this and finds that the Yemenite siddurim alone preserve the <em>kaf</em> today; the lecturer adds that he has himself never seen a siddur with it.<a class="footnote-ref" id="ref2" href="#fn2">[2]</a></p>
+
+<h2>II. Aleinu as the Prayer of Departure</h2>
+
+<p>The Chasam Sofer, following the Bach, explains that Aleinu is said as one leaves the synagogue for the wider world. It follows that when <em class="term">Minchah</em> and <em class="term">Maariv</em> are said together and no one leaves, Aleinu should not be said between them, and the Mishnah Berurah concurs.<a class="footnote-ref" id="ref3" href="#fn3">[3]</a> The lecturer offers a proof from common practice: on Shabbos and Yom Tov Aleinu is not said after Shacharis, because the congregation remains for <em class="term">Mussaf</em> and says it only then. Yet almost everywhere it is said between Minchah and Maariv, and he does not know why the public does not follow the Mishnah Berurah; one participant noted that the German community of Washington Heights, the "Breuer's" congregation, does omit it.</p>
+
+<h2>III. The Censored Line</h2>
+
+<p>Many siddurim print in parentheses the words <span class="heb-inline">שהם משתחוים להבל וריק ומתפללים אל אל לא יושיע</span>, "for they bow to vanity and emptiness and pray to a god who cannot save." The lecturer had told, in the earlier discourse, that Rav Yaakov Kamenetsky instructed his own grandfather, Rav Yisrael Belsky, to say the bracketed words because they are the original text. The word <span class="heb-inline">וריק</span> has the numerical value 316, the value of the name of the founder of Christianity, and the next words were read as alluding to the founder of Islam: the line, so read, distinguishes us daily from the two religions that stand opposed to ours.<a class="footnote-ref" id="ref4" href="#fn4">[4]</a></p>
+
+<p>He had also spoken of the custom of spitting at these words, a dispute among the Rishonim. The Maharil spat, and the Taz ruled that it is permitted and is no disgrace to the synagogue, since it expresses contempt for idolatry. Today most do not spit; Chabad, and, as a participant added, Vizhnitz, still do, discreetly.<a class="footnote-ref" id="ref5" href="#fn5">[5]</a> What the lecturer learned after the earlier discourse is that neither the gematria nor the reluctance to say the line begins in modern times.</p>
+
+<h2>IV. The <span class="heb-inline">ספר הניצחון</span> and the Prague Disputation</h2>
+
+<p>The <em class="term">Sefer HaNitzachon</em> (<span class="heb-inline">ספר הניצחון</span>), "The Book of Victory," is the work of Rav Yom Tov Lipmann of Mühlhausen (<span class="heb-inline">רבי יום טוב ליפמאן ממילהויזן</span>), whom the lecturer calls one of the early authorities and even a Rishon, a rabbi in Prague at the beginning of the fifteenth century.<a class="footnote-ref" id="ref6" href="#fn6">[6]</a> In the introduction he tells the story. A Jew of Prague named Pesach converted to Christianity, took the name Peter, and, as had happened in the disputations of the Ramban and of Rabbeinu Yechiel of Paris, informed the Church that the Jews disparaged its faith in their daily prayers. He demanded a public debate with the leaders of the generation, among them Rav Yom Tov Lipmann; the lecturer dates it about 1400 or 1401. His chief evidence was this line of Aleinu. Already then, six centuries before Rav Yaakov Kamenetsky, he produced the gematria of <span class="heb-inline">וריק</span>, and he added that the Jews spat as they said it.</p>
+
+<p>Rav Yom Tov Lipmann answered, among other things, that the name in question is properly spelled with an <em>ayin</em> at the end, so the gematria does not hold. (The lecturer cites Rav Tzadok HaKohen that one should not even pronounce that name.) The answer did not help. Eighty Jews of Prague were killed <span class="heb-inline">על קידוש השם</span> as a result of the charge.<a class="footnote-ref" id="ref7" href="#fn7">[7]</a></p>
+
+<h3>The Whisper of Ashkenaz</h3>
+
+<p>For generations afterward rabbis instructed their communities to leave the line out, so as not to provoke their neighbors. The Rokeach and others write that the custom in Germany was to say it in a whisper, <span class="heb-inline">בלחש</span>; so quietly, indeed, that many Jews of Worms did not know that Aleinu was to be said at the end of the service at all, having never heard it aloud. It was said aloud only in the <em class="term">Malchiyos</em> of Rosh Hashanah.<a class="footnote-ref" id="ref8" href="#fn8">[8]</a></p>
+
+<h3>The Decree of 1703</h3>
+
+<p>In 1703 King Friedrich I of Prussia decreed that the words be removed from all siddurim, and he sent officials into the synagogues to listen whether the Jews said the line and whether they spat. This decree, the lecturer says, explains our siddurim down to modern times: the line disappeared from most of them and was restored, by ArtScroll and other modern siddurim of the late nineteenth and twentieth centuries, only recently. Today, when no one listens to what is said in the synagogue, there is nothing to fear in saying it.<a class="footnote-ref" id="ref9" href="#fn9">[9]</a></p>
+
+<div class="callout"><span class="label">The Singers</span>Many congregations sing <span class="heb-inline">עלינו לשבח לאדון הכל</span> aloud and then pass directly to <span class="heb-inline">ואנחנו כורעים</span>. Rav Yosef Dov Soloveitchik explained, as the lecturer had reported in the earlier discourse, that this was done deliberately: the first part was sung loudly so that any observer sent by the authorities would report back that the Jews had sung the ordinary Aleinu and had not said the offending sentence.<a class="footnote-ref" id="ref10" href="#fn10">[10]</a></div>
+
+<p>Even where the words still stand in parentheses, the lecturer holds, they should be said, since they are the original text, perhaps from Yehoshua bin Nun himself. One of the Rishonim writes that Yehoshua composed Aleinu and that Rabban Yochanan ben Zakkai instituted its daily recitation. Yehoshua, of course, knew nothing of the founder of Christianity; Rabban Yochanan ben Zakkai lived in his time. There was a deeper intention in the words, and that is why they could be used against the Jews.<a class="footnote-ref" id="ref11" href="#fn11">[11]</a></p>
+
+<h2>V. Aleinu on the Lips of the Martyrs</h2>
+
+<p>Rabbeinu Ephraim of Bonn (<span class="heb-inline">רבינו אפרים מבון</span>), a Rishon quoted often in the Mordechai and elsewhere, writes that in 1171, in the era of the Crusades, the Jews of a city in France (the lecturer did not recall which; it is usually identified as Blois) said Aleinu as they were led to their deaths. Aleinu is a <span class="heb-inline">תפילה נוראה</span>, an expression that we believe in the Holy One alone and in no other, and they reaffirmed that belief as they gave their lives for it.<a class="footnote-ref" id="ref12" href="#fn12">[12]</a></p>
+
+<h2>VI. How Aleinu Is Said</h2>
+
+<p>One who enters a synagogue while the congregation is saying Aleinu says it with them, and it is said standing. The Mishnah Berurah writes that it must be said with awe and fear, for the whole heavenly host listens, and the Holy One stands with His <span class="heb-inline">פמליא של מעלה</span> and they all respond; the lecturer recalled the response as <span class="heb-inline">ברוך הוא וברוך שמו</span>, and the Mishnah Berurah's text gives it as <span class="heb-inline">אשרי העם שככה לו</span>.<a class="footnote-ref" id="ref13" href="#fn13">[13]</a> Aleinu is therefore not to be treated lightly or mumbled on the way to the door. Rav Hai Gaon writes that it should be said while still wearing the tallis, which the lecturer considers already a stringency, since most have removed tallis and tefillin by then, and that it should be said <span class="heb-inline">באימה וביראה</span>.<a class="footnote-ref" id="ref14" href="#fn14">[14]</a></p>
+
+<h3>After Kiddush Levanah and After a Bris</h3>
+
+<p>Aleinu is also said after <em class="term">Kiddush Levanah</em> (<span class="heb-inline">קידוש לבנה</span>). The Acharonim explain that one who sees Jews speaking and dancing toward the moon might think that they worship it; Aleinu declares at once <span class="heb-inline">אפס זולתו</span>. It is also said after a <em class="term">bris</em>, and here the lecturer says plainly that he does not know why. One participant suggested that it is simply the last thing said before leaving the synagogue; another, Rav Yossi, suggested that a bris, with its cutting and blood, might be mistaken for a sacrifice, like the moon for an object of worship. The lecturer noted that the Aleinu after Kiddush Levanah, said outdoors, is a separate Aleinu, and left the question open.</p>
+
+<h2>VII. <span class="heb-inline">אל תירא</span>: Three Verses and Three Children</h2>
+
+<p>After Aleinu many say three verses, and in some places, Chabad among them, they are sung: <span class="heb-inline">אל תירא מפחד פתאום ומשאת רשעים כי תבא</span>, "Do not fear sudden terror, nor the ruin of the wicked when it comes"; <span class="heb-inline">עצו עצה ותפר דברו דבר ולא יקום כי עמנו אל</span>, "Plan a plot, it will be foiled; speak a word, it will not stand, for God is with us"; and <span class="heb-inline">ועד זקנה אני הוא ועד שיבה אני אסבל</span>, "Until old age I am He, and until gray hair I will carry you." The first is from Mishlei, the other two from Yeshayahu.<a class="footnote-ref" id="ref15" href="#fn15">[15]</a> No matter what the nations resolve, their counsel will be foiled, and the Holy One takes it upon Himself to carry His people.</p>
+
+<p>The custom comes from the Taz (<span class="heb-inline">טורי זהב</span>), who, unusually for him, testifies to his own order of prayer: every day, while the <em class="term">sheliach tzibbur</em> said <span class="heb-inline">שים שלום</span>, he said these three verses, and he found that in Provence they were said daily. The lecturer finds the Taz's timing difficult, since one is to listen to the repetition of the Amidah, but that was his practice. No one does so today; the printers placed the verses after Aleinu, where they belong in theme, since both declare that the Holy One alone is master.<a class="footnote-ref" id="ref16" href="#fn16">[16]</a> The <em class="term">Kitzur Shelah</em> writes that there are great secrets in these verses, even for one who does not understand them.<a class="footnote-ref" id="ref17" href="#fn17">[17]</a></p>
+
+<p>The story behind them is in the Midrash Rabbah on Esther. When the decree of Haman and Achashverosh hung over the Jews, Mordechai walked by the schoolhouse to seek a sign. Since the destruction of the Temple, says the Gemara, prophecy has been given to fools and to children; a child in his innocence may say something profound.<a class="footnote-ref" id="ref18" href="#fn18">[18]</a> Mordechai, who himself had <span class="heb-inline">רוח הקודש</span>, asked the children what they had learned that day. The first answered <span class="heb-inline">אל תירא מפחד פתאום</span>; the second, <span class="heb-inline">עצו עצה ותפר</span>; the third, <span class="heb-inline">ועד זקנה אני הוא</span>. Hearing these, Mordechai knew that salvation would come.<a class="footnote-ref" id="ref19" href="#fn19">[19]</a> Therefore, say the Rishonim, these verses are said every day; they recall the salvation of Purim, which on the day of this discourse was some thirty days away. (The day was also the yahrzeit of the <em class="term">Penei Yehoshua</em>, Rav Yaakov Yehoshua Falk, whose descendant, the late Rav Yehoshua Falk, was the rabbi of the congregation.)<a class="footnote-ref" id="ref20" href="#fn20">[20]</a></p>
+
+<p>A Kaddish follows. Whenever verses have been said, a Kaddish is said; since these verses follow Aleinu, some places say the Mourner's Kaddish a second time. In Chabad the order is Aleinu, Al Tira, <span class="heb-inline">אך צדיקים יודו לשמך</span>, and then Kaddish.</p>
+
+<h2>VIII. The Six Remembrances</h2>
+
+<p>Those who say everything printed in the siddur, "from <span class="heb-inline">הודו</span> until you kiss the siddur," as the lecturer's grandmother put it, also say the Six Remembrances. The lecturer recounts that he began to say them in his mid-twenties, inspired by a friend, Yaakov Yitzchak Goldstein, a Satmar chassid who said them with such sincerity that he decided that whatever is in the siddur should be said. These are six verses of the Torah that command a Jew to remember:</p>
+
+<table class="syn">
+<tr><th>Remembrance</th><th>Verse</th></tr>
+<tr><td>The Exodus</td><td><span class="heb-inline">למען תזכר את יום צאתך מארץ מצרים</span></td></tr>
+<tr><td>The Revelation at Sinai</td><td><span class="heb-inline">יום אשר עמדת לפני ה' אלקיך בחרב</span></td></tr>
+<tr><td>Amalek</td><td><span class="heb-inline">זכור את אשר עשה לך עמלק</span></td></tr>
+<tr><td>The Golden Calf</td><td><span class="heb-inline">זכר אל תשכח את אשר הקצפת</span></td></tr>
+<tr><td>Miriam</td><td><span class="heb-inline">זכור את אשר עשה ה' אלקיך למרים</span></td></tr>
+<tr><td>Shabbos</td><td><span class="heb-inline">זכור את יום השבת לקדשו</span></td></tr>
+</table>
+<p><a class="footnote-ref" id="ref21" href="#fn21">[21]</a></p>
+
+<h3>In the Mind or by the Mouth</h3>
+
+<p>Rav Chaim Vital records in the name of the Arizal that the Remembrances need not be said aloud: <span class="heb-inline">זכירה</span> is remembering, and one remembers with the heart and mind. These are thus biblical commandments of the utmost ease, fulfilled in a moment's thought: I remember the Exodus (already mentioned in <span class="heb-inline">ויאמר</span>), I remember Sinai, I remember Amalek. The Chida, the lecturer says, brings only four in the name of the Arizal. On this view they need not be in the siddur at all.<a class="footnote-ref" id="ref22" href="#fn22">[22]</a></p>
+
+<p>Other students of the Arizal understood him to mean that they should be said aloud, for what is said is remembered. The Rambam rules that Torah should be studied aloud, and the Gemara tells that Beruriah, the wife of Rabbi Meir, found a student studying in a whisper and kicked him: "Is it not written, <span class="heb-inline">ערוכה בכל ושמורה</span>? If it is set out in all your 248 limbs, it is preserved; if not, it is not."<a class="footnote-ref" id="ref23" href="#fn23">[23]</a> The lecturer draws a lesson for an age that learns by listening: it is worth saying the day's daf aloud once to oneself. So with the Remembrances: the aim is to remember, and saying them fixes them. That is why they are in the siddur.</p>
+
+<p>Some say that one should have the Remembrances in mind, without saying them, at <span class="heb-inline">ובנו בחרת</span> in <span class="heb-inline">אהבה רבה</span>. The common custom is to say them at the end of the service; nothing ties them to that place, and they could be fulfilled at any time of day, but the printers placed them there, and it is a good time to fulfil six biblical commandments in less than a minute.</p>
+
+<h3>The Chida's Ten and the Magen Avraham's Question</h3>
+
+<p>The Chida counts ten, adding other remembrances of Scripture: <span class="heb-inline">עמי זכר נא מה יעץ בלק</span>, what Balak and Bilam plotted; and, as the lecturer cited it, <span class="heb-inline">וזכרת את ה' אלקיך כי הוא הנתן לך כח לעשות חיל</span>.<a class="footnote-ref" id="ref24" href="#fn24">[24]</a> The Magen Avraham asks why Amalek alone has its own Shabbos reading, <span class="heb-inline">פרשת זכור</span>; why not a Shabbos of Miriam? He answers that the others are read in their place during the year, and Shabbos and the Exodus are remembered each week and each day, so he was not troubled.<a class="footnote-ref" id="ref25" href="#fn25">[25]</a></p>
+
+<h2>IX. <span class="heb-inline">לדוד ה' אורי</span> and the Shadow of <span class="heb-inline">חמדת ימים</span></h2>
+
+<p>From Rosh Chodesh Elul through Shemini Atzeres nearly every Jew says Psalm 27, <span class="heb-inline">לדוד ה' אורי וישעי</span>, twice daily, with the promise, brought in the name of the Arizal, that one who does so is assured of a good year, a favorable judgment and inscription among the wholly righteous. Certain Chassidic groups do not: Sanz and Ropshitz, and Bobov, which descends from them. The reason is the source. The custom comes from a book printed in the eighteenth century in Turkey, then a center of the followers of Shabbetai Tzvi, titled <em class="term">Chemdas Yamim</em> (<span class="heb-inline">חמדת ימים</span>), of unknown authorship. Many claim that it was written, at least in part, by Nathan of Gaza, the chief disciple of Shabbetai Tzvi, who spread his master's messianic claim across Europe, where hundreds of thousands fell into the movement. Sanz and Ropshitz would touch nothing that came from it.<a class="footnote-ref" id="ref26" href="#fn26">[26]</a></p>
+
+<p>The authorship is still debated: there are clear indications that parts were written by Nathan of Gaza, but much of the book comes from the Arizal and may be of kosher origin. The Yaavetz wrote a whole work on the question, and the Munkatcher Rav, the <em class="term">Minchas Elazar</em>, a great zealot, wrote a whole tract against learning it.<a class="footnote-ref" id="ref27" href="#fn27">[27]</a> The lecturer once gave a three-hour Shavuos-night discourse in his former congregation in Miami listing seventeen customs that entered the siddur from Sabbatean sources, of which this is one. Yet <span class="heb-inline">רבים וטובים</span> say it, and at worst one has said a chapter of Tehillim; it is fine to say it. Whether the custom of saying it twice, and after Maariv, originates in that book, he said, he would have to look up.</p>
+
+<h2>X. <span class="heb-inline">אני מאמין</span>: The Creed Nobody Wrote</h2>
+
+<p>Many say each morning the thirteen declarations of <em class="term">Ani Maamin</em>; others say instead <em class="term">Yigdal</em>, which sets the same thirteen principles in a single rhyming hymn. Strangely, no one knows who wrote the Ani Maamin. The Rambam set out the thirteen principles in his introduction to <span class="heb-inline">פרק חלק</span>,<a class="footnote-ref" id="ref28" href="#fn28">[28]</a> and the Yaavetz in his siddur suggests that the Rambam wrote the declarations; the lecturer finds this most unlikely, since nothing in the Rambam's writings suggests it, nor that the principles are to be recited daily.</p>
+
+<h3>The Arizal and the Maharshal</h3>
+
+<p>The Arizal ruled that <span class="heb-inline">יגדל</span> is not to be said, and it seems he did not favor the Ani Maamin either. The Yaavetz explains why: though the Rambam enumerated thirteen principles, to recite only these would lead some to think that this is all, that one who believes the thirteen may do as he likes. One may not make some parts of the Torah into principles and imply that the rest is less essential. The Maharshal too said neither Ani Maamin nor Yigdal. His student Rav Moshe Mat, known by the name of his book, the <em class="term">Mateh Moshe</em>, writes that his master opposed it: "I know people who say Ani Maamin and are proud: I know the thirteen principles, I believe them, and now I may do whatever the Torah forbids."<a class="footnote-ref" id="ref29" href="#fn29">[29]</a></p>
+
+<h3>The Precedent of the Ten Commandments</h3>
+
+<p>The Sages faced the same question once before. The Ten Commandments were originally recited every day, and the recitation was abolished because of the heretics, who claimed that these alone were given at Sinai.<a class="footnote-ref" id="ref30" href="#fn30">[30]</a> For the same reason, the lecturer says, some do not stand for the Ten Commandments when they are read from the Torah: the Rambam writes in a responsum against it, lest people think that this part matters and during the rest one may sit and talk. Customs differ; many stand, and some stand for the whole reading.<a class="footnote-ref" id="ref31" href="#fn31">[31]</a></p>
+
+<p>Nevertheless, Ani Maamin is said, and the lecturer is not strongly opposed. The Rambam rules that one who denies even one of the principles is among the heretics who have no share in the World to Come;<a class="footnote-ref" id="ref32" href="#fn32">[32]</a> but where does he say that they must be recited aloud? Hoping for the redemption (<span class="heb-inline">צפית לישועה</span>) is in the heart, and the daily prayers already express it in <span class="heb-inline">את צמח דוד</span> and <span class="heb-inline">בונה ירושלים</span>. It is customarily said on weekdays, not on Shabbos, though in principle there is no reason it could not be.</p>
+
+<h2>XI. <span class="heb-inline">יגדל</span> and Immanuel of Rome</h2>
+
+<p>Rav Dovid Cohen, an aged scholar who served as a rabbi in Brooklyn and has written many works, wrote a history of the prayers in twelve or thirteen volumes, <em class="term">Masas Kapai</em> (<span class="heb-inline">משאת כפי</span>).<a class="footnote-ref" id="ref33" href="#fn33">[33]</a> There he writes that many, the Arizal among them, opposed saying Yigdal, and the Yaavetz omits it from his siddur. He suggests that it was written by a thirteenth-century Italian Jew, Immanuel of Rome (<span class="heb-inline">עמנואל הרומי</span>).</p>
+
+<p>That name, says the lecturer, is one every student of the laws of Shabbos must know. The Shulchan Aruch forbids the reading on Shabbos of light literature, tales and romances, and, in a rare elaboration in that terse code, it names an example: the book of Immanuel. These may not be read even on weekdays, as a "seat of scoffers"; one should work or learn.<a class="footnote-ref" id="ref34" href="#fn34">[34]</a> The lecturer adds the verse of the Sages, <span class="heb-inline">ודבר דבר</span>, that one's speech on Shabbos should not be like one's speech on weekdays, and warns that one must be careful in what one reads. According to Rav Dovid Cohen, this same Immanuel, of whom the Shulchan Aruch speaks so harshly, wrote Yigdal, and that is why many would not include it in the order of prayer. Others dispute the attribution.</p>
+
+<h2>XII. Rav Soloveitchik: Not in the Manner of the Nations</h2>
+
+<p>The lecturer presents one more reason, with what he calls full disclosure, since he does not know of anyone else who agrees with it. Rav Yosef Dov Soloveitchik of Boston, the Rosh Yeshivah of Yeshiva University, gave it as it was recorded by his student Rav Hershel Schachter in <em class="term">Nefesh HaRav</em> (<span class="heb-inline">נפש הרב</span>), one of the volumes in which he gathered teachings of his master not found in Rav Soloveitchik's own works.<a class="footnote-ref" id="ref35" href="#fn35">[35]</a></p>
+
+<p>The basis is the Ramban in <em class="term">Re'eh</em>. The Torah warns against inquiring <span class="heb-inline">איכה יעבדו הגוים האלה את אלהיהם ואעשה כן גם אני</span>, and commands <span class="heb-inline">לא תעשה כן לה' אלקיך</span>. The Ramban explains: one may not serve the Holy One in the manner in which the nations serve their gods.<a class="footnote-ref" id="ref36" href="#fn36">[36]</a> Rav Soloveitchik applied this broadly. As churches have stained-glass windows, a synagogue should not. (The lecturer noted that his own congregation's windows were installed because worshippers seated by them were distracted by passers-by, and that the halachah forbids praying facing an open window for that reason; and that many old synagogues of Hungary and Moravia have them.) Between the two World Wars, in the age of the Haskalah, rabbis and cantors in some modern European synagogues began to wear robes and high hats like the clergy, a practice that continues in some German-rite congregations; Rav Soloveitchik called it a prohibition of the Torah, an accessory of idolatry. In churches the priest faces the congregation; in some Reform and Conservative synagogues the leader faces the congregation, which, he said, was learned from the nations.</p>
+
+<p>And the last application: in the Catholic Church, after the Sunday service, the faithful recite the catechism, a fixed sequence of statements of what they believe. To recite Ani Maamin in the synagogue in that way would imitate the catechism in form. The content is entirely true, and the Rambam requires belief in every principle; but the form, said Rav Soloveitchik, is why so many Acharonim opposed saying Ani Maamin aloud. Participants observed that it is in fact said quietly; and the lecturer understood the distinction: said aloud, it might be a problem.</p>
+
+<div class="divider">&middot; &middot; &middot;</div>
+
+<p>Every phrase of the close of Shacharis carries a history. <span class="heb-inline">לתכן עולם</span> asks for the kingdom of Heaven, not a program of reform. The line <span class="heb-inline">להבל וריק</span> survived a disputation, a martyrdom and a royal decree. Al Tira comes from three children in the days of Haman. The Remembrances are six commandments fulfilled in moments, whether in the mind or by the mouth. Ani Maamin and Yigdal carry the warnings of the Arizal, the Maharshal and Rav Soloveitchik. The discourse closed, as each closes, with <span class="heb-inline">רבי חנניה בן עקשיא אומר</span> and Kaddish.</p>
+
+<section class="mareh">
+<h2>Mareh Mekomos &nbsp;&middot;&nbsp; <span class="heb-inline">מראה מקומות</span></h2>
+<p>Each note states whether the source was verified against Sefaria, not located, or is the lecturer's own report.</p>
+<ol>
+<li id="fn1">
+  <span class="short">The expression <em>tikkun olam</em>.</span>
+  <span class="expanded"> The lecturer reports the modern usage and its claimed derivation from Aleinu; the occasion was a question from a participant, Shlomo Willemasky, after the previous discourse.</span>
+  <a class="backref" href="#ref1" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn2">
+  <span class="short">Mitchell First on <span class="heb-inline">לתכן</span>; the Yemenite siddurim.</span>
+  <span class="expanded"> The lecturer names Professor Mitchell First of Teaneck and an essay of his on the word, and says First found the <em>kaf</em> only in the Yemenite siddurim. The essay is commonly cited as "Aleinu: Obligation to Fix the World or the Text?" (<em>Hakirah</em>, 2011). <strong>Not located:</strong> the essay and the manuscript evidence were not checked. The verse <span class="heb-inline">מקדש ה' כוננו ידיך</span> is Shemos 15:17.</span>
+  <a class="backref" href="#ref2" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn3">
+  <span class="short">The Bach and the Chasam Sofer; Mishnah Berurah 132.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria, Mishnah Berurah 132:7): Aleinu is not said after Minchah where Maariv is said close to it (citing the <span class="heb-inline">מגן גבורים</span> in the name of the <span class="heb-inline">סדר היום</span>); the same note records in the name of the Arizal that Aleinu is said after all three prayers. <strong>Not located:</strong> the Bach on Orach Chaim 132 as found on Sefaria mentions Aleinu only in passing and does not state the reasoning of departure; the Chasam Sofer was not found.</span>
+  <a class="backref" href="#ref3" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn4">
+  <span class="short">The gematria; Rav Yaakov Kamenetsky and Rav Yisrael Belsky.</span>
+  <span class="expanded"> As told in the discourse of two weeks earlier and repeated here. <span class="heb-inline">ו</span>(6)+<span class="heb-inline">ר</span>(200)+<span class="heb-inline">י</span>(10)+<span class="heb-inline">ק</span>(100) = 316. The lecturer's further gematria for the founder of Islam was given without a computation and is not reproduced here. The instruction to Rav Belsky is the lecturer's family tradition.</span>
+  <a class="backref" href="#ref4" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn5">
+  <span class="short">The Maharil; the Taz; spitting at Aleinu.</span>
+  <span class="expanded"> The lecturer calls the matter a dispute of the Rishonim, with the Maharil's practice and the Taz's permission. <strong>Not located:</strong> neither source was found; an earlier citation of the Taz to Yoreh De'ah 159 is wrong (that siman concerns lending at interest; Sefaria). The note on Chabad and Vizhnitz is from the discourse.</span>
+  <a class="backref" href="#ref5" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn6">
+  <span class="short"><span class="heb-inline">ספר הניצחון</span>, Rav Yom Tov Lipmann of Mühlhausen.</span>
+  <span class="expanded"> The lecturer was unsure where Mühlhausen is ("somewhere in Austria or Germany"; a participant: Germany). The <em>Sefer HaNitzachon</em> is a well-known medieval anti-Christian polemic. <strong>Not located:</strong> the introduction and the account were not checked against the text.</span>
+  <a class="backref" href="#ref6" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn7">
+  <span class="short">The date of the Prague events; the eighty martyrs.</span>
+  <span class="expanded"> The lecturer dates the disputation to about 1400–1401. Historical accounts place the arrest of Rav Yom Tov Lipmann and the deaths of some eighty Jews in 1399 or 1400; the date here is the lecturer's. <strong>Not located:</strong> the exact figures were not checked. Rav Tzadok HaKohen's statement was given without a reference.</span>
+  <a class="backref" href="#ref7" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn8">
+  <span class="short">The Rokeach; the custom of Worms.</span>
+  <span class="expanded"> <strong>Not located:</strong> the Rokeach's statement and the Worms custom were not checked. The lecturer says that this was a point he had omitted in the earlier discourse.</span>
+  <a class="backref" href="#ref8" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn9">
+  <span class="short">The decree of Friedrich I, 1703.</span>
+  <span class="expanded"> The decree, issued by the first King in Prussia, is well documented in the history of Aleinu; the date and the stationing of inspectors are as the lecturer gave them. <strong>Not located</strong> in a primary source here.</span>
+  <a class="backref" href="#ref9" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn10">
+  <span class="short">Rav Yosef Dov Soloveitchik on the singing of Aleinu.</span>
+  <span class="expanded"> The lecturer reports this from his earlier discourse, as an explanation he had found a great novelty. <strong>Not located:</strong> the written source was not identified. (The summary of the recording renders the name as "<span class="heb-inline">יושבי שלו</span>," a mis-hearing of "Yosef Ber.")</span>
+  <a class="backref" href="#ref10" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn11">
+  <span class="short">Yehoshua and Rabban Yochanan ben Zakkai.</span>
+  <span class="expanded"> The lecturer cites "one of the Rishonim" without naming him. <strong>Not located.</strong></span>
+  <a class="backref" href="#ref11" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn12">
+  <span class="short">Rabbeinu Ephraim of Bonn; the martyrs of 1171.</span>
+  <span class="expanded"> The martyrdom of Blois, May 1171, is recorded by Rabbeinu Ephraim of Bonn in his chronicle, commonly called <em>Sefer Zechirah</em>, with the report that the martyrs sang Aleinu. The lecturer did not recall the city. <strong>Not located:</strong> the chronicle was not checked.</span>
+  <a class="backref" href="#ref12" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn13">
+  <span class="short">Mishnah Berurah 132:8.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): <span class="heb-inline">ויש לומר עלינו באימה וביראה כי כל צבא השמים שומעים</span>; the Holy One stands with His heavenly assembly and they all answer <span class="heb-inline">אשרי העם שככה לו</span>. The lecturer's <span class="heb-inline">ברוך הוא וברוך שמו</span> was from memory. The Mishnah Berurah cites no Rishonim by name here.</span>
+  <a class="backref" href="#ref13" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn14">
+  <span class="short">Rav Hai Gaon.</span>
+  <span class="expanded"> <strong>Not located:</strong> the statement of Rav Hai Gaon was not found; it is given as the lecturer cited it.</span>
+  <a class="backref" href="#ref14" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn15">
+  <span class="short">Mishlei 3:25; Yeshayahu 8:10; Yeshayahu 46:4.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): Proverbs 3:25, "You will not fear sudden terror"; Isaiah 8:10, "Hatch a plot—it shall be foiled … For with us is God!"; Isaiah 46:4, "Till you grow old, I will still be the same; when you turn gray, it is I who will carry." Isaiah 46:7 contrasts the idols that must be carried by their worshippers.</span>
+  <a class="backref" href="#ref15" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn16">
+  <span class="short">Taz, Orach Chaim 132.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): <span class="heb-inline">עוד אני נוהג לומר בכל יום בשעה שאומר הש"ץ שים שלום ג' פסוקי' אלו</span>; and he found that in Provence (<span class="heb-inline">פרובינצ'</span>) they are said every day. The lecturer said "France."</span>
+  <a class="backref" href="#ref16" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn17">
+  <span class="short">The <em>Kitzur Shelah</em>.</span>
+  <span class="expanded"> An abridgement of the <em>Shnei Luchos HaBris</em>, which the lecturer dates to the 1700s. <strong>Not located:</strong> the passage was not found.</span>
+  <a class="backref" href="#ref17" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn18">
+  <span class="short">Bava Basra 12b.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria, Bava Batra 12b:3, Rabbi Yochanan): from the day the Temple was destroyed, prophecy "was taken from the prophets and given to imbeciles and children." The lecturer cited it as daf 10. He also mentioned, without endorsing it, a contemporary movement that attributes prophetic sayings to autistic children.</span>
+  <a class="backref" href="#ref18" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn19">
+  <span class="short">Esther Rabbah 7:13.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): Mordechai asks three children coming from school for their verses; they answer with the three verses, and Mordechai rejoices; Haman resolves to strike the children first. The statement that "the Rishonim" instituted the daily recitation for this reason is the lecturer's.</span>
+  <a class="backref" href="#ref19" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn20">
+  <span class="short">The <em>Penei Yehoshua</em>.</span>
+  <span class="expanded"> The lecturer mentions that the day of the discourse was the Penei Yehoshua's yahrzeit ("some 237 years") and that the congregation had visited his grave in Frankfurt. The Penei Yehoshua died on 14 Shevat 5516 (1756), some 270 years earlier; the lecturer's number is not reproduced in the text.</span>
+  <a class="backref" href="#ref20" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn21">
+  <span class="short">The Six Remembrances.</span>
+  <span class="expanded"> Devarim 16:3 (the Exodus); Devarim 4:9–10 (Sinai); Devarim 25:17 (Amalek); Devarim 9:7 (the Calf); Devarim 24:9 (Miriam); Shemos 20:8 (Shabbos). In the discourse the lecturer first said "the Manna," then corrected himself to the Calf. <strong>Verified</strong> (Sefaria): Deuteronomy 9:7, "Remember, never forget, how you provoked the Eternal your God to anger in the wilderness."</span>
+  <a class="backref" href="#ref21" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn22">
+  <span class="short">The Arizal, through Rav Chaim Vital; the Chida.</span>
+  <span class="expanded"> <strong>Not located:</strong> the Arizal's statement (commonly cited from the <em>Shaar HaKavanos</em>) and the Chida's report that he lists four were not found.</span>
+  <a class="backref" href="#ref22" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn23">
+  <span class="short">Eruvin 53b–54a; Rambam, Talmud Torah 3:12.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): Eruvin 53b:25, <span class="heb-inline">ברוריה אשכחתיה לההוא תלמידא דהוה קא גריס בלחישה</span>; 54a:1, <span class="heb-inline">אם ערוכה ברמ"ח אברים שלך משתמרת, ואם לאו אינה משתמרת</span>; 54a:3, Shmuel reads <span class="heb-inline">למוציאיהם בפה</span>. Mishneh Torah, Talmud Torah 3:12: study aloud is retained. The lecturer cited the Gemara as daf 54.</span>
+  <a class="backref" href="#ref23" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn24">
+  <span class="short">The Chida's ten.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): Micah 6:5, "My people, remember what Balak king of Moab plotted against you"; Deuteronomy 8:18, "Remember that it is the Eternal your God who gives you the power to get wealth." The lecturer said he did not remember the last; that the second refers to the Manna is his reading. <strong>Not located:</strong> the Chida's list.</span>
+  <a class="backref" href="#ref24" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn25">
+  <span class="short">The Magen Avraham.</span>
+  <span class="expanded"> Given as the lecturer reported it. <strong>Not located:</strong> the passage in the Magen Avraham was not found.</span>
+  <a class="backref" href="#ref25" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn26">
+  <span class="short"><em>Chemdas Yamim</em>; Nathan of Gaza; Sanz, Ropshitz, Bobov.</span>
+  <span class="expanded"> The book was printed anonymously in Izmir in the eighteenth century; the attribution to Nathan of Gaza is disputed. A participant suggested that Lubavitch too does not say it; the lecturer named Bobov, Sanz and Ropshitz. <strong>Not located:</strong> the Arizal's promise and the passage in <em>Chemdas Yamim</em> were not checked; the lecturer himself was not certain that <span class="heb-inline">לדוד</span> comes from it.</span>
+  <a class="backref" href="#ref26" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn27">
+  <span class="short">The Yaavetz; the <em>Minchas Elazar</em>.</span>
+  <span class="expanded"> The lecturer addressed a participant who is a grandson of the Minchas Elazar, Rav Chaim Elazar Shapira of Munkatch. <strong>Not located:</strong> the Yaavetz's work and the Munkatcher's tract were not identified by title.</span>
+  <a class="backref" href="#ref27" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn28">
+  <span class="short">The Rambam's introduction to <span class="heb-inline">פרק חלק</span>.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria, Rambam on Mishnah Sanhedrin 10:1): the thirteen principles, "the fundamental beliefs and foundational principles of our religion"; one who rejects one of them leaves the community of Israel and is called a heretic. The Yaavetz's suggestion is given as the lecturer reported it.</span>
+  <a class="backref" href="#ref28" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn29">
+  <span class="short">The Maharshal and the <em>Mateh Moshe</em>.</span>
+  <span class="expanded"> The lecturer gives the student's name as Rav Moshe Mat ("<span class="heb-inline">מ"ט</span>"), called after his book. <strong>Not located:</strong> the passage in the <em>Mateh Moshe</em> was not found.</span>
+  <a class="backref" href="#ref29" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn30">
+  <span class="short">Berachos 12a.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria, Berakhot 12a:5): they sought to recite the Ten Commandments daily, but "they had already abolished recitation of the Ten Commandments due to the grievance of the heretics."</span>
+  <a class="backref" href="#ref30" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn31">
+  <span class="short">The Rambam's responsum on standing for the Ten Commandments.</span>
+  <span class="expanded"> <strong>Not located:</strong> the responsum was not checked. A participant noted that the matter is disputed in halachah.</span>
+  <a class="backref" href="#ref31" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn32">
+  <span class="short">Rambam, Hilchos Teshuvah 3:6–8.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): heretics (<span class="heb-inline">מינים</span>), <span class="heb-inline">אפיקורסים</span> and deniers of the Torah have no share in the World to Come.</span>
+  <a class="backref" href="#ref32" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn33">
+  <span class="short">Rav Dovid Cohen, <span class="heb-inline">משאת כפי</span>.</span>
+  <span class="expanded"> The lecturer describes him as about ninety-five, in need of a <span class="heb-inline">רפואה שלימה</span>, and a rabbi on Coney Island; one transcript adds that he has moved to Lakewood. The title echoes Tehillim 141:2. <strong>Not located:</strong> the volume and page on Yigdal were not checked. Other scholars attribute Yigdal to Daniel ben Yehudah of Rome.</span>
+  <a class="backref" href="#ref33" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn34">
+  <span class="short">Shulchan Aruch, Orach Chaim 307:16.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): <span class="heb-inline">מליצות ומשלים של שיחת חולין … כגון ספר עמנואל</span> are forbidden on Shabbos and also on weekdays; the Rema's gloss is more lenient for works in Hebrew. The verse <span class="heb-inline">ודבר דבר</span> (Yeshayahu 58:13) and its teaching are from Shabbos 113a–b, not checked.</span>
+  <a class="backref" href="#ref34" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn35">
+  <span class="short">Rav Hershel Schachter, <em>Nefesh HaRav</em>.</span>
+  <span class="expanded"> The lecturer describes three volumes about Rav Soloveitchik, of which <em>Nefesh HaRav</em> is one. <strong>Not located:</strong> the passage on Ani Maamin and the catechism was not found.</span>
+  <a class="backref" href="#ref35" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn36">
+  <span class="short">Ramban on Devarim 12:30–31.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): the Ramban reads the verse as a warning not to serve the Holy One as the nations serve their gods. The applications to synagogue architecture and dress are Rav Soloveitchik's, as reported.</span>
+  <a class="backref" href="#ref36" title="Return to text">&#x21A9;</a>
+</li>
+</ol>
+</section>
+
+<section class="mareh openq">
+<h2>Editorial Notes &nbsp;&middot;&nbsp; Open Questions</h2>
+<ol>
+<li>Where does Rav Soloveitchik explain the loud singing of the first part of Aleinu (note 10), and where is his comparison of Ani Maamin with the catechism (note 35)?</li>
+<li>Which text of the Mishnah Berurah gives the heavenly response <span class="heb-inline">ברוך הוא וברוך שמו</span>, if any (note 13)?</li>
+<li>Where do the Maharil and the Taz discuss spitting at Aleinu (note 5), and where does the Rokeach record the whisper (note 8)?</li>
+<li>Which Rishon attributes Aleinu to Yehoshua and its daily recitation to Rabban Yochanan ben Zakkai (note 11)?</li>
+<li>Where does Rav Hai Gaon require the tallis for Aleinu (note 14)?</li>
+<li>Is the Arizal's "four" his own or the Chida's report, and where does the Chida list ten Remembrances (notes 22, 24)?</li>
+<li>Where is the Magen Avraham's question on <span class="heb-inline">פרשת זכור</span> (note 25)?</li>
+<li>Does <span class="heb-inline">לדוד ה' אורי</span> in fact originate in <em>Chemdas Yamim</em>, and why is it also said after Maariv (note 26)?</li>
+<li>Where in the <em>Mateh Moshe</em> is the Maharshal's practice recorded, and where is the Rambam's responsum on standing for the Ten Commandments (notes 29, 31)?</li>
+<li>Why is Aleinu said after a bris (Section VI)?</li>
+</ol>
+</section>
+
+<footer>
+  Sefer Edition of Rabbi Ephrati's discourse on the close of Shacharis, 14 Shevat 5786. The edition follows the order of the siddur from Aleinu through Al Tira, the Six Remembrances and Ledavid to Ani Maamin and Yigdal; presents the lecturer's reports as reports and the participants' suggestions as theirs; and records his uncertainties as he stated them.
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Aleinu LeShabei’ach — Yehoshua’s Signature, the Censored Line, and the Last Words Before Leaving Shul — Sefer Edition</title>
+<style>
+  :root{
+    --blue:#1e3a8a;
+    --blue-soft:#2c5282;
+    --gold:#b8860b;
+    --gold-soft:#d4a017;
+    --ink:#1a1a1a;
+    --paper:#fdfaf3;
+    --rule:#c9a227;
+  }
+  *{box-sizing:border-box}
+  body{
+    font-family:"Georgia","Iowan Old Style","Times New Roman",serif;
+    background:var(--paper);
+    color:var(--ink);
+    max-width:820px;
+    margin:40px auto;
+    padding:0 28px 60px 28px;
+    line-height:1.7;
+    font-size:17px;
+  }
+  header.title{
+    text-align:center;
+    border-top:3px double var(--gold);
+    border-bottom:3px double var(--gold);
+    padding:22px 10px;
+    margin-bottom:36px;
+    background:linear-gradient(180deg,rgba(184,134,11,0.05),rgba(30,58,138,0.05));
+  }
+  header.title h1{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:isolate;
+    text-align:center;
+    color:var(--blue);
+    font-size:30px;
+    line-height:1.35;
+    margin:0 0 8px 0;
+    font-weight:700;
+  }
+  header.title .english-title{
+    font-family:"Georgia","Times New Roman",serif;
+    color:var(--gold);
+    font-size:15px;
+    font-style:italic;
+    margin-top:4px;
+  }
+  header.title .sub{
+    color:var(--gold);
+    font-size:14px;
+    font-style:italic;
+    letter-spacing:0.5px;
+    margin-top:6px;
+  }
+  header.title .date{
+    margin-top:10px;
+    color:var(--blue-soft);
+    font-size:13px;
+  }
+  .dedication{
+    text-align:center;
+    font-style:italic;
+    color:var(--blue-soft);
+    font-size:15px;
+    margin-bottom:34px;
+    padding:10px 0;
+    border-bottom:1px solid var(--rule);
+  }
+  h2{
+    color:var(--blue);
+    font-size:22px;
+    margin-top:40px;
+    margin-bottom:6px;
+    padding-bottom:6px;
+    border-bottom:2px solid var(--gold);
+    font-variant:small-caps;
+    letter-spacing:0.4px;
+  }
+  h3{
+    color:var(--gold);
+    font-size:18px;
+    margin-top:26px;
+    margin-bottom:4px;
+    font-style:italic;
+  }
+  .lead{
+    font-style:italic;
+    color:#444;
+    border-left:3px solid var(--gold);
+    padding:4px 14px;
+    margin:18px 0 26px 0;
+    background:rgba(184,134,11,0.04);
+  }
+  .heb{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:isolate;
+    color:var(--blue);
+  }
+  .heb-inline{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:embed;
+  }
+  em.term{font-style:italic;color:#2a2a2a;}
+  blockquote{
+    border-left:4px solid var(--blue);
+    background:rgba(30,58,138,0.04);
+    margin:18px 0;
+    padding:10px 18px;
+    color:#222;
+  }
+  blockquote .heb{font-size:19px;line-height:1.9;}
+  blockquote .trans{margin-top:8px;font-style:italic;color:#444;}
+  blockquote .source{margin-top:6px;font-size:13.5px;color:var(--gold);font-style:normal;}
+  .pullquote{
+    border:1px solid var(--gold);
+    padding:14px 18px;
+    margin:18px 0;
+    background:rgba(184,134,11,0.06);
+    border-radius:4px;
+  }
+  ul,ol{margin:8px 0 14px 22px;}
+  li{margin:4px 0;}
+  .mareh{
+    margin-top:50px;
+    border-top:3px double var(--gold);
+    padding-top:18px;
+  }
+  .mareh h2{text-align:center;border-bottom:none;margin-top:0;}
+  .mareh ol{margin:0 0 0 24px;list-style:decimal;}
+  .mareh li{margin:12px 0;padding-left:4px;}
+  .mareh li .short{font-weight:600;color:var(--blue);}
+  .mareh li .expanded{color:#2a2a2a;}
+  .mareh li .backref{color:var(--gold);text-decoration:none;margin-left:6px;font-size:0.85em;}
+  .mareh li .backref:hover{text-decoration:underline;}
+  .footnote-ref{color:var(--gold);text-decoration:none;font-size:0.85em;vertical-align:super;}
+  .footnote-ref:hover{text-decoration:underline;}
+  .divider{text-align:center;color:var(--gold);margin:30px 0;letter-spacing:8px;}
+  footer{margin-top:50px;text-align:center;color:#666;font-size:13px;font-style:italic;}
+  @media print{
+    body{max-width:none;margin:0;padding:18mm;font-size:12pt;}
+    .mareh{page-break-before:always;}
+    a.footnote-ref{color:#000;}
+  }
+
+  table.syn{width:100%;border-collapse:collapse;font-size:14px;margin:18px 0}
+  table.syn th{background:var(--blue);color:#fff;padding:7px 8px;text-align:left;font-size:12.5px}
+  table.syn td{padding:7px 8px;border-bottom:1px solid #e4dcc8;vertical-align:top}
+  .callout{background:#fbf4dd;border:1px solid var(--gold-soft);border-radius:6px;padding:12px 18px;margin:22px 0}
+  .callout .label{display:block;font-variant:small-caps;letter-spacing:.12em;color:var(--gold);font-size:.85rem;margin-bottom:6px}
+  .openq ol{margin:0 0 0 24px}
+  .dedication{text-align:center;font-style:italic;color:var(--blue-soft);font-size:15px;margin-bottom:30px;padding:10px 0;border-bottom:1px solid var(--rule)}
+  .confirm{color:#8a1c1c;font-style:normal;font-size:.88em}
+  em.term{font-style:italic}
+  blockquote .heb strong{color:var(--gold)}
+</style>
+</head>
+<body>
+
+<header class="title">
+  <h1 dir="rtl">עָלֵינוּ לְשַׁבֵּחַ — חֲתִימַת יְהוֹשֻׁעַ, הַשּׁוּרָה הַגְּנוּזָה, וְהַמִּלִּים הָאַחֲרוֹנוֹת שֶׁל הַתְּפִלָּה</h1>
+  <div class="english-title"><em>Aleinu LeShabei’ach</em> &mdash; Yehoshua’s Signature, the Censored Line, and the Last Words Before Leaving Shul</div>
+  <div class="sub">Studies in the Daily <em class="term">Tefillos</em> (<span class="heb-inline">תפילות</span>) &mdash; The Close of Shacharis</div>
+  <div class="date">22 Teves 5786 &nbsp;&middot;&nbsp; Sefer Edition</div>
+</header>
+
+<p class="lead">Every service in the siddur ends with the same prayer, <em class="term">Aleinu LeShabei’ach</em> (<span class="heb-inline">עלינו לשבח</span>), and yet it appears in none of the oldest orders of prayer. This discourse, the last in a series on the weekday morning service, asks three questions of it: who wrote it, how it came to be said every day, and why it was placed at the very end. The answers lead from the Rosh HaShanah liturgy of the Geonim to the customs of medieval France and Germany; from <em class="term">Yehoshua</em> (<span class="heb-inline">יהושע</span>) circling the walls of <em class="term">Yericho</em> (<span class="heb-inline">יריחו</span>), who, by tradition, signed the prayer with his original name, to <em class="term">Achan</em> (<span class="heb-inline">עכן</span>), to whom one opinion credits its second paragraph; from the censored line about those who “bow to vanity and emptiness,” and the hidden numbers a tradition of Slabodka found in it, to the <em class="term">Bach</em> (<span class="heb-inline">ב״ח</span>), who explains that the prayer is the declaration a Jew carries with him out of the synagogue into the world.</p>
+
+<h2>I. A Prayer Absent From the First Siddurim</h2>
+
+<p>The lecturer opens, as Rabbah opened his lectures, with a word of humor (<span class="heb-inline">מילתא דבדיחותא</span>), a popular story in which Aleinu complains before the Holy One that everyone mumbles it on the way out of shul, and is consoled with the most serious place in the liturgy, the <em class="term">Malchuyos</em> (<span class="heb-inline">מלכיות</span>) of Rosh HaShanah. The jest contains the history. Aleinu is, he says, an ancient prayer, found in every <em class="term">machzor</em> before the twelfth century as the core of Malchuyos, “because there you say how the Holy One is the King”; but it is not part of the daily order. The siddur of <em class="term">Rav Amram Gaon</em> (<span class="heb-inline">רב עמרם גאון</span>), the basis of all later siddurim, does not mention it, nor does the siddur of <em class="term">Rav Saadyah Gaon</em> (<span class="heb-inline">רב סעדיה גאון</span>) after him.<a class="footnote-ref" id="ref1" href="#fn1">[1]</a> The <em class="term">Rambam</em> (<span class="heb-inline">רמב״ם</span>) appends his own order of prayer to the end of <em class="term">Sefer Ahavah</em> (<span class="heb-inline">ספר אהבה</span>), the second of the fourteen books of the <em class="term">Yad HaChazakah</em> (<span class="heb-inline">יד החזקה</span>), and there is not a word of Aleinu in his daily service.<a class="footnote-ref" id="ref2" href="#fn2">[2]</a> The <em class="term">Shulchan Aruch</em> (<span class="heb-inline">שולחן ערוך</span>) follows a Jew’s day from waking to the end of Shacharis in its first hundred and thirty-two simanim, and the <em class="term">Mechaber</em> (<span class="heb-inline">מחבר</span>) ends the service without it; it is the <em class="term">Rema</em> (<span class="heb-inline">רמ״א</span>) in his gloss who writes that Aleinu is said, standing, at the close of prayer.<a class="footnote-ref" id="ref3" href="#fn3">[3]</a></p>
+
+<h2>II. From Ashkenaz to All Israel</h2>
+
+<p>The first witness to a daily Aleinu is in Ashkenaz. <em class="term">Rabbeinu Simcha of Vitry</em> (<span class="heb-inline">רבינו שמחה מוויטרי</span>), a disciple of <em class="term">Rashi</em> (<span class="heb-inline">רש״י</span>) and related to him by marriage (<span class="heb-inline">מחותן</span>), who lived in Vitry, a small town in France near Rashi’s home (not, the lecturer stresses, Troyes itself), and died, he says, in 1105, compiled the <em class="term">Machzor Vitry</em> (<span class="heb-inline">מחזור ויטרי</span>), from which the daily customs of the Jews of France and Germany are known. He is the first to record that “there is such a prayer, Aleinu LeShabei’ach, a very important prayer, and the custom is to say it every day.” The <em class="term">Rokeach</em> (<span class="heb-inline">רוקח</span>) follows.<a class="footnote-ref" id="ref4" href="#fn4">[4]</a> The lecturer, having searched the early siddurim of Ashkenaz and Sefarad, found the same instruction in the <em class="term">Orchos Chaim</em> (<span class="heb-inline">ארחות חיים</span>) of <em class="term">Rabbeinu Aharon HaKohen</em> of Lunel, again of France, who cites the <em class="term">Pirkei DeRabbi Eliezer</em> (<span class="heb-inline">פרקי דרבי אליעזר</span>), the collection of midrashim ascribed to the Tanna <span class="heb-inline">רבי אליעזר בן הורקנוס</span>, for the rule that Aleinu is said standing. This is the source of the universal custom to stand. The passage is not found in the printed Pirkei DeRabbi Eliezer; “I guess they had a different version of that midrash.”<a class="footnote-ref" id="ref5" href="#fn5">[5]</a></p>
+
+<p>In the Sefardic siddurim, by contrast, the daily Aleinu appears only in the thirteen hundreds; before that it was, he believes, a prayer of Rosh HaShanah and Yom Kippur alone. In the siddurim of the fourteenth and fifteenth centuries it enters little by little, “I guess the Ashkenazim influenced the Sefardim,” and today there is no Sefardic congregation that does not close with it. It has become the custom of all Israel.</p>
+
+<h2>III. How Aleinu Is Said</h2>
+
+<h3>Standing, and the Bow at <span class="heb-inline">ואנחנו כורעים</span></h3>
+
+<p>Aleinu is said standing; a listener added that the words themselves require it, <span class="heb-inline">ואנחנו כורעים ומשתחוים ומודים</span>. Must one then actually bow at those words? The halachah, the lecturer says, is that one bows slightly, not the full bow of the Shemoneh Esrei. Some <em class="term">poskim</em> (<span class="heb-inline">פוסקים</span>) object even to this, since no bows are to be added beyond those that Chazal set in the Shemoneh Esrei, and Aleinu, as a daily prayer, is relatively new. Most people therefore make a small gesture, so as not to say “we bow” without bowing and be, in the words of the <em class="term">Mishnah Berurah</em> (<span class="heb-inline">משנה ברורה</span>), <span class="heb-inline">מוציא שקר מפיהם</span>. <em class="term">Rav Shlomo Zalman Auerbach</em> (<span class="heb-inline">רב שלמה זלמן אויערבאך</span>) answered that the words mean only that Israel bows to Him alone, not “at this moment”; he, like the <em class="term">Vilna Gaon</em> (<span class="heb-inline">וילנא גאון</span>), did not favor the bow.<a class="footnote-ref" id="ref6" href="#fn6">[6]</a></p>
+
+<p>Chazal distinguish three postures, <em class="term">kidah</em> (<span class="heb-inline">קידה</span>), <em class="term">kriah</em> (<span class="heb-inline">כריעה</span>), and <em class="term">hishtachavaah</em> (<span class="heb-inline">השתחואה</span>), as the lecturer had explained at <em class="term">Nefilas Apayim</em> (<span class="heb-inline">נפילת אפים</span>), and the Gemara tells that Levi demonstrated a kidah before Rebbi and was injured.<a class="footnote-ref" id="ref7" href="#fn7">[7]</a></p>
+
+<blockquote>
+  <div class="heb" dir="rtl">קִידָּה — עַל אַפַּיִם … כְּרִיעָה — עַל בִּרְכַּיִם … הִשְׁתַּחֲוָאָה — זוֹ פִּישּׁוּט יָדַיִם וְרַגְלַיִם … <strong>לֵוִי אַחְוִי קִידָּה קַמֵּיהּ דְּרַבִּי, וְאִיטְּלַע</strong>.</div>
+  <div class="trans">Kidah is on the face; kriah is on the knees; hishtachavaah is the spreading of hands and feet. Levi demonstrated a kidah before Rebbi, and became lame.</div>
+  <div class="source">Megillah 22b</div>
+</blockquote>
+
+<h3>Three Prayers Said Again With the Congregation</h3>
+
+<p>The Shulchan Aruch rules that one who has already said the <em class="term">Shema</em> (<span class="heb-inline">קריאת שמע</span>) and enters a synagogue where the congregation is saying it must say it with them; the Mechaber’s concern is that he appear as one who refuses to accept the yoke of Heaven with his fellows, <span class="heb-inline">נראה ככופר</span>. Some later authorities limit this to the Shema of the service, with its blessings, but at the least one says the first verse together with the congregation.<a class="footnote-ref" id="ref8" href="#fn8">[8]</a> The Mishnah Berurah extends the rule to two other prayers: <span class="heb-inline">אשרי יושבי ביתך</span>, which one would then say a fourth time that day, and Aleinu. The lecturer reports that this happens to him daily at the early afternoon minyan he attends: the first minyan reaches Aleinu while he is still at his own prayer, so he says it with them, and again with his own. He does not, however, add a Kaddish, not wishing to multiply Kaddeishim (<span class="heb-inline">מרבה בקדישים</span>); the Kaddish belongs to the one leading that minyan.<a class="footnote-ref" id="ref9" href="#fn9">[9]</a> In answer to a question he added that, according to the <em class="term">Magen Avraham</em> (<span class="heb-inline">מגן אברהם</span>) and <em class="term">Machatzis HaShekel</em> (<span class="heb-inline">מחצית השקל</span>), one says the whole prayer with them, <span class="heb-inline">על כן נקוה</span> too.</p>
+
+<p>The weight of the prayer lies in what it says. The first paragraph is a declaration, that there is none besides the Holy One; the second, <span class="heb-inline">על כן נקוה לך</span>, is a request, the hope for what the lecturer calls “a utopian existence,” a world emptied of idols and of evil, when all will bow to Him alone.</p>
+
+<h2>IV. The Author Signs His Name</h2>
+
+<p>The tradition is that Aleinu was written by Yehoshua, and Yehoshua, the lecturer notes, is known to have composed no other prayer. The proof lies in the prayer itself. Reading the opening phrases of its successive sentences backward, one finds the letters of a name:</p>
+
+<blockquote>
+  <div class="heb" dir="rtl"><strong>ע</strong>לינו לשבח &nbsp;·&nbsp; <strong>ש</strong>הם משתחוים &nbsp;·&nbsp; <strong>ו</strong>אנחנו כורעים &nbsp;·&nbsp; <strong>ה</strong>וא אלקינו אין עוד</div>
+  <div class="trans">Ayin, shin, vav, hei: read in reverse, <span class="heb-inline">הושע</span>, Hoshea.</div>
+  <div class="source">The acrostic as given in the discourse</div>
+</blockquote>
+
+<p>The name is not <span class="heb-inline">יהושע</span> but <span class="heb-inline">הושע</span>, his name before Moshe added the <em class="term">yud</em> on the eve of the mission of the spies. Why would he sign with the name that was set aside? Because, the commentators answer, Yehoshua was humble; and humility is the very reason the Targum gives for the change. The verse says only that Moshe called Hoshea bin Nun “Yehoshua”; the <em class="term">Targum Yonasan</em> (<span class="heb-inline">תרגום יונתן</span>) adds that it was when he saw his humility.<a class="footnote-ref" id="ref10" href="#fn10">[10]</a></p>
+
+<blockquote>
+  <div class="heb" dir="rtl">וּכְדִי חֲמָא משֶׁה עִנְוָותָנוּתֵיהּ קְרָא משֶׁה לְהוֹשֵׁעַ בַּר נוּן יְהוֹשֻׁעַ</div>
+  <div class="trans">And when Moshe saw his humility, Moshe called Hoshea bar Nun “Yehoshua.”</div>
+  <div class="source">Targum Yonasan, Bamidbar 13:16</div>
+</blockquote>
+
+<p>What has humility to do with a yud? Many answers are given; the lecturer offers that of the <em class="term">Apter Rav</em> (<span class="heb-inline">האפטער רב</span>) in the <em class="term">Ohev Yisrael</em> (<span class="heb-inline">אוהב ישראל</span>). There is a tradition of the early authorities that at the Resurrection (<span class="heb-inline">תחיית המתים</span>) the dead will rise in the order of the alphabet. Hoshea, whose name began with <em class="term">hei</em>, would rise early; with a yud he would rise later, and he might well object. But the same source says that the alphabetic order is for ordinary people; the humble rise first of all, before even the <em class="term">alefs</em>. Seeing his humility, the Holy One knew that the yud would cost him nothing.<a class="footnote-ref" id="ref11" href="#fn11">[11]</a></p>
+
+<h2>V. Yericho</h2>
+
+<p>Why did Yehoshua compose the prayer? The answer lies in the first conquest. Having brought Israel across the Jordan, Yehoshua faced Yericho, on the western side of the river, a city walled since his own days (the Mishnah’s <span class="heb-inline">מוקפת חומה מימות יהושע בן נון</span>). He was commanded to circle the city once a day for six days, as one circles on Simchas Torah, with the Ark carried by the kohanim and seven kohanim blowing seven shofaros before it; on the seventh day to circle it seven times; and the wall would fall.<a class="footnote-ref" id="ref12" href="#fn12">[12]</a> The first city of the Land was taken without a sword drawn. The wall did not topple as walls fall: it sank into the ground, as the Gemara says, “the wall of Yericho that was swallowed up in its place.”<a class="footnote-ref" id="ref13" href="#fn13">[13]</a></p>
+
+<p>The lecturer raised a question he left open: why shofaros, when the Torah prescribes the <em class="term">chatzotzros</em> (<span class="heb-inline">חצוצרות</span>) for going out to war? Perhaps, since they had only just entered the Land, they had not yet made new chatzotzros; a listener added that every generation had its own chatzotzros, the leadership of each generation having to rouse its people in its own way. “We will look into it when we learn Sefer Yehoshua.”</p>
+
+<h3>The Ban and Achan</h3>
+
+<p>Yehoshua placed the city under a ban (<span class="heb-inline">חרם</span>). It was to be burned and never rebuilt, and whoever rebuilt it would do so at the cost of his children; its silver and gold went to the Mishkan, and nothing else might be touched, for Yericho was a city of idolaters. Yericho was rich, the “city of palms” (<span class="heb-inline">עיר התמרים</span>), its land, as Chazal say, the fattest of the region. <em class="term">Achan</em> (<span class="heb-inline">עכן</span>) coveted it, and took a Shinar mantle (<span class="heb-inline">אדרת שנער</span>), silver and gold, and hid them in his tent. Yehoshua, unaware, went out against Ai, and Israel began to fall; the Holy One told him that the ban had been violated, and that the time of victories without effort was over. One man, at the beginning of an era, at the consecration of the Land, had spoiled it for all; and so a lesson had to be made of him. Achan was found by lot, the stolen things were uncovered, and he was stoned and burned in the valley.<a class="footnote-ref" id="ref14" href="#fn14">[14]</a></p>
+
+<p>Yet even Achan repented. The Mishnah in <em class="term">Sanhedrin</em> (<span class="heb-inline">סנהדרין</span>) teaches that the one condemned by the court is told to confess, for “whoever confesses has a share in the World to Come,” and its proof is Achan, who answered Yehoshua, <span class="heb-inline">אמנה אנכי חטאתי</span>. The greatest sinner, if he confesses before the court executes him, receives atonement.</p>
+
+<h3>Seven Times Around the City</h3>
+
+<p>The verses do not say what Yehoshua did as he circled. The early authorities (<span class="heb-inline">קדמונים</span>), the lecturer reports, say that the circling of the seventh day was on Shabbos, and that Yehoshua, who did not need a sword, did need a word: he said Aleinu seven times as he went around the city. The <em class="term">Chida</em> (<span class="heb-inline">חיד״א</span>) adds that he said it forward and backward (<span class="heb-inline">ישר והפוך</span>).<a class="footnote-ref" id="ref15" href="#fn15">[15]</a> A second sign of authorship: the words from <span class="heb-inline">עלינו לשבח</span> to <span class="heb-inline">ולעולם ועד תמלוך בכבוד</span>, the end of the original prayer (<span class="heb-inline">כי המלכות שלך היא</span> being a later addition), number one hundred and fifty-two, the numerical value of <span class="heb-inline">בן נן</span>, “bin Nun” written without the vav.<a class="footnote-ref" id="ref16" href="#fn16">[16]</a></p>
+
+<p>The meaning follows. Yehoshua entered a land of idolatry; the Torah warns again and again not to do the abominations of Canaan. At the first stronghold of impurity he prevailed by declaring that the Holy One alone is God, and, in its second paragraph, the hope that every idol will vanish and the Land be Israel’s forever, without evil.</p>
+
+<div class="callout"><span class="label">Two Paragraphs, Two Speakers?</span>The lecturer draws the contrast between the halves of the prayer: <span class="heb-inline">עלינו לשבח</span> is a statement, made in the moment of victory; <span class="heb-inline">על כן נקוה לך</span> is a plea, made in hope. Whether these are the words of one man or two is the subject of the next section.</div>
+
+<h2>VI. Who Wrote <span class="heb-inline">על כן נקוה</span>?</h2>
+
+<p>The <em class="term">Seder HaYom</em> (<span class="heb-inline">סדר היום</span>) of <em class="term">Rav Moshe ibn Machir</em> of Tzfas, the first, the lecturer says, to establish the daily <span class="heb-inline">מודה אני</span>, writes that the second paragraph was composed not by Yehoshua but by Achan: <span class="heb-inline">ע״כ</span> stands for <span class="heb-inline">עכן</span>. When he confessed before his stoning he said, in effect, “I made a great mistake; therefore I hope in You,” praying that evil vanish from the world and that his own soul be repaired.<a class="footnote-ref" id="ref17" href="#fn17">[17]</a> Some connect this view with the variant <span class="heb-inline">ועל כן</span>, with a vav.</p>
+
+<p>The <em class="term">Mekor Chaim</em> (<span class="heb-inline">מקור חיים</span>) rejects it: “Therefore” is the middle of a sentence; no one begins a prayer with “therefore” having said nothing before. Others go further and call the attribution foolish and invented (<span class="heb-inline">דברים בדויים</span>); the vav simply joins the paragraph to Yehoshua’s own. The <em class="term">Maharal</em> (<span class="heb-inline">מהר״ל</span>) evidently held that the whole is Yehoshua’s.<a class="footnote-ref" id="ref18" href="#fn18">[18]</a> Some, however, combine the views: Yehoshua, who was the good, said the first part, and Achan, his contemporary, who was the evil until he repented, attached the second. Israel says both together every day, because both declare that there is none but the Holy One.</p>
+
+<h2>VII. The Censored Line</h2>
+
+<p>In most siddurim the words <span class="heb-inline">שהם משתחוים להבל וריק ומתפללים אל אל לא יושיע</span> stand in brackets. The lecturer’s general rule is to omit whatever is bracketed, which shortens the prayer; but here, he says, there is a problem. The line says of the nations that they bow to vanity and emptiness and pray to a god who cannot save, <span class="heb-inline">לא יושיע</span>, which sounds like the name of the founder of Christianity. When gentiles entered synagogues and listened, this was a danger; and for good reason the censors removed it.</p>
+
+<p><em class="term">Rav Yosef Dov Soloveitchik</em> (<span class="heb-inline">רב יוסף דוב סולובייצ׳יק</span>), of Boston and Yeshiva University, of the house of Brisk, made an observation the lecturer “loves.” In congregations that sing Aleinu together, the old custom was to sing only the first part, from <span class="heb-inline">עלינו</span> to <span class="heb-inline">ואנחנו כורעים</span>; the purpose was to show gentiles who were listening that the congregation sang openly, together, and was not singing the line about them.<a class="footnote-ref" id="ref19" href="#fn19">[19]</a></p>
+
+<h3>The Tradition of Slabodka</h3>
+
+<p>In <em>The Making of a Gadol</em>, the biography of <em class="term">Rav Yaakov Kamenetsky</em> (<span class="heb-inline">רב יעקב קמנצקי</span>) by his son <em class="term">Rav Nosson Kamenetsky</em>, a book the lecturer describes as among the most scholarly written in English by a rabbi in the past century, and one whose first edition was strongly opposed, the author records a question of the lecturer’s wife’s grandfather, <em class="term">Rav Yisroel HaLevi Belsky</em> (<span class="heb-inline">רב ישראל הלוי בעלסקי</span>), a close disciple of Rav Yaakov and for many years the <em class="term">baal tefillah</em> for Musaf of the Days of Awe in Yeshivas Torah Vodaath, whose nusach came from Rav Shraga Feivel Mendlowitz.<a class="footnote-ref" id="ref20" href="#fn20">[20]</a> He asked whether to say the bracketed words. “Of course you must say them,” Rav Yaakov answered, “for in Slabodka, where I learned, they said them”; and what was said in Slabodka carried, for him, a reliable tradition. He then explained the words, and why they had been dropped.</p>
+
+<blockquote>
+  <div class="heb" dir="rtl">שֶׁהֵם מִשְׁתַּחֲוִים לְהֶבֶל <strong>וָרִיק</strong> וּמִתְפַּלְּלִים <strong>לְאֵל לֹא</strong> יוֹשִׁיעַ</div>
+  <div class="trans">For they bow to vanity and emptiness, and pray to a god who cannot save.</div>
+  <div class="source">The line as given in Rav Yaakov Kamenetsky’s tradition</div>
+</blockquote>
+
+<p><span class="heb-inline">וריק</span>, with its vav, has the numerical value 316, the value of <span class="heb-inline">ישו</span>. The original reading, according to this tradition, was not <span class="heb-inline">אל אל</span>, as printed today, but <span class="heb-inline">לאל לא יושיע</span>; and <span class="heb-inline">לאל לא</span> is 92, the value of <span class="heb-inline">מחמד</span>.<a class="footnote-ref" id="ref21" href="#fn21">[21]</a> Yehoshua bin Nun did not mean either; he knew neither. But in Rav Yaakov’s received tradition, those who say the line today intend the two faiths that have opposed Israel to this day, the <em class="term">kelipah</em> of Edom and the <em class="term">kelipah</em> of Yishmael. Hence the fear that led to its removal; and hence Rav Yaakov’s ruling, which the lecturer adopts: the original custom was to say it, and it should not be omitted today.</p>
+
+<h2>VIII. The Custom of Spitting</h2>
+
+<p>Some spit at this line. The lecturer recalls the custom from his childhood in Bnei Brak, in a Belzer <em class="term">shtiebel</em> at the foot of his building, and notes that it was not limited to Lubavitch. It has a source. In <em class="term">Yoreh De’ah</em> (<span class="heb-inline">יורה דעה</span>) 179 the Shulchan Aruch forbids one who whispers over a wound to spit and then mention the Name; the <em class="term">Taz</em> (<span class="heb-inline">ט״ז</span>) explains that mentioning the Name over spittle is a disgrace, and adds that this is no objection to the custom of spitting before <span class="heb-inline">ואנחנו כורעים</span>, for everyone understands that the spitting there expresses contempt for idolatry.<a class="footnote-ref" id="ref22" href="#fn22">[22]</a> The custom is older still: the <em class="term">Maharil</em> (<span class="heb-inline">מהרי״ל</span>), in the time of the Rishonim, is recorded in his <em class="term">Sefer Minhagim</em> as having spat at <span class="heb-inline">אל אל לא יושיע</span>.</p>
+
+<p>Later authorities drew back. Old synagogues had spittoons, and spitting was then a normal thing; manners today are different, and there remains the problem of spitting and then pronouncing the Name. The lecturer recalls that his father would spit on passing a house of idolatry, reciting <span class="heb-inline">שקץ תשקצנו</span>, and that when he first came to America, at eight, his ten-year-old brother warned him that here people see. His conclusion is plain: most do not do it today, and one should not do it in shul.</p>
+
+<h2>IX. <span class="heb-inline">כסא כבודו</span>, Not <span class="heb-inline">מושב יקרו</span></h2>
+
+<p>The same concern, turned the other way, explains a variant later in the prayer. The <em class="term">Maaseh Rav</em> (<span class="heb-inline">מעשה רב</span>), the record of the Vilna Gaon’s practice, gives the reading <span class="heb-inline">וכסא כבודו בשמים ממעל</span>, His throne of glory is in the heavens above, rather than the common <span class="heb-inline">ומושב יקרו</span>, His seat of glory. The two mean the same. The reason, given in a note printed below the text and not by the Gaon himself, is that <span class="heb-inline">יקרו</span> is also 316, and a gentile might read the line as placing the seat of that other figure in heaven.<a class="footnote-ref" id="ref23" href="#fn23">[23]</a> In the first line an allusion to the founder of Christianity was intended; here it is avoided. The prayer stands, the lecturer observes, at a sensitive point: its whole purpose is to declare that the Holy One alone is God.</p>
+
+<h2>X. Why at the End?</h2>
+
+<p>How did the centerpiece of Malchuyos become the close of every service? The Rema, as noted, records the custom; the <em class="term">Bach</em> (<span class="heb-inline">ב״ח</span>), <em class="term">Rav Yoel Sirkis</em>, gives the reason.<a class="footnote-ref" id="ref24" href="#fn24">[24]</a></p>
+
+<blockquote>
+  <div class="heb" dir="rtl">הַטַּעַם הוּא <strong>לִתְקוֹעַ בְּלִבֵּנוּ</strong> קוֹדֶם שֶׁנִּפְטָרִים לְבָתֵּינוּ יִחוּד מַלְכוּת שָׁמַיִם</div>
+  <div class="trans">The reason is to fix in our hearts, before we take leave for our homes, the unity of the Kingdom of Heaven.</div>
+  <div class="source">Bach, Orach Chayim 133</div>
+</blockquote>
+
+<p>The Bach continues that each Jew then goes out to deal in business with the nations, and when they prosper, our hearts must not turn to their idols. The lecturer develops the picture. In prayer a Jew rises, through the morning blessings, <span class="heb-inline">פסוקי דזמרה</span>, the Shema, the Shemoneh Esrei and Tachanun, to the highest worlds, as the books of Kabbalah describe; by the end he should be soaring. Now he comes down to the world of action, “landing back on planet Earth,” and the last thing he says before he goes out is a thanksgiving for the privilege of having come at all, when so many Jews begin the day with nothing, or with their telephones. Every word of prayer, <em class="term">Rabbi Nachman of Breslov</em> writes, is another jewel in the crown of the Holy One; “we have no idea what <em class="term">tikkunim</em> we are doing.” And before he meets the world, its nations, its business, its temptations, he declares in full faith that there is none but the Holy One, and prays that all will one day know it. That, the lecturer proposes, is why it stands precisely at the end.</p>
+
+<h2>XI. Consequences</h2>
+
+<p>If Aleinu is said in order to be said before leaving, then where one does not leave, it is not said.</p>
+<p><strong>Between Mincha and Maariv.</strong> According to the <em class="term">Chasam Sofer</em> (<span class="heb-inline">חתם סופר</span>), one who prays Mincha and Maariv together says Aleinu only once, and he did not say it between them. The Mishnah Berurah, however, brings the <em class="term">Arizal</em> (<span class="heb-inline">אריז״ל</span>), who was particular to say it after every prayer, and that is the common practice.<a class="footnote-ref" id="ref25" href="#fn25">[25]</a></p>
+<p><strong>Yom Kippur.</strong> On Yom Kippur Aleinu is not said until the end, after Ne’ilah at Maariv, because in former times the congregation remained in the synagogue all day: one long holy day, from which no one departed.</p>
+<p><strong>Shabbos and Yom Tov.</strong> Aleinu is not said after Shacharis but only after Musaf, since the congregation goes straight on; the lecturer cites the <em class="term">Kol Bo</em> (<span class="heb-inline">כל בו</span>). Listeners reported that in Skver and Vizhnitz it is said after Shacharis as well, since some go out then to Kiddush; the lecturer remarked, smiling, that perhaps the custom should be adopted for those who leave early for the Kiddush.<a class="footnote-ref" id="ref26" href="#fn26">[26]</a></p>
+
+<p>A listener asked about the Aleinu said after <em class="term">Kiddush Levanah</em> on Motza’ei Shabbos, when Aleinu has already been said at the end of Maariv; the lecturer suggested that it depends on whether Aleinu is tied to the end of prayer or to the leaving of the synagogue, and deferred the question. The discourse ended with <span class="heb-inline">רבי חנניה בן עקשיא אומר</span> and Kaddish, and with the announcement that the series would go on to the prayers of Mincha, Maariv, Shabbos and Yom Tov.</p>
+
+<div class="callout"><span class="label">Summary</span>Aleinu is an ancient prayer of Rosh HaShanah which the Ashkenazic Rishonim made daily and which all Israel adopted. Tradition assigns it to Yehoshua, who signed it with his humble first name and said it at Yericho; its second paragraph is assigned by one view to the penitent Achan. Its censored line was, in the tradition of Slabodka, to be restored; its variant <span class="heb-inline">כסא כבודו</span> avoids an unwanted allusion. It closes every service, in the Bach’s words, to fix in the heart the unity of the Kingdom of Heaven before one goes out into the world.</div>
+
+<section class="mareh">
+<h2><span class="heb">מראה מקומות</span> &nbsp;&middot;&nbsp; Mareh Mekomos</h2>
+<p style="text-align:center;font-style:italic;color:#555;font-size:14px;margin-bottom:18px;">Each note gives the source first, then the report or elaboration. Where a statement is the lecturer’s report, the note says so; “verified” means checked against the text on Sefaria; where a point is the editor’s, it is marked as such.</p>
+<ol>
+<li id="fn1"><span class="short">Seder Rav Amram Gaon; Siddur Rav Saadyah Gaon.</span><span class="expanded"> The lecturer’s statement that neither includes a daily Aleinu. Not checked in this edition.</span> <a class="backref" href="#ref1" title="Return to text">&#x21A9;</a></li>
+<li id="fn2"><span class="short">Rambam, Mishneh Torah, end of Sefer Ahavah, <span class="heb-inline">סדר התפילות</span>.</span><span class="expanded"> The lecturer: the Rambam’s order of prayer has no daily Aleinu. Not checked (the Sefaria text could not be retrieved). An earlier draft stated that it appears in his Rosh HaShanah Malchuyos; this was not verified.</span> <a class="backref" href="#ref2" title="Return to text">&#x21A9;</a></li>
+<li id="fn3"><span class="short">Shulchan Aruch, Orach Chayim 132:2, Rema.</span><span class="expanded"> Verified: the Mechaber’s two seifim concern <span class="heb-inline">קדושה דסדרא</span>; the Rema adds <span class="heb-inline">ואומרים אחר סיום התפלה עלינו לשבח מעומד</span> (citing the Kol Bo), the pause before <span class="heb-inline">ואנחנו כורעים</span> (citing the Tur), Kaddish Yasom, and <span class="heb-inline">פטום הקטורת</span>. The lecturer recalled the Mechaber as ending with <span class="heb-inline">פטום הקטורת והולכין להם</span> (“I think that’s the lashon”); in this siman those words are the Rema’s.</span> <a class="backref" href="#ref3" title="Return to text">&#x21A9;</a></li>
+<li id="fn4"><span class="short">Machzor Vitry; Rokeach.</span><span class="expanded"> As reported by the lecturer, who gives 1105 as the year of R’ Simcha’s death. The passages were not checked in this edition.</span> <a class="backref" href="#ref4" title="Return to text">&#x21A9;</a></li>
+<li id="fn5"><span class="short">Orchos Chaim (R’ Aharon HaKohen of Lunel); Pirkei DeRabbi Eliezer.</span><span class="expanded"> As reported by the lecturer, from his own search of early siddurim. The siman in the Orchos Chaim and the cited midrash were not located; the lecturer himself notes that the passage is absent from the printed Pirkei DeRabbi Eliezer.</span> <a class="backref" href="#ref5" title="Return to text">&#x21A9;</a></li>
+<li id="fn6"><span class="short">Mishnah Berurah; Rav Shlomo Zalman Auerbach; the Vilna Gaon.</span><span class="expanded"> The positions as the lecturer gave them, partly in exchange with listeners. Not checked; no locators were given.</span> <a class="backref" href="#ref6" title="Return to text">&#x21A9;</a></li>
+<li id="fn7"><span class="short">Megillah 22b.</span><span class="expanded"> Verified (also in Sukkah 53a). The lecturer first said “Rav Ashi,” then corrected himself to Levi, quoting <span class="heb-inline">איקטע</span> for the Gemara’s <span class="heb-inline">איטלע</span>.</span> <a class="backref" href="#ref7" title="Return to text">&#x21A9;</a></li>
+<li id="fn8"><span class="short">Shulchan Aruch, Orach Chayim 65:2.</span><span class="expanded"> Verified: <span class="heb-inline">קרא ק״ש ונכנס לב״ה ומצא צבור שקורין ק״ש צריך לקרות עמהם</span>. The lecturer cited siman 66.</span> <a class="backref" href="#ref8" title="Return to text">&#x21A9;</a></li>
+<li id="fn9"><span class="short">Mishnah Berurah 65:9.</span><span class="expanded"> Verified: <span class="heb-inline">וה״ה שאר דבר שהצבור אומרים כגון תהלה לדוד או עלינו קורא עמהם שכן דרך ארץ</span>. The reason is courtesy (<span class="heb-inline">דרך ארץ</span>). The Magen Avraham and Machatzis HaShekel on including <span class="heb-inline">על כן נקוה</span> were not checked; the practice of not saying Kaddish is the lecturer’s own.</span> <a class="backref" href="#ref9" title="Return to text">&#x21A9;</a></li>
+<li id="fn10"><span class="short">Bamidbar 13:16; Targum Yonasan ad loc.</span><span class="expanded"> Both verified. In the Targum it is Moshe who sees Hoshea’s humility. Targum Onkelos on the verse, checked, has no mention of humility; an earlier draft attributed the tradition to it.</span> <a class="backref" href="#ref10" title="Return to text">&#x21A9;</a></li>
+<li id="fn11"><span class="short">Ohev Yisrael (R’ Avraham Yehoshua Heschel of Apta), Parashas Shelach.</span><span class="expanded"> The teaching as the lecturer told it, with the alphabetic order of the Resurrection “in the name of the early authorities” and the humble rising first. Not checked; the locator in the Ohev Yisrael and the source of the alphabetic order are open.</span> <a class="backref" href="#ref11" title="Return to text">&#x21A9;</a></li>
+<li id="fn12"><span class="short">Yehoshua 6:4, 6:15, 6:20, 6:26; Mishnah Megillah 1:1.</span><span class="expanded"> Yehoshua verified: seven kohanim with seven shofaros before the Ark; seven circuits on the seventh day; the wall collapses; the curse on whoever fortifies the city, at the cost of his firstborn and youngest. The lecturer said “six or seven kohanim.” The Mishnah’s phrase on walled cities is cited from memory and was not rechecked.</span> <a class="backref" href="#ref12" title="Return to text">&#x21A9;</a></li>
+<li id="fn13"><span class="short">Berachos 54b.</span><span class="expanded"> Verified: a blessing is said on seeing “the wall of Yericho that was swallowed up in its place”; the Gemara explains that its width equalled its height. This source is the editor’s addition; the lecturer said only that the wall sank into the ground.</span> <a class="backref" href="#ref13" title="Return to text">&#x21A9;</a></li>
+<li id="fn14"><span class="short">Yehoshua 7:19–21; Mishnah Sanhedrin 6:2 (43b–44b).</span><span class="expanded"> Verified: “My son, give honor to the Lord … and make confession”; Achan’s <span class="heb-inline">אמנה אנכי חטאתי</span>; the Shinar mantle, two hundred shekels of silver and a wedge of gold. Mishnah: the condemned confesses, for whoever confesses has a share in the World to Come, with Achan as the proof. The lecturer cited daf 44. That Yehoshua said the confession together with Achan is the lecturer’s phrasing.</span> <a class="backref" href="#ref14" title="Return to text">&#x21A9;</a></li>
+<li id="fn15"><span class="short">The <span class="heb-inline">קדמונים</span>; the Chida.</span><span class="expanded"> As reported by the lecturer. The work and passage of the Chida, and the early source for the Shabbos circling and the sevenfold recitation, are <strong>uncertain</strong>; not located.</span> <a class="backref" href="#ref15" title="Return to text">&#x21A9;</a></li>
+<li id="fn16"><span class="short">The 152 words; <span class="heb-inline">בן נן</span> = 152.</span><span class="expanded"> Arithmetic checked: ב(2)+נ(50)+נ(50)+ן(50) = 152. The word count, which depends on the nusach, was not checked.</span> <a class="backref" href="#ref16" title="Return to text">&#x21A9;</a></li>
+<li id="fn17"><span class="short">Seder HaYom (R’ Moshe ibn Machir, Tzfas, 16th century).</span><span class="expanded"> As reported by the lecturer, including the acrostic <span class="heb-inline">ע״כ</span> = <span class="heb-inline">עכן</span> and the description of the author as the first to institute <span class="heb-inline">מודה אני</span>. Not checked.</span> <a class="backref" href="#ref17" title="Return to text">&#x21A9;</a></li>
+<li id="fn18"><span class="short">Mekor Chaim; Maharal.</span><span class="expanded"> The lecturer named the <span class="heb-inline">מקור חיים</span> (“from the Nesivos”). A work of that name on Orach Chayim is by the Chavos Yair; which work is meant, and the passage, are <strong>uncertain</strong>. An earlier draft, following the Plaud summary, credited the objection to the Netziv; this is not in the recording. The Maharal not checked.</span> <a class="backref" href="#ref18" title="Return to text">&#x21A9;</a></li>
+<li id="fn19"><span class="short">Rav Yosef Dov Soloveitchik.</span><span class="expanded"> An oral observation as reported by the lecturer; no written source given.</span> <a class="backref" href="#ref19" title="Return to text">&#x21A9;</a></li>
+<li id="fn20"><span class="short"><em>The Making of a Gadol</em>, Rav Nosson Kamenetsky.</span><span class="expanded"> As reported by the lecturer, from the original edition he owns. The name is given as in the primary transcript (Rav Yisroel HaLevi Belsky); the Plaud transcript and summary have “Shaul.” Page and edition not checked.</span> <a class="backref" href="#ref20" title="Return to text">&#x21A9;</a></li>
+<li id="fn21"><span class="short">Gematria.</span><span class="expanded"> Arithmetic checked: <span class="heb-inline">וריק</span> = 6+200+10+100 = 316; <span class="heb-inline">ישו</span> = 10+300+6 = 316; <span class="heb-inline">לאל לא</span> = 30+1+30+30+1 = 92; <span class="heb-inline">מחמד</span> = 40+8+40+4 = 92. The reading <span class="heb-inline">לאל לא יושיע</span> as the original nusach is the tradition as reported, not checked against manuscripts.</span> <a class="backref" href="#ref21" title="Return to text">&#x21A9;</a></li>
+<li id="fn22"><span class="short">Shulchan Aruch, Yoreh De’ah 179; Taz there, s.k. 5; Maharil, Sefer Minhagim.</span><span class="expanded"> Taz verified: <span class="heb-inline">דכיון דמזכיר שם שמים על הרקיקה הוי בזיון … ועל כן אין להקשות ממה שנוהגין ברקיקה קודם ואנחנו כורעים</span>. The lecturer cited “siman 179, I think, s.k. 5”; an earlier draft had 159. The Maharil not checked.</span> <a class="backref" href="#ref22" title="Return to text">&#x21A9;</a></li>
+<li id="fn23"><span class="short">Maaseh Rav.</span><span class="expanded"> Verified (Wikisource text on Sefaria): <span class="heb-inline">בעלינו הנוסח וכסא כבודו בשמים כו׳. סיום עלינו ה׳ ימלוך לעולם ועד ואין לומר ונאמר</span>. The printed note on <span class="heb-inline">יקרו</span> = 316 was not located; <span class="heb-inline">יקרו</span> = 10+100+200+6 = 316 checked.</span> <a class="backref" href="#ref23" title="Return to text">&#x21A9;</a></li>
+<li id="fn24"><span class="short">Bach, Orach Chayim 133; Tur, Orach Chayim 133.</span><span class="expanded"> Verified: the Bach’s <span class="heb-inline">לתקוע בלבנו</span> and the dealings with the nations, <span class="heb-inline">לא נפנה לבבינו אל האלילים</span>. The Tur: <span class="heb-inline">ואומר עלינו לשבח וכשיגיע אל ככל המונם יפסיק מעט</span>. The lecturer cited siman 132. The ascent through the worlds is the lecturer’s elaboration; the saying of Rabbi Nachman was not checked.</span> <a class="backref" href="#ref24" title="Return to text">&#x21A9;</a></li>
+<li id="fn25"><span class="short">Chasam Sofer; Mishnah Berurah (the Arizal).</span><span class="expanded"> As reported by the lecturer; <strong>uncertain</strong>, passages not located. An earlier draft, following the Plaud summary, named a “Chamishah Siddurei Tefillah”; not in the recording.</span> <a class="backref" href="#ref25" title="Return to text">&#x21A9;</a></li>
+<li id="fn26"><span class="short">Kol Bo; the custom of Skver and Vizhnitz.</span><span class="expanded"> As reported by the lecturer and by listeners; not checked.</span> <a class="backref" href="#ref26" title="Return to text">&#x21A9;</a></li>
+</ol>
+</section>
+
+<section class="mareh openq">
+<h2>Editorial Notes &nbsp;&middot;&nbsp; Open Questions</h2>
+<ol>
+<li>Is the Torah Vodaath baal tefillah quoted in <em>The Making of a Gadol</em> Rav Yisroel Belsky (as the primary transcript has) or a Rav Shaul Belsky (as the Plaud files have), and where is the passage (note 20)?</li>
+<li>Which <span class="heb-inline">מקור חיים</span> rejects the Seder HaYom’s attribution to Achan, and where does the Maharal treat the prayer as Yehoshua’s (note 18)?</li>
+<li>Where does the Chida say that Yehoshua recited Aleinu forward and backward, and who are the early authorities who place the circling on Shabbos (note 15)?</li>
+<li>Where are the Chasam Sofer’s practice and the Mishnah Berurah’s citation of the Arizal (note 25)?</li>
+<li>Which passage of the Orchos Chaim cites the Pirkei DeRabbi Eliezer on standing, and what do the Machzor Vitry and Rokeach say (notes 4, 5)?</li>
+<li>Does the lecturer recommend reading <span class="heb-inline">לאל לא יושיע</span> in place of the printed <span class="heb-inline">אל אל לא יושיע</span> (note 21)?</li>
+<li>Is Aleinu after Kiddush Levanah tied to the end of prayer or to leaving the synagogue (Section XI, deferred)?</li>
+</ol>
+</section>
+
+<footer>
+  Sefer Edition of Rabbi Ephrati’s discourse on Aleinu LeShabei’ach, 22 Teves 5786. The edition follows the inquiry from the history of the prayer, through its laws and its authorship, to the censored line and the Bach’s reason for its place; presents the lecturer’s reports as reports; incorporates the corrections of the Shiur Review and the Sefaria check; and records his uncertainties as he stated them.
+</footer>
+
+</body>
+</html>
