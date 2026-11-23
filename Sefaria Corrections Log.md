@@ -1043,3 +1043,58 @@ Modified: final MM/2025-11-10 — תחנון, נפילת אפים, and the Origi
 - **Total:** 28 text replacements in the final-MM HTML (26 body, 1 note-1 edit, 1 colophon) plus 13 notes rewritten (fn2–fn14); 31 VERIFIED (Megillah 15a, Avos 5:21, Bava Basra 14b, Yechezkel 16:6, Mechilta Pischa 5/17/18, Shemos Rabbah 17:3 & 19:5, Shemos 12:48, Rambam KP 5:5, Melachim I 19:10/14, PRE 29, Shmuel I 15:29, Pesachim 36a/109a/115b/116a/116b, Gevuros Hashem 61, Shemos 13:8/13:14/12:26/10:2, Devarim 6:20, Yerushalmi Pesachim 10:4, Kiddushin 41a, MB 472:44 & 473:64, Mishlei 14:28, Tehillim 124:6); ~12 UNCERTAIN/not located (Zohar, Maharam Chagiz, Minchas Asher, Abudraham, RSZA, closing piyutim history, Italian printing statistic, Haggadah liturgy, Shemos 32:26, Pesachim 108b, Rema OC 430, Glass House/Budapest). Transcript: bilingual Sofer-style AUDIO-2026-03-15-12-43-20.txt authoritative over the Plaud transcript and summary (summary was the source of the Chasam Sofer, "the Rav זצ״ל", "Sneed", "according to a מדרש"; Plaud transcript of "kabbalah" and "an hour and a half"). Hebrew date 26 Adar 5786 is computed. Modified: final MM/2026-03-15 — הגדה של פסח — The Foundation of Jewish Transmission.html (original backed up at ~/tmpbuild/bf_2026-03-15/finalMM-original.html)
 
 ---
+
+## 2026-11-22 — שבת מברכים and ברכת החודש — Hillel's Calendar, the Prayer of Rav, and a Typesetter's Zayin
+
+- **fn1 (dedication; Bas Ayin yahrzeit)** — **UNCERTAIN**: not a Sefaria matter. Hebrew date 12 Kislev 5787 is computed.
+- **fn2 (Mishnah RH 2:6–7)** — **VERIFIED**: 2:6 "כיצד בודקין את העדים"; 2:7 "ראש בית דין אומר מקודש וכל העם עונין אחריו מקודש מקודש" (Bavli 24a); 2:5 Beis Ya'azek; 1:3 messengers. **CORRECTED** (detail): 2:2–4 are the beacon fires (משואות), not messengers; note reworded.
+- **fn3 (Beitzah 4b; Rambam KH 5:5)** — **VERIFIED**: "הזהרו במנהג אבותיכם בידיכם"; Rambam 5:5, Sages ordained that the Diaspora keep the custom.
+- **fn4 (Sanhedrin 13b–14a, R' Yehudah ben Bava)** — **CORRECTED** (wording): 13b reads "שאילמלא הוא נשתכחו דיני קנסות מישראל", not "אלמלא ר' יהודה בן בבא בטלו"; quotation fixed. Ordination and death on 14a **VERIFIED**. Identification with the Rav's "famous story" **UNCERTAIN** (editor's).
+- **fn5 (Rambam KH 5:1–3)** — **VERIFIED**: sighting only with a Sanhedrin in Eretz Yisrael, otherwise the fixed calendar; 5:3 adopted when no established court remained.
+- **fn6 (Hillel II; Sefer HaIbbur)** — **UNCERTAIN**: Sefer HaIbbur not on Sefaria. Aruch HaShulchan OC 417:7 calls him "הלל הנשיא, נכד נכדו של רבינו הקדוש", supporting the Rav's self-correction.
+- **fn7 (Aruch HaShulchan on Hillel's status)** — **CORRECTED** (location): Aruch HaShulchan OC 417:7, not HeAsid: "וביטול הסנהדרין והסמיכות"; "עיקר סמיכתינו על חשבונם של הלל הנשיא, והחכמים הסמוכים שהיו בימיו". Short citation and note rewritten. HeAsid not checked.
+- **fn8 (dating Hillel II)** — **UNCERTAIN**: not a Sefaria matter.
+- **fn9 (Seder Rav Amram Gaon)** — **UNCERTAIN**: not on Sefaria.
+- **fn10 (Ramban, Hasagos SHM Aseh 153)** — **VERIFIED**: "תקן חשבון העבור הוא קדוש חדשים ועיבור שנים הראויים להתעבר לפי מנינו עד שיבוא אליהו". Rambam SHM Aseh 153 (residents of Eretz Yisrael) **VERIFIED**.
+- **fn11 (RH 25b; "Sanhedrin 10b")** — **CORRECTED**: the baraisa "ואין מקדשין את החודש אלא ביום ואם קידשוהו בלילה אינו מקודש" is Sanhedrin **11b** (10b is the number of judges); short citation fixed. RH 25b ("מה משפט ביום") and Rambam KH 2:8 **VERIFIED**.
+- **fn12 (SA OC 417:1)** — **VERIFIED**.
+- **fn13 ("this Wednesday Rosh Chodesh")** — **CORRECTED** (calendar, computed; not Sefaria): Rosh Chodesh Teves 5787 is Thu–Fri 10–11 Dec 2026 (note had Wed–Thu 9–10 Dec); Rosh Chodesh Kislev was Tue–Wed 10–11 Nov (note had Wed 11 Nov). Remark still **UNCERTAIN**, kept as spoken.
+- **fn14 (takanah of the Geonim)** — **UNCERTAIN** (Geonic origin). Reminder function **VERIFIED**: Magen Avraham 417 (citing Yereim); Aruch HaShulchan 417:8 "להודיע לכל אימתי ראש חודש".
+- **fn15 (Machzor Vitry, night of Rosh Chodesh)** — **UNCERTAIN**: Machzor Vitry, Laws of Rosh Chodesh (סי׳ רכז–רלג) checked; not found. לששון ולשמחה appears only in the Rosh Chodesh Amidah (סי׳ רלב).
+- **fn16 (congregant's formula)** — **UNCERTAIN**: oral.
+- **fn17 (Chabad custom)** — **UNCERTAIN**: not a Sefaria matter.
+- **fn18 (Magen Avraham 417, standing)** — **VERIFIED**: "נהגו לעמוד בשעת אמירת ר"ח ביום פלוני דוגמת קידוש החודש שהי' מעומד" (s"k 1 per R' Akiva Eiger); same in MB 417:1 and Aruch HaShulchan 417:8.
+- **fn19 (Rabbi Akiva Eiger; RH 25)** — **CORRECTED** (detail + body): RAE on OC 417: "בער אנכי ולא ידעתי היכן מצינו דקידוש החדש היא מעומד ואדרבה ברפ"ג דר"ה משמע שהיה מיושב" = Mishnah on RH 25b ("יעמדו השנים ויושיבו"). The printed gloss has only the question; the answer "Beis Din sat, everyone else stood" is the Rav's. Body reworded to "The Rav answers, in Rabbi Akiva Eiger's name"; note quotes the gloss. Tehillim 82:1 **VERIFIED**.
+- **fn20 (Minhagim of Worms)** — **UNCERTAIN**: not on Sefaria.
+- **fn21 (RH 16b; Rema 581:3)** — **VERIFIED**: "ותוקעין ומריעין כשהן עומדין כדי לערבב השטן"; Rema "ואין תוקעין בערב ראש השנה (מנהגים)"; MB 581:24 gives both reasons, the Satan one "במנהגים".
+- **fn22 (RH 8a–b; בכסה)** — **VERIFIED** (partly): question 8a, answer 8b; Magen Avraham 417 and MB 417:1 give בכסה ליום חגנו as the hint, with no mention of the Satan. Rishonim with the Satan reason **UNCERTAIN**.
+- **fn23 (MB 417:1; Sha'ar HaTziyun)** — **UNCERTAIN**: Sha'ar HaTziyun not on Sefaria; MB 417:1 has only the remez. Aruch HaShulchan 417:9 gives related reasons.
+- **fn24 (Roman rite, not blessing Av)** — **VERIFIED** (partly): MB 417:1 "ויש מקומות שאין נוהגין לברך ר"ח אב משום שהוא חודש של פורעניות". Roman-rite attribution and the two shuls **UNCERTAIN**.
+- **fn25 (Acharonim against omitting Av)** — **UNCERTAIN**: MB 417:1 records the custom without rejecting it.
+- **fn26 (Chevron)** — **UNCERTAIN**: oral.
+- **fn27 (double יראת שמים)** — **VERIFIED**: Berachos 16b has יראת חטא (7th) and אהבת תורה ויראת שמים (10th); no יראת שמים in the first.
+- **fn28 (Eruvin 50b; Kesubos 8a)** — **VERIFIED**: "רב תנא הוא ופליג" on both.
+- **fn29 (Berachos 16b, Rav's prayer)** — **VERIFIED**: on 16b (the Rav said ט״ז ע״א). **CORRECTED** (one word): "שתמלא לנו **את** כל משאלות לבנו". List of Amoraim **VERIFIED** (also Rava, Rav Sheshes).
+- **fn30 (SA OC 122)** — **CORRECTED** (detail + note body): 122:2 "אין נכון לומר תחנונים קודם יהיו לרצון אלא אחר סיום י"ח מיד יאמר יהיו לרצון", may repeat after; note said "before or after".
+- **fn31 (Aruch HaShulchan, יהי רצון on Shabbos)** — **VERIFIED**: OC 417:9 "תמיהני היאך מותר להתפלל בשבת תפילה חדשה"; "ומבקשים על פרנסה ושארי צרכים, ואיך מותר בשבת?"; "ואי איישר חילי אבטלנה". Short citation now 417:9. "Rip it out of the siddur" is the Rav's rendering.
+- **fn32 (Yerushalmi Shabbos 15:3; SA OC 288:9)** — **CORRECTED**: "תני אסור לתבוע צרכיו בשבת" is the Yerushalmi (**VERIFIED**), not SA 288:9 (which is about crying out, except צרת המזונות). "בקושי התירו לנחם אבלים ולבקר חולים בשבת" is Bavli Shabbos 12b, R' Chanina; Yerushalmi has "מדוחק התירו לשאול שלום בשבת". Rashi Shemos 20:9 **VERIFIED**; "(from Mechilta)" dropped (Rashi marks it שם; not checked). Short and expanded rewritten.
+- **fn33 (Tosafos, רעינו זונינו)** — **CORRECTED** (location): Tosafos Berachos **48b** ד"ה מתחיל בנחמה, citing the Yerushalmi: "טופס ברכות כך הוא". Yerushalmi Shabbos 15:3: R' Zeira to R' Chiya bar Abba, "רעינו פרנסינו... טופס ברכות כך הן" (**VERIFIED**).
+- **fn34 (Minchas Elazar)** — **UNCERTAIN**: not on Sefaria.
+- **fn35 (תפילת רבים; Bava Kamma 92a)** — **VERIFIED**: BK 92a, Rava. Acharonim **UNCERTAIN**.
+- **fn36 (meforshim on בזכות תפילת רב)** — **UNCERTAIN**.
+- **fn37 (Sanhedrin 42a; MB 215:14)** — **CORRECTED** (detail): Sanhedrin 42a **VERIFIED**. MB 215:14: "גדול בשעה שלומד הברכות בגמרא אומר בלא הזכרת השם"; note had implied the Name may be said. Posek **UNCERTAIN**.
+- **fn38 (Berachos 3a)** — **VERIFIED**. Posek **UNCERTAIN**.
+- **fn39 (typesetter theme)** — not a source; no flag.
+- **fn40 (Ohev Yisrael, Bo)** — **VERIFIED**: comment 4, "וזהו אין אסתר מגדת היינו אין הלבנה מגדת ואומרת המולד שלה להחיצונים". The text is about concealing from the חיצונים; "not aloud" is the Rav's application. Note reworded.
+- **fn41 (Esther 2:20; Megillah 13a)** — **CORRECTED** (wording): R' Nechemiah, "הדסה שמה, ולמה נקראת אסתר? שהיו אומות העולם קורין אותה על שום אסתהר"; Rashi "ירח יפה כלבנה". Greek etymology **UNCERTAIN**.
+- **fn42 (where the molad is announced)** — **UNCERTAIN**: oral.
+- **fn43 (Levush 417)** — **UNCERTAIN**: Levush OC not on Sefaria. Compare Aruch HaShulchan 417:9 "לסימן טוב ותקות הגאולה".
+- **fn44 (Rambam Sanhedrin 4:11)** — **VERIFIED**: "...הרי אלו סמוכים"; "והדבר צריך הכרע".
+- **fn45 (Sefardi order)** — **UNCERTAIN**.
+- **fn46 (before Musaf)** — not a source; no flag.
+- **fn47 (יחדשהו nusach)** — **UNCERTAIN**.
+- **fn48 (ולגשמים בעתם)** — **UNCERTAIN**.
+- **fn49 (Makkos 3:16)** — **VERIFIED** (Sefaria spells ומצוות).
+- **Total:** 49 footnotes. 18 VERIFIED (fully or partly: fn2, 3, 5, 10, 12, 18, 21, 22, 24, 27, 28, 29, 31, 35, 38, 40, 44, 49), 10 CORRECTED (fn4 R' Yehudah ben Bava wording; fn7 Aruch HaShulchan HeAsid→OC 417:7; fn11 Sanhedrin 10b→11b; fn13 calendar dates; fn19 RAE answer is the Rav's (body reworded); fn30 SA 122:2 order; fn32 Yerushalmi/Bavli 12b/SA 288:9 sorted; fn33 Tosafos 48b ד"ה מתחיל בנחמה; fn37 MB 215:14 without the Name; fn41 Megillah 13a wording; plus one-word fixes in fn2, fn29 and fn40 reworded), 19 UNCERTAIN/not checkable (fn1, 6, 8, 9, 14, 15, 16, 17, 20, 23, 25, 26, 34, 36, 42, 43, 45, 47, 48), 2 not sources (fn39, 46). Not on Sefaria: Seder Rav Amram, Levush OC, Sha'ar HaTziyun, Sefer HaIbbur, Minchas Elazar, Worms minhagim. Body text changed in Section VI (Rabbi Akiva Eiger's answer attributed to the Rav). Hebrew date 12 Kislev 5787 is computed. Modified: final MM/2026-11-22 — שבת מברכים and ברכת החודש — Hillel's Calendar, the Prayer of Rav, and a Typesetter's Zayin.html (backup at ~/tmpbuild/wk1122/en-pre-sefaria.html).
+
+---

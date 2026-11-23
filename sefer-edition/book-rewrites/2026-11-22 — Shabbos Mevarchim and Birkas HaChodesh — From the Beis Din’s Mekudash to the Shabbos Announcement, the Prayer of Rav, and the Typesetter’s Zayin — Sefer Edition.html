@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Shabbos Mevarchim and Birkas HaChodesh — From the Beis Din’s Mekudash to the Shabbos Announcement, the Prayer of Rav, and the Typesetter’s Zayin — Sefer Edition</title>
+<style>
+  :root{
+    --blue:#1e3a8a;
+    --blue-soft:#2c5282;
+    --gold:#b8860b;
+    --gold-soft:#d4a017;
+    --ink:#1a1a1a;
+    --paper:#fdfaf3;
+    --rule:#c9a227;
+  }
+  *{box-sizing:border-box}
+  body{
+    font-family:"Georgia","Iowan Old Style","Times New Roman",serif;
+    background:var(--paper);
+    color:var(--ink);
+    max-width:820px;
+    margin:40px auto;
+    padding:0 28px 60px 28px;
+    line-height:1.7;
+    font-size:17px;
+  }
+  header.title{
+    text-align:center;
+    border-top:3px double var(--gold);
+    border-bottom:3px double var(--gold);
+    padding:22px 10px;
+    margin-bottom:36px;
+    background:linear-gradient(180deg,rgba(184,134,11,0.05),rgba(30,58,138,0.05));
+  }
+  header.title h1{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:isolate;
+    text-align:center;
+    color:var(--blue);
+    font-size:30px;
+    line-height:1.35;
+    margin:0 0 8px 0;
+    font-weight:700;
+  }
+  header.title .english-title{
+    font-family:"Georgia","Times New Roman",serif;
+    color:var(--gold);
+    font-size:15px;
+    font-style:italic;
+    margin-top:4px;
+  }
+  header.title .sub{
+    color:var(--gold);
+    font-size:14px;
+    font-style:italic;
+    letter-spacing:0.5px;
+    margin-top:6px;
+  }
+  header.title .date{
+    margin-top:10px;
+    color:var(--blue-soft);
+    font-size:13px;
+  }
+  .dedication{
+    text-align:center;
+    font-style:italic;
+    color:var(--blue-soft);
+    font-size:15px;
+    margin-bottom:34px;
+    padding:10px 0;
+    border-bottom:1px solid var(--rule);
+  }
+  h2{
+    color:var(--blue);
+    font-size:22px;
+    margin-top:40px;
+    margin-bottom:6px;
+    padding-bottom:6px;
+    border-bottom:2px solid var(--gold);
+    font-variant:small-caps;
+    letter-spacing:0.4px;
+  }
+  h3{
+    color:var(--gold);
+    font-size:18px;
+    margin-top:26px;
+    margin-bottom:4px;
+    font-style:italic;
+  }
+  .lead{
+    font-style:italic;
+    color:#444;
+    border-left:3px solid var(--gold);
+    padding:4px 14px;
+    margin:18px 0 26px 0;
+    background:rgba(184,134,11,0.04);
+  }
+  .heb{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:isolate;
+    color:var(--blue);
+  }
+  .heb-inline{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:embed;
+  }
+  em.term{font-style:italic;color:#2a2a2a;}
+  blockquote{
+    border-left:4px solid var(--blue);
+    background:rgba(30,58,138,0.04);
+    margin:18px 0;
+    padding:10px 18px;
+    color:#222;
+  }
+  blockquote .heb{font-size:19px;line-height:1.9;}
+  blockquote .trans{margin-top:8px;font-style:italic;color:#444;}
+  blockquote .source{margin-top:6px;font-size:13.5px;color:var(--gold);font-style:normal;}
+  .pullquote{
+    border:1px solid var(--gold);
+    padding:14px 18px;
+    margin:18px 0;
+    background:rgba(184,134,11,0.06);
+    border-radius:4px;
+  }
+  ul,ol{margin:8px 0 14px 22px;}
+  li{margin:4px 0;}
+  .mareh{
+    margin-top:50px;
+    border-top:3px double var(--gold);
+    padding-top:18px;
+  }
+  .mareh h2{text-align:center;border-bottom:none;margin-top:0;}
+  .mareh ol{margin:0 0 0 24px;list-style:decimal;}
+  .mareh li{margin:12px 0;padding-left:4px;}
+  .mareh li .short{font-weight:600;color:var(--blue);}
+  .mareh li .expanded{color:#2a2a2a;}
+  .mareh li .backref{color:var(--gold);text-decoration:none;margin-left:6px;font-size:0.85em;}
+  .mareh li .backref:hover{text-decoration:underline;}
+  .footnote-ref{color:var(--gold);text-decoration:none;font-size:0.85em;vertical-align:super;}
+  .footnote-ref:hover{text-decoration:underline;}
+  .divider{text-align:center;color:var(--gold);margin:30px 0;letter-spacing:8px;}
+  footer{margin-top:50px;text-align:center;color:#666;font-size:13px;font-style:italic;}
+  @media print{
+    body{max-width:none;margin:0;padding:18mm;font-size:12pt;}
+    .mareh{page-break-before:always;}
+    a.footnote-ref{color:#000;}
+  }
+
+  table.syn{width:100%;border-collapse:collapse;font-size:14px;margin:18px 0}
+  table.syn th{background:var(--blue);color:#fff;padding:7px 8px;text-align:left;font-size:12.5px}
+  table.syn td{padding:7px 8px;border-bottom:1px solid #e4dcc8;vertical-align:top}
+  .callout{background:#fbf4dd;border:1px solid var(--gold-soft);border-radius:6px;padding:12px 18px;margin:22px 0}
+  .callout .label{display:block;font-variant:small-caps;letter-spacing:.12em;color:var(--gold);font-size:.85rem;margin-bottom:6px}
+  .openq ol{margin:0 0 0 24px}
+  .dedication{text-align:center;font-style:italic;color:var(--blue-soft);font-size:15px;margin-bottom:30px;padding:10px 0;border-bottom:1px solid var(--rule)}
+  .confirm{color:#8a1c1c;font-style:normal;font-size:.88em}
+  em.term{font-style:italic}
+  blockquote .heb strong{color:var(--gold)}
+</style>
+</head>
+<body>
+
+<header class="title">
+  <h1 dir="rtl">שַׁבָּת מְבָרְכִים וּבִרְכַּת הַחֹדֶשׁ — מִ״מְּקֻדָּשׁ״ שֶׁל בֵּית דִּין לְהַכְרָזַת הַשַּׁבָּת, תְּפִלַּת רַב, וְזַיִ״ן שֶׁל הַמַּדְפִּיס</h1>
+  <div class="english-title">Shabbos Mevarchim and Birkas HaChodesh — From the Beis Din’s Mekudash to the Shabbos Announcement, the Prayer of Rav, and the Typesetter’s Zayin</div>
+  <div class="sub">Studies in the Shabbos <em class="term">Tefillos</em> (<span class="heb-inline">תפילות</span>) &mdash; From <em class="term">Kiddush HaChodesh al pi ha-Re’iyah</em> (<span class="heb-inline">קידוש החודש על פי הראיה</span>) to the Blessing of the Month Before <em class="term">Musaf</em> (<span class="heb-inline">מוסף</span>)</div>
+  <div class="date">12 Kislev 5787 &nbsp;&middot;&nbsp; Sefer Edition</div>
+</header>
+
+<p class="dedication">This discourse is dedicated <span class="heb-inline">לעילוי נשמת</span> Menachem Mendel ben Yosef Binyamin (<span class="heb-inline">מנחם מענדל בן יוסף בנימין</span>), that his soul have an <em class="term">aliyah</em> (<span class="heb-inline">עליה</span>), that all of Israel have a <em class="term">yeshuah</em> (<span class="heb-inline">ישועה</span>), and that all the sick have a <em class="term">refuah</em> (<span class="heb-inline">רפואה</span>). It was delivered on the twelfth of Kislev, the <em class="term">yahrzeit</em> (<span class="heb-inline">יארצייט</span>) of the holy <em class="term">Bas Ayin</em> (<span class="heb-inline">בת עין</span>), Rav Avraham Dov ben Rav David (<span class="heb-inline">רב אברהם דוב בן רב דוד</span>), <span class="heb-inline">זכותו יגן עלינו</span>, a day on which, it is hoped, all good influences (<em class="term">hashpa’os tovos</em> (<span class="heb-inline">השפעות טובות</span>)) will come to all of <em class="term">Klal Yisrael</em> (<span class="heb-inline">כלל ישראל</span>).<a class="footnote-ref" id="ref1" href="#fn1">[1]</a></p>
+
+<p class="lead">Once a month, on the Shabbos before the new moon, the congregation rises between the reading of the Torah and Musaf, and the reader announces on which day Rosh Chodesh (<span class="heb-inline">ראש חודש</span>) will fall. No court sits, no witnesses are heard, and nothing is sanctified; yet the congregation stands as though before a <em class="term">Beis Din</em> (<span class="heb-inline">בית דין</span>), and the announcement is wrapped in prayers. This chapter follows that announcement back to its source. In the days of the Sanhedrin the month was sanctified on the testimony of witnesses, and the court’s declaration, <span class="heb-inline">מקודש! מקודש!</span>, made the new month. When ordination ended, the calendar of Hillel took its place. In the earliest prayer book, the <em class="term">Seder Rav Amram Gaon</em> (<span class="heb-inline">סדר רב עמרם גאון</span>), the blessing of the month was said on Rosh Chodesh itself, as though the congregation were standing in place of the court; in every congregation today it is said on the Shabbos before, as a reminder. What began as sanctification became an announcement, and the prayers attached to the announcement have their own histories: the private daily prayer of the Amora Rav, which the <em class="term">Aruch HaShulchan</em> (<span class="heb-inline">ערוך השולחן</span>) would have removed from the Shabbos service; the words <span class="heb-inline">בזכות תפילת רב</span>, which the Munkatcher Rav held to be a heading turned into prayer by a typesetter’s single letter; and <span class="heb-inline">מי שעשה נסים</span>, which the Levush (<span class="heb-inline">לבוש</span>) reads as a plea for the day when the court will return and the month will once again be sanctified as it was meant to be.</p>
+
+<h2>Part One &middot; The Sanctification of the Month</h2>
+
+<h2>I. “Mekudash! Mekudash!”: The Month Sanctified by Sighting</h2>
+
+<p>The series has reached the space between <em class="term">Shacharis</em> (<span class="heb-inline">שחרית</span>) and Musaf of Shabbos, in its journey to understand the source of every prayer said there. The subject now is <em class="term">Shabbos Mevarchim</em> (<span class="heb-inline">שבת מברכים</span>), the Shabbos on which the coming month is blessed, known in the vernacular as Rosh Chodesh <em class="term">bentshing</em> (<span class="heb-inline">בענטשן</span>). What is it? When did Israel begin to bless the month? What does it mean, who composed its prayers, and how significant are they?</p>
+
+<p>In the days of the <em class="term">Beis HaMikdash</em> (<span class="heb-inline">בית המקדש</span>), the court sanctified the month on the basis of sighting: <em class="term">mekadesh es ha-chodesh al pi ha-re’iyah</em> (<span class="heb-inline">מקדש את החודש על פי הראיה</span>). Tractate Rosh Hashanah (<span class="heb-inline">מסכת ראש השנה</span>) describes the procedure. The court called for witnesses, <em class="term">eidim</em> (<span class="heb-inline">עדים</span>), and many came to say that they had seen the new moon. They were examined with <em class="term">derishos va-chakiros</em> (<span class="heb-inline">דרישות וחקירות</span>), and the examination was a serious one. When the court was satisfied that two witnesses had told the truth, it rose to declare the month holy: the head of the court said <span class="heb-inline">מקודש</span>, and all the people answered after him, <span class="heb-inline">מקודש! מקודש!</span> That was the moment at which Rosh Chodesh began.<a class="footnote-ref" id="ref2" href="#fn2">[2]</a></p>
+
+<p>Every month, then, Israel waited to hear from the court the words <span class="heb-inline">מקודש! מקודש!</span>, and if the court did not say them, it was not Rosh Chodesh. This is the plain reason for <em class="term">Yom Tov Sheni</em> (<span class="heb-inline">יום טוב שני</span>), the second festival day: those who lived far away did not know on which day the month had been declared, and they needed to know it to keep Pesach and Sukkos on their proper days.<a class="footnote-ref" id="ref3" href="#fn3">[3]</a> A question that Rabbi Natan raised at this point was deferred: it is a very good question, but it belongs to half of Tractate Rosh Hashanah and cannot be answered, as the saying goes, <span class="heb-inline">על רגל אחת</span>.</p>
+
+<h2>II. The End of Semichah and the Calendar of Hillel</h2>
+
+<p>Why is the month no longer sanctified in this way? First, because <em class="term">semichah</em> (<span class="heb-inline">סמיכה</span>), the chain of ordination, has come to an end. There is no longer a court that is <em class="term">samuch ish mi-pi ish</em> (<span class="heb-inline">סמוך איש מפי איש</span>), ordained man from man. The tradition of the Oral Torah (<em class="term">Torah she-be’al peh</em> (<span class="heb-inline">תורה שבעל פה</span>)) is not thereby impaired, but there is no longer a straight, direct link; after the destruction (<em class="term">churban</em> (<span class="heb-inline">חורבן</span>)) there was some vagueness and confusion. The Gemara tells a famous story of how semichah almost ended and did not end.<a class="footnote-ref" id="ref4" href="#fn4">[4]</a> In practice, however, no <em class="term">Rebbe</em> (<span class="heb-inline">רבי</span>) or <em class="term">dayan</em> (<span class="heb-inline">דיין</span>) of this generation, “or of the past couple of centuries,” can trace himself back, person by person, to the ordained judges (<em class="term">dayanim semuchim</em> (<span class="heb-inline">דיינים סמוכים</span>)) of old; the break is in truth far older than that. To sanctify the month a Sanhedrin (<span class="heb-inline">סנהדרין</span>) is required, judges ordained <span class="heb-inline">איש מפי איש</span>. Semichah did not end at the moment of the destruction; for a few generations afterwards it continued. When it ended, the sanctification of the month by witnesses and sighting ended with it.</p>
+
+<p>In the time to come (<span class="heb-inline">לעתיד לבוא</span>), when the Mashiach (<span class="heb-inline">משיח</span>) arrives, the month will once again be sanctified <span class="heb-inline">על פי ראיה</span>. The printed calendars will be thrown out; they will have to be. Every month two witnesses will come before the court, all Israel will wait, and the court will say <span class="heb-inline">מקודש! מקודש!</span> That is the true way to sanctify the month.<a class="footnote-ref" id="ref5" href="#fn5">[5]</a></p>
+
+<h3>The calendar of Hillel</h3>
+
+<p>“At that point, when semichah was <span class="heb-inline">בטל</span>, a man by the name of Hillel got up.” He was a descendant of Rabbi Yehudah HaNasi (<span class="heb-inline">רבי יהודה הנשיא</span>), the redactor of the Mishnah, though not his son; in the discourse as delivered he was first called “the son of Rav Yehudah HaNasi,” and the description was at once corrected to “much later, a descendant.” Hillel said: Israel is going into a long exile (<em class="term">galus</em> (<span class="heb-inline">גלות</span>)). How will they know, every month and every year, when the month begins, when a year is to be intercalated (<em class="term">shanah me’uberes</em> (<span class="heb-inline">שנה מעוברת</span>), an <em class="term">ibbur-yohr</em>), when an extra month is added, and when a month has an extra day? So he composed a calendar to last until the Mashiach comes, and it is the calendar in use today.<a class="footnote-ref" id="ref6" href="#fn6">[6]</a> On this account he sanctified all the months, thousands upon thousands of them: when he wrote that calendar, he established each Rosh Chodesh for the millennia to come.</p>
+
+<p>It has been objected that Hillel was not a <em class="term">musmach</em> (<span class="heb-inline">סמוך</span>); how could he sanctify anything? The objection is a strong one, since on the account just given semichah had already lapsed. The answer offered is a question in return: who says that he was not ordained? It is a great question, and the Aruch HaShulchan discusses it. What his status was is far from clear. Some assume that he still had the standing (<em class="term">din</em> (<span class="heb-inline">דין</span>)) of semichah and that semichah was lost after him; the story is a complex one.<a class="footnote-ref" id="ref7" href="#fn7">[7]</a></p>
+
+<p>When did he live? In the discourse he is placed “after the Tannaim (<span class="heb-inline">תנאים</span>), at the end of the era of the Tannaim, if I’m not mistaken.” In the conventional dating, which rests on a tradition in the name of Rav Hai Gaon, the calendar was fixed in the year 4119 (358/9 CE). That is well into the Amoraic period, a generation after Abaye and Rava, in the days of Rav Pappa.<a class="footnote-ref" id="ref8" href="#fn8">[8]</a> And if the calendar is fixed, why are two days still kept in the Diaspora? That too is a good question; it belongs to a large <em class="term">sugya</em> (<span class="heb-inline">סוגיא</span>) of its own, of which it may be said, <span class="heb-inline">אין לדבר סוף</span>, and it is left for another occasion.</p>
+
+<h2>III. Seder Rav Amram Gaon: The Blessing on Rosh Chodesh Itself</h2>
+
+<p>With this introduction, something remarkable comes into view. The earliest source for placing <em class="term">Birkas HaChodesh</em> (<span class="heb-inline">ברכת החודש</span>) in a prayer book, between the reading of the Torah and Musaf, is the Seder Rav Amram Gaon, composed in the ninth century, more than a thousand years ago. Many of the prayers in use today come from it. Yet Rav Amram Gaon places the blessing of the month not on the Shabbos before Rosh Chodesh, as is commonly assumed, but <em>on Rosh Chodesh itself</em>. In his order of prayer, on Rosh Chodesh, there is Hallel (<span class="heb-inline">הלל</span>), then the blessing of the month, then Musaf.<a class="footnote-ref" id="ref9" href="#fn9">[9]</a></p>
+
+<p>The Acharonim (<span class="heb-inline">אחרונים</span>), as reported in the discourse, understand that Rav Amram Gaon did not accept that Hillel could sanctify all the months in advance. The difficulty is a real one. Every month the month must be sanctified; without <em class="term">kiddush ha-chodesh</em> (<span class="heb-inline">קידוש החודש</span>) there is no sanctification. One cannot say that once, a thousand or two thousand years ago, a man arose and declared that he was sanctifying every single month for the next two millennia. It does not work that way; <span class="heb-inline">מאי חזית</span>, why should it?</p>
+
+<p>The Ramban (<span class="heb-inline">רמב״ן</span>) holds that this was the only way in which Hillel could do it, and so he did it: his court sanctified in advance all the months and intercalated all the years until Eliyahu comes. The Rambam (<span class="heb-inline">רמב״ם</span>) explains the fixed calendar differently: it works by virtue of the community of Eretz Yisrael (<span class="heb-inline">ארץ ישראל</span>), whose reckoning is the reckoning of the court, and were that community to disappear the calculation would not help at all.<a class="footnote-ref" id="ref10" href="#fn10">[10]</a> Rav Amram Gaon, on the reading given here, held a third view: the month must be sanctified every single month. He must have held that the court sanctifies the month only as the agents, <em class="term">sheluchim</em> (<span class="heb-inline">שלוחים</span>), of Israel. Now that there is no ordained court (<span class="heb-inline">בית דין סמוכין</span>), the task falls back upon the people. When the congregation (<em class="term">tzibbur</em> (<span class="heb-inline">ציבור</span>)) stands every Rosh Chodesh and says <span class="heb-inline">ראש חודש פלוני יהיה ביום פלוני</span>, it is as though it were standing in the court of old and saying <span class="heb-inline">מקודש! מקודש!</span> It is a <em class="term">chiddush nifla</em> (<span class="heb-inline">חידוש נפלא</span>), a wonderful novelty.</p>
+
+<div class="callout">
+  <span class="label">Three Accounts of the Fixed Calendar</span>
+  On the Ramban’s view, Hillel’s court sanctified every future month once and for all. On the Rambam’s view, the reckoning works because the community of Eretz Yisrael stands behind it. On the reading of Rav Amram Gaon given in the discourse, every congregation sanctifies the month each month, as the agent of Israel in place of the court. The third view is close in structure to the Rambam’s, since both locate the authority in the community rather than in a single act of Hillel; but the Rambam requires the community of Eretz Yisrael, while the reading of Rav Amram Gaon would place the act in every congregation in the Diaspora.<a class="footnote-ref" id="ref11" href="#fn11">[11]</a>
+</div>
+
+<h3>Questions on the reading</h3>
+
+<p>It was asked how, on this view, the <em class="term">molad</em> (<span class="heb-inline">מולד</span>) is announced. A greater difficulty lies elsewhere. If Rav Amram Gaon had the announcement made on Rosh Chodesh itself, on Rosh Chodesh Kislev (<span class="heb-inline">כסלו</span>), for example, why does the text say <span class="heb-inline">יהיה ביום</span>, “it <em>will be</em> on such a day”? No answer was given. In Rav Amram Gaon the text reads <span class="heb-inline">יהיה</span>, and that is a serious objection to this <em class="term">shtikel Torah</em> (<span class="heb-inline">שטיקל תורה</span>): a congregation sanctifying the month on the day would be expected to say “today” or “sanctified,” not “will be.” The reading is offered, therefore, with that difficulty standing against it. The molad is a lesser problem. Who says the molad must be known in advance? There is great stringency today about knowing the molad before Rosh Chodesh, but Rav Amram Gaon may not have been concerned with it, so long as it was known when Rosh Chodesh fell.</p>
+
+<p>Why could it not be done on the night before? Because the month is not sanctified at night: <span class="heb-inline">אין מקדשין את החודש בלילה</span>.<a class="footnote-ref" id="ref12" href="#fn12">[12]</a> Nor is <em class="term">Erev Rosh Chodesh</em> (<span class="heb-inline">ערב ראש חודש</span>) the occasion; for Rav Amram Gaon it is a law of Rosh Chodesh itself. When the court sanctified the month, that was the month, that was Rosh Chodesh. Few are aware that the original form (<em class="term">nusach</em> (<span class="heb-inline">נוסח</span>)) of the blessing of the month was not as it is said today.</p>
+
+<h2>IV. From Sanctification to Reminder</h2>
+
+<p>No congregation in the world follows this practice today. Every synagogue says the blessing of the month on the Shabbos before Rosh Chodesh, because it is not held that the month is being sanctified. The reason for the Shabbos is simple. In the past there were no printed calendars, and people did not know when Rosh Chodesh would fall. On Rosh Chodesh Hallel and Musaf are said, the Torah is read, there is the custom that women refrain from work (a matter for another chapter),<a class="footnote-ref" id="ref13" href="#fn13">[13]</a> and there are the other laws of the day. In those times people did not come to the synagogue every day, so the announcement could not be left for Erev Rosh Chodesh. It was made on the Shabbos before, when the congregation is assembled: “This coming week will be Rosh Chodesh; do not forget the laws that belong to it.”</p>
+
+<p>That is the whole reason, and it has nothing to do with the sanctification of the month, unlike the view of Rav Amram Gaon. It is a striking development: an act of sanctification, in which the congregation stood in place of the court as though it were the Sanhedrin every month, became a reminder. The word for it is <em class="term">machrizim</em> (<span class="heb-inline">מכריזים</span>), “announcing.” It is described in the discourse as an enactment (<em class="term">takkanah</em> (<span class="heb-inline">תקנה</span>)) of the Geonim (<span class="heb-inline">גאונים</span>), made to remind the congregation when Rosh Chodesh will be, so that they will be careful in its laws; the reminder function is well attested, though the Geonic origin of the Shabbos announcement has not been confirmed.<a class="footnote-ref" id="ref14" href="#fn14">[14]</a></p>
+
+<h3>The Machzor Vitry: an announcement on the night of Rosh Chodesh</h3>
+
+<p>Since the night has been mentioned, it is worth recording that the <em class="term">Machzor Vitry</em> (<span class="heb-inline">מחזור ויטרי</span>) appears, as it was recalled in the discourse, to preserve another form, from some European community (<em class="term">kehillah</em> (<span class="heb-inline">קהילה</span>)), of an announcement made on the night of Rosh Chodesh, just before <em class="term">Maariv</em> (<span class="heb-inline">מעריב</span>). Instead of striking the table for <span class="heb-inline">יעלה ויבא</span>, the <em class="term">shaliach tzibbur</em> (<span class="heb-inline">שליח ציבור</span>) would rise and announce that Rosh Chodesh is tonight and tomorrow, and all would answer <span class="heb-inline">לששון ולשמחה, לששון ולשמחה</span>. That was the abridged, very brief form of the blessing of the month, and nothing more.<a class="footnote-ref" id="ref15" href="#fn15">[15]</a></p>
+
+<p>Other communities have other forms. One member of the congregation described his community’s formula, said before <em class="term">Shemoneh Esrei</em> (<span class="heb-inline">שמונה עשרה</span>): <span class="heb-inline">ראש חודש לברכה, לחיים טובים ולשלום</span>.<a class="footnote-ref" id="ref16" href="#fn16">[16]</a> It was asked whether Chabad (<span class="heb-inline">חב״ד</span>) says the blessing of the month at all. They do, though perhaps they omit a part of it, possibly the <span class="heb-inline">יהי רצון</span>; what is certain is that they say the whole of <em class="term">Tehillim</em> (<span class="heb-inline">תהלים</span>) on Shabbos Mevarchim.<a class="footnote-ref" id="ref17" href="#fn17">[17]</a> The essential point stands: the custom today is only to remind. It has nothing to do with the sanctification of the month, and it does not carry that significance.</p>
+
+<h2>Part Two &middot; The Manner of the Blessing</h2>
+
+<h2>V. Why the Congregation Stands</h2>
+
+<p>Why is the blessing of the month said standing? The <em class="term">Magen Avraham</em> (<span class="heb-inline">מגן אברהם</span>), in <span class="heb-inline">סימן תי״ז</span>, explains that at the original sanctification, when the court sanctified the month, it was done standing. Even though, as explained, the practice of Rav Amram Gaon is not followed, and the blessing is said on the Shabbos before and is neither a sanctification nor on Rosh Chodesh, the congregation still stands, as a remembrance (<em class="term">zecher la-davar</em> (<span class="heb-inline">זכר לדבר</span>)).<a class="footnote-ref" id="ref18" href="#fn18">[18]</a></p>
+
+<p>Rabbi Akiva Eiger (<span class="heb-inline">רבי עקיבא איגר</span>), on the Shulchan Aruch (<span class="heb-inline">שולחן ערוך</span>), asks: where did the Magen Avraham find that the month was sanctified standing? On the contrary, the Gemara in Rosh Hashanah, at <span class="heb-inline">דף כ״ה</span>, implies that the judges sat. The verse <span class="heb-inline">אֱלֹהִים נִצָּב בַּעֲדַת אֵל</span>, “God stands in the congregation of God,” was offered in reply; but it is God who stands over the judges, <span class="heb-inline">כביכול</span>, whatever that may mean, and the judges themselves are seated.<a class="footnote-ref" id="ref19" href="#fn19">[19]</a></p>
+
+<p>It was a dramatic moment. The court announced that today, or tomorrow, was Rosh Chodesh; all said <span class="heb-inline">מקודש, מקודש</span>; people needed to know at once, and messengers were sent out everywhere without delay. But who says that the court stood? <span class="heb-inline">ווי שטייט דאס</span>, where is it written? <span class="heb-inline">אדרבה</span>, the Gemara in Rosh Hashanah implies the opposite. Nor was a Sefer Torah (<span class="heb-inline">ספר תורה</span>) involved. The Sanhedrin questioned the witnesses, clarified their testimony, said <span class="heb-inline">מקודש, מקודש</span>, and that was all. That is Rabbi Akiva Eiger’s question.</p>
+
+<p>Is the congregation, then, standing in the place of the witnesses? The answer given in the discourse is that the Gemara, as Rabbi Akiva Eiger reads it, implies (<em class="term">mashma</em> (<span class="heb-inline">משמע</span>)) that the court sat; and, it is added, everyone else stood. It was a momentous event: the court said <span class="heb-inline">מקודש, מקודש</span>, and all the people stood and answered, <span class="heb-inline">מקודש, מקודש!</span> That is why the congregation stands today. The resolution is the author’s; Rabbi Akiva Eiger’s gloss ends with the question. It accords well with the Mishnah, in which the head of the court says <span class="heb-inline">מקודש</span> and all the people answer after him.</p>
+
+<h3>The shaliach tzibbur of Worms sat</h3>
+
+<p>Yet the <em class="term">shaliach tzibbur</em> who announces the month stands as well. Here an ancient custom is instructive, one the author sought out from a long-standing interest in the customs (<em class="term">minhagim</em> (<span class="heb-inline">מנהגים</span>)) of earlier generations. In Worms (<span class="heb-inline">ורמייזא</span>), the city from which Ashkenazic Jewry descends, the shaliach tzibbur used to go up to the <em class="term">bimah</em> (<span class="heb-inline">בימה</span>), take the Sefer Torah, <em>sit down</em>, and bless the month sitting, while everyone else stood. It was truly (<span class="heb-inline">ממש</span>) a remembrance (<em class="term">zecher</em> (<span class="heb-inline">זכר</span>)) of what was done in the days of the Beis HaMikdash: the judges sat and said <span class="heb-inline">מקודש, מקודש</span>, and everyone else stood. Over the years, it seems, the shaliach tzibbur came to stand as well.<a class="footnote-ref" id="ref20" href="#fn20">[20]</a></p>
+
+<p>Did everyone else stand? Everyone stood. To do it correctly, the shaliach tzibbur would sit from now on; but the custom is not to be changed.</p>
+
+<h2>VI. Months That Are Not Blessed: Tishrei and Menachem Av</h2>
+
+<h3>Tishrei: confusing the Satan</h3>
+
+<p>The month of Tishrei (<span class="heb-inline">חודש תשרי</span>) is never blessed. It is popularly said that this is done to confuse the Satan (<span class="heb-inline">שטן</span>). The phrase has a chassidic ring, as of something from the school of the Baal Shem Tov (<span class="heb-inline">בעל שם טוב</span>); but the idea is real, and the relationship it describes with the Satan is a strange one. The shofar (<span class="heb-inline">שופר</span>) is blown throughout the month of Elul (<span class="heb-inline">אלול</span>), and on Erev Rosh Hashanah it is not blown. It is thought possible to outwit the Satan. Everyone wonders what it means to confuse the Satan (to be <em class="term">mevalbel</em> (<span class="heb-inline">מבלבל</span>) him), and the Rishonim (<span class="heb-inline">ראשונים</span>) discuss it; but such a concept exists.<a class="footnote-ref" id="ref21" href="#fn21">[21]</a></p>
+
+<p>Not blessing Tishrei is another such device. The Satan is an angel (<span class="heb-inline">מלאך</span>), the agent (<span class="heb-inline">שליח</span>) of the Almighty (<span class="heb-inline">אייבערשטער</span>), sitting in Heaven (<em class="term">Shamayim</em> (<span class="heb-inline">שמים</span>)) and wondering: “When is Rosh Hashanah? Nothing was said in the synagogues of Israel.” He has, as it were, no calendar (<em class="term">luach</em> (<span class="heb-inline">לוח</span>)). And if it is objected that by now he must have worked it out, the answer, it seems, is that he has not.</p>
+
+<p>The Rishonim connect this to the verse <em class="term">tik’u va-chodesh shofar ba-keseh le-yom chageinu</em> (<span class="heb-inline">תִּקְעוּ בַחֹדֶשׁ שׁוֹפָר בַּכֶּסֶה לְיוֹם חַגֵּנוּ</span>). Which festival is “covered”? The one on which the moon is covered, since at the beginning of the month the moon cannot be seen: Rosh Hashanah. So <span class="heb-inline">בכסה ליום חגנו</span> is another hint (<em class="term">remez</em> (<span class="heb-inline">רמז</span>)): the date of Rosh Hashanah is hidden, covered, to confuse the Satan. So some Rishonim say.<a class="footnote-ref" id="ref22" href="#fn22">[22]</a></p>
+
+<p>The Mishnah Berurah (<span class="heb-inline">משנה ברורה</span>), in the <em class="term">Sha’ar HaTziyun</em> (<span class="heb-inline">שער הציון</span>), gives a plainer reason, as cited in the discourse. Everyone knows when Rosh Chodesh Tishrei is, because Rosh Hashanah and Rosh Chodesh fall on the same day. There is one month in the year for which there is, so to speak, no Rosh Chodesh: it is Rosh Hashanah. Nothing is said of Rosh Chodesh; it is a festival, it is the Day of Judgment (<span class="heb-inline">יום הדין</span>), and there is a great deal else to attend to. It is still Rosh Chodesh, certainly (<span class="heb-inline">אוודאי, אוודאי</span>); but there is no need to remind the congregation of it. Everyone knows.<a class="footnote-ref" id="ref23" href="#fn23">[23]</a> <em class="term">Kiddush Levanah</em> (<span class="heb-inline">קידוש לבנה</span>), the sanctification of the moon, is a different matter entirely (<span class="heb-inline">אן אנדערע זאך אינגאנצן</span>), and it belongs to the chapter on <em class="term">Motza’ei Shabbos</em> (<span class="heb-inline">מוצאי שבת</span>).</p>
+
+<h3>Menachem Av: the custom of Rome</h3>
+
+<p>There is another ancient custom: not to bless the month of Av (<span class="heb-inline">חודש אב</span>), <em class="term">Menachem Av</em> (<span class="heb-inline">מנחם אב</span>). As far as the author knows, no one keeps it today except, perhaps, the Jews of Rome (<span class="heb-inline">בני רומי</span>). The synagogue of Rome is among the author’s most beloved in the world. The Roman Jews have customs that no one else in Israel has, and only two synagogues in Eretz Yisrael today have adopted their rite. In that community, it seems, the month of Av is still not blessed, because it is a month of calamity (<span class="heb-inline">פורענות</span>); <span class="heb-inline">מי שעשה נסים</span> is not said for it. It is a month of punishment and of darkness, “a black month,” and so it is not blessed.<a class="footnote-ref" id="ref24" href="#fn24">[24]</a></p>
+
+<p>Against this it is argued that, on the contrary (<span class="heb-inline">דווקא</span>), a month with so much calamity needs a blessing all the more, that it may turn to good. That is the practice today.<a class="footnote-ref" id="ref25" href="#fn25">[25]</a></p>
+
+<h2>Part Three &middot; The Prayer of Rav</h2>
+
+<h2>VII. “Yehi Ratzon”: A Private Prayer in the Public Service</h2>
+
+<p>Among the most rewarding discoveries in the study of the prayer book is the discovery of where things entered it by mistake. The <em class="term">siddur</em> (<span class="heb-inline">סידור</span>) is the most sacred book Israel possesses, in use for hundreds and even thousands of years; and over the years of this study it has emerged that certain prayers, certain nuances and expressions, entered it simply (<span class="heb-inline">פשוט</span>) in error, and all Israel says them. The prayer that opens the blessing of the month is, according to some, an example.<a class="footnote-ref" id="ref26" href="#fn26">[26]</a></p>
+
+<blockquote>
+<div class="heb">יְהִי רָצוֹן מִלְּפָנֶיךָ ה׳ אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ שֶׁתְּחַדֵּשׁ עָלֵינוּ אֶת הַחֹדֶשׁ הַזֶּה לְטוֹבָה וְלִבְרָכָה, וְתִתֶּן לָנוּ חַיִּים אֲרוּכִים...</div>
+<div class="trans">May it be Your will, Hashem our God and God of our fathers, that You renew this month for us for good and for blessing, and give us long life…</div>
+</blockquote>
+
+<p>The prayer asks for long life and a list of other things. A well-known question (“the world asks,” <span class="heb-inline">די וועלט</span>) is why it asks twice for the fear of Heaven (<em class="term">yiras Shamayim</em> (<span class="heb-inline">יראת שמים</span>)). First it says <span class="heb-inline">חיים שיש בהם יראת שמים ויראת חטא</span>, and later <span class="heb-inline">חיים שתהא בנו אהבת תורה ויראת שמים</span>. The popular explanation (<em class="term">vort</em> (<span class="heb-inline">ווארט</span>)) is that in between comes <span class="heb-inline">חיים של עושר וכבוד</span>: once wealth and honour have been requested, the fear of Heaven must be requested again, for if the Holy One (<span class="heb-inline">הקדוש ברוך הוא</span>) grants wealth and honour, one had better ask once more for <span class="heb-inline">אהבת תורה ויראת שמים</span>. Whether it is true (<span class="heb-inline">באמת</span>) is another matter. The source itself suggests a simpler explanation: in the Gemara’s text of the prayer, the first item reads only <span class="heb-inline">חיים שיש בהם יראת חטא</span>, and the words <span class="heb-inline">יראת שמים</span> there appear to be a later addition, which is why the request now appears twice.<a class="footnote-ref" id="ref27" href="#fn27">[27]</a> All these requests are made because, since the congregation is in any case being reminded of Rosh Chodesh, it may as well be reminded with a blessing (<span class="heb-inline">ברכה</span>).</p>
+
+<h3>Who composed it</h3>
+
+<p>There was a sage named Rav, one of the greatest of the Amoraim (<span class="heb-inline">אמוראים</span>); or rather, Rav is properly a Tanna (<span class="heb-inline">תנא</span>), standing at the transition between the Tannaim and the Amoraim and holding the standing of a Tanna. The Gemara says <em class="term">Rav tanna hu u-palig</em> (<span class="heb-inline">רב תנא הוא ופליג</span>): Rav counts as a Tanna and may disagree with Tannaim.<a class="footnote-ref" id="ref28" href="#fn28">[28]</a> Rav composed this prayer. It is known from the Gemara in Tractate Berachos (<span class="heb-inline">ברכות</span>), on 16b (cited in the discourse as <span class="heb-inline">דף ט״ז עמוד א׳</span>), which lists the prayers that various sages, some ten or more of them, used to say after Shemoneh Esrei. Each had his own fixed text, and Rav said after every Shemoneh Esrei, every single day (without <span class="heb-inline">שתחדש עלינו את החודש</span>, which was added later): <span class="heb-inline">ותתן לנו חיים ארוכים, חיים...</span> It is a beautiful prayer to say every day.<a class="footnote-ref" id="ref29" href="#fn29">[29]</a></p>
+
+<div class="callout">
+  <span class="label">One’s Own Words After Shemoneh Esrei</span>
+  What does one say after finishing <span class="heb-inline">יהיו לרצון אמרי פי והגיון לבי לפניך ה׳ צורי וגואלי</span>? Some go straight on to <span class="heb-inline">עושה שלום</span>. The author has long urged otherwise. Is there something to pray for: a matter of business to be settled that day, a child from whom one needs <em class="term">nachas</em> (<span class="heb-inline">נחת</span>), any trouble at all? That is the moment to pray. After <span class="heb-inline">יהיו לרצון</span>, before the three steps back, one may speak in English, in Chinese, in Spanish; God knows what is in the heart. One should do it, and speak: <span class="heb-inline">רעד מיטן הייליגן באשעפער</span>, speak to the holy Creator in one’s own words. All the words of the Men of the Great Assembly (<span class="heb-inline">אנשי כנסת הגדולה</span>) have been said; but for something potent, something that will truly stir the one who prays (<span class="heb-inline">מעורר</span>), one should speak to one’s Father in Heaven and say whatever prayer one wishes. The Sages (<span class="heb-inline">חז״ל</span>) recorded the prayers of the Tannaim and Amoraim, each with its fixed text, and Rav’s is the one that entered the blessing of the month.<a class="footnote-ref" id="ref30" href="#fn30">[30]</a>
+</div>
+
+<p>At the end of the prayer come the words <span class="heb-inline">חיים שימלא ה׳ משאלות לבנו לטובה, בזכות תפילת רב</span>. What do they mean? On what has been said, the plain meaning (<span class="heb-inline">פשוטע פשט</span>) is simple: in the merit of the prayer of Rav, for this is his prayer. He composed it and said it every day; in the merit of his having prayed it, may the Holy One answer us. The difficulties with that plain meaning are the subject of the next two chapters.</p>
+
+<h2>VIII. Parnassah on Shabbos: The Objection of the Aruch HaShulchan</h2>
+
+<p>The Aruch HaShulchan, writing at the end of the nineteenth century and the beginning of the twentieth, objects sharply. If he had the power (<span class="heb-inline">כח</span>), he writes, he would abolish the <span class="heb-inline">יהי רצון</span>; it ought not to be said at the blessing of the month on the Shabbos before Rosh Chodesh. The reason: on Shabbos one may not ask for livelihood (<em class="term">parnassah</em> (<span class="heb-inline">פרנסה</span>)).<a class="footnote-ref" id="ref31" href="#fn31">[31]</a></p>
+
+<p>The Yerushalmi (<span class="heb-inline">ירושלמי</span>) teaches <span class="heb-inline">אסור לאדם לתבוע צרכיו בשבת</span>. One is not to think of livelihood on Shabbos. Shabbos is a semblance of the World to Come (<span class="heb-inline">מעין עולם הבא</span>), and one is to regard oneself <span class="heb-inline">כאילו כל מלאכתך עשויה</span>, as though all one’s work were done: everything is well, and the mind is on spiritual things (<span class="heb-inline">רוחניות</span>). Making such requests on Shabbos is forbidden, a theme that recurs throughout the study of the Shabbos prayers. It is very hard; at times a person is consumed (<span class="heb-inline">פארהאקט</span>) by these concerns.<a class="footnote-ref" id="ref32" href="#fn32">[32]</a></p>
+
+<p>A member of the congregation asked about a request for forgiveness, <span class="heb-inline">ושנמחלו חטאותינו</span>: is that parnassah? The reply, given partly in Yiddish, was that of course one may pray on Shabbos (<span class="heb-inline">אוודאי מעג מען בעטן</span>), but not for things that do not belong to Shabbos (<span class="heb-inline">שייך</span>), such as livelihood.<a class="footnote-ref" id="ref33" href="#fn33">[33]</a> A sharper question follows. In the Grace after Meals on Shabbos one says <span class="heb-inline">רעינו, זונינו, פרנסנו וכלכלנו</span>, which is a request for livelihood. The Rishonim already raise this difficulty, and they answer that this prayer is not particular (<span class="heb-inline">מיוחד</span>) to Shabbos; it is said every day. It is the fixed form of the blessings, the <em class="term">tofes berachos</em> (<span class="heb-inline">טופס ברכות</span>), and so it does not count. But to compose a special prayer for livelihood on Shabbos is another matter.<a class="footnote-ref" id="ref34" href="#fn34">[34]</a></p>
+
+<p>Reb Baruch suggested that for Rav himself the prayer would have been permitted, and the suggestion was warmly received (<span class="heb-inline">געוואלדיג</span>): since Rav said it every day, it would be like the request for livelihood in the Grace after Meals. But for us, says the Aruch HaShulchan, it is a special addition. In the author’s rendering of his words: if he had the power he would tear it out of the siddur. He writes very sharply: “I don’t know what Klal Yisrael has been doing for the past hundred years.” It is true that Rav said it; but it may not be said on Shabbos, and it has nothing to do with the blessing of the month, except that a line about renewing the month <span class="heb-inline">לטובה ולברכה</span> was added at its beginning. Therefore, he writes, if he had the power he would abolish (<span class="heb-inline">מבטל</span>) the custom.</p>
+
+<p>What is done in practice? All Israel says it. Asked whether the Aruch HaShulchan himself said it, the author answered that he did not. Some omit <span class="heb-inline">חיים של פרנסה</span> to this day, out of regard for the Aruch HaShulchan’s strictness (<span class="heb-inline">קפידא</span>). Most say it.</p>
+
+<h2>IX. “B’zchus Tefilas Rav”: A Heading, a Zayin, and the Prayer of the Many</h2>
+
+<h3>The Minchas Elazar: a heading that entered the text</h3>
+
+<p>The Acharonim seek an explanation. The Munkatcher Rav (<span class="heb-inline">מונקאטשער רב</span>), Rabbi Chaim Elazar Shapira, author of the <em class="term">Minchas Elazar</em> (<span class="heb-inline">מנחת אלעזר</span>), takes up the question, and his answer, as reported in the discourse, is a beautiful one (<em class="term">teirutz</em> (<span class="heb-inline">תירוץ</span>)).</p>
+
+<p>The Minchas Elazar, as cited, holds that the Aruch HaShulchan is in truth correct: the <span class="heb-inline">יהי רצון</span> does not belong here, and one ought not to pray for livelihood on Shabbos. He is also much troubled by the words <span class="heb-inline">בזכות תפילת רב</span>. His explanation is remarkable. Hundreds of years ago, whoever placed this prayer at the blessing of the month wrote beside it, as a heading (<span class="heb-inline">קעפל</span>), <span class="heb-inline">ברכות תפילת רב</span>: “the blessings of the prayer of Rav,” that is, the prayer of Rav in Tractate Berachos. Then an unlearned man (<em class="term">am ha-aretz</em> (<span class="heb-inline">עם הארץ</span>)) reprinted the siddur. He did not know the Gemara, and said to himself: what is <span class="heb-inline">ברכות תפילת רב</span>? There must be an error. He took out the <span class="heb-inline">ר׳</span> and put in a <span class="heb-inline">ז׳</span>, and <span class="heb-inline">ברכות</span> became <span class="heb-inline">בזכות</span>: <span class="heb-inline">בזכות תפילת רב</span>. What belonged in the margin entered the text, and since that error, hundreds of years ago, every Jew has innocently said <span class="heb-inline">בזכות תפילת רב</span>.<a class="footnote-ref" id="ref35" href="#fn35">[35]</a></p>
+
+<p>Otherwise, he argues, the words make no sense. One does not pray to God in the merit of the author of the prayer. Should every Shemoneh Esrei end <span class="heb-inline">בזכות אנשי כנסת הגדולה</span>, in the merit of the Men of the Great Assembly who composed it, that the Holy One fulfil all our requests? No prayer says such a thing. The author of a prayer is beside the point; what matters is that one pray with intent (<span class="heb-inline">מכוון</span>). It is therefore a single great error, and <span class="heb-inline">בזכות תפילת רב</span> ought not to be said; it was only a heading describing the prayer. To many this comes as a surprise, for the words stand in every siddur; but it is a <em class="term">chiddush</em> (<span class="heb-inline">חידוש</span>) that few know.</p>
+
+<h3>“Tefilas rabim”: praying for the congregation</h3>
+
+<p>Other Acharonim observe that the siddurim differ. Some read <span class="heb-inline">בזכות תפילת רב</span>, and some (<span class="heb-inline">יש אומרים</span>) read <span class="heb-inline">בזכות תפילת רבים</span>, “in the merit of the prayer of the many.” That too is strange. What other prayer contains <span class="heb-inline">בזכות</span>? Every Shemoneh Esrei is prayed with the congregation (<span class="heb-inline">בציבור</span>); does one say, “in the merit of our having prayed Minchah with the congregation today, may the Holy One answer us”? No such text is found in any other prayer. These Acharonim use the reading to answer the Aruch HaShulchan. On Shabbos one may not pray for one’s <em>own</em> livelihood, because it unsettles the one who prays and turns his mind to all the troubles of the week past and the week to come. When one prays for the congregation, it is in order (<span class="heb-inline">בסדר</span>). On that reading the prayer closes <span class="heb-inline">בזכות תפילת רבים</span>: the congregation prays together, for the community. A member of the congregation added that this carries a further merit (<span class="heb-inline">מעלה</span>), since one who prays for others <span class="heb-inline">הוא נענה תחילה</span>, is answered first. So the congregation prays for the community, and that is not the forbidden self-disturbance on Shabbos.<a class="footnote-ref" id="ref36" href="#fn36">[36]</a></p>
+
+<h3>Quoting a Gemara, not making a request</h3>
+
+<p>There is one more piece of knowledge (<span class="heb-inline">ידיעה</span>). Some commentators (<span class="heb-inline">מפרשים</span>) hold that <span class="heb-inline">בזכות תפילת רב</span> is <em>not</em> an error. Whoever composed the passage placed the words there deliberately. It is true that one may not ask for livelihood on Shabbos, and therefore the passage is not said as a prayer. The closing words are a hint: the passage is a quotation from the Gemara in Berachos, and the words justify its recitation, for what has been said is in truth a Gemara.<a class="footnote-ref" id="ref37" href="#fn37">[37]</a></p>
+
+<h3>Two parallels: Kiddush Levanah and Amen Yehei Shmei Rabbah</h3>
+
+<p>Someone who has missed Kiddush Levanah, whose time has passed with the fifteenth of the month (<span class="heb-inline">ליל ט״ו</span>) or whatever the limit may be, and who regrets it, is advised by the <em class="term">poskim</em> (<span class="heb-inline">פוסקים</span>), as cited in the discourse, to open a Gemara Sanhedrin at <span class="heb-inline">דף מ״ב</span>, where the entire blessing of Kiddush Levanah, its whole text, appears, and to learn that Gemara. One who recites a blessing in the course of learning it in the Gemara does not, however, say the Divine Name: the Mishnah Berurah rules that an adult who learns the blessings in the Gemara says them without the mention of the Name.<a class="footnote-ref" id="ref38" href="#fn38">[38]</a></p>
+
+<p>Likewise one who has missed <span class="heb-inline">אמן יהא שמיה רבא</span> in the synagogue. Most people think little of it; but one who understands what <span class="heb-inline">אמן יהא שמיה רבא</span> is will not. The poskim, as cited, advise him to turn to Tractate Berachos, <span class="heb-inline">דף ג׳ עמוד א׳</span>, where the Gemara speaks of <span class="heb-inline">אמן יהא שמיה רבא</span>, and to learn it. Without a congregation he cannot say it, since <em class="term">Kaddish</em> (<span class="heb-inline">קדיש</span>) is a <span class="heb-inline">דבר שבקדושה</span>; but he can learn the Gemara. He has learned a Gemara, so he has not recited the prayer improperly, and it is accounted to him (<span class="heb-inline">עולה</span>), on this view, as though he had said it.<a class="footnote-ref" id="ref39" href="#fn39">[39]</a></p>
+
+<p>So it is with <span class="heb-inline">בזכות תפילת רב</span>: the passage is not said as a prayer; it is the reading of a Gemara.</p>
+
+<h3>The author’s preference</h3>
+
+<p>These, then, are several explanations of why <span class="heb-inline">בזכות תפילת רב</span> is said and why one may pray for livelihood in this passage. Practice varies: some members of the congregation reported that they do not say <span class="heb-inline">בזכות תפילת רב</span> at all, and some say <span class="heb-inline">בזכות תפילת רב ורבים</span>. The author’s own preferred explanation (<span class="heb-inline">פשט</span>) is the first: it is a single great error, and the words were <span class="heb-inline">ברכות תפילת רב</span>. The prayer book shows such errors again and again, the work of publishers and printers and, above all, of the typesetter, called in Yiddish the <span class="heb-inline">זעצער</span>. Sometimes the typesetter was a young man (<em class="term">bochur</em> (<span class="heb-inline">בחור</span>)) without learning, who did not know what he was setting; he thought there must be a mistake, changed the <span class="heb-inline">ר׳</span> to a <span class="heb-inline">ז׳</span>, and set it into the prayer as <span class="heb-inline">בזכות תפילת רב</span>, and that is why Israel says it to this day.<a class="footnote-ref" id="ref40" href="#fn40">[40]</a></p>
+
+<p>One member of the congregation said that he does say it: <span class="heb-inline">ווייל מיין טאטע האט געזאגט בזכות תפילת רב</span>, “because my father said <span class="heb-inline">בזכות תפילת רב</span>, and I picture my father saying it.” The author acknowledged the custom of a father, while holding that it does not settle the reading.</p>
+
+<h2>Part Four &middot; The Announcement and Its Prayers</h2>
+
+<h2>X. The Molad: The Ohev Yisrael and “Ein Esther Magedes Moladtah”</h2>
+
+<p>Next the molad is announced. Here there is a notable piece of knowledge. The <em class="term">Ohev Yisrael</em> (<span class="heb-inline">אוהב ישראל</span>) of the holy Apter Rav (<span class="heb-inline">אפטער רב</span>), Rabbi Avraham Yehoshua Heschel, one of the great chassidic masters and a great <em class="term">gaon</em> (<span class="heb-inline">גאון</span>) besides, writes in <em class="term">Parshas Bo</em> (<span class="heb-inline">פרשת בא</span>), on the verse <span class="heb-inline">הַחֹדֶשׁ הַזֶּה לָכֶם רֹאשׁ חֳדָשִׁים</span>, that the moon does not reveal its molad to the outside forces (<span class="heb-inline">החיצונים</span>); from this the author draws that the molad ought not to be announced aloud, and that announcing it is “another mistake Klal Yisrael makes.”<a class="footnote-ref" id="ref41" href="#fn41">[41]</a></p>
+
+<p>Why, then, is it announced aloud? A member of the congregation began to cite a reason from the Yerushalmi, which was not completed. Rabbi Yosi’s answer was that it is a local custom (<span class="heb-inline">מנהג המקום</span>), for the same reason as before: since Rosh Chodesh is being announced, the molad is announced with it. The answer was accepted as simple and right (<span class="heb-inline">פשוט, פשוט</span>).</p>
+
+<p>The Ohev Yisrael’s source is a fine one. The verse in the Scroll of Esther (<span class="heb-inline">מגילת אסתר</span>) says <em class="term">ein Esther magedes moladtah</em> (<span class="heb-inline">אֵין אֶסְתֵּר מַגֶּדֶת מוֹלַדְתָּהּ</span>). The Gemara in Megillah (<span class="heb-inline">מגילה</span>), at <span class="heb-inline">דף י״ג</span>, connects the name Esther with the moon: Rabbi Nechemiah says that her name was Hadassah, and that she was called Esther because the nations called her after <span class="heb-inline">אסתהר</span>, which Rashi glosses as one as beautiful as the moon; <span class="heb-inline">סיהרא</span> is the moon in Aramaic. In the discourse the word was also linked to ancient Greek; but Greek <em class="term">astēr</em> means “star,” not “moon,” and the name is usually linked to the Persian for “star.” The link to the moon is the Gemara’s, through Rashi’s “like the moon.” So the verse hints: <span class="heb-inline">אין אסתר מגדת מולדתה</span>, the moon does not announce its molad. It is to be said quietly, to oneself, not in public (<span class="heb-inline">בפרהסיא</span>).<a class="footnote-ref" id="ref42" href="#fn42">[42]</a></p>
+
+<p>“Nobody agrees to that Ohev Yisrael. It’s a cute vort; you don’t do it <span class="heb-inline">למעשה</span>.” The molad is announced so that people know when Rosh Chodesh is, and that is the custom. The plain meaning of the verse is that Esther did not reveal her origin and her people, because Mordechai had told her not to. The idea of the Ohev Yisrael is nonetheless of a piece with the custom of not blessing Tishrei: in both the date is hidden from the forces that would accuse. The difference in practice follows from the purpose of the announcement. Tishrei needs no announcement, since all know when Rosh Hashanah falls; the other months do, and the needs of the congregation prevail.</p>
+
+<p>Communities differ on where the molad is announced. Some announce it at one point in the blessing, some before the whole of Birkas HaChodesh; among chassidim, it seems, it is announced before. Either way, though much is made of the blessing of the month, the whole of it, according to most, if one does not follow Rav Amram Gaon, is a reminder; and in reminding, the congregation blesses the month, adds blessings and prayers and requests (<span class="heb-inline">בקשות</span>), and no more. Rabbi Yosi’s reason is a simple and practical one: everyone is in the synagogue, so it is a good moment for a reminder. It dates from before there were printed calendars, before every congregation distributed a detailed calendar for the whole year with the molad and everything else. The reason is that people should know.<a class="footnote-ref" id="ref43" href="#fn43">[43]</a></p>
+
+<h2>XI. Mi She’asah Nissim: The Levush and the Hope of Redemption</h2>
+
+<blockquote>
+<div class="heb">מִי שֶׁעָשָׂה נִסִּים לַאֲבוֹתֵינוּ וְגָאַל אוֹתָם מֵעַבְדוּת לְחֵרוּת, הוּא יִגְאַל אוֹתָנוּ בְּקָרוֹב...</div>
+<div class="trans">He who performed miracles for our fathers and redeemed them from slavery to freedom, may He redeem us soon…</div>
+</blockquote>
+
+<p>What connection (<span class="heb-inline">שייכות</span>) does <span class="heb-inline">מי שעשה נסים</span>, a prayer that He who performed miracles for our fathers redeem us, have with the blessing of the month? The Levush takes up the question and answers that it is of course connected. Israel awaits the redemption (<em class="term">geulah</em> (<span class="heb-inline">גאולה</span>)), and with the redemption, as was said at the outset, the court will once again sanctify the month <span class="heb-inline">על פי ראיה</span>, on the testimony of witnesses who come and tell what they saw. That is what is longed for; that is the ideal way to sanctify the month.<a class="footnote-ref" id="ref44" href="#fn44">[44]</a></p>
+
+<p>Today the sanctification of the month is <span class="heb-inline">בדיעבד</span>, a second-best, as explained. Either Hillel sanctified all the months in advance; or, as the Rambam holds, the reckoning stands on the community of Eretz Yisrael; or, according to Rav Amram Gaon, it falls to each congregation every Rosh Chodesh, which in any case is not done. Therefore the prayer says: Master of the World (<em class="term">Ribono shel Olam</em> (<span class="heb-inline">רבונו של עולם</span>)), we need the redemption. You performed miracles (<span class="heb-inline">נסים</span>) for our fathers; redeem us soon, bring the redemption, restore the court to its place, renew the semichah, so that there will once again be ordination <span class="heb-inline">איש מפי איש</span>. Eliyahu HaNavi (<span class="heb-inline">אליהו הנביא</span>) will renew the semichah, or however it will come about; and then every month will be sanctified as it ought to be. That is why these prayers stand where they do.<a class="footnote-ref" id="ref45" href="#fn45">[45]</a></p>
+
+<h3>The Sefardi order</h3>
+
+<p>The Sefardim (<span class="heb-inline">ספרדים</span>) present were asked whether they too say <span class="heb-inline">מי שעשה נסים</span>, and whether they say instead the <span class="heb-inline">יהי רצון</span> paragraphs beginning <span class="heb-inline">יהי רצון מלפני אבינו שבשמים</span>. The author’s understanding was that the Sefardim take the paragraphs that Ashkenazim (<span class="heb-inline">אשכנזים</span>) say on Mondays and Thursdays after the reading of the Torah (<span class="heb-inline">יהי רצון מלפני אבינו שבשמים לכונן את בית חיינו</span> and the rest) and say them at the blessing of the month, together with the regular <span class="heb-inline">יהי רצון</span>. A Sefardi member of the congregation answered that they say them on Monday and Thursday, and the author accepted the correction. The exchange is not entirely clear, and the author’s first statement may well match the common Sefardi printing.<a class="footnote-ref" id="ref46" href="#fn46">[46]</a></p>
+
+<h2>XII. Yechadshehu and V’LiGshamim B’itam</h2>
+
+<blockquote>
+<div class="heb">יְחַדְּשֵׁהוּ הַקָּדוֹשׁ בָּרוּךְ הוּא עָלֵינוּ וְעַל כָּל עַמּוֹ בֵּית יִשְׂרָאֵל...</div>
+<div class="trans">May the Holy One, blessed be He, renew it for us and for all His people, the House of Israel…</div>
+</blockquote>
+
+<p>Nusach Ashkenaz (<span class="heb-inline">נוסח אשכנז</span>) is remarkably brief here. Its <span class="heb-inline">יחדשהו</span> is short, ending, roughly, <span class="heb-inline">לטובה ולברכה, ונאמר אמן</span>. As a young man the author prayed according to Nusach Ashkenaz, but at the blessing of the month he was always uneasy with so short a blessing, and he would take a Nusach Sefard (<span class="heb-inline">נוסח ספרד</span>) siddur and say its <span class="heb-inline">יחדשהו</span>, to add a blessing; and where is the harm in that? A member of the congregation reported that Rav Alter does the same, and the author welcomed the report: <span class="heb-inline">ברוך שכוונתי</span>. It is a beautiful thing.<a class="footnote-ref" id="ref47" href="#fn47">[47]</a></p>
+
+<p>In truth <span class="heb-inline">יחדשהו</span> is not a separate passage, though today it is printed under its own heading. It continues the announcement itself: <span class="heb-inline">ראש חודש פלוני יהיה ביום פלוני הבא עלינו ועל כל ישראל לטובה</span>, and then <span class="heb-inline">יחדשהו הקדוש ברוך הוא</span>. It is one prayer, and it too is a blessing.</p>
+
+<p>In the winter many add <span class="heb-inline">ולגשמים בעתם</span>, for rain in its season, because rain is wanted in the rainy season. It belongs specifically (<span class="heb-inline">דווקא</span>) to the winter; it is not obligatory, but many add it. When a leap year (<span class="heb-inline">שנה מעוברת</span>) was mentioned, the author remarked that some say it only in a leap year, though most siddurim today have it for the winter: in the rainy season one says <span class="heb-inline">גשמים בעתם</span>.<a class="footnote-ref" id="ref48" href="#fn48">[48]</a></p>
+
+<h2>XIII. The Language and the Place of the Announcement</h2>
+
+<p>The announcement is made in this congregation in Yiddish and in English. Why should there be such insistence (<span class="heb-inline">מחמיר</span>) on Yiddish when no one present speaks it? It is a fair question, and the author confessed that he does not know why the congregation is so particular, since it seems to matter that everyone understand, and no one speaks Yiddish. Yet he holds that it does matter: the children of this generation ought to know the language their grandfathers spoke.</p>
+
+<p>He spoke of it from his own experience. He gained a great deal from having learned Yiddish as a boy and as a young man; he could easily not have known it (a brother of his never learned it), but he wanted to learn it. Through it he was able to speak with a great many people, to understand a great many things, and to understand an entire culture and its <em class="term">Weltanschauung</em>, the whole world-view (<em class="term">hashkafas olam</em> (<span class="heb-inline">השקפת עולם</span>)) of Yiddish-speaking Jewry. There are things that cannot be said in English or in Hebrew or in any other language; they can be said only in Yiddish. He knows that many think it unimportant. Lashon Kodesh (<span class="heb-inline">לשון הקודש</span>) is, without question, more important and should be taught, so that one can learn Chumash (<span class="heb-inline">חומש</span>) and Gemara; but he learned Yiddish before that.</p>
+
+<p>A member of the congregation then offered, in Hebrew, the reason for the placement of the blessing: <span class="heb-inline">ברכת החודש זה בדיוק שמה... כי עיקר הסיבה הייתה שידעו מתי ראש חודש... אם היו אומרים אחרי עלינו, חלק מהציבור כבר מזמן הלך</span>. The blessing of the month stands exactly where it does, before Musaf, because its whole purpose was that people know when Rosh Chodesh falls; were it said after <span class="heb-inline">עלינו</span>, part of the congregation would long since have left. The author, translating, received the point warmly: the people leave, and that is why it is said specifically there (<span class="heb-inline">יפה מאוד, יפה מאוד! שכוח</span>).<a class="footnote-ref" id="ref49" href="#fn49">[49]</a></p>
+
+<h2>XIV. A Closing Jest and the Closing Mishnah</h2>
+
+<p>Does Nusach Ashkenaz sing <span class="heb-inline">יחדשהו</span>? Nusach Ashkenaz, it was said, sings nothing at all. The author recounted a jest that “the world tells” (<span class="heb-inline">די וועלט זאגט</span>): why is it that after prayer, among Lithuanian Jews, Kaddish is said, while among chassidim they bring out cake (<span class="heb-inline">לעקעך</span>), whisky (<span class="heb-inline">בראנפן</span>) and herring? Because, the jest runs, prayer among the Litvaks (<span class="heb-inline">ליטוואקעס</span>) is like a thing that has died, and for the dead one says Kaddish; among chassidim (<span class="heb-inline">חסידים</span>) it is alive (<span class="heb-inline">ס׳איז לעבעדיק</span>), and the living drink a <em class="term">l’chaim</em> (<span class="heb-inline">לחיים</span>). The author added at once: <span class="heb-inline">חס ושלום</span>, it is a joke.</p>
+
+<p>The discourse ended, as each discourse in the series ends, with <span class="heb-inline">רבי חנניא בן עקשיא אומר</span>, the Mishnah said before Kaddish D’Rabbanan (<span class="heb-inline">קדיש דרבנן</span>): <span class="heb-inline">רצה הקדוש ברוך הוא לזכות את ישראל, לפיכך הרבה להם תורה ומצות</span>.<a class="footnote-ref" id="ref50" href="#fn50">[50]</a></p>
+
+<div class="divider">· · ·</div>
+
+<h2>Summary of the Chapter</h2>
+
+<table class="syn">
+<tr><th>Element</th><th>What it preserves</th><th>Principal sources</th></tr>
+<tr><td><span class="heb-inline">מקודש! מקודש!</span></td><td>The court’s sanctification of the month on the testimony of witnesses</td><td>Mishnah Rosh Hashanah 2:5–7; Beitzah 4b</td></tr>
+<tr><td>The fixed calendar</td><td>Hillel’s reckoning after the end of semichah; three accounts of its authority</td><td>Ramban and Rambam, Sefer HaMitzvos Aseh 153; Rambam, Kiddush HaChodesh 5</td></tr>
+<tr><td>Seder Rav Amram Gaon</td><td>A blessing of the month on Rosh Chodesh itself, read as monthly sanctification by the congregation (unconfirmed)</td><td>Seder Rav Amram Gaon (not located)</td></tr>
+<tr><td>The Shabbos announcement</td><td>A reminder to an assembled congregation before calendars were printed</td><td>Magen Avraham 417 (citing the Yere’im); Aruch HaShulchan 417:8</td></tr>
+<tr><td>Standing</td><td>The people who stood while the court, on Rabbi Akiva Eiger’s question, sat; the seated reader of Worms</td><td>Magen Avraham 417; Rabbi Akiva Eiger; Rosh Hashanah 25b</td></tr>
+<tr><td>Tishrei and Av</td><td>Hiding the Day of Judgment; a month of calamity left unblessed in some places</td><td>Rosh Hashanah 8a–b, 16b; Mishnah Berurah 417:1</td></tr>
+<tr><td><span class="heb-inline">יהי רצון</span></td><td>The private daily prayer of Rav</td><td>Berachos 16b; Aruch HaShulchan 417:9</td></tr>
+<tr><td><span class="heb-inline">בזכות תפילת רב</span></td><td>A heading turned into prayer (Minchas Elazar, as reported); <span class="heb-inline">תפילת רבים</span>; a quotation of the Gemara</td><td>Minchas Elazar (not located); Bava Kamma 92a; Sanhedrin 42a; Berachos 3a</td></tr>
+<tr><td>The molad</td><td>A date hidden from the outside forces, announced nonetheless for the congregation</td><td>Ohev Yisrael, Bo; Esther 2:20; Megillah 13a</td></tr>
+<tr><td><span class="heb-inline">מי שעשה נסים</span></td><td>The hope that the court will return and sanctify the month by sighting</td><td>Levush 417 (as reported); Aruch HaShulchan 417:9; Rambam, Sanhedrin 4:11</td></tr>
+</table>
+
+<p>Taken together, these texts tell a single story. The month was once made holy by a court and a people answering it; when the court could no longer sit, a calendar took its place, and the earliest prayer book seems to have kept a trace of the old act in the congregation itself. In time the act became a reminder, and the reminder gathered prayers: the private prayer of an Amora, perhaps carried in with a printer’s error, and a plea for miracles like those done for the fathers. The congregation still stands when the month is announced, remembering a court that it cannot be; and in <span class="heb-inline">מי שעשה נסים</span> it asks for the day when that court will sit again, witnesses will come, and the month will once more be sanctified, <span class="heb-inline">מקודש! מקודש!</span></p>
+
+<section class="mareh">
+<h2><span class="heb">מראה מקומות</span> &nbsp;&middot;&nbsp; Mareh Mekomos</h2>
+<p style="text-align:center;font-style:italic;color:#555;font-size:14px;margin-bottom:18px;">Each note gives the source first, then the report or elaboration. Where a statement rests on the discourse as delivered or on a personal report, the note says so; where a point is the editor’s, it is marked as such.</p>
+<ol>
+<li id="fn1">
+  <span class="short">Dedication; the yahrzeit of the Bas Ayin, R’ Avraham Dov of Ovruch (12 Kislev).</span>
+  <span class="expanded"> The discourse was given on Sunday, 12 Kislev 5787 (22 November 2026). The Bas Ayin, R’ Avraham Dov of Ovruch, a chassidic master who settled in Tzfas, died on 12 Kislev 5601 (1840); <span class="heb-inline">בת עין</span> is his commentary on the Torah. The sponsors are not named here. <strong>Not checked:</strong> the father’s name, “Rav David,” is given as delivered; the name of the niftar was heard clearly in one hearing of the discourse and indistinctly in another.</span>
+  <a class="backref" href="#ref1" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn2">
+  <span class="short"><span class="heb-inline">משנה ראש השנה א׳:ג׳–ד׳, ב׳:ב׳–ז׳</span> (Bavli 23b–24a): the witnesses and <span class="heb-inline">מקודש מקודש</span>.</span>
+  <span class="expanded"> Mishnah 2:6 opens <span class="heb-inline">כיצד בודקין את העדים</span>; 2:7: <span class="heb-inline">ראש בית דין אומר מקודש, וכל העם עונין אחריו מקודש מקודש</span>. Mishnah 2:5 describes the courtyard (Beis Ya’azek) where the witnesses were hosted; 2:2–4 the beacon fires (<span class="heb-inline">משואות</span>), replaced by messengers after the Kusim interfered; 1:3–4 the months for which messengers went out. <strong>Verified.</strong> As delivered, “the Beis Din got up and said <span class="heb-inline">מקודש! מקודש!</span>”; it is rendered here as “rose to declare,” since in Chapter V the author follows Rabbi Akiva Eiger that the judges sat. The Mishnah says nothing of posture.</span>
+  <a class="backref" href="#ref2" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn3">
+  <span class="short"><span class="heb-inline">ביצה ד׳ ע״ב</span>; <span class="heb-inline">רמב״ם הלכות קידוש החודש ה׳:ה׳</span>: the second festival day.</span>
+  <span class="expanded"> Beitzah 4b: even after the calendar was fixed, <span class="heb-inline">שלחו מתם: הזהרו במנהג אבותיכם בידיכם</span>. The Rambam, Kiddush HaChodesh 5:5, gives the same history: the Sages ordained that the Diaspora keep the custom of their fathers. <strong>Verified.</strong></span>
+  <a class="backref" href="#ref3" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn4">
+  <span class="short"><span class="heb-inline">סנהדרין י״ג ע״ב–י״ד ע״א</span>: R’ Yehudah ben Bava and the near end of semichah.</span>
+  <span class="expanded"> Under the Roman decree against ordination, R’ Yehudah ben Bava ordained five sages between two mountains, between two cities and between two Shabbos boundaries, and was killed for it (14a); the Gemara (13b) says of him <span class="heb-inline">שאילמלא הוא נשתכחו דיני קנסות מישראל</span>. <strong>Verified.</strong> The discourse did not name the passage; identifying it as the “famous story” is the editor’s suggestion. The quoted phrase “the past couple of centuries” is the author’s understatement; the break in ordination is some sixteen centuries old. On renewing semichah, see note 45.</span>
+  <a class="backref" href="#ref4" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn5">
+  <span class="short"><span class="heb-inline">רמב״ם הלכות קידוש החודש ה׳:א׳–ג׳</span>: sighting only when there is a Sanhedrin.</span>
+  <span class="expanded"> Sanctification by sighting applies only when there is a Sanhedrin in Eretz Yisrael; otherwise the months are fixed by the calculation in use today, and the sighting of the moon is of no consequence (5:1–2); that calculation has been in use since the land was in ruin and no established court remained (5:3). <strong>Verified.</strong> That sighting will return with the Mashiach is the author’s inference from this.</span>
+  <a class="backref" href="#ref5" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn6">
+  <span class="short">Hillel II (Hillel ben Yehudah Nesiah) and the fixed calendar; R’ Hai Gaon in R’ Avraham bar Chiya, <span class="heb-inline">ספר העיבור</span>.</span>
+  <span class="expanded"> The tradition that the Nasi Hillel fixed the calendar is cited in the name of R’ Hai Gaon, who dates it to 4119 (358/9 CE). He was the son of R’ Yehudah Nesiah, several generations after R’ Yehudah HaNasi of the Mishnah. The Aruch HaShulchan, OC 417:7, calls him <span class="heb-inline">הלל הנשיא, נכד נכדו של רבינו הקדוש</span>, which supports the self-correction from “son” to “descendant.” <strong>Verified</strong> (Aruch HaShulchan). <strong>Not checked:</strong> the exact place in Sefer HaIbbur (often given as maamar 3, shaar 7).</span>
+  <a class="backref" href="#ref6" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn7">
+  <span class="short"><span class="heb-inline">ערוך השולחן אורח חיים תי״ז:ז׳</span>: Hillel and the ordained sages of his day.</span>
+  <span class="expanded"> The Aruch HaShulchan writes that Hillel acted when he saw the dispersion <span class="heb-inline">וביטול הסנהדרין והסמיכות</span>, and that <span class="heb-inline">עיקר סמיכתינו על חשבונם של הלל הנשיא, והחכמים הסמוכים שהיו בימיו</span>. <strong>Verified.</strong> He speaks of ordained sages in Hillel’s day; a longer discussion of Hillel’s own status, as the discourse describes it, was <strong>not located</strong> there. The Aruch HaShulchan HeAsid, Hilchos Kiddush HaChodesh, was not checked.</span>
+  <a class="backref" href="#ref7" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn8">
+  <span class="short">Dating Hillel II.</span>
+  <span class="expanded"> The author placed Hillel “at the end of the era of the Tannaim, if I’m not mistaken,” qualifying the dating himself. On the conventional date (note 6), 358/9 CE falls in the Amoraic period, after Abaye (d. c. 338) and Rava (d. c. 352), in the generation of Rav Pappa. The conventional date is given for the reader’s information.</span>
+  <a class="backref" href="#ref8" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn9">
+  <span class="short"><span class="heb-inline">סדר רב עמרם גאון</span>: the order of Rosh Chodesh.</span>
+  <span class="expanded"> As delivered, the Seder Rav Amram Gaon places the blessing of the month on Rosh Chodesh itself, after Hallel and before Musaf, and “the Acharonim” read this as a monthly sanctification by the congregation. The discourse opened by calling the Seder the earliest source for the blessing “on Shabbos, between the leining and Musaf,” and then said that it has the blessing on Rosh Chodesh itself; the edition follows the second statement, and the question remains which the Seder has. Rav Amram Gaon wrote c. 860 CE. <strong>Not located:</strong> the passage, its wording (including <span class="heb-inline">יהיה</span>), and the Acharonim who read it this way. It should be checked in the Goldschmidt or Frumkin edition, and compared with Tractate Soferim, which may be earlier.</span>
+  <a class="backref" href="#ref9" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn10">
+  <span class="short">Ramban, <span class="heb-inline">השגות לספר המצוות, עשה קנ״ג</span>; Rambam, <span class="heb-inline">ספר המצוות עשה קנ״ג</span>.</span>
+  <span class="expanded"> The Ramban: <span class="heb-inline">תקן חשבון העבור הוא קדוש חדשים ועיבור שנים הראויים להתעבר לפי מנינו עד שיבוא אליהו</span>. The Rambam credits the calendar to the residents of Eretz Yisrael: were they to disappear, this calculation would not help at all. <strong>Verified.</strong> The Aruch HaShulchan, OC 417:7, cites both.</span>
+  <a class="backref" href="#ref10" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn11">
+  <span class="short">Rav Amram Gaon and the Rambam compared (editor’s note).</span>
+  <span class="expanded"> The comparison in the callout is the editor’s, drawing on the observation that the reading of Rav Amram Gaon given in the discourse is close in structure to the Rambam in Sefer HaMitzvos (note 10). The discourse itself set out two options only (Hillel’s advance sanctification; monthly sanctification by the congregation). The difficulty from <span class="heb-inline">יהיה</span> is the author’s own.</span>
+  <a class="backref" href="#ref11" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn12">
+  <span class="short"><span class="heb-inline">ראש השנה כ״ה ע״ב</span>; <span class="heb-inline">סנהדרין י״א ע״ב</span>; <span class="heb-inline">רמב״ם קידוש החודש ב׳:ח׳</span>: only by day.</span>
+  <span class="expanded"> Rosh Hashanah 25b: <span class="heb-inline">מה משפט ביום אף הכא נמי ביום</span>. The baraisa <span class="heb-inline">ואין מקדשין את החודש אלא ביום, ואם קידשוהו בלילה אינו מקודש</span> is on Sanhedrin 11b. Rambam, Kiddush HaChodesh 2:8. <strong>Verified.</strong></span>
+  <a class="backref" href="#ref12" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn13">
+  <span class="short"><span class="heb-inline">שולחן ערוך אורח חיים תי״ז:א׳</span>: women and work on Rosh Chodesh.</span>
+  <span class="expanded"> <span class="heb-inline">ראש חודש מותר בעשיית מלאכה, והנשים שנוהגות שלא לעשות בו מלאכה הוא מנהג טוב</span>; the Rema adds that where the custom is to do some kinds of work and not others, the custom is followed. <strong>Verified.</strong> As delivered, women are <span class="heb-inline">אסור במלאכה</span>; the Shulchan Aruch calls it a good custom.</span>
+  <a class="backref" href="#ref13" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn14">
+  <span class="short">The announcement as reminder: <span class="heb-inline">מגן אברהם תי״ז</span> (citing the Yere’im); <span class="heb-inline">ערוך השולחן תי״ז:ח׳</span>.</span>
+  <span class="expanded"> The Magen Avraham, OC 417, cites the Yere’im that the announcement is not <span class="heb-inline">קידוש בית דין</span> but to tell the public when Rosh Chodesh is; Aruch HaShulchan 417:8: <span class="heb-inline">משום דאיכא רוב עם, להודיע לכל אימתי ראש חודש</span>. <strong>Verified.</strong> <strong>Not located:</strong> a source for calling the Shabbos announcement a takkanah of the Geonim. In passing the discourse also reminded the congregation that “this week Wednesday is going to be Rosh Chodesh.” On 12 Kislev 5787 the next Rosh Chodesh, Teves, falls on Thursday–Friday, 10–11 December 2026, more than two weeks later (Kislev 5787 has thirty days). The remark may have been a slip or carried over from an earlier delivery of the material; it is not printed in the body.</span>
+  <a class="backref" href="#ref14" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn15">
+  <span class="short"><span class="heb-inline">מחזור ויטרי</span>: an announcement on the night of Rosh Chodesh, answered <span class="heb-inline">לששון ולשמחה</span>.</span>
+  <span class="expanded"> <strong>Not located.</strong> The Laws of Rosh Chodesh in the Machzor Vitry (simanim 227–233) were checked and contain no such announcement; <span class="heb-inline">לששון ולשמחה</span> appears there only in the Rosh Chodesh Amidah (<span class="heb-inline">סי׳ רלב</span>). Other sections, and the Hurwitz edition, were not checked. The account is given as the author recalled it.</span>
+  <a class="backref" href="#ref15" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn16">
+  <span class="short">A congregant’s custom: <span class="heb-inline">ראש חודש לברכה לחיים טובים ולשלום</span>.</span>
+  <span class="expanded"> A personal report. The speaker and his community are not identified; the author deferred the Sefardi nusach to its place (Chapter XI).</span>
+  <a class="backref" href="#ref16" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn17">
+  <span class="short">Chabad: the whole Tehillim on Shabbos Mevarchim; the <span class="heb-inline">יהי רצון</span>.</span>
+  <span class="expanded"> The whole Book of Tehillim is said before prayer on Shabbos Mevarchim in Chabad, a custom instituted by the Rebbe Rayatz. The suggestion that Chabad may omit the <span class="heb-inline">יהי רצון</span> was offered as a guess (“maybe”). The exchange is read here as a question put to the author; one hearing of it took it as a statement that Chabad does not bless the month, which is not so. <strong>Not checked:</strong> whether Nusach Ari as used in Chabad omits the paragraph.</span>
+  <a class="backref" href="#ref17" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn18">
+  <span class="short"><span class="heb-inline">מגן אברהם אורח חיים תי״ז</span> (s.k. 1): standing as a remembrance.</span>
+  <span class="expanded"> <span class="heb-inline">נהגו לעמוד בשעת אמירת ר"ח ביום פלוני דוגמת קידוש החודש שהי' מעומד</span>. <strong>Verified.</strong> The same in Mishnah Berurah 417:1 and Aruch HaShulchan 417:8. The Magen Avraham gives no source, which is Rabbi Akiva Eiger’s question (note 19).</span>
+  <a class="backref" href="#ref18" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn19">
+  <span class="short">Rabbi Akiva Eiger on OC 417; <span class="heb-inline">ראש השנה כ״ה ע״ב</span>; <span class="heb-inline">תהלים פ״ב:א׳</span>.</span>
+  <span class="expanded"> Rabbi Akiva Eiger: <span class="heb-inline">בער אנכי ולא ידעתי היכן מצינו דקידוש החדש היא מעומד ואדרבה ברפ"ג דר"ה משמע שהיה מיושב</span>, referring to the Mishnah on 25b (<span class="heb-inline">יעמדו השנים ויושיבו מחביריהם אצל היחיד</span>), which matches the author’s <span class="heb-inline">דף כ״ה</span>. The gloss contains only the question; the answer that the court sat and the people stood is the author’s. <strong>Verified.</strong> The congregant’s verse is Tehillim 82:1: <span class="heb-inline">אֱלֹהִים נִצָּב בַּעֲדַת אֵל בְּקֶרֶב אֱלֹהִים יִשְׁפֹּט</span>. <strong>Verified.</strong></span>
+  <a class="backref" href="#ref19" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn20">
+  <span class="short">The custom of Worms (<span class="heb-inline">מנהגים דק״ק וורמייזא</span>): the shaliach tzibbur seated with the Sefer Torah.</span>
+  <span class="expanded"> The author said that he looked up the old custom of Worms, but did not name his source. Attributing it to the minhag-book of R’ Yuzpa Shammes is the editor’s suggestion. <strong>Not located.</strong></span>
+  <a class="backref" href="#ref20" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn21">
+  <span class="short"><span class="heb-inline">ראש השנה ט״ז ע״ב</span>; <span class="heb-inline">רמ״א אורח חיים תקפ״א:ג׳</span>; <span class="heb-inline">משנה ברורה תקפ״א:כ״ד</span>.</span>
+  <span class="expanded"> Rosh Hashanah 16b: <span class="heb-inline">ותוקעין ומריעין כשהן עומדין כדי לערבב השטן</span>. The Rema: <span class="heb-inline">ואין תוקעין בערב ראש השנה</span> (citing the Minhagim). The Mishnah Berurah gives two reasons: <span class="heb-inline">להפסיק בין תקיעות דרשות לתקיעות דחובה</span>, and <span class="heb-inline">במנהגים כתב הטעם כדי לערבב השטן</span>. <strong>Verified.</strong></span>
+  <a class="backref" href="#ref21" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn22">
+  <span class="short"><span class="heb-inline">תהלים פ״א:ד׳</span>; <span class="heb-inline">ראש השנה ח׳ ע״א–ע״ב</span>: <span class="heb-inline">בכסה ליום חגנו</span>.</span>
+  <span class="expanded"> <span class="heb-inline">איזהו חג שהחדש מתכסה בו? הוי אומר זה ראש השנה</span> (question on 8a, answer on 8b). The Magen Avraham, OC 417, and Mishnah Berurah 417:1 give <span class="heb-inline">בכסה ליום חגנו</span> as the hint for not blessing Tishrei, without mention of the Satan. <strong>Verified.</strong> <strong>Not located:</strong> the Rishonim who give the Satan reason for Tishrei; for the shofar of Erev Rosh Hashanah the reason is the Sefer HaMinhagim’s (note 21).</span>
+  <a class="backref" href="#ref22" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn23">
+  <span class="short"><span class="heb-inline">משנה ברורה תי״ז:א׳</span> and <span class="heb-inline">שער הציון</span>; <span class="heb-inline">ערוך השולחן תי״ז:ט׳</span>.</span>
+  <span class="expanded"> Mishnah Berurah 417:1 gives only the hint <span class="heb-inline">בכסה ליום חגנו</span> (<strong>verified</strong>). The Sha’ar HaTziyun’s plain reason, as cited, was <strong>not checked</strong>. The Aruch HaShulchan, 417:9, gives related reasons: announcing it would mean mentioning Rosh Hashanah, and the day is called <span class="heb-inline">ראש השנה</span>, not <span class="heb-inline">ראש חודש</span> (<strong>verified</strong>).</span>
+  <a class="backref" href="#ref23" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn24">
+  <span class="short">Not blessing Av: <span class="heb-inline">משנה ברורה תי״ז:א׳</span>; the Roman rite.</span>
+  <span class="expanded"> <span class="heb-inline">ויש מקומות שאין נוהגין לברך ר"ח אב משום שהוא חודש של פורעניות</span>. <strong>Verified.</strong> <strong>Not checked:</strong> that the custom is the Roman rite’s, and that two synagogues in Eretz Yisrael follow that rite today; both are given as the author reported them.</span>
+  <a class="backref" href="#ref24" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn25">
+  <span class="short">The objection to omitting Av.</span>
+  <span class="expanded"> The discourse attributes the objection to “the Acharonim.” The Mishnah Berurah (note 24) records the custom without rejecting it. <strong>Not located:</strong> the Acharonim who reject it.</span>
+  <a class="backref" href="#ref25" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn26">
+  <span class="short">Errors in the printed siddur; the author’s remarks in Chevron.</span>
+  <span class="expanded"> A recurring theme of this series: words and phrases that entered the siddur through printers and typesetters (see note 40). The author mentioned that he had once given this material in Chevron, after Musaf, when asked to speak on the spot.</span>
+  <a class="backref" href="#ref26" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn27">
+  <span class="short">The double <span class="heb-inline">יראת שמים</span> compared with <span class="heb-inline">ברכות ט״ז ע״ב</span>.</span>
+  <span class="expanded"> In the Gemara’s text of Rav’s prayer the seventh item is <span class="heb-inline">חיים שיש בהם יראת חטא</span> and the tenth <span class="heb-inline">חיים שתהא בנו אהבת תורה ויראת שמים</span>; the first has no <span class="heb-inline">יראת שמים</span>. <strong>Verified.</strong> The explanation from the text is the editor’s; the vort is what “the world says,” and the author does not vouch for it.</span>
+  <a class="backref" href="#ref27" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn28">
+  <span class="short"><span class="heb-inline">עירובין נ׳ ע״ב</span>; <span class="heb-inline">כתובות ח׳ ע״א</span>: <span class="heb-inline">רב תנא הוא ופליג</span>.</span>
+  <span class="expanded"> The Gemara answers challenges to Rav from a baraisa by saying that Rav has the standing of a Tanna and may disagree. <strong>Verified</strong> in both places.</span>
+  <a class="backref" href="#ref28" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn29">
+  <span class="short"><span class="heb-inline">ברכות ט״ז ע״ב–י״ז ע״א</span>: the prayers of the sages after the Amidah; Rav’s prayer.</span>
+  <span class="expanded"> <span class="heb-inline">רב בתר צלותיה אמר הכי: יהי רצון מלפניך ה׳ אלהינו שתתן לנו חיים ארוכים, חיים של שלום, חיים של טובה, חיים של ברכה, חיים של פרנסה, חיים של חלוץ עצמות, חיים שיש בהם יראת חטא, חיים שאין בהם בושה וכלימה, חיים של עושר וכבוד, חיים שתהא בנו אהבת תורה ויראת שמים, חיים שתמלא לנו את כל משאלות לבנו לטובה</span>. The surrounding passage gives the prayers of R’ Elazar, R’ Yochanan, R’ Zeira, R’ Chiya, Rav, Rebbi, Rav Safra, R’ Alexandri, Rava, Rav Sheshes, Mar bar Ravina and others; nearly all are Amoraim. <strong>Verified.</strong> The prayer of Rav is on 16b; the discourse gave <span class="heb-inline">ט״ז ע״א</span>.</span>
+  <a class="backref" href="#ref29" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn30">
+  <span class="short"><span class="heb-inline">שולחן ערוך אורח חיים קכ״ב:ב׳</span>: personal requests after <span class="heb-inline">יהיו לרצון</span>.</span>
+  <span class="expanded"> <span class="heb-inline">אין נכון לומר תחנונים קודם יהיו לרצון אלא אחר סיום י"ח מיד יאמר יהיו לרצון</span>, and it may be said again after the requests. <strong>Verified.</strong> The author gave no source; the reference is the editor’s.</span>
+  <a class="backref" href="#ref30" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn31">
+  <span class="short"><span class="heb-inline">ערוך השולחן אורח חיים תי״ז:ט׳</span>: the <span class="heb-inline">יהי רצון</span> on Shabbos.</span>
+  <span class="expanded"> <span class="heb-inline">תמיהני היאך מותר להתפלל בשבת תפילה חדשה</span>… <span class="heb-inline">ומבקשים על פרנסה ושארי צרכים, ואיך מותר בשבת?</span>… <span class="heb-inline">ואי איישר חילי אבטלנה</span>. <strong>Verified.</strong> “I would tear it out of the siddur” is the author’s rendering of <span class="heb-inline">אבטלנה</span>; “for the past hundred years” is given as the author quoted it. The Aruch HaShulchan was printed from 1884 on.</span>
+  <a class="backref" href="#ref31" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn32">
+  <span class="short"><span class="heb-inline">ירושלמי שבת ט״ו:ג׳</span>; <span class="heb-inline">שבת י״ב ע״ב</span>; <span class="heb-inline">שולחן ערוך אורח חיים רפ״ח:ט׳</span>; Rashi, Shemos 20:9.</span>
+  <span class="expanded"> The Yerushalmi: <span class="heb-inline">תני: אסור לתבוע צרכיו בשבת</span>, in a passage that also says <span class="heb-inline">מדוחק התירו לשאול שלום בשבת</span>. The Bavli (Shabbos 12b, R’ Chanina): <span class="heb-inline">בקושי התירו לנחם אבלים ולבקר חולים בשבת</span>. The Shulchan Aruch, OC 288:9, is about crying out on Shabbos over troubles, except <span class="heb-inline">צרת המזונות</span>. On <span class="heb-inline">כאילו כל מלאכתך עשויה</span>, Rashi on Shemos 20:9. <strong>Verified.</strong> The prohibition is the Yerushalmi’s, not the wording of the Shulchan Aruch. As delivered it was called “like chillul Shabbos”; it is rendered here as forbidden.</span>
+  <a class="backref" href="#ref32" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn33">
+  <span class="short"><span class="heb-inline">ושנמחלו חטאותינו</span>: source unidentified.</span>
+  <span class="expanded"> The phrase is not in the Ashkenazi <span class="heb-inline">יהי רצון</span> of Birkas HaChodesh. The congregant’s point, and the author’s reply, given partly in Yiddish, are only partly clear as delivered; the sense is rendered. <strong>Not located.</strong></span>
+  <a class="backref" href="#ref33" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn34">
+  <span class="short">Tosafos, <span class="heb-inline">ברכות מ״ח ע״ב ד״ה מתחיל בנחמה</span>; <span class="heb-inline">ירושלמי שבת ט״ו:ג׳</span>: <span class="heb-inline">טופס ברכות</span>.</span>
+  <span class="expanded"> Tosafos cite the Yerushalmi on saying <span class="heb-inline">רוענו זוננו פרנסנו</span> on Shabbos: <span class="heb-inline">טופס ברכות כך הוא</span>. The Yerushalmi: R’ Zeira asked R’ Chiya bar Abba <span class="heb-inline">מהו מימר רעינו פרנסינו</span>, and was told <span class="heb-inline">טופס ברכות כך הן</span>. <strong>Verified.</strong></span>
+  <a class="backref" href="#ref34" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn35">
+  <span class="short"><span class="heb-inline">מנחת אלעזר</span> (R’ Chaim Elazar Shapira of Munkatch, 1871–1937): <span class="heb-inline">ברכות תפילת רב</span> became <span class="heb-inline">בזכות תפילת רב</span>.</span>
+  <span class="expanded"> As delivered, the heading is given both as <span class="heb-inline">ברכת</span> and as <span class="heb-inline">ברכות תפילת רב</span>; only <span class="heb-inline">ברכות</span> becomes <span class="heb-inline">בזכות</span> by the change of a single letter, and the edition uses it throughout. The author paused in citing the Minchas Elazar (“the truth is…”) before stating that he agrees with the Aruch HaShulchan. <strong>Not located:</strong> the volume and siman; whether the Minchas Elazar says the Aruch HaShulchan is right, or only that the words are a heading.</span>
+  <a class="backref" href="#ref35" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn36">
+  <span class="short">The reading <span class="heb-inline">בזכות תפילת רבים</span>; <span class="heb-inline">בבא קמא צ״ב ע״א</span>.</span>
+  <span class="expanded"> Bava Kamma 92a, Rava citing the Rabbis: <span class="heb-inline">כל המבקש רחמים על חבירו והוא צריך לאותו דבר, הוא נענה תחילה</span>. <strong>Verified.</strong> <strong>Not located:</strong> the Acharonim who use <span class="heb-inline">רבים</span> to answer the Aruch HaShulchan. As delivered, this too was called a “chillul Shabbos” of disturbing oneself; it is rendered here as the forbidden self-disturbance.</span>
+  <a class="backref" href="#ref36" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn37">
+  <span class="short">Reading <span class="heb-inline">בזכות תפילת רב</span> as a quotation of the Gemara.</span>
+  <span class="expanded"> <strong>Not located:</strong> the commentators are not named. The Aruch HaShulchan, 417:9, draws a related line for <span class="heb-inline">מי שעשה נסים</span>, <span class="heb-inline">ואין זה תפילה בשבת, אלא לסימן טוב ותקות הגאולה</span>, but did not accept it for the <span class="heb-inline">יהי רצון</span>, presumably because <span class="heb-inline">חיים של פרנסה</span> is an explicit petition (the editor’s observation).</span>
+  <a class="backref" href="#ref37" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn38">
+  <span class="short"><span class="heb-inline">סנהדרין מ״ב ע״א</span>: the text of Kiddush Levanah; <span class="heb-inline">משנה ברורה רט״ו:י״ד</span>.</span>
+  <span class="expanded"> The Gemara gives the blessing <span class="heb-inline">אשר במאמרו ברא שחקים...</span>, together with R’ Yochanan’s <span class="heb-inline">כל המברך על החודש בזמנו כאילו מקבל פני שכינה</span>. The Mishnah Berurah: <span class="heb-inline">גדול בשעה שלומד הברכות בגמרא אומר בלא הזכרת השם</span>. <strong>Verified.</strong> As delivered, it was said that one learning the Gemara may, according to some, say <span class="heb-inline">ברוך אתה ה׳</span> with the Name, as one learning about <span class="heb-inline">שהכל</span> in Berachos might; the Mishnah Berurah rules otherwise, and the body follows it. <strong>Not located:</strong> the posek who advises learning Sanhedrin 42a in place of a missed Kiddush Levanah.</span>
+  <a class="backref" href="#ref38" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn39">
+  <span class="short"><span class="heb-inline">ברכות ג׳ ע״א</span>: <span class="heb-inline">יהא שמיה הגדול מבורך</span>.</span>
+  <span class="expanded"> Eliyahu tells R’ Yosi that when Israel enter the synagogues and study halls and answer <span class="heb-inline">יהא שמיה הגדול מבורך</span>, the Holy One nods His head and says, Happy is the king who is thus praised in his house. <strong>Verified.</strong> <strong>Not located:</strong> the posek who gives the advice, and a source for its being accounted as though the response had been said.</span>
+  <a class="backref" href="#ref39" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn40">
+  <span class="short">The <span class="heb-inline">זעצער</span> (typesetter) and errors in the printed siddur.</span>
+  <span class="expanded"> The author’s own preferred explanation, and the recurring theme of the series (note 26). The congregant who keeps the reading because his father said it is reported as he spoke.</span>
+  <a class="backref" href="#ref40" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn41">
+  <span class="short"><span class="heb-inline">אוהב ישראל, פרשת בא</span> (R’ Avraham Yehoshua Heschel of Apta): the molad hidden.</span>
+  <span class="expanded"> On <span class="heb-inline">הַחֹדֶשׁ הַזֶּה לָכֶם רֹאשׁ חֳדָשִׁים</span> (Shemos 12:2): <span class="heb-inline">וזהו אין אסתר מגדת היינו אין הלבנה מגדת ואומרת המולד שלה להחיצונים</span>. <strong>Verified.</strong> The text speaks of concealing the molad from the <span class="heb-inline">חיצונים</span>; that it should therefore not be announced aloud is the author’s application.</span>
+  <a class="backref" href="#ref41" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn42">
+  <span class="short"><span class="heb-inline">אסתר ב׳:כ׳</span>; <span class="heb-inline">מגילה י״ג ע״א</span> with Rashi: <span class="heb-inline">אסתר</span> and <span class="heb-inline">אסתהר</span>.</span>
+  <span class="expanded"> Esther 2:20: <span class="heb-inline">אֵין אֶסְתֵּר מַגֶּדֶת מוֹלַדְתָּהּ וְאֶת עַמָּהּ כַּאֲשֶׁר צִוָּה עָלֶיהָ מָרְדֳּכָי</span> (compare 2:10). Megillah 13a, R’ Nechemiah: <span class="heb-inline">הדסה שמה, ולמה נקראת אסתר? שהיו אומות העולם קורין אותה על שום אסתהר</span>; Rashi: <span class="heb-inline">אסתהר - ירח יפה כלבנה</span>. <strong>Verified.</strong> As delivered, “in ancient Greek, astahar is moon”; Greek <em>astēr</em> is “star,” and the gloss is the editor’s.</span>
+  <a class="backref" href="#ref42" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn43">
+  <span class="short">Where the molad is announced.</span>
+  <span class="expanded"> This exchange came later in the discourse and is placed here by subject. The point at which “some announce the molad” was not clearly heard. The printed annual calendar mentioned is the congregation’s own.</span>
+  <a class="backref" href="#ref43" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn44">
+  <span class="short">Levush, <span class="heb-inline">אורח חיים תי״ז</span> (as reported); <span class="heb-inline">ערוך השולחן תי״ז:ט׳</span>.</span>
+  <span class="expanded"> <strong>Not located:</strong> the siman (probably OC 417) and wording of the Levush. Compare the Aruch HaShulchan, 417:9: <span class="heb-inline">ואין זה תפילה בשבת, אלא לסימן טוב ותקות הגאולה</span> (<strong>verified</strong>).</span>
+  <a class="backref" href="#ref44" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn45">
+  <span class="short"><span class="heb-inline">רמב״ם הלכות סנהדרין ד׳:י״א</span>: renewing semichah.</span>
+  <span class="expanded"> <span class="heb-inline">אם הסכימו כל החכמים שבארץ ישראל למנות דיינים ולסמוך אותם, הרי אלו סמוכים</span>… <span class="heb-inline">והדבר צריך הכרע</span>. <strong>Verified.</strong> Others hold that semichah will be renewed only by Eliyahu. The mention of the Rambam’s view of the calendar in this paragraph is the editor’s addition (note 11).</span>
+  <a class="backref" href="#ref45" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn46">
+  <span class="short">The Sefardi order of Birkas HaChodesh.</span>
+  <span class="expanded"> The exchange is not clear as delivered. Many Sefardi and Edot HaMizrach siddurim are understood to include <span class="heb-inline">יהי רצון מלפני אבינו שבשמים לכונן את בית חיינו</span> in Birkas HaChodesh, so the author’s first statement may be correct and the congregant’s point only that his community also says the paragraphs on Monday and Thursday. <strong>Not checked</strong> in a Sefardi siddur.</span>
+  <a class="backref" href="#ref46" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn47">
+  <span class="short">Nusach Ashkenaz and Nusach Sefard of <span class="heb-inline">יחדשהו</span>.</span>
+  <span class="expanded"> The Sefard text adds a longer list of blessings (<span class="heb-inline">לפרנסה ולכלכלה, לשמועות טובות ולבשורות טובות, ולגשמים בעתם, ולרפואה שלמה ולגאולה קרובה</span>). The author quoted the shorter Ashkenaz ending loosely. The name “Rav Alter” is not certain as heard (it was also heard as “Reuven”).</span>
+  <a class="backref" href="#ref47" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn48">
+  <span class="short"><span class="heb-inline">ולגשמים בעתם</span> in the winter.</span>
+  <span class="expanded"> Many siddurim add it in the rainy season. The remark about a leap year is unclear; it may come from confusion with <span class="heb-inline">ולכפרת פשע</span>, which is added in the Musaf of Rosh Chodesh in a leap year. <strong>Not checked.</strong></span>
+  <a class="backref" href="#ref48" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn49">
+  <span class="short">The language of the announcement, and why it precedes Musaf.</span>
+  <span class="expanded"> The order of the discussion is slightly rearranged here: as delivered, the defence of Yiddish came first, the admission that the author could not explain the congregation’s strictness came after it, and the congregant’s point about Musaf came last. The point about Musaf is the congregant’s, in Hebrew, translated by the author.</span>
+  <a class="backref" href="#ref49" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn50">
+  <span class="short"><span class="heb-inline">משנה מכות ג׳:ט״ז</span>: <span class="heb-inline">רבי חנניא בן עקשיא אומר</span>.</span>
+  <span class="expanded"> The closing Mishnah of Makkos, traditionally said after study before Kaddish D’Rabbanan: <span class="heb-inline">רצה הקדוש ברוך הוא לזכות את ישראל, לפיכך הרבה להם תורה ומצות</span>. <strong>Verified</strong> (some editions spell <span class="heb-inline">ומצוות</span>).</span>
+  <a class="backref" href="#ref50" title="Return to text">&#x21A9;</a>
+</li>
+</ol>
+</section>
+
+<section class="mareh openq">
+<h2>Editorial Notes &nbsp;&middot;&nbsp; Open Questions</h2>
+<ol>
+<li>Where does the Seder Rav Amram Gaon place the blessing of the month, on Rosh Chodesh or on the Shabbos before, and with what wording (does it read <span class="heb-inline">יהיה</span>)? Which Acharonim read it as a monthly sanctification by the congregation, and how does that reading differ from the Rambam’s <span class="heb-inline">בני ארץ ישראל</span> (notes 9–11)?</li>
+<li>Where in the Aruch HaShulchan (or the Aruch HaShulchan HeAsid) is the discussion of Hillel’s own semichah (note 7)? Where in Sefer HaIbbur is R’ Hai Gaon’s date (note 6)?</li>
+<li>What is the source for calling the Shabbos announcement a takkanah of the Geonim (note 14)? Was the “Wednesday” reminder said this week or carried over from an earlier delivery?</li>
+<li>Where does the Machzor Vitry record the night-of-Rosh-Chodesh announcement answered <span class="heb-inline">לששון ולשמחה</span> (note 15)?</li>
+<li>Where is the custom of Worms that the shaliach tzibbur blessed the month seated with the Sefer Torah: R’ Yuzpa Shammes, R’ Yuzpa Kashman, or elsewhere (note 20)?</li>
+<li>Which Rishonim give the Satan reason for not blessing Tishrei (note 22)? What exactly does the Sha’ar HaTziyun say (note 23)?</li>
+<li>Is the omission of Av the Roman rite’s, and which two synagogues in Eretz Yisrael follow it? Which Acharonim reject the omission (notes 24–25)?</li>
+<li>Where does <span class="heb-inline">ושנמחלו חטאותינו</span> come from, and what was the congregant’s point (note 33)?</li>
+<li>Where is the Minchas Elazar on <span class="heb-inline">ברכות תפילת רב</span> (volume and siman), and does he say the Aruch HaShulchan is right, or only that the words are a heading (note 35)? Who are the Acharonim and commentators behind the readings <span class="heb-inline">תפילת רבים</span> and “a quotation of the Gemara” (notes 36–37)?</li>
+<li>Which poskim advise learning Sanhedrin 42a for a missed Kiddush Levanah and Berachos 3a for a missed <span class="heb-inline">אמן יהא שמיה רבא</span> (notes 38–39)?</li>
+<li>Where is the Levush on <span class="heb-inline">מי שעשה נסים</span> and the redemption (note 44)?</li>
+<li>Does the common Sefardi order include <span class="heb-inline">יהי רצון מלפני אבינו שבשמים</span> in Birkas HaChodesh (note 46)? Who is “Rav Alter” (note 47), and what was meant by saying <span class="heb-inline">ולגשמים בעתם</span> only in a leap year (note 48)?</li>
+</ol>
+</section>
+
+<footer>
+  Sefer Edition of Rabbi Ephrati’s discourse on <em>Tefillah</em>, 12 Kislev 5787. The edition follows the blessing of the month from the court’s sanctification to the Shabbos announcement and its prayers, presents personal reports as reports, corrects several citations (Berachos 16b; Sanhedrin 11b; the Yerushalmi on requests on Shabbos; Mishnah Berurah 215:14; Megillah 13a with Rashi), and records as open questions what could not be confirmed.
+</footer>
+
+</body>
+</html>
