@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>The Haggadah and the Foundation of Jewish Transmission — Eliyahu and the Two Bloods, the Freedom of Essence, and the Son at His Father’s Seder — Sefer Edition</title>
+<style>
+  :root{
+    --blue:#1e3a8a;
+    --blue-soft:#2c5282;
+    --gold:#b8860b;
+    --gold-soft:#d4a017;
+    --ink:#1a1a1a;
+    --paper:#fdfaf3;
+    --rule:#c9a227;
+  }
+  *{box-sizing:border-box}
+  body{
+    font-family:"Georgia","Iowan Old Style","Times New Roman",serif;
+    background:var(--paper);
+    color:var(--ink);
+    max-width:820px;
+    margin:40px auto;
+    padding:0 28px 60px 28px;
+    line-height:1.7;
+    font-size:17px;
+  }
+  header.title{
+    text-align:center;
+    border-top:3px double var(--gold);
+    border-bottom:3px double var(--gold);
+    padding:22px 10px;
+    margin-bottom:36px;
+    background:linear-gradient(180deg,rgba(184,134,11,0.05),rgba(30,58,138,0.05));
+  }
+  header.title h1{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:isolate;
+    text-align:center;
+    color:var(--blue);
+    font-size:30px;
+    line-height:1.35;
+    margin:0 0 8px 0;
+    font-weight:700;
+  }
+  header.title .english-title{
+    font-family:"Georgia","Times New Roman",serif;
+    color:var(--gold);
+    font-size:15px;
+    font-style:italic;
+    margin-top:4px;
+  }
+  header.title .sub{
+    color:var(--gold);
+    font-size:14px;
+    font-style:italic;
+    letter-spacing:0.5px;
+    margin-top:6px;
+  }
+  header.title .date{
+    margin-top:10px;
+    color:var(--blue-soft);
+    font-size:13px;
+  }
+  .dedication{
+    text-align:center;
+    font-style:italic;
+    color:var(--blue-soft);
+    font-size:15px;
+    margin-bottom:34px;
+    padding:10px 0;
+    border-bottom:1px solid var(--rule);
+  }
+  h2{
+    color:var(--blue);
+    font-size:22px;
+    margin-top:40px;
+    margin-bottom:6px;
+    padding-bottom:6px;
+    border-bottom:2px solid var(--gold);
+    font-variant:small-caps;
+    letter-spacing:0.4px;
+  }
+  h3{
+    color:var(--gold);
+    font-size:18px;
+    margin-top:26px;
+    margin-bottom:4px;
+    font-style:italic;
+  }
+  .lead{
+    font-style:italic;
+    color:#444;
+    border-left:3px solid var(--gold);
+    padding:4px 14px;
+    margin:18px 0 26px 0;
+    background:rgba(184,134,11,0.04);
+  }
+  .heb{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:isolate;
+    color:var(--blue);
+  }
+  .heb-inline{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:embed;
+  }
+  em.term{font-style:italic;color:#2a2a2a;}
+  blockquote{
+    border-left:4px solid var(--blue);
+    background:rgba(30,58,138,0.04);
+    margin:18px 0;
+    padding:10px 18px;
+    color:#222;
+  }
+  blockquote .heb{font-size:19px;line-height:1.9;}
+  blockquote .trans{margin-top:8px;font-style:italic;color:#444;}
+  blockquote .source{margin-top:6px;font-size:13.5px;color:var(--gold);font-style:normal;}
+  .pullquote{
+    border:1px solid var(--gold);
+    padding:14px 18px;
+    margin:18px 0;
+    background:rgba(184,134,11,0.06);
+    border-radius:4px;
+  }
+  ul,ol{margin:8px 0 14px 22px;}
+  li{margin:4px 0;}
+  .mareh{
+    margin-top:50px;
+    border-top:3px double var(--gold);
+    padding-top:18px;
+  }
+  .mareh h2{text-align:center;border-bottom:none;margin-top:0;}
+  .mareh ol{margin:0 0 0 24px;list-style:decimal;}
+  .mareh li{margin:12px 0;padding-left:4px;}
+  .mareh li .short{font-weight:600;color:var(--blue);}
+  .mareh li .expanded{color:#2a2a2a;}
+  .mareh li .backref{color:var(--gold);text-decoration:none;margin-left:6px;font-size:0.85em;}
+  .mareh li .backref:hover{text-decoration:underline;}
+  .footnote-ref{color:var(--gold);text-decoration:none;font-size:0.85em;vertical-align:super;}
+  .footnote-ref:hover{text-decoration:underline;}
+  .divider{text-align:center;color:var(--gold);margin:30px 0;letter-spacing:8px;}
+  footer{margin-top:50px;text-align:center;color:#666;font-size:13px;font-style:italic;}
+  @media print{
+    body{max-width:none;margin:0;padding:18mm;font-size:12pt;}
+    .mareh{page-break-before:always;}
+    a.footnote-ref{color:#000;}
+  }
+
+  table.syn{width:100%;border-collapse:collapse;font-size:14px;margin:18px 0}
+  table.syn th{background:var(--blue);color:#fff;padding:7px 8px;text-align:left;font-size:12.5px}
+  table.syn td{padding:7px 8px;border-bottom:1px solid #e4dcc8;vertical-align:top}
+  .callout{background:#fbf4dd;border:1px solid var(--gold-soft);border-radius:6px;padding:12px 18px;margin:22px 0}
+  .callout .label{display:block;font-variant:small-caps;letter-spacing:.12em;color:var(--gold);font-size:.85rem;margin-bottom:6px}
+  .openq ol{margin:0 0 0 24px}
+  .dedication{text-align:center;font-style:italic;color:var(--blue-soft);font-size:15px;margin-bottom:30px;padding:10px 0;border-bottom:1px solid var(--rule)}
+  .confirm{color:#8a1c1c;font-style:normal;font-size:.88em}
+  em.term{font-style:italic}
+  blockquote .heb strong{color:var(--gold)}
+</style>
+</head>
+<body>
+
+<header class="title">
+  <h1 dir="rtl">הַגָּדָה שֶׁל פֶּסַח וִיסוֹד הַמָּסֹרֶת: אֵלִיָּהוּ וּשְׁנֵי הַדָּמִים, חֵרוּת שֶׁבָּעֶצֶם, וְהַבֵּן בְּסֵדֶר אָבִיו</h1>
+  <div class="english-title">The <em>Haggadah</em> and the Foundation of Jewish Transmission &mdash; Eliyahu and the Two Bloods, the Freedom of Essence, and the Son at His Father&rsquo;s Seder</div>
+  <div class="sub">Studies in the <em class="term">Haggadah</em> (<span class="heb-inline">הגדה של פסח</span>) &mdash; An Introduction before Pesach</div>
+  <div class="date">26 Adar 5786 &nbsp;&middot;&nbsp; Sefer Edition</div>
+</header>
+
+<div class="dedication">The discourse was sponsored by Yehuda and Mrs. Honig in honor of the birth of their granddaughter, Bella Nechama Chaya.</div>
+
+<p class="lead">Two and a half weeks before Pesach, at the request of those who attend it, the Sunday series on the <em class="term">tefillos</em> paused for an introduction to the <em class="term">Haggadah</em> (<span class="heb-inline">הגדה של פסח</span>). The discourse asks two questions: why this anonymous compilation became the most printed and most commented book of the Jewish people, and what the one who leads the seder must do so that the night achieves what the Torah intends, <span class="heb-inline">והגדת לבנך</span>, the handing down of the story to the next generation. Along the way it explains why the prophet Eliyahu attends both the seder and the circumcision; recalls the Maharal's teaching that the Exodus made Israel free in essence; reads the joyful tune of <span class="heb-inline">והיא שעמדה</span> as a statement of what Israel possesses; insists that every son, the wicked one too, has a place at the table; and argues that the story must travel from the mind to the heart. It closes with a halachic question that many families meet each year: how a son who sits at his father's or father-in-law's seder fulfils his own obligation to tell.</p>
+
+<h2>I. The Blessings of a Kiddush</h2>
+
+<p>The lecturer opened with a story he heard as a boy in Bnei Brak. A father came to the Steipler Gaon in distress: his daughter, twenty-five or twenty-six years old, could not find a match. The Steipler asked him an unexpected question: had he made a <em class="term">kiddush</em> (<span class="heb-inline">קידוש</span>) for her when she was born? They had meant to, the father said, but never did. "Make a kiddush now," said the Steipler. The kiddush was made, and shortly afterward she was engaged.</p>
+
+<p>Asked to explain, the Steipler is said to have answered that a family makes a <em class="term">bris</em> for a boy and a kiddush for a girl, and at a kiddush every guest who says <em class="term">mazel tov</em> gives a blessing. We tend to think such wishes are a formality; they are not. <span class="heb-inline">אל תהי ברכת הדיוט קלה בעיניך</span>: never take lightly the blessing even of an ordinary person.<a class="footnote-ref" id="ref1" href="#fn1">[1]</a> A blessing works even when it is said without full intent, and when a hundred or two hundred people say it, it is a great deal of blessing. The daughter had lacked those blessings; the kiddush supplied them.</p>
+
+<p>The lecturer reported the other side as well. When Rav Chaim Kanievsky, the Steipler's son, was asked whether the story was true, he dismissed it: it never happened. "So there is a controversy about the story," the lecturer said, "but we grew up with it, and whether or not it is true, it makes sense."<a class="footnote-ref" id="ref2" href="#fn2">[2]</a> He asked that everyone present give their blessings to the sponsor.</p>
+
+<h2>II. The People of the Book</h2>
+
+<p>The Jews are called <em class="term">Am HaSefer</em> (<span class="heb-inline">עם הספר</span>), the people of the book, and the lecturer gave two illustrations. When the printing press was invented, by Gutenberg around 1440, and the art spread to Italy, half or a little more than half of the books printed there in the late fifteenth and early sixteenth centuries were, he said, Jewish books: a remarkable share for so small a people.<a class="footnote-ref" id="ref3" href="#fn3">[3]</a> And until about a hundred and fifty years ago, many in England signed their marriage certificates with a fingerprint, because they could not write; whereas Jewish children were taught to read from the earliest age, <span class="heb-inline">בן חמש למקרא, בן עשר למשנה</span>.<a class="footnote-ref" id="ref4" href="#fn4">[4]</a></p>
+
+<h2>III. The Most Printed Book and Its Unknown Authors</h2>
+
+<p>Which is the most successful book in Jewish history? Not the Tanach, the lecturer said: that is divine, written with <em class="term">ruach hakodesh</em>, even if the Gemara tells who set its books down.<a class="footnote-ref" id="ref5" href="#fn5">[5]</a> Among books written by human beings it is the Haggadah. It has been reprinted more often than the siddur, Tehillim, the Gemara, the Mishnah or the Rambam, as anyone who knows the history of books will confirm, and it has drawn more commentaries than any of them. One need not go to the great libraries, where whole catalogues list the editions; in the bookstores of Flatbush and Coney Island this year there are tables and tables of new Haggados. Not all are needed, the lecturer said, since many are anthologies of anthologies, but the impulse behind them is telling: every rabbi, every great scholar, every Rishon and Acharon has felt compelled to write on the Haggadah, and each has something to give.</p>
+
+<p>And yet no one knows who wrote it. The Haggadah is anonymous. It seems that the Men of the Great Assembly (<span class="heb-inline">אנשי כנסת הגדולה</span>) perhaps laid its foundation, and that Tannaim, Amoraim and Rishonim added to it; additions were still being made in the twelfth century. The songs at its close came later still.<a class="footnote-ref" id="ref6" href="#fn6">[6]</a> The book that more than any other carries the tradition from father to son is the work of many generations.</p>
+
+<h2>IV. Do Not Change Anything</h2>
+
+<p>The subject is an emotional one, because everyone remembers a father's seder. Those still privileged to attend it are fortunate; those who now lead their own try, consciously or not, to reproduce it. Some in the new generation think the seder should be changed. "Don't change anything," the lecturer urged. Remember what your father said, how he said it, and the feeling around the table, and give that to the next generation. It is the most powerful tool of education that parents and grandparents have.</p>
+
+<h2>V. Eliyahu at the Seder and at the Bris</h2>
+
+<p>Who is the most important guest at the seder? By tradition, the prophet Eliyahu. At <span class="heb-inline">שפוך חמתך</span> the door is opened for him. As a child, the lecturer recalled, his father convinced the family that Eliyahu drank from his cup, and in the morning a little wine was always missing. He shared the secret: his father took a small sip after the seder. That, he said, is not deceit; it gives a child something to wonder at. Whether Eliyahu appears physically he did not know, and he promised to discuss the origin of the custom of opening the door another time; but a tradition that he comes means there is something to it.</p>
+
+<p>Eliyahu attends two events: the seder and the <em class="term">bris milah</em> (<span class="heb-inline">ברית מילה</span>). Why these two, and not a wedding or Ne'ilah? The connection is blood. The prophet says <span class="heb-inline">בדמיך חיי</span>, "in your bloods, live," in the plural, and the Sages read the two bloods as the blood of the Pesach offering and the blood of circumcision.<a class="footnote-ref" id="ref7" href="#fn7">[7]</a> The Midrash relates that when the first Pesach offering was roasted in Egypt its fragrance spread far, and everyone wanted to eat of it; but the Torah says <span class="heb-inline">וכל ערל לא יאכל בו</span>, no uncircumcised man may eat of it, and so the people were circumcised that day, and the blood of the Pesach mingled with the blood of the circumcision.<a class="footnote-ref" id="ref8" href="#fn8">[8]</a></p>
+
+<p>The Maharam Chagiz, one of the great Acharonim of the Land of Israel in the eighteenth century, offered an explanation that the lecturer called "a cute thought, but it may be true." Since no uncircumcised man may share the Pesach offering, someone must testify, when the family gathers, that every man present is circumcised. Who better than Eliyahu, who was present at every bris? "I remember his bris; he may eat." Today there is no offering, but the seder stands in its place, and Eliyahu stands at the door.<a class="footnote-ref" id="ref9" href="#fn9">[9]</a></p>
+
+<p>There is, he said, something more significant. After the confrontation with the prophets of Baal, Eliyahu stood before the Holy One and spoke a terrible sentence: <span class="heb-inline">ואותר אני לבדי</span>, "and I alone am left."<a class="footnote-ref" id="ref10" href="#fn10">[10]</a> Everyone has turned to idolatry, he said in effect; I am the only true servant left; close the shop. The commentators understand that the great prophet had opened his mouth against Israel and, in some measure, lost faith in it. The lesson is to be careful before speaking of Jews. No one knows the strength of a Jewish soul: the mother far from observance who brings her eight-day-old son to his bris; the secular traveller in Thailand, keeping neither Shabbos nor kashrus, who will not miss a seder at a Chabad house, because the seder is in his blood, and he wants to ask the <span class="heb-inline">מה נשתנה</span>, to hear the story, to feel the crunch of the matzah and taste the bitterness of the maror. For this reason, the lecturer taught, Eliyahu is bound to the two bloods. The Holy One makes him come to every bris and every seder, as if to say: these are the people you gave up on; look at them, still circumcising their sons, still sitting at the seder table thirty-three hundred years later. <span class="heb-inline">נצח ישראל לא ישקר</span>; the people of Israel live.<a class="footnote-ref" id="ref11" href="#fn11">[11]</a></p>
+
+<h2>VI. The Children at the Centre</h2>
+
+<p>The Haggadah, read as it is written, can seem tedious, and attention spans have shrunk: once, the lecturer said, the average was six or seven minutes, and today it is said to be six or seven seconds. The leader of the seder must learn to make it interesting. A participant, Zechariah Olson, had circulated material from Rabbi Weberman, an educator who visits communities before Pesach to teach parents and grandparents how to keep the children engaged through the night. The Sages already distributed roasted grain and nuts to the children and snatched away the matzos so that they would stay awake and ask.<a class="footnote-ref" id="ref12" href="#fn12">[12]</a> Children today want other things (the participants suggested finger puppets); whatever it is, it must hold them, because they are the most important people at the seder.</p>
+
+<p>Anyone who wants to learn pedagogy, the lecturer said, should open the Haggadah: it contains every technique of education. Its first concern is the children, and its first rule is that the story must be relevant. A seder is not the place for a string of learned discourses. A father's yearly <em class="term">dvar Torah</em> is part of a family's heritage and should be kept; but the core of the night is the story, told so that the children feel it is theirs.</p>
+
+<h2>VII. It Happened to Us</h2>
+
+<p>The Haggadah itself states the principle: <span class="heb-inline">בכל דור ודור חייב אדם לראות את עצמו כאילו הוא יצא ממצרים</span>, in every generation one must see oneself as if one had gone out of Egypt.<a class="footnote-ref" id="ref13" href="#fn13">[13]</a> We are not an audience; it happened to us. But how, if we were not there? The Maharal explains that the Exodus changed the very essence (<span class="heb-inline">מהות</span>) of Israel, from a people of enslaved spirit to a people free in spirit, permanently. Later subjugation, however long, is accidental and cannot undo what is essential.<a class="footnote-ref" id="ref14" href="#fn14">[14]</a> The lecturer called it a thought with which to open the seder. Israel are the true free people: whatever exile they suffer, they will never come to terms with servitude. <span class="heb-inline">אנכי ה' אלקיך אשר הוצאתיך מארץ מצרים</span> is addressed to each of us. A child should hear at the seder what makes him a Jew: that he is free to serve the Holy One in any circumstance, and to live above nature.</p>
+
+<h2>VIII. Why It Is Called Seder</h2>
+
+<p>"Seder" means order, yet in many homes the night is anything but orderly: matzah and wine on the floor, children competing to say the <span class="heb-inline">מה נשתנה</span> first, a grandfather with several families and their parashah sheets. It might better be called the night of <span class="heb-inline">בלאגן</span>. The simple answer is the fixed order of <span class="heb-inline">קדש ורחץ</span>. The deeper answer, the lecturer said, is that this is the night on which we recognize that there is an order in the world: there is nature, and there is what is above nature; there are the nations, and there is Israel; there are seventy wolves, and one lonely sheep that is still here to tell the story. The same plot continues, he observed, with Iran, Hamas and Hezbollah. What other nation has a night on which, for thousands of years, fathers have told their sons the same story?</p>
+
+<p>Some families act the story out with the matzah. It can look childish, but it is very important, and the lecturer's family does it too. He recalled a description of Chacham Ovadia Yosef's seder, which moved him to tears: Chacham Ovadia took the matzah, tied it to a stick, and walked around the table. It is a performance, a game; but it is real, because it enters the children's blood. Hand puppets too, if they help.<a class="footnote-ref" id="ref15" href="#fn15">[15]</a></p>
+
+<h2>IX. <span class="heb-inline">והיא שעמדה</span></h2>
+
+<p>The lecturer turned to the melody to which <span class="heb-inline">והיא שעמדה</span> was sung before the popular modern tune: a joyful melody. Yet the words are <span class="heb-inline">שבכל דור ודור עומדים עלינו לכלותנו, והקדוש ברוך הוא מצילנו מידם</span>: in every generation they rise against us to destroy us.<a class="footnote-ref" id="ref16" href="#fn16">[16]</a> Why sing that happily? Why should the empires of Edom and Ishmael, with their vast populations, be so preoccupied with a tiny people on a strip of land? What is the hatred of Israel?</p>
+
+<p>He answered with an analogy. If thieves try your door every night and the police are called again and again, eventually the police will ask: what do you have that they are always after? You must be hiding gold, silver, perhaps cryptocurrency. Israel has a treasure that it does not always appreciate: its Torah, its mitzvos, its bond with the Holy One and the ability to speak to Him. The nations perhaps sense something that Israel itself forgets. That is a source of joy: on the night of Pesach we recognize that what they pursue in every generation is precisely what makes us a nation.</p>
+
+<h2>X. Every Son at the Table</h2>
+
+<p>Every child, according to his age and understanding, must feel that he is part of the story. No other mitzvah is framed this way. A child who cannot sit through forty-five minutes of the Megillah need not be dragged to it; there is no commandment to bring the wicked son, the simple son and the one who does not know how to ask to the Chanukah lights. On Pesach there is. The Torah speaks of telling the son in four different ways, the four verses that the Haggadah brings for its four sons.<a class="footnote-ref" id="ref17" href="#fn17">[17]</a> A father may not say that one child has no patience and another will not listen anyway. The wise son, the simple son and the one who cannot ask will sit at the table, and so must the wicked son, for he too is part of the story. The stories of Chanukah and Purim are made relevant by the commentators; the mitzvah of Pesach, as the Holy One gave it, is to include everyone.</p>
+
+<h2>XI. From the Mind to the Heart</h2>
+
+<p>Everything depends on the one who leads. If he feels the joy and the dignity of being a Jew, not only the outward forms but the basic identity of a free people bound to the Holy One, the children will feel it too. A fine thought, a sharp question and a clever answer reach the intellect (<span class="heb-inline">שכל</span>), and they have their place. But on the night of the seder the message must reach the heart (<span class="heb-inline">רגש</span>).<a class="footnote-ref" id="ref18" href="#fn18">[18]</a> Emotion, as psychologists say, is a mechanism of survival: it moves a person to act, where understanding alone does not. The lecturer illustrated with a short lecture on cryptocurrency that he had watched out of curiosity. It held his intellect until the closing line, which explained how the listener himself could profit; at that moment the subject moved from his head to his heart. (He did not invest, he added.) A child can be told the whole order of the night; but when he is told a story in which he himself appears, the heart is reached.</p>
+
+<div class="callout"><span class="label">The Grandfather's Seder</span>The lecturer counted among his fondest memories his grandfather's seder. His mother's father, a Holocaust survivor, did not speak about the war during the year; some survivors spoke and some did not, as each had absorbed what he lived through. But once a year, at his seder in Chicago, he told his story, and the children were glued to him. The Exodus was then no longer an event of thirty-three hundred years ago but something the people leaves in every generation; his own grandfather, the reason he was alive, was telling what he had endured. Years later, on a family trip to Europe, he found his grandfather's name in the building known as the Glass House, and the seder became real all over again.<a class="footnote-ref" id="ref19" href="#fn19">[19]</a> Each family has some version of this, and the lecturer urged that it be told, and, where the grandfather is gone, told on his behalf. Outside the Land of Israel there are two nights; there is time.</div>
+
+<h2>XII. The Elements of the Telling and the Duty to Prepare</h2>
+
+<p>Three elements run through the Haggadah. It is told as a story (<span class="heb-inline">בדרך סיפור</span>), not recited. It proceeds by question and answer (<span class="heb-inline">בדרך שאלה ותשובה</span>), as every teacher knows: open with a question and the class is engaged. And it is full of activity: the cups, the dipping, the finger dipped in wine for the plagues and for <span class="heb-inline">דצ"ך עד"ש באח"ב</span>, the <span class="heb-inline">מה נשתנה</span>; each brings the drifting child back. To have children sit for even half an hour to hear the heart of the story is, in this generation, a miracle not to be taken for granted.</p>
+
+<p>It is also an obligation that requires preparation. Before Sukkos one searches for the four species; before buying tefillin one visits the scribe. Mitzvos are not performed cold. "I said this last year," the lecturer said: there is no excuse for a father or grandfather, with a family waiting to hear him tell the story, not to prepare. He need not read every Haggadah, but he must look at one and put himself in the mood. The lecturer remembered his own father, a busy man who struggled for a living, sitting at the dining-room table the night before Pesach with a pile of Haggados while his mother cooked. This is part of the meaning of reading the Haggadah on <span class="heb-inline">שבת הגדול</span>.<a class="footnote-ref" id="ref20" href="#fn20">[20]</a> With so many editions now available, each person can find something that speaks to him and that he can pass on, in addition to what his parents said. The leader is the main actor in the story. If he succeeds in handing on even a spark of faith (<span class="heb-inline">אמונה</span>) on the night of Pesach, the rest of the year will be better; if he fails, he has failed in his task as a Jewish father.</p>
+
+<h2>XIII. The Son at His Father's Seder</h2>
+
+<p>Many families go to grandparents for the seder: sons to their fathers, sons-in-law to their fathers-in-law. The question arises every year. The mitzvah of <span class="heb-inline">והגדת לבנך</span> is the son's own: he must tell his children. If his father-in-law conducts the seder in his own way and the son says nothing, how has he fulfilled it? One participant suggested that he tells his children on Shabbos HaGadol. But the verse says <span class="heb-inline">ביום ההוא</span>, and the Sages read it <span class="heb-inline">בשעה שמצה ומרור מונחים לפניך</span>: the telling belongs to the time when the matzah and maror are on the table.<a class="footnote-ref" id="ref21" href="#fn21">[21]</a> Every night of the year we remember the Exodus; what distinguishes the telling of the seder is that it is a narrative, in detail, by question and answer, over the <span class="heb-inline">לחם עוני</span>, the bread <span class="heb-inline">שעונין עליו דברים הרבה</span>, over which many things are answered.<a class="footnote-ref" id="ref22" href="#fn22">[22]</a> The Gemara adds that even one who sits alone must ask himself the questions.<a class="footnote-ref" id="ref23" href="#fn23">[23]</a></p>
+
+<p>Some commentators hold that bringing one's children to the grandfather's seder is itself a fulfilment. The lecturer cited Rav Shlomo Zalman Auerbach, as ruling in practice, and many Acharonim, to the effect that the son should still "put something in": let his children ask him the <span class="heb-inline">מה נשתנה</span>, let him answer the essentials of the story, Pesach, matzah and maror, and let them hear the rest from their grandfather. It is a delicate matter, he warned; grandparents can be hurt, for it is their seder, and the night is charged with feeling. Some Acharonim invoke the principle <span class="heb-inline">שלוחו של אדם כמותו</span>, that one's agent is as oneself; but the Gemara rules <span class="heb-inline">מצוה בו יותר מבשלוחו</span>, that a mitzvah is better done in person than through an agent, and the Acharonim struggle with that answer.<a class="footnote-ref" id="ref24" href="#fn24">[24]</a></p>
+
+<p>Are daughters included? <span class="heb-inline">לבנך</span> need not mean sons alone. Whether women, who were also part of the miracle (<span class="heb-inline">אף הן היו באותו הנס</span>), are obligated only in the four cups and matzah or in the telling too is, the lecturer said, a major dispute of the Acharonim; but the Mishnah Berurah rules in practice that they are obligated in the Haggadah, so daughters must be part of the questions and answers.<a class="footnote-ref" id="ref25" href="#fn25">[25]</a></p>
+
+<p>His own recommendation was to be silent and let the older generation tell the story its way, even if the father-in-law's way differs from one's own father's, and even if the son knows more Torah than either. That is the whole point: <span class="heb-inline">למען תספר באזני בנך ובן בנך</span>, the story told in the hearing of son and grandson.<a class="footnote-ref" id="ref26" href="#fn26">[26]</a> Rav Shlomo Zalman Auerbach himself conducted a seder attended by his children, grandchildren and great-grandchildren, at which no one spoke but the grandfather at the head of the table.</p>
+
+<h2>XIV. One Teller and Many Listeners</h2>
+
+<p>Rav Asher Weiss, in his <em>Minchas Asher</em> on the Haggadah, explains that the form (<span class="heb-inline">צורת המצוה</span>) of the mitzvah is an audience listening to one who tells; <span class="heb-inline">ברב עם הדרת מלך</span>, "in a multitude of people is the glory of the King," would dictate that one person say the Haggadah while the rest listen.<a class="footnote-ref" id="ref27" href="#fn27">[27]</a> There is a dispute among the Acharonim whether the listeners should say the words quietly along with him. Many do, and the lecturer thought it a fine custom, probably the best: listening suffices by <span class="heb-inline">שומע כעונה</span>, but saying it oneself is better.</p>
+
+<p>The essential moment, however, comes when the leader stops and tells the story in his own words. The Rishonim say not to confine the telling to the Hebrew of the Haggadah. Why are parts of the Haggadah in Aramaic? The Abudraham explains that once the people no longer spoke the holy tongue, the words had to be in the language they understood.<a class="footnote-ref" id="ref28" href="#fn28">[28]</a> So it is today: how many children understand the Hebrew? Every word of the Haggadah should be said, but the focus must be to explain it in their language, a grandfather in his way and a father in his, so that they feel: this is our story, this is what makes us Klal Yisrael.</p>
+
+<p>The lecturer ended with a story against himself. In his daily class for a group of retired men in Flatbush, one of them once fell asleep and began to snore. The lecturer asked the man's neighbor to give him a nudge. The neighbor replied, in front of forty-five people: "The one who put him to sleep should wake him up." The point, he said, is that we must not put our children to sleep. If keeping them awake requires preparation, or even time off from work before Pesach, that is our mitzvah, our opportunity and our chance.</p>
+
+<div class="divider">&middot; &middot; &middot;</div>
+
+<p>The Haggadah is the most printed of Jewish books because it is the instrument of the one commandment that obliges every father to reach every child. Eliyahu comes to watch it fulfilled; the Maharal explains what it transmits, a freedom that no exile undoes; the joyful tune of <span class="heb-inline">והיא שעמדה</span> declares the worth of what is transmitted. The method is the Haggadah's own, story, question and activity, and the goal is the heart. The lecturer promised to study individual passages of the Haggadah in the Sundays remaining before Pesach, which in 5786 begins on the evening of 1 April, and closed with a blessing for the sponsor's family.</p>
+
+<section class="mareh">
+<h2>Mareh Mekomos &nbsp;&middot;&nbsp; <span class="heb-inline">מראה מקומות</span></h2>
+<p>Each note states whether the source was verified against Sefaria, not located, or is the lecturer's own report.</p>
+<ol>
+<li id="fn1">
+  <span class="short">Megillah 15a.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): Rabbi Elazar in the name of Rabbi Chanina, <span class="heb-inline">לעולם אל תהי ברכת הדיוט קלה בעיניך</span>.</span>
+  <a class="backref" href="#ref1" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn2">
+  <span class="short">The Steipler and the belated kiddush.</span>
+  <span class="expanded"> An oral story of Bnei Brak, as the lecturer heard it; Rav Chaim Kanievsky's denial is likewise the lecturer's report. <strong>Not located</strong> in writing.</span>
+  <a class="backref" href="#ref2" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn3">
+  <span class="short">Hebrew printing in Italy.</span>
+  <span class="expanded"> The lecturer's report; he dated Gutenberg's press to 1440. <strong>Not located:</strong> the proportion of Jewish books among early Italian imprints was not checked and is given as he stated it.</span>
+  <a class="backref" href="#ref3" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn4">
+  <span class="short">Avos 5:21.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): <span class="heb-inline">בן חמש שנים למקרא, בן עשר למשנה</span>. The lecturer also quoted <span class="heb-inline">ושננתם לבניך</span> (Devarim 6:7, not checked).</span>
+  <a class="backref" href="#ref4" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn5">
+  <span class="short">Bava Basra 14b.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): the passage <span class="heb-inline">ומי כתבן</span> on the authors of the books of Scripture (the lecturer said "daf 14").</span>
+  <a class="backref" href="#ref5" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn6">
+  <span class="short">The closing songs of the Haggadah.</span>
+  <span class="expanded"> The lecturer said only that they come from later generations. It is commonly stated that <span class="heb-inline">חד גדיא</span> and <span class="heb-inline">אחד מי יודע</span> entered Ashkenazic Haggados late in the period of the Rishonim and that <span class="heb-inline">חד גדיא</span> was first printed in Prague in 1590. <strong>Not located:</strong> not checked against Sefaria.</span>
+  <a class="backref" href="#ref6" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn7">
+  <span class="short">Yechezkel 16:6; Mechilta, Pischa 5; Shemos Rabbah 17:3.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): <span class="heb-inline">בדמיך חיי</span> appears twice in the verse; the Mechilta reads it as the two commandments by which Israel was redeemed, <span class="heb-inline">מצות פסח ומצות מילה</span>; Shemos Rabbah 17:3 says they were redeemed <span class="heb-inline">בדם פסח ובדם מילה</span>. The lecturer attributed the reading to the Sages; a draft that ascribed it to the Zohar was not borne out.</span>
+  <a class="backref" href="#ref7" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn8">
+  <span class="short">Shemos 12:48; Shemos Rabbah 19:5.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): <span class="heb-inline">וכל ערל לא יאכל בו</span>; the Midrash tells that the fragrance of the offering spread far, that the people asked to eat, were told <span class="heb-inline">אם אין אתם נמולין אין אתם אוכלין</span>, were circumcised at once, and that <span class="heb-inline">נתערב דם הפסח בדם המילה</span>. Also verified: Rambam, Hilchos Korban Pesach 5:5, one's own lack of circumcision prevents one from bringing the Pesach.</span>
+  <a class="backref" href="#ref8" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn9">
+  <span class="short">The Maharam Chagiz.</span>
+  <span class="expanded"> The lecturer's report of R' Moshe Chagiz (eighteenth century, Land of Israel). <strong>Not located:</strong> the work and passage were not identified.</span>
+  <a class="backref" href="#ref9" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn10">
+  <span class="short">I Melachim 19:10, 14; Pirkei DeRabbi Eliezer 29.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): <span class="heb-inline">ואותר אני לבדי</span> in both verses, spoken at Chorev after the flight from Izevel. Pirkei DeRabbi Eliezer 29 (verified) ties Eliyahu's zeal (<span class="heb-inline">קנא קנאתי</span>) to the covenant of circumcision: Israel will not perform a circumcision unless he sees it, and the Sages set a seat of honor for him. It does not mention the seder; the extension to the seder is the lecturer's, from the Sages generally, and its source was <strong>not located</strong>. In the recording the lecturer also cited <span class="heb-inline">מי לה' אלי</span>, which are Moshe's words at the Golden Calf (Shemos 32:26, not checked), and remarked that the haftarah of Eliyahu and the prophets of Baal had not been read that year; Ki Sisa, on 7 March 2026, was Shabbos Parah.</span>
+  <a class="backref" href="#ref10" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn11">
+  <span class="short">I Shmuel 15:29.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): <span class="heb-inline">וגם נצח ישראל לא ישקר ולא ינחם</span>.</span>
+  <a class="backref" href="#ref11" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn12">
+  <span class="short">Pesachim 109a.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): <span class="heb-inline">חוטפין מצות בלילי פסחים בשביל תינוקות שלא ישנו</span>, and of Rabbi Akiva <span class="heb-inline">שהיה מחלק קליות ואגוזין לתינוקות</span>. Rabbi Weberman's classes are the lecturer's report.</span>
+  <a class="backref" href="#ref12" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn13">
+  <span class="short">Mishnah, Pesachim 116b.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): <span class="heb-inline">בכל דור ודור חייב אדם לראות את עצמו כאילו הוא יצא ממצרים</span>, followed by <span class="heb-inline">לפיכך אנחנו חייבין להודות</span>.</span>
+  <a class="backref" href="#ref13" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn14">
+  <span class="short">Maharal, Gevuros Hashem 61.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): the Exodus made Israel free in essence; later subjugation is accidental, <span class="heb-inline">ודבר מקרי לא יבטל דבר עצמי כלל</span>. The verse <span class="heb-inline">אנכי ה' אלקיך אשר הוצאתיך</span> is Shemos 20:2.</span>
+  <a class="backref" href="#ref14" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn15">
+  <span class="short">Chacham Ovadia Yosef's seder.</span>
+  <span class="expanded"> The lecturer's recollection of a description he had read. <strong>Not located.</strong></span>
+  <a class="backref" href="#ref15" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn16">
+  <span class="short">The Haggadah, <span class="heb-inline">והיא שעמדה</span>.</span>
+  <span class="expanded"> Liturgical text of the Haggadah (not fetched). The lecturer spoke of the melody used "before Shwekey," that is, before the popular modern setting. The reading of the joyful melody is his own.</span>
+  <a class="backref" href="#ref16" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn17">
+  <span class="short">Devarim 6:20; Shemos 12:26; 13:14; 13:8; Mechilta, Pischa 18; Yerushalmi Pesachim 10:4.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria). Only Shemos 13:8 uses the words <span class="heb-inline">והגדת לבנך</span>; Devarim 6:20 and Shemos 13:14 open <span class="heb-inline">כי ישאלך בנך</span>, and Shemos 12:26 <span class="heb-inline">כי יאמרו אליכם בניכם</span>. The Mechilta (<span class="heb-inline">ארבעה בנים הם</span>) and the Yerushalmi (<span class="heb-inline">כנגד ארבעה בנים דיברה תורה</span>) read them as four sons.</span>
+  <a class="backref" href="#ref17" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn18">
+  <span class="short">Intellect and emotion.</span>
+  <span class="expanded"> The lecturer's own teaching; no written source was cited. (An attribution to the Chasam Sofer in an earlier draft came from a mis-hearing in a machine summary and has been removed.)</span>
+  <a class="backref" href="#ref18" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn19">
+  <span class="short">The Glass House.</span>
+  <span class="expanded"> The lecturer said only "the Glass House, that's what it was called." It is presumably the Glass House (<em>Üvegház</em>) in Budapest, where many Jews were sheltered in 1944. <strong>Not located:</strong> the identification is editorial.</span>
+  <a class="backref" href="#ref19" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn20">
+  <span class="short">The Haggadah on Shabbos HaGadol.</span>
+  <span class="expanded"> The custom of reading the Haggadah from <span class="heb-inline">עבדים היינו</span> on the afternoon of Shabbos HaGadol is usually cited from the Rema, Orach Chaim 430. <strong>Not checked.</strong> The scribe whom the lecturer mentioned, Rabbi Appen, is his own reference.</span>
+  <a class="backref" href="#ref20" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn21">
+  <span class="short">Shemos 13:8; Mechilta, Pischa 17.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): <span class="heb-inline">והגדת לבנך ביום ההוא</span>; the Mechilta reads it <span class="heb-inline">בשעה שהמצה ומרור מונחים לפניך על השלחן</span>, as does the Haggadah (<span class="heb-inline">יכול מראש חדש</span>).</span>
+  <a class="backref" href="#ref21" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn22">
+  <span class="short">Pesachim 36a; 115b.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): <span class="heb-inline">לחם עוני — לחם שעונין עליו דברים הרבה</span>, from Shmuel at 36a and from a baraita at 115b.</span>
+  <a class="backref" href="#ref22" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn23">
+  <span class="short">Pesachim 116a.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): if there is no son, the wife asks, <span class="heb-inline">ואם לאו הוא שואל לעצמו</span>.</span>
+  <a class="backref" href="#ref23" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn24">
+  <span class="short">Kiddushin 41a; Rav Shlomo Zalman Auerbach.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): Rav Yosef, <span class="heb-inline">מצוה בו יותר מבשלוחו</span>. <strong>Not located:</strong> Rav Shlomo Zalman Auerbach's ruling and the Acharonim who apply <span class="heb-inline">שלוחו של אדם כמותו</span> here; both are the lecturer's report.</span>
+  <a class="backref" href="#ref24" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn25">
+  <span class="short">Mishnah Berurah 473:64.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): <span class="heb-inline">גם נשים חייבות במצות הלילה ובאמירת הגדה</span>. See also Mishnah Berurah 472:44 (verified): <span class="heb-inline">גם הנשים חייבות</span>, although the mitzvah is time-bound, because they too were in the miracle. <span class="heb-inline">אף הן היו באותו הנס</span> is from the Gemara, Pesachim 108b (not checked).</span>
+  <a class="backref" href="#ref25" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn26">
+  <span class="short">Shemos 10:2.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): <span class="heb-inline">ולמען תספר באזני בנך ובן בנך</span>.</span>
+  <a class="backref" href="#ref26" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn27">
+  <span class="short">Rav Asher Weiss, <em>Minchas Asher</em> on the Haggadah; Mishlei 14:28.</span>
+  <span class="expanded"> <strong>Not located:</strong> the passage on the form of the mitzvah was not checked. The verse <span class="heb-inline">ברב עם הדרת מלך</span> is <strong>verified</strong> (Sefaria).</span>
+  <a class="backref" href="#ref27" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn28">
+  <span class="short">The Abudraham on the Aramaic of the Haggadah.</span>
+  <span class="expanded"> R' David Abudraham (Seville, fourteenth century), as reported by the lecturer, who mentioned in passing that <span class="heb-inline">בריך שמיה</span> is in Aramaic for another reason, being a passage of the Zohar. <strong>Not located:</strong> the Abudraham was not checked on Sefaria.</span>
+  <a class="backref" href="#ref28" title="Return to text">&#x21A9;</a>
+</li>
+</ol>
+</section>
+
+<section class="mareh openq">
+<h2>Editorial Notes &nbsp;&middot;&nbsp; Open Questions</h2>
+<ol>
+<li>Where does the Maharam Chagiz give the explanation that Eliyahu comes to the seder as a witness that no one is uncircumcised (note 9)?</li>
+<li>Which Midrash ties Eliyahu's presence at the seder, and not only at the bris, to <span class="heb-inline">ואותר אני לבדי</span> (note 10)?</li>
+<li>What is the source for the share of Jewish books among early Italian imprints (note 3)?</li>
+<li>Where is Rav Shlomo Zalman Auerbach's ruling on a son at his father's seder, and which Acharonim apply agency here (note 24)?</li>
+<li>Where in <em>Minchas Asher</em> is the form of the mitzvah discussed, and where is the Abudraham on Aramaic (notes 27, 28)?</li>
+<li>Who was the guest welcomed at the start of the discourse? The primary transcript and the machine transcript disagree, and the name is omitted here.</li>
+</ol>
+</section>
+
+<footer>
+  Sefer Edition of Rabbi Ephrati's introductory discourse on the Haggadah, 26 Adar 5786. The edition follows the order of the discourse; presents the lecturer's reports as reports and the participants' contributions as theirs; restores the attributions he made (the Maharam Chagiz, Rav Chaim Kanievsky, Chacham Ovadia Yosef, Rav Shlomo Zalman Auerbach); and marks each source as verified against Sefaria or not located.
+</footer>
+
+</body>
+</html>

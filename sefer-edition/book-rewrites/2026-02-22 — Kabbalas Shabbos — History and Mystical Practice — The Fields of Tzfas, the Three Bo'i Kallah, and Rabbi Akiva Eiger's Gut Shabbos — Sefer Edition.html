@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Kabbalas Shabbos — History and Mystical Practice — The Fields of Tzfas, the Three Bo'i Kallah, and Rabbi Akiva Eiger's Gut Shabbos — Sefer Edition</title>
+<style>
+  :root{
+    --blue:#1e3a8a;
+    --blue-soft:#2c5282;
+    --gold:#b8860b;
+    --gold-soft:#d4a017;
+    --ink:#1a1a1a;
+    --paper:#fdfaf3;
+    --rule:#c9a227;
+  }
+  *{box-sizing:border-box}
+  body{
+    font-family:"Georgia","Iowan Old Style","Times New Roman",serif;
+    background:var(--paper);
+    color:var(--ink);
+    max-width:820px;
+    margin:40px auto;
+    padding:0 28px 60px 28px;
+    line-height:1.7;
+    font-size:17px;
+  }
+  header.title{
+    text-align:center;
+    border-top:3px double var(--gold);
+    border-bottom:3px double var(--gold);
+    padding:22px 10px;
+    margin-bottom:36px;
+    background:linear-gradient(180deg,rgba(184,134,11,0.05),rgba(30,58,138,0.05));
+  }
+  header.title h1{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:isolate;
+    text-align:center;
+    color:var(--blue);
+    font-size:30px;
+    line-height:1.35;
+    margin:0 0 8px 0;
+    font-weight:700;
+  }
+  header.title .english-title{
+    font-family:"Georgia","Times New Roman",serif;
+    color:var(--gold);
+    font-size:15px;
+    font-style:italic;
+    margin-top:4px;
+  }
+  header.title .sub{
+    color:var(--gold);
+    font-size:14px;
+    font-style:italic;
+    letter-spacing:0.5px;
+    margin-top:6px;
+  }
+  header.title .date{
+    margin-top:10px;
+    color:var(--blue-soft);
+    font-size:13px;
+  }
+  .dedication{
+    text-align:center;
+    font-style:italic;
+    color:var(--blue-soft);
+    font-size:15px;
+    margin-bottom:34px;
+    padding:10px 0;
+    border-bottom:1px solid var(--rule);
+  }
+  h2{
+    color:var(--blue);
+    font-size:22px;
+    margin-top:40px;
+    margin-bottom:6px;
+    padding-bottom:6px;
+    border-bottom:2px solid var(--gold);
+    font-variant:small-caps;
+    letter-spacing:0.4px;
+  }
+  h3{
+    color:var(--gold);
+    font-size:18px;
+    margin-top:26px;
+    margin-bottom:4px;
+    font-style:italic;
+  }
+  .lead{
+    font-style:italic;
+    color:#444;
+    border-left:3px solid var(--gold);
+    padding:4px 14px;
+    margin:18px 0 26px 0;
+    background:rgba(184,134,11,0.04);
+  }
+  .heb{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:isolate;
+    color:var(--blue);
+  }
+  .heb-inline{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:embed;
+  }
+  em.term{font-style:italic;color:#2a2a2a;}
+  blockquote{
+    border-left:4px solid var(--blue);
+    background:rgba(30,58,138,0.04);
+    margin:18px 0;
+    padding:10px 18px;
+    color:#222;
+  }
+  blockquote .heb{font-size:19px;line-height:1.9;}
+  blockquote .trans{margin-top:8px;font-style:italic;color:#444;}
+  blockquote .source{margin-top:6px;font-size:13.5px;color:var(--gold);font-style:normal;}
+  .pullquote{
+    border:1px solid var(--gold);
+    padding:14px 18px;
+    margin:18px 0;
+    background:rgba(184,134,11,0.06);
+    border-radius:4px;
+  }
+  ul,ol{margin:8px 0 14px 22px;}
+  li{margin:4px 0;}
+  .mareh{
+    margin-top:50px;
+    border-top:3px double var(--gold);
+    padding-top:18px;
+  }
+  .mareh h2{text-align:center;border-bottom:none;margin-top:0;}
+  .mareh ol{margin:0 0 0 24px;list-style:decimal;}
+  .mareh li{margin:12px 0;padding-left:4px;}
+  .mareh li .short{font-weight:600;color:var(--blue);}
+  .mareh li .expanded{color:#2a2a2a;}
+  .mareh li .backref{color:var(--gold);text-decoration:none;margin-left:6px;font-size:0.85em;}
+  .mareh li .backref:hover{text-decoration:underline;}
+  .footnote-ref{color:var(--gold);text-decoration:none;font-size:0.85em;vertical-align:super;}
+  .footnote-ref:hover{text-decoration:underline;}
+  .divider{text-align:center;color:var(--gold);margin:30px 0;letter-spacing:8px;}
+  footer{margin-top:50px;text-align:center;color:#666;font-size:13px;font-style:italic;}
+  @media print{
+    body{max-width:none;margin:0;padding:18mm;font-size:12pt;}
+    .mareh{page-break-before:always;}
+    a.footnote-ref{color:#000;}
+  }
+
+  table.syn{width:100%;border-collapse:collapse;font-size:14px;margin:18px 0}
+  table.syn th{background:var(--blue);color:#fff;padding:7px 8px;text-align:left;font-size:12.5px}
+  table.syn td{padding:7px 8px;border-bottom:1px solid #e4dcc8;vertical-align:top}
+  .callout{background:#fbf4dd;border:1px solid var(--gold-soft);border-radius:6px;padding:12px 18px;margin:22px 0}
+  .callout .label{display:block;font-variant:small-caps;letter-spacing:.12em;color:var(--gold);font-size:.85rem;margin-bottom:6px}
+  .openq ol{margin:0 0 0 24px}
+  .dedication{text-align:center;font-style:italic;color:var(--blue-soft);font-size:15px;margin-bottom:30px;padding:10px 0;border-bottom:1px solid var(--rule)}
+  .confirm{color:#8a1c1c;font-style:normal;font-size:.88em}
+  em.term{font-style:italic}
+  blockquote .heb strong{color:var(--gold)}
+</style>
+</head>
+<body>
+
+<header class="title">
+  <h1 dir="rtl">קַבָּלַת שַׁבָּת: מִשְּׂדוֹת צְפַת עַד בּוֹאִי כַלָּה</h1>
+  <div class="english-title"><em>Kabbalas Shabbos</em> &mdash; History and Mystical Practice &mdash; The Fields of Tzfas, the Three <em>Bo'i Kallah</em>, and Rabbi Akiva Eiger's <em>Gut Shabbos</em></div>
+  <div class="sub">Studies in the <em class="term">Tefillos</em> (<span class="heb-inline">תפילות</span>) &mdash; The Tefillos of Shabbos</div>
+  <div class="date">5 Adar 5786 &nbsp;&middot;&nbsp; Sefer Edition</div>
+</header>
+
+<p class="lead">The service that opens Friday night in nearly every synagogue, <em class="term">Kabbalas Shabbos</em> (<span class="heb-inline">קבלת שבת</span>), is barely four and a half centuries old. The Sages of the Talmud had no six psalms and no <span class="heb-inline">לכה דודי</span>; they had a gesture, a few words spoken as they went out to meet the day. This discourse, the first of a series on the prayers of Shabbos, follows that gesture from the Gemara and the Rambam to the circle of the Arizal in Tzfas, where in two or three years it became a liturgy. It reads the six psalms as the receiving of the <span class="heb-inline">נפש</span> of Shabbos, the seven "voices" of Tehillim 29 as the seven blessings of the Shabbos Amidah, and the three calls of <span class="heb-inline">בואי כלה</span> as the three stages of a wedding. Along the way it asks a practical question that the Arizal's new liturgy created: from what moment, and from what words, does Shabbos begin for a congregation, and for the individual who says "Gut Shabbos"?</p>
+
+<h2>I. A Winter Omen</h2>
+
+<p>The discourse opened, with a storm on its way, on a lighter note. The <em class="term">Eliyah Rabbah</em> (<span class="heb-inline">אליה רבה</span>) of Rav Eliyahu Shapira of Prague, one of the great Acharonim, records in the name of a certain Reb Itzik HaDarshan (<span class="heb-inline">ר' איציק הדרשן</span>), who seems to have lived in the sixteenth or early seventeenth century, that in any year in which the third of Shevat falls on a Friday the winter will be hard, full of snow and cold. His sign was the word <span class="heb-inline">ויגש</span>: read forward, its letters open <span class="heb-inline">ויהיה ג' שבט</span>, "and if the third of Shevat be [on Friday]"; read backward, <span class="heb-inline">שלג גדול יהיה</span>, "there will be great snow." The lecturer added that in 1915 the third of Shevat fell on Friday and the winter was a terrible one, and called it a <em class="term">moredike</em> idea: an extra blessing, to serve the Holy One with the cold and the snow.<a class="footnote-ref" id="ref1" href="#fn1">[1]</a></p>
+
+<h2>II. Going Out to Greet the Bride</h2>
+
+<p>In the days of the Tannaim and Amoraim, Friday became Shabbos without a service of its own: one davened Minchah, the sun set, and with nightfall one davened Maariv and made Kiddush. What the Sages did have was an act. The Gemara in Shabbos, with a parallel in Bava Kamma, tells that Rabbi Chanina would wrap himself in his garments at sunset on Friday, stand, and say, <span class="heb-inline">בואו ונצא לקראת שבת המלכה</span>, "Come, let us go out to greet Shabbos the Queen"; and that Rabbi Yannai would put on his Shabbos clothes and say, <span class="heb-inline">בואי כלה, בואי כלה</span>, "Come, O bride; come, O bride."<a class="footnote-ref" id="ref2" href="#fn2">[2]</a> The word <span class="heb-inline">ונצא</span> is to be taken literally: they went out, beyond the walls of the house and the town, to the field, to watch the sun set and the holiness of Shabbos spread through all the worlds. Kabbalas Shabbos, in its original form, was not said; it was walked.</p>
+
+<p>Why a bride? The Midrash, which the lecturer cited as Rashi brings it in Parashas Bereishis, relates that each day of creation was given a partner: Sunday and Monday, Tuesday and Wednesday, Thursday and Friday. Shabbos alone was left without one, and complained, <span class="heb-inline">רבונו של עולם, לכולן יש בן זוג ולי אין בן זוג</span>, "Master of the world, all of them have a partner, and I have none." The Holy One answered, <span class="heb-inline">כנסת ישראל היא בן זוגך</span>, "the Congregation of Israel is your partner."<a class="footnote-ref" id="ref3" href="#fn3">[3]</a> Shabbos is the bride of Klal Yisrael, and we are the groom.</p>
+
+<p>And how does a groom greet his bride? He goes out to her. The verse in Tehillim speaks of the sun <span class="heb-inline">כחתן יצא מחפתו</span>, "like a groom coming out from his canopy," and Rashi at the giving of the Torah describes the Divine Presence going out to meet Israel at Sinai <span class="heb-inline">כחתן היוצא לקראת כלה</span>, "as a groom goes out toward the bride."<a class="footnote-ref" id="ref4" href="#fn4">[4]</a> The lecturer recalled that when he davened at Kerestir in Miami, where the Chassidic Rebbes came for the winter, he saw Rebbes rise just before <span class="heb-inline">מזמור לדוד</span>, take a number of steps toward the back of the shul and return, to fulfil in a small motion the going-out of the Tannaim.</p>
+
+<h2>III. Sitting in Dignity: The Rambam's Erev Shabbos</h2>
+
+<p>The Tannaim said one sentence. The Rambam describes a posture. In the Laws of Shabbos he lists what honoring Shabbos requires on Friday: to wash in warm water, to wrap oneself in the garment with tzitzis, <span class="heb-inline">ויושב בכובד ראש</span>, "and to sit with gravity," <span class="heb-inline">מייחל לקבלת פני השבת כמו שהוא יוצא לקראת המלך</span>, "awaiting the reception of Shabbos as one goes out to meet the king." And, he adds, <span class="heb-inline">חכמים הראשונים היו מקבצים תלמידיהם בערב שבת</span>: the early sages would gather their students on Friday, wrapped in their garments, and call to them to go out to greet Shabbos.<a class="footnote-ref" id="ref5" href="#fn5">[5]</a> The Rambam does not name Rabbi Chanina or Rabbi Yannai, but it is their practice he describes; and in his account one need not leave the house at all. It is enough to sit in one's place, dressed and still, and wait.</p>
+
+<p>Most of us, the lecturer admitted, spend those last minutes rushing: leaving work a little early, setting everything on the hot-plate, arriving at shul at the last moment. Against that he set the Brisker Rav, who, it is told, sat upright in his place every Friday for the five or ten minutes before Shabbos, waiting for it, an awesome sight, in fulfilment of the Rambam's words. In some Chassidic courts the Rebbe still puts on a tallis for Kabbalas Shabbos.</p>
+
+<h2>IV. The Window of Tzfas</h2>
+
+<p>How did we come from the Rambam's quiet waiting to a congregation reciting psalms and singing <span class="heb-inline">לכה דודי</span>? The answer is the Arizal (<span class="heb-inline">האר"י ז"ל</span>), Rabbi Yitzchak Luria, who came to Eretz Yisrael and taught in Tzfas only from 1570 to 1572, and his disciples, Rav Chaim Vital first among them. The lecturer returns often to the theme: Tzfas revolutionized the landscape of our prayers, and nowhere is that more visible than in Kabbalas Shabbos.<a class="footnote-ref" id="ref6" href="#fn6">[6]</a></p>
+
+<p>The Arizal said the six chapters of Tehillim from <span class="heb-inline">לכו נרננה</span> to <span class="heb-inline">מזמור לדוד הבו לה' בני אלים</span>; the Ramak (<span class="heb-inline">רמ"ק</span>), Rabbi Moshe Cordovero, another great kabbalist of Tzfas, had a share in the practice as well. From those years, 1570, 1571, 1572, it spread like wildfire through all of Klal Yisrael. Some Sefardic communities do not say all six; some say only <span class="heb-inline">מזמור לדוד</span>.</p>
+
+<h2>V. The Six Psalms and the <span class="heb-inline">נפש</span> of Shabbos</h2>
+
+<p>Why these six? When we greet Shabbos we receive the <span class="heb-inline">נשמה יתירה</span>, the additional soul of which the Gemara speaks.<a class="footnote-ref" id="ref7" href="#fn7">[7]</a> The lecturer recalled how Rabbi Gellis zt"l would speak of it: on Shabbos one must eat more, and on Shabbos the soul stands on a higher plane. The additional soul has, in truth, five levels, but three are spoken of: <span class="heb-inline">נפש, רוח, נשמה</span>, <em class="term">naran</em>. In the course of Kabbalas Shabbos we receive first the <span class="heb-inline">נפש</span>, then the <span class="heb-inline">רוח</span>, then the <span class="heb-inline">נשמה</span>; and one who is sensitive to Shabbos feels it, which is why Kabbalas Shabbos is a time of song and dance.</p>
+
+<p>The six psalms are the receiving of the first level. Some bring in the name of the Arizal that their opening letters, <span class="heb-inline">ל</span> of <span class="heb-inline">לכו נרננה</span>, <span class="heb-inline">ש</span> of <span class="heb-inline">שירו לה'</span>, <span class="heb-inline">י</span> of <span class="heb-inline">ה' מלך</span> (the Divine Name beginning with <em>yud</em>), <span class="heb-inline">מ</span> of <span class="heb-inline">מזמור שירו לה' שיר חדש</span>, <span class="heb-inline">י</span> of <span class="heb-inline">ה' מלך ירגזו</span>, and <span class="heb-inline">מ</span> of <span class="heb-inline">מזמור לדוד</span>, add up to 430, the numerical value of <span class="heb-inline">נפש</span>.<a class="footnote-ref" id="ref8" href="#fn8">[8]</a> Where the <span class="heb-inline">רוח</span> and the <span class="heb-inline">נשמה</span> are received the lecturer promised to show as the series continues.</p>
+
+<p>The content of the psalms fits their place. All six are praise of the Holy One; and the commentators explain that one who goes out to greet a king or a queen first praises the king, all the more so when going out to greet Shabbos. They describe <span class="heb-inline">לעתיד לבוא</span>, the time when the Holy One alone will be King and all the nations will bow before Him, <span class="heb-inline">יום שכולו שבת</span>; and Shabbos is <span class="heb-inline">מעין עולם הבא</span>, a spark of that world in miniature.</p>
+
+<h2>VI. <span class="heb-inline">מזמור לדוד</span> and the Seven Voices</h2>
+
+<p>The first five psalms are consecutive, 95 through 99; why add a sixth from far away, Tehillim 29? Because in it the phrase <span class="heb-inline">קול ה'</span>, "the voice of Hashem," appears seven times: <span class="heb-inline">קול ה' על המים</span>, <span class="heb-inline">קול ה' בכח</span>, <span class="heb-inline">קול ה' בהדר</span>, and on. The Gemara in Berachos asks why the Shabbos Amidah has seven blessings when the weekday has eighteen, and answers that they correspond to the seven <span class="heb-inline">קולות</span> that David said over the waters.<a class="footnote-ref" id="ref9" href="#fn9">[9]</a> The seven blessings of the night to come are already present in the psalm that closes its welcome.</p>
+
+<p>The sefarim add a further practice: to say Kabbalas Shabbos, from its beginning to the end of <span class="heb-inline">לכה דודי</span>, by heart and with the eyes closed. (How many times, the lecturer asked, has a grown man said it in his life?) One who wishes to be exact with every word may say it from the siddur, but should not look around; and at the end of <span class="heb-inline">לכה דודי</span>, when the congregation turns toward the western side of the shul, the eyes should be closed. The six days of work are gone. There is a halachah in the Shulchan Aruch that on Shabbos one should regard it <span class="heb-inline">כאלו כל מלאכתו עשויה</span>, "as if all his work were done":<a class="footnote-ref" id="ref10" href="#fn10">[10]</a> however much stress Friday afternoon brought, whether the deal went through or the check bounced, one enters Shabbos as if the stock went up and the deal closed. It is a relationship with the Holy One, and everything else is let go.</p>
+
+<h2>VII. Rav Shlomo HaLevi Alkabetz and <span class="heb-inline">לכה דודי</span></h2>
+
+<p>Then comes <span class="heb-inline">לכה דודי</span>, which no one said before it was written, apart from the Tannaim's <span class="heb-inline">בואי כלה</span>. Its author is Rav Shlomo HaLevi Alkabetz (<span class="heb-inline">ר' שלמה הלוי אלקבץ</span>), who signed it in an acrostic: the opening letters of the stanzas <span class="heb-inline">שמור וזכור</span>, <span class="heb-inline">לקראת שבת</span>, <span class="heb-inline">מקדש מלך</span>, <span class="heb-inline">התנערי</span> spell <span class="heb-inline">שלמה</span>, and the next four spell <span class="heb-inline">הלוי</span>.<a class="footnote-ref" id="ref11" href="#fn11">[11]</a></p>
+
+<p>Alkabetz came, the lecturer said, from a family of <em class="term">anusim</em> of the Spanish expulsion. He wandered, to Portugal, to Greece and beyond, and there met Rav Yosef Taitatzak (<span class="heb-inline">ר' יוסף טאיטאצאק</span>), little known today but quoted often by the Beis Yosef, one of the great kabbalists and teachers of that generation, with whom he learned Kabbalah.<a class="footnote-ref" id="ref12" href="#fn12">[12]</a> He came to Eretz Yisrael and became brother-in-law to the Ramak, who was at first the teacher of the Arizal. Though he was, by the lecturer's account, some fifteen years older than the Arizal, Alkabetz, like the other great men of Tzfas, saw the Arizal's light and became his disciple; the Ramak too came to treat whatever the Arizal said as holy of holies. Kabbalah, the lecturer noted, is divided into before the Arizal and after him, and we attach far more weight to what came after.</p>
+
+<p>That makes the Arizal's adoption of <span class="heb-inline">לכה דודי</span> remarkable. Rav Chaim Vital writes repeatedly that the Arizal did not say piyutim: a piyut had to be <span class="heb-inline">מכוון על פי דרך הסוד</span>, aligned with the Kabbalah he revealed, and most earlier piyutim were not.<a class="footnote-ref" id="ref13" href="#fn13">[13]</a> Yet <span class="heb-inline">לכה דודי</span> he took up. It was printed in a siddur for the first time in 1584, and since then no siddur in Klal Yisrael has been printed without it. Baruch Levin, the lecturer recalled, wrote a song about a man who came back to observance because of it; <span class="heb-inline">לכה דודי</span> awakens a person's feeling for Shabbos.</p>
+
+<p>The poem memorializes what the Tannaim did. It begins <span class="heb-inline">לכה דודי לקראת כלה</span>, "Come, my beloved, toward the bride," and <span class="heb-inline">לכו ונלכה</span>: Alkabetz went out of his own domain to greet Shabbos. Only at the end does he say <span class="heb-inline">בואי כלה</span>: I have gone out; now you come to me. Rav Chaim Vital describes the scene. They went out from the shul to the fields of Tzfas and stood on a hill (the Galil is all mountains), the sun setting, and they called the place <span class="heb-inline">חקל תפוחין קדישין</span>, "the field of holy apples," a name of great significance in Kabbalah. Only after Kabbalas Shabbos, when it was dark, did they return to shul to daven Maariv.<a class="footnote-ref" id="ref14" href="#fn14">[14]</a></p>
+
+<h3>Manos HaLevi</h3>
+
+<p>Alkabetz also wrote a famous commentary on Megillas Esther, <em class="term">Manos HaLevi</em> (<span class="heb-inline">מנות הלוי</span>). He was engaged, the lecturer believed in Greece, before he came to Eretz Yisrael; the wedding was after Pesach, and Purim fell during the engagement. A groom owes his future father-in-law <span class="heb-inline">משלוח מנות</span>, but Alkabetz was poor and had no money for a gift. So he wrote a commentary on the Megillah and called it <span class="heb-inline">מנות הלוי</span>, "the portions of the Levi," his own name. It remains one of the most popular commentaries on the Megillah and is quoted widely on Purim. Apart from it, little of his writing is well known; but <span class="heb-inline">לכה דודי</span> belongs to everyone.<a class="footnote-ref" id="ref15" href="#fn15">[15]</a></p>
+
+<h2>VIII. Three Times <span class="heb-inline">בואי כלה</span></h2>
+
+<p>Most congregations say <span class="heb-inline">בואי כלה, בואי כלה</span> twice, which suits the tune. Rav Chaim Vital, the lecturer said, has it said three times, and the lecturer attributed the threefold call to Rabbi Chanina as well.<a class="footnote-ref" id="ref16" href="#fn16">[16]</a> Disclaiming any license to speak of Kabbalah, he gave the reason "the sefarim say," and insisted it is not mere rhetoric: Shabbos is a real marriage.</p>
+
+<p>A wedding has stages. The Rishonim dispute the function of the <em class="term">chuppah</em>, but it serves at least two: the groom goes out to greet the bride, and the bride comes into his domain, from <span class="heb-inline">בית אביה</span> to <span class="heb-inline">בית בעלה</span>. That is why, the lecturer noted, a groom should ideally acquire the place of the chuppah; at his own wedding he gave the hotel owner a <span class="heb-inline">שוה פרוטה</span> for it. Then comes <span class="heb-inline">יחוד</span>, which completes the bond of marriage. So too with Shabbos. The first <span class="heb-inline">בואי כלה</span> is the going-out to invite the bride, the <em class="term">kiddushin</em>; the second brings her into one's home; the third is the <em class="term">yichud</em>, at which we become one with Shabbos Kodesh. Now the marriage is complete, and one may celebrate.</p>
+
+<p>A participant asked why, if the groom goes out, he does not go out at the third call. The lecturer called it a very good question and deferred it to a future discussion of chuppah and kiddushin; Rav Chaim Vital, he said, tells one to take a step forward, while others go out or take three steps. Customs differ.</p>
+
+<div class="callout"><span class="label">Turning to the West</span>The Mishnah Berurah records that, according to our custom, the congregation turns to face west at <span class="heb-inline">בואי בשלום</span>, the final stanza of <span class="heb-inline">לכה דודי</span>, and that some communities go out to the courtyard.<a class="footnote-ref" id="ref17" href="#fn17">[17]</a> It is the last trace, inside the shul, of the walk into the fields.</div>
+
+<h2>IX. When Does Shabbos Begin?</h2>
+
+<p>The three calls are not only Kabbalah, the lecturer stressed; they carry halachic weight. One may accept Shabbos early, before sunset, as is done on summer Fridays; the Rema permits it from <span class="heb-inline">פלג המנחה</span> onward. Once Shabbos is accepted, <em class="term">melachah</em> is forbidden, even if it is five o'clock and an hour before sunset. But at what point does a congregation accept it?</p>
+
+<p>Before the Arizal, the answer was <span class="heb-inline">מזמור שיר ליום השבת</span>, the first time the service mentions Shabbos. The Rema rules that for us the saying of Mizmor Shir is equivalent to the answering of <span class="heb-inline">ברכו</span> in earlier times: from then on Shabbos has been accepted. Then came the Arizal's <span class="heb-inline">לכה דודי</span>, and the moment moved. The Mishnah Berurah writes that where <span class="heb-inline">לכה דודי</span> is said, its close, <span class="heb-inline">בואי כלה</span>, is acceptance of Shabbos in the full sense.<a class="footnote-ref" id="ref18" href="#fn18">[18]</a> (The phrase <span class="heb-inline">פני שבת נקבלה</span> in the refrain is the preparation for the acceptance, not the acceptance itself.) The Arizal, in the lecturer's words, did not only change the nusach of tefillah; he changed halachah. For women the rule is different: a woman accepts Shabbos when she lights the candles, unless she makes a stipulation beforehand.</p>
+
+<h2>X. Rabbi Akiva Eiger's <em>Gut Shabbos</em></h2>
+
+<p>From here the lecturer drew a further consequence, through what he called the stringency of Rabbi Akiva Eiger (<span class="heb-inline">ר' עקיבא איגר</span>): not to say "Gut Shabbos" before one has accepted Shabbos. If saying <span class="heb-inline">בואי כלה</span> is acceptance, why not "Gut Shabbos"? One who says it acknowledges that for him the day has changed from weekday to Shabbos, and may thereby have accepted it. This applies only from <span class="heb-inline">פלג המנחה</span> on Friday, when acceptance is possible; to say "Shabbos" on Thursday, or on the couch in the middle of the week, means nothing. But on Friday afternoon after plag, one who ends a phone call with "Gut Shabbos" may have bound himself.<a class="footnote-ref" id="ref19" href="#fn19">[19]</a></p>
+
+<p>That is why careful yeshiva students, and Reb Avraham Weissman among them, would say "a gutten Erev Shabbos" on Friday afternoon. There are Acharonim who question Rabbi Akiva Eiger's view, and much depends on local custom; one may also have in mind, as a woman may when she lights candles, that one's words are not an acceptance. But the lecturer, who has a brother very strict on the point, said that the matter "goes through" him, and in any case the halachic significance of <span class="heb-inline">בואי כלה</span> itself is clear.</p>
+
+<h2>XI. <span class="heb-inline">שמור וזכור</span>: Night and Day</h2>
+
+<p><span class="heb-inline">לכה דודי</span> opens <span class="heb-inline">שמור וזכור בדבור אחד</span>. But the Torah gives them in the other order: <span class="heb-inline">זכור את יום השבת לקדשו</span> in the first Ten Commandments in Parashas Yisro, <span class="heb-inline">שמור</span> in the second in Va'eschanan. Why does Alkabetz put <span class="heb-inline">שמור</span> first? The simple answer is the acrostic: the first stanza must begin with the <span class="heb-inline">ש</span> of <span class="heb-inline">שלמה</span>, and <span class="heb-inline">זכור ושמור</span> would not fit.</p>
+
+<p>There is a deeper answer. The Ramban on Parashas Yisro quotes the <em class="term">Sefer HaBahir</em> (<span class="heb-inline">ספר הבהיר</span>), a work of Kabbalah attributed to the Tanna Rabbi Nechunya ben HaKanah (some say it is later; Rabbi Aryeh Kaplan, who translated it, rendered its name "Bright"). From it the Ramban draws that remembering belongs to the day and guarding to the night: <span class="heb-inline">הזכירה ביום והשמירה בלילה</span>.<a class="footnote-ref" id="ref20" href="#fn20">[20]</a> Friday night is <span class="heb-inline">שמור</span>, the day is <span class="heb-inline">זכור</span>; first comes the service of guarding, then of remembering, and so <span class="heb-inline">לכה דודי</span>, sung at nightfall, opens with <span class="heb-inline">שמור</span>. Why night should be guarding and day remembering the lecturer did not claim to understand: "if you can explain this to me, I'm willing to pay money."</p>
+
+<h2>XII. The Bahir in Renaissance Italy</h2>
+
+<p>The Bahir prompted a digression that the lecturer offered as "one of the little secrets of Jewish history," adding frankly that his listeners would not walk away with anything practical from it. In the fifteenth century a Jewish apostate, whose name the lecturer did not recall, translated the Bahir into Latin and introduced it to the scholars of Italy. Through it, he said, Jewish mystical teaching had a major influence on Christian thought. The translator was employed by the Medici of Florence, the wealthiest family in Italy, who were open to Jewish thought and kept libraries of Hebrew books; and he taught the secrets of the Bahir to the famous scholar Pico della Mirandola and, the lecturer said, to Michelangelo, whom the Medici also employed.<a class="footnote-ref" id="ref21" href="#fn21">[21]</a></p>
+
+<p>The lecturer found the result in the Sistine Chapel: Michelangelo painted scenes from the Hebrew Bible, not the Christian scriptures, and his paintings are, in his words, full to the brim with Midrashim and the teachings of Chazal, as if the painter were at home in them. The lecturer's source was a book on the subject lent him by his son. Pico's study of Kabbalah is well documented; the claim about Michelangelo is the lecturer's reading of the paintings and remains a matter of interpretation. It is striking, he concluded, that the Bahir became so influential precisely in Christian circles, when few Jews today have studied it.</p>
+
+<h2>XIII. <span class="heb-inline">מזמור שיר ליום השבת</span>: Adam's Song</h2>
+
+<p>Mizmor Shir is older than the Arizal. The Rambam already answers a community in a responsum that asked when to say it, and tells them to say it before Maariv; it was said long before the kabbalists of Tzfas.<a class="footnote-ref" id="ref22" href="#fn22">[22]</a> Its meaning comes from a Midrash about Adam HaRishon. The whole story of the sin of the Tree of Knowledge took place on the Friday of creation, in compressed time, hour by hour. When Shabbos came, the Holy One wished to drive Adam from Eden, even to put him to death. Shabbos came to his defense: "On my day, on Shabbos, You will punish him? The first judgment, the first punishment, is to take place on me? <span class="heb-inline">זוהי קדושתי? זוהי מנוחתי?</span> Is this my holiness? Is this my rest?" The Holy One agreed: no punishment on Shabbos. Adam turned to Shabbos and thanked it for saving him, and he said <span class="heb-inline">מזמור שיר ליום השבת, טוב להודות לה'</span>, thanking the Holy One and thanking Shabbos.<a class="footnote-ref" id="ref23" href="#fn23">[23]</a></p>
+
+<p>We are all part of the sin of Adam and all engaged in repairing it; and every Shabbos we too give thanks for a day without judgment, without <span class="heb-inline">גבורה</span>, one with Shabbos and one with the Holy One. That is why the custom is to sing and dance at Kabbalas Shabbos: it is a wedding, and at a wedding one rejoices. The lecturer cited a reading in the Gemara that speaks of dancing at the reception of Shabbos, and a remez he heard: <span class="heb-inline">שירה</span> and <span class="heb-inline">זמרה</span>, song and music, begin with <span class="heb-inline">ש</span> and <span class="heb-inline">ז</span>, like <span class="heb-inline">שמור</span> and <span class="heb-inline">זכור</span>.<a class="footnote-ref" id="ref24" href="#fn24">[24]</a></p>
+
+<h2>XIV. <span class="heb-inline">ה' מלך גאות לבש</span>: The King's Shabbos Garments</h2>
+
+<p>After Mizmor Shir comes <span class="heb-inline">ה' מלך גאות לבש</span>, "Hashem reigns; He has clothed Himself in majesty." It is simply the next chapter of Tehillim, but the lecturer gave it a reason from the Midrashim: just as we put on Shabbos clothes, the Holy One, as it were, puts on His. On Shabbos morning we say of Him <span class="heb-inline">עוטה אור כשלמה</span>, "He wraps Himself in light as a garment." We went to the mikveh and put on our Shabbos clothes; the One above, too, is putting on His. That, the lecturer said, is the Kabbalas Shabbos of the Holy One and of us together.<a class="footnote-ref" id="ref25" href="#fn25">[25]</a></p>
+
+<h2>XV. The Kaddish of Kabbalas Shabbos</h2>
+
+<p>After the Arizal's four sections of Kabbalas Shabbos, Kaddish is said, as it is after any group of verses and psalms. The poskim ask to which day it belongs. Suppose one has yahrzeit on Friday: the Kaddishim of Friday are his; is this one, said after <span class="heb-inline">בואי כלה</span>, still Friday's, or is it already Shabbos's? And one whose yahrzeit falls on Shabbos: is this Kaddish his? It is a <em class="term">Kaddish Yom</em>, said on Erev Shabbos after Shabbos has been accepted; the lecturer compared it to Kiddush on Friday night, which begins <span class="heb-inline">יום הששי</span>, bridging the two days. The answer he gave in the name of "Yehudah," apparently a member of the group, with a mention of the Mishnah Berurah, is that the Kaddish belongs to the Friday yahrzeit, not to the yahrzeit of Shabbos.<a class="footnote-ref" id="ref26" href="#fn26">[26]</a> The discourse closed there, dedicated to the memory of the father of one of the families present, with the announcement that the next would take up <span class="heb-inline">במה מדליקין</span>.</p>
+
+<div class="divider">&middot; &middot; &middot;</div>
+
+<p>The Tannaim went out to the fields with one sentence. The Rambam sat still and waited, as the Brisker Rav did. In Tzfas the walk became a liturgy: six psalms for the <span class="heb-inline">נפש</span>, seven voices for the seven blessings, a poem that goes out and calls the bride in three times, and a new moment at which Shabbos begins. Every Friday night the congregation that turns to the west at <span class="heb-inline">בואי בשלום</span> repeats, in a few steps, the walk of Rabbi Chanina, and enters, with eyes closed, as if all its work were done.</p>
+
+<section class="mareh">
+<h2>Mareh Mekomos &nbsp;&middot;&nbsp; <span class="heb-inline">מראה מקומות</span></h2>
+<p>Each note states whether the source was verified against Sefaria, not located, or is the lecturer's own report.</p>
+<ol>
+<li id="fn1">
+  <span class="short">The <em>Eliyah Rabbah</em> in the name of R' Itzik HaDarshan.</span>
+  <span class="expanded"> As reported by the lecturer from the <span class="heb-inline">אליה רבה</span> of R' Eliyahu Shapira (Sefaria lists his <em>Eliyah Rabbah on Shulchan Arukh, Orach Chayim</em>, composed c. 1680–1710; the lecturer described it as a commentary on the Mishnah). <strong>Not located:</strong> the siman. The <span class="heb-inline">ויגש</span> sign is given as the lecturer read it; the remaining words of the two phrases were not fully audible. The lecturer said that "this year" the third of Shevat fell on Friday; by computation 3 Shevat 5786 was Wednesday, 21 January 2026 (see Open Questions). The 1915 example is the lecturer's.</span>
+  <a class="backref" href="#ref1" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn2">
+  <span class="short">Shabbos 119a; Bava Kamma 32b.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): Shabbos 119a, <span class="heb-inline">רבי חנינא מיעטף וקאי אפניא דמעלי שבתא, אמר: בואו ונצא לקראת שבת המלכה</span>; <span class="heb-inline">רבי ינאי לביש מאניה מעלי שבת ואמר: בואי כלה, בואי כלה</span>. Bava Kamma 32b: <span class="heb-inline">בואו ונצא לקראת כלה מלכתא</span>, and R' Yannai <span class="heb-inline">מתעטף וקאי ואמר: בואי כלה, בואי כלה</span>. The going-out to the field is the lecturer's reading of <span class="heb-inline">ונצא</span>.</span>
+  <a class="backref" href="#ref2" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn3">
+  <span class="short">Bereishis Rabbah 11:8.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): in the name of R' Shimon bar Yochai, <span class="heb-inline">רבונו של עולם, לכולן יש בן זוג ולי אין בן זוג</span>; <span class="heb-inline">כנסת ישראל היא בן זוגך</span>; and at Sinai, <span class="heb-inline">זכור את יום השבת לקדשו</span>. The lecturer cited it as brought by Rashi in Parashas Bereishis; Rashi on Bereishis 2:2 (checked) does not have it. The pairing of the days is the Midrash's.</span>
+  <a class="backref" href="#ref3" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn4">
+  <span class="short">Tehillim 19:6; Rashi on Shemos 19:17.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): <span class="heb-inline">והוא כחתן יצא מחפתו</span>; Rashi, <span class="heb-inline">מגיד שהשכינה יצאה לקראתם כחתן היוצא לקראת כלה</span>, from the Mechilta. The lecturer's account of the Chassidic Rebbes in Miami is his own observation.</span>
+  <a class="backref" href="#ref4" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn5">
+  <span class="short">Rambam, Hilchos Shabbos 30:2.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria) in substance: washing in warm water, wrapping in tzitzis, sitting with gravity awaiting Shabbos as one goes out to meet the king, and the early sages who gathered their students on Friday. The Hebrew phrases are quoted as the lecturer read them. The Rambam does not name R' Chanina or R' Yannai. The Brisker Rav's practice is the lecturer's report.</span>
+  <a class="backref" href="#ref5" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn6">
+  <span class="short">The Arizal in Tzfas, 1570–1572; <em>Pri Etz Chaim</em>, Shaar HaShabbos.</span>
+  <span class="expanded"> The dates are the lecturer's. The Arizal's Shabbos practices are recorded by Rav Chaim Vital; <em>Pri Etz Chaim</em> has a <span class="heb-inline">שער השבת</span> (Sefaria index). <strong>Not located:</strong> the specific passages on Kabbalas Shabbos were not checked.</span>
+  <a class="backref" href="#ref6" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn7">
+  <span class="short">Beitzah 16a, the <span class="heb-inline">נשמה יתירה</span>.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): Resh Lakish, <span class="heb-inline">נשמה יתירה נותן הקב"ה באדם ערב שבת, ולמוצאי שבת נוטלין אותה הימנו</span>, from <span class="heb-inline">שבת וינפש</span>. The division into <span class="heb-inline">נפש, רוח, נשמה</span> is kabbalistic, as reported by the lecturer.</span>
+  <a class="backref" href="#ref7" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn8">
+  <span class="short">The initials of the six psalms = <span class="heb-inline">נפש</span>.</span>
+  <span class="expanded"> <span class="heb-inline">ל</span>(30) + <span class="heb-inline">ש</span>(300) + <span class="heb-inline">י</span>(10) + <span class="heb-inline">מ</span>(40) + <span class="heb-inline">י</span>(10) + <span class="heb-inline">מ</span>(40) = 430 = <span class="heb-inline">נ</span>(50) + <span class="heb-inline">פ</span>(80) + <span class="heb-inline">ש</span>(300). Arithmetic checked. The lecturer gave it as "some say from the Arizal"; <strong>not located</strong>. The correspondence of the six psalms to the six weekdays, often given, was not stated in the discourse.</span>
+  <a class="backref" href="#ref8" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn9">
+  <span class="short">Tehillim 29; Berachos 29a.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): <span class="heb-inline">קול ה'</span> seven times (verses 3, 4 twice, 5, 7, 8, 9); Berachos 29a, <span class="heb-inline">הני שבע דשבתא כנגד מי? אמר רבי חלפתא בן שאול: כנגד שבעה קולות שאמר דוד על המים</span>.</span>
+  <a class="backref" href="#ref9" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn10">
+  <span class="short">Shulchan Aruch, Orach Chaim 306:8; 307:1.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): 306:8, <span class="heb-inline">הרהור בעסקיו מותר ומ"מ משום עונג שבת מצוה שלא יחשוב בהם כלל ויהא בעיניו כאלו כל מלאכתו עשויה</span>; 307:1, <span class="heb-inline">ודבר דבר שלא יהא דבורך של שבת כדבורך של חול</span>. The practice of eyes closed is the lecturer's report from "the sefarim"; <strong>not located</strong>.</span>
+  <a class="backref" href="#ref10" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn11">
+  <span class="short">The acrostic of <span class="heb-inline">לכה דודי</span>.</span>
+  <span class="expanded"> Eight stanzas spell <span class="heb-inline">שלמה הלוי</span>; the poem has nine stanzas and a refrain. The lecturer added that the name <span class="heb-inline">אלקבץ</span> "was added a little later," a remark not explained in the recording.</span>
+  <a class="backref" href="#ref11" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn12">
+  <span class="short">R' Yosef Taitatzak.</span>
+  <span class="expanded"> Spelled <span class="heb-inline">טאיטאצאק</span> in the transcript. The lecturer says the Beis Yosef quotes him often. Alkabetz's wanderings (Portugal, Greece) are as the lecturer gave them; that Alkabetz was fifteen years older than the Arizal, and which of Alkabetz and the Ramak married the other's sister, were <strong>not checked</strong> (see Open Questions).</span>
+  <a class="backref" href="#ref12" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn13">
+  <span class="short">The Arizal and piyutim: Rav Chaim Vital; Magen Avraham 68.</span>
+  <span class="expanded"> The lecturer cites Rav Chaim Vital; the passage was <strong>not located</strong>. <strong>Verified</strong> (Sefaria) as a halachic source: Magen Avraham on Orach Chaim 68, <span class="heb-inline">האר"י ז"ל לא היה אומר פיוטים ופזמונים אלא מה שסדרו הראשונים</span>, such as the Kalir.</span>
+  <a class="backref" href="#ref13" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn14">
+  <span class="short">The first printing (1584); the fields of Tzfas.</span>
+  <span class="expanded"> The date 1584 is the lecturer's; place and edition were <strong>not checked</strong>. The description of the going-out is given by the lecturer in the name of Rav Chaim Vital; <strong>not located</strong>. <span class="heb-inline">חקל תפוחין קדישין</span> is a Zoharic term for the Shechinah.</span>
+  <a class="backref" href="#ref14" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn15">
+  <span class="short"><em>Manos HaLevi</em>.</span>
+  <span class="expanded"> The story of its composition as mishloach manos is the lecturer's. The first printing is usually given as Venice 1585; <strong>not checked</strong>. (An earlier draft gave the Hebrew year <span class="heb-inline">ש"ה</span>, which is 1545.)</span>
+  <a class="backref" href="#ref15" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn16">
+  <span class="short">The three <span class="heb-inline">בואי כלה</span>: Rav Chaim Vital.</span>
+  <span class="expanded"> As reported by the lecturer, with the reading of the three stages. <strong>Not located</strong> in Rav Chaim Vital. The Gemara (Shabbos 119a, Bava Kamma 32b; verified) has R' Yannai say <span class="heb-inline">בואי כלה</span> twice; the lecturer's attribution of three calls to R' Chanina does not match the Gemara's text.</span>
+  <a class="backref" href="#ref16" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn17">
+  <span class="short">Mishnah Berurah 262:10.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): <span class="heb-inline">שמהפכין פניהם לצד מערב</span> at <span class="heb-inline">בואי בשלום</span>; some go out to the courtyard. An earlier draft attributed this to the Rema on Orach Chaim 262, which (checked) does not mention turning.</span>
+  <a class="backref" href="#ref17" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn18">
+  <span class="short">Rema, Orach Chaim 261:2, 261:4; Mishnah Berurah 261:21, 261:31.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): Rema 261:2, <span class="heb-inline">ואם רוצה להקדים ולקבל עליו השבת מפלג המנחה ואילך הרשות בידו</span>; Rema 261:4, <span class="heb-inline">ולדידן הוי אמירת מזמור שיר ליום השבת כעניית ברכו לדידהו</span>; Mishnah Berurah 261:31, where <span class="heb-inline">לכה דודי</span> is said, its close <span class="heb-inline">הוי קבלת שבת ממש</span>; 261:21, <span class="heb-inline">שהאשה המדלקת נרות לשבת היא מקבלת שבת בהדלקה זו</span>. The lecturer attributed the Mizmor Shir rule to "the Shulchan Aruch"; it is the Rema's gloss.</span>
+  <a class="backref" href="#ref18" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn19">
+  <span class="short">R' Akiva Eiger on "Gut Shabbos."</span>
+  <span class="expanded"> As reported by the lecturer, with the practice of Reb Avraham Weissman. <strong>Not located:</strong> the place in R' Akiva Eiger's writings, and the Acharonim who question it.</span>
+  <a class="backref" href="#ref19" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn20">
+  <span class="short">Ramban on Shemos 20:8; Sefer HaBahir §182.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): the Ramban cites <span class="heb-inline">ספר הבהיר אות קפב</span> and writes <span class="heb-inline">הזכירה ביום והשמירה בלילה</span>. The Bahir (§182) itself reads <span class="heb-inline">זכור לזכר ושמור לכלה</span>; the day/night reading is the Ramban's. The attribution to R' Nechunya ben HaKanah is traditional; academic scholarship dates the work's redaction to twelfth-century Provence.</span>
+  <a class="backref" href="#ref20" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn21">
+  <span class="short">The Latin Bahir; Pico della Mirandola; Michelangelo.</span>
+  <span class="expanded"> The lecturer's account, from a book lent by his son; a participant mentioned Rabbi Saul Berman in the exchange, apparently as the source of a remark about the Sistine Chapel. Pico's engagement with Kabbalah is well documented (his <em>Conclusiones</em>, 1486). The identity of the translator, the Medici connection and the claim about Michelangelo were <strong>not checked</strong>; the last is a matter of art-historical interpretation.</span>
+  <a class="backref" href="#ref21" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn22">
+  <span class="short">The Rambam's responsum on Mizmor Shir.</span>
+  <span class="expanded"> As reported by the lecturer. <strong>Not located.</strong></span>
+  <a class="backref" href="#ref22" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn23">
+  <span class="short">Pirkei DeRabbi Eliezer 19; cf. Bereishis Rabbah 22:13.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): Pirkei DeRabbi Eliezer 19, <span class="heb-inline">בא יום השבת ונעשה סנגור לאדם הראשון</span> ... <span class="heb-inline">ובזכות יום השבת נצל אדם מדינה של גיהנם</span>, and Adam <span class="heb-inline">התחיל משורר ומזמר ליום השבת</span>. Bereishis Rabbah 22:13 has Adam say Mizmor Shir in another setting, after learning <span class="heb-inline">כחה של תשובה</span> from Kayin. Rashi on Tehillim 92:1 (checked) explains the psalm as speaking of <span class="heb-inline">העולם הבא שכולו שבת</span>. The words <span class="heb-inline">זוהי קדושתי? זוהי מנוחתי?</span> are the lecturer's telling; the lecturer called the source "a Midrash Ne'elam" on Tehillim 92.</span>
+  <a class="backref" href="#ref23" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn24">
+  <span class="short">Dancing at Kabbalas Shabbos; the <span class="heb-inline">שירה/זמרה</span> remez.</span>
+  <span class="expanded"> The Gemara reading the lecturer cited is not clear in the recording; <strong>not located</strong>. For dancing before a bride, Kesubos 16b–17a (<strong>verified</strong>, Sefaria): <span class="heb-inline">כיצד מרקדין לפני הכלה</span>, and R' Yehudah bar Ilai, who took <span class="heb-inline">בד של הדס</span> and danced before the bride. The remez is reported by the lecturer <span class="heb-inline">בשם אומר</span>.</span>
+  <a class="backref" href="#ref24" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn25">
+  <span class="short">Tehillim 93:1; <span class="heb-inline">עוטה אור כשלמה</span>.</span>
+  <span class="expanded"> <span class="heb-inline">עוטה אור כשלמה</span> is Tehillim 104:2. The Midrash on the Holy One's "Shabbos garments" is the lecturer's report; <strong>not located</strong>. The lecturer connected it to a phrase of the Shabbos morning prayers (<span class="heb-inline">ערך אותה ליום המנוחה</span>), not clearly audible.</span>
+  <a class="backref" href="#ref25" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn26">
+  <span class="short">The Kaddish after Kabbalas Shabbos and yahrzeit.</span>
+  <span class="expanded"> The answer is reported from "Yehudah" (in another transcript, "Yudel, who's in this group") with a mention of the Mishnah Berurah. <strong>Not located</strong> in the Mishnah Berurah.</span>
+  <a class="backref" href="#ref26" title="Return to text">&#x21A9;</a>
+</li>
+</ol>
+</section>
+
+<section class="mareh openq">
+<h2>Editorial Notes &nbsp;&middot;&nbsp; Open Questions</h2>
+<ol>
+<li>Where in the <em>Eliyah Rabbah</em> is R' Itzik HaDarshan's sign, and which year did the lecturer mean by "this year" (3 Shevat 5786 fell on a Wednesday by computation) (note 1)?</li>
+<li>Where does R' Akiva Eiger state the stringency on "Gut Shabbos," and which Acharonim dispute it (note 19)?</li>
+<li>Where does Rav Chaim Vital require three <span class="heb-inline">בואי כלה</span>, describe the fields of Tzfas, and record that the Arizal said no piyutim (notes 13, 14, 16)?</li>
+<li>Which sefer gives the <span class="heb-inline">נפש</span> gematria of the six psalms, and where are the <span class="heb-inline">רוח</span> and <span class="heb-inline">נשמה</span> received (note 8)?</li>
+<li>Was Alkabetz fifteen years older than the Arizal, and did Alkabetz marry the Ramak's sister or the Ramak Alkabetz's (note 12)?</li>
+<li>Who was the Bahir's Latin translator, and what is the evidence for the Medici link and for Michelangelo's knowledge of it (note 21)?</li>
+<li>Where is the Rambam's responsum on Mizmor Shir before Maariv (note 22), and which Gemara reading speaks of dancing at Kabbalas Shabbos (note 24)?</li>
+<li>Which Midrash speaks of the Holy One's Shabbos garments (note 25)?</li>
+<li>Who ruled that the Kaddish belongs to the Friday yahrzeit, the Mishnah Berurah or a member of the group (note 26)?</li>
+<li>Why does the groom not go out at the third <span class="heb-inline">בואי כלה</span> (Section VIII)?</li>
+</ol>
+</section>
+
+<footer>
+  Sefer Edition of Rabbi Ephrati's discourse on Kabbalas Shabbos, 5 Adar 5786. The edition follows the discourse from the Talmudic going-out and the Rambam through the Tzfas liturgy to the halachah of acceptance and the Kaddish; presents the lecturer's reports as reports and the participants' contributions as theirs; and records his uncertainties as he stated them.
+</footer>
+
+</body>
+</html>
