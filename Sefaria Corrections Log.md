@@ -1098,3 +1098,94 @@ Modified: final MM/2025-11-10 — תחנון, נפילת אפים, and the Origi
 - **Total:** 49 footnotes. 18 VERIFIED (fully or partly: fn2, 3, 5, 10, 12, 18, 21, 22, 24, 27, 28, 29, 31, 35, 38, 40, 44, 49), 10 CORRECTED (fn4 R' Yehudah ben Bava wording; fn7 Aruch HaShulchan HeAsid→OC 417:7; fn11 Sanhedrin 10b→11b; fn13 calendar dates; fn19 RAE answer is the Rav's (body reworded); fn30 SA 122:2 order; fn32 Yerushalmi/Bavli 12b/SA 288:9 sorted; fn33 Tosafos 48b ד"ה מתחיל בנחמה; fn37 MB 215:14 without the Name; fn41 Megillah 13a wording; plus one-word fixes in fn2, fn29 and fn40 reworded), 19 UNCERTAIN/not checkable (fn1, 6, 8, 9, 14, 15, 16, 17, 20, 23, 25, 26, 34, 36, 42, 43, 45, 47, 48), 2 not sources (fn39, 46). Not on Sefaria: Seder Rav Amram, Levush OC, Sha'ar HaTziyun, Sefer HaIbbur, Minchas Elazar, Worms minhagim. Body text changed in Section VI (Rabbi Akiva Eiger's answer attributed to the Rav). Hebrew date 12 Kislev 5787 is computed. Modified: final MM/2026-11-22 — שבת מברכים and ברכת החודש — Hillel's Calendar, the Prayer of Rav, and a Typesetter's Zayin.html (backup at ~/tmpbuild/wk1122/en-pre-sefaria.html).
 
 ---
+
+## 2026-11-26 — הלכות חנוכה and פרסומי ניסא — The Rivash, the Talmidim of the Gra, and a Glass Box from Yerushalayim
+
+- **fn1 (dedication; names)** — **UNCERTAIN**: not a Sefaria matter. The names differ between the two transcripts. Hebrew date 16 Kislev 5787 is computed.
+- **fn2 (bris; Rav Tzadok HaKohen)** — **UNCERTAIN**: not a Sefaria matter.
+- **fn3 (Pesachim 6a; SA OC 429:1; MB 429:1)** — **CORRECTED** (wording + body): the baraisa is on Pesachim 6a and the Moshe/Pesach Sheni source is on 6b. SA 429:1 reads "שואלים בהלכות פסח קודם לפסח שלשים יום", without ודורשין. MB 429:1 does not extend the thirty days to all festivals ("החיוב שלשים יום הוא רק בפסח"; "די באיזה ימים קודם"). Expanded note fixed; bracket added in the body.
+- **fn4 (Pnei Yehoshua; R' Shlomo Kluger)** — **VERIFIED** (partly): Pnei Yehoshua Megillah 4a (on Rashi ד"ה שואלין ודורשין), "בחנוכה נמי מצוה לשאול ולדרוש מענינו של יום". It gives no thirty-day period for Chanukah. R' Shlomo Kluger not on Sefaria.
+- **fn5 (Mishnah BK 6:6 / 62b)** — **VERIFIED**: "רבי יהודה אומר, בנר חנוכה פטור"; the Mishnah opens BK 62b.
+- **fn6 (Shabbos 21b baraisa)** — **VERIFIED**: the baraisa and "עד שתכלה רגל מן השוק" are on 21b. "נר חנוכה עדיף משום פרסומי ניסא" is on 23b.
+- **fn7 (Rashi/Tosafos 21b, courtyard)** — **CORRECTED** (detail): Tosafos "אבל אם יש חצר לפני הבית מצוה להניח על פתח חצר" **VERIFIED**. But Rashi (ד"ה מבחוץ) also says "ולא ברה"ר אלא בחצרו", whereas the note had Rashi at the house door. SA 671:5 (courtyard) **VERIFIED**.
+- **fn8 (Shabbos 45a + Rashi; Gittin)** — **CORRECTED** (detail): Rashi 45a gives two explanations, "והם גזרו שלא להדליק" and "ביום חגם אין מניחין לדלוק אור אלא בבית ע"ז". Rashi 21b ד"ה הסכנה gives the festival reason. The Chabar taking away the lamp is Gittin 16b–17a ("שקלה לשרגא מקמייהו"), which matches the Rav. Expanded note tightened.
+- **fn9 (SA OC 671:5)** — **VERIFIED**: "ובשעת הסכנה שאינו רשאי לקיים המצוה מניחו על שלחנו ודיו".
+- **fn10 (public menorahs 1974/1979)** — **UNCERTAIN**: historical, not Sefaria.
+- **fn11 (Rambam Chanukah 4:12)** — **VERIFIED**.
+- **fn12 (Shabbos 21b; Rema 673:1)** — **CORRECTED** (detail): Rema 673:1 "ומיהו שמן זית מצוה מן המובחר" gives no reason. The reason "לפי שבו היה הנס" is Kol Bo 44, which the Rema cites. Expanded and short notes fixed. 21b **VERIFIED**; SA 671:2 not checked.
+- **fn13 (sifrei machshavah)** — **UNCERTAIN**: no source named.
+- **fn14 (היכרא לבני ביתו)** — **CORRECTED** (source): the phrase is not in Tosafos 21b. It is in Rema 671:7 ("אין היכר רק לבני הבית"), Kol Bo 44 ("וליכא היכרא אלא לבני הבית") and Rivash 111 ("פרסומי ניסא כי אם לבני ביתו לבד"). Expanded note fixed.
+- **fn15 (news)** — **UNCERTAIN**: not Sefaria.
+- **fn16 (Bondi story)** — **UNCERTAIN**: not Sefaria.
+- **fn17 (Tarmuda'i + Rashi)** — **VERIFIED**: Rashi "שם אומה מלקטי עצים דקים ומתעכבין בשוק עד שהולכים בני השוק לבתיהם".
+- **fn18 (Rivash)** — **VERIFIED**: Shu"t HaRivash 111, "וכיון שעתה שיד האומות תקפה עלינו". The teshuvah's question is about lighting in shul. Short citation now gives siman 111.
+- **fn19 (Rav Yaakov Kamenetsky)** — **UNCERTAIN**: oral.
+- **fn20 (Satmar Rav)** — **UNCERTAIN**: oral.
+- **fn21 (Shmuel I 15:29)** — **VERIFIED**. Slogan attribution **UNCERTAIN**.
+- **fn22 (Vayikra 18:3; YD 178:1)** — **VERIFIED**.
+- **fn23 (Kol Bo 44)** — **VERIFIED**: "וכתבו מקצת הגאונים ז"ל דבזמן הזה שמדליקין מבפנים מפני חשש שמא יכבוה הגוים הדרים בינינו", brought in the name of Geonim. Kol Bo's provenance (Provence, not Germany) **UNCERTAIN**, historical.
+- **fn24 (Rema 671:7)** — **CORRECTED** (wording + body): the Rema reads "ומיהו בזמן הזה שכולו מדליקין בפנים ואין היכר לבני רשות הרבים כלל"; "נהגו כל ישראל בכל מקום" is the Rav's paraphrase. Bracket with the Rema's words added in the body.
+- **fn25 (Or Zarua; Ittur)** — **CORRECTED** (location + body): Or Zarua Hilchos Chanukah is vol. 2, simanim 321–328. In 323 he writes "והאידנא דליכא סכנה לא ידענא מאי טעמא אין אנו מדליקין בחצירות", with no כיון שנהגו (simanim 321–324 checked). Bracket added in the body. Ittur **UNCERTAIN**.
+- **fn26 (SA OC 670:1; half hour)** — **CORRECTED** (detail): 670:1 "ונוהגות הנשים שלא לעשות מלאכה בעוד שהנרות דולקות". The half hour is MB 670:4 ("כחצי שעה"). Expanded note fixed; the Rema was not checked.
+- **fn27 (Gra's talmidim aliyah)** — **UNCERTAIN**: historical.
+- **fn28 (Rema OC 128:44)** — **VERIFIED**: "נהגו בכל מדינות אלו שאין נושאין כפים אלא בי"ט". The Gra attribution **UNCERTAIN**.
+- **fn29 (Perushim lighting outdoors)** — **UNCERTAIN**.
+- **fn30 (Maharil Diskin, Chazon Ish, Brisker Rav)** — **UNCERTAIN**: biographical.
+- **fn31 (Shabbos 22a; Menachos 43b)** — **VERIFIED**. Arizal **UNCERTAIN**.
+- **fn32 (Rav Ehrenberg)** — **UNCERTAIN**: Dvar Yehoshua is not on Sefaria.
+- **fn33 (משעת הסכנה ואילך)** — **CORRECTED** (wording + body): not in Shabbos 21b ("ובשעת הסכנה מניחה על שלחנו ודיו"). Kesubos 3b reads "ומסכנה ואילך", not "משעת הסכנה ואילך". Short and expanded notes fixed; bracket added in the body.
+- **fn34 (congregant's objection)** — **UNCERTAIN**: garbled.
+- **fn35 (Mishnah Kesubos 1:1)** — **VERIFIED**.
+- **fn36 (Kesubos 3b)** — **CORRECTED** (wording): Rabbah, "דאמרי: בתולה הנשאת ביום הרביעי תיבעל להגמון תחילה" (no גזרו). "ומסכנה ואילך נהגו העם לכנוס בשלישי, ולא מיחו בידם חכמים". Short and expanded notes fixed.
+- **fn37 (Rav Elyashiv)** — **UNCERTAIN**.
+- **fn38 (Beitzah 4b; Orchos Chaim)** — **VERIFIED**: "זימנין דגזרו המלכות גזירה ואתי לאקלקולי". Bracket added after the Rav's "דילמא אתי מלכות". Orchos Chaim **UNCERTAIN**.
+- **fn39 (Rav Elyashiv vs Rav Ehrenberg)** — **UNCERTAIN**.
+- **fn40 (Rav Asher Weiss lighting both)** — **UNCERTAIN**: congregant's report.
+- **fn41 (Aruch HaShulchan, climate)** — **VERIFIED** (location supplied): AH OC 671:24, "ימי סגריר, גשם ושלג ורוחות חזקים". Short citation now 671:24.
+- **fn42 (Ritva via Aruch HaShulchan)** — **CORRECTED** (attribution + body): AH 671 (all se'ifim) does not cite the Ritva. 671:24 says that although there is no danger it is almost impossible "אם לא להסגירם בזכוכית. וכולי האי לא אטרחוהו רבנן". Bracket added in the body. Ritva could not be fetched.
+- **fn43 (Yaavetz)** — **VERIFIED**: She'ilas Yaavetz I:149, lighting in a glass lantern because of wind, with proof from the עששית; "וגם טורח רב יש בדבר והוצאה מרובה". "לא רצו להטריח" is a paraphrase (cf. AH "לא אטרחוהו רבנן").
+- **fn44 (Shabbos 23a עששית)** — **VERIFIED**.
+- **fn45 (Sukkah 26a; Minchas Asher)** — **VERIFIED**: "מצטער פטור מן הסוכה". Minchas Asher **UNCERTAIN**, not on Sefaria.
+- **fn46 (AH, glass)** — **VERIFIED**: 671:24 "דבזה לא יהיה היכר למצוה כל כך". Tinted-glass Acharonim **UNCERTAIN**.
+- **fn47 (Tosefta, Darkhei Emori)** — **CORRECTED** (detail + body): Tosefta Shabbos 7:10 (Sefaria), "והנותנת ברזא בין האפרוחים … אם מפני הרעמים ואם מפני הברק הרי זה מותר". It speaks of chicks only, not rods on homes or coops. Bracket added in the body. Shabbos 67b has no such case.
+- **fn48 (Vayikra 19:32; YD 244)** — **VERIFIED**: 244:1 rising before a chacham and a שיבה; 244:2 "משיגיע לתוך ארבע אמותיו"; Kiddushin 33a, ארבע אמות.
+- **fn49 (Kiddush Levanah through a window)** — **CORRECTED** (location): MB 426:21 (not 426:13) says not under a roof, and through a window only if one cannot go out; Rema 426:4 "ואין מקדשין הלבנה תחת הגג". Maharshal **UNCERTAIN**, not cited there.
+- **fn50 (Tiferes Yisrael; Rogatchover)** — **UNCERTAIN**.
+- **fn51 (SA OC 139:3)** — **VERIFIED** (partly): "אסור לקרות אפי' אות אחת שלא מן הכתב" (blind reader). The consensus on glasses **UNCERTAIN**.
+- **fn52 (Shabbos 22a–23a; SA 675:1)** — **CORRECTED** (detail): 22a above twenty amos פסולה, 22b הדליקה בפנים והוציאה, and 23a הדלקה עושה מצוה are **VERIFIED**. SA 675:1 has inside→outside and holding it, but no twenty amos. Expanded note fixed; the lowering case is the Rav's application.
+- **fn53 (Maharil Diskin's box)** — **UNCERTAIN**: no written source.
+- **fn54 (Chasam Sofer?)** — **UNCERTAIN**: garbled.
+- **fn55 (Avos 5:5; Yoma 21b)** — **VERIFIED**: "ולא נצחה הרוח את עמוד העשן"; Yoma 21b, the five things absent in the second Temple.
+- **fn56 (Munkatcher and Herzl)** — **UNCERTAIN**: oral.
+- **fn57 (Rav Teichtal)** — **UNCERTAIN** (historical): the Rav said he died in 1944; conventionally January 1945 (Shevat 5705). Eim HaBanim Semeichah was printed in Budapest in 1943. Not a Sefaria matter; body unchanged.
+- **fn58 (descendants; R' Brandsdorfer)** — **UNCERTAIN**.
+- **fn59 (Mishneh Sachir)** — **UNCERTAIN**: not on Sefaria.
+- **fn60 (Or Zarua, demographics)** — **UNCERTAIN**: not in Or Zarua II:321–324.
+- **fn61 (Eichah Rabbah; Yerushalmi Sukkah 5:1)** — **VERIFIED**: Eichah Rabbah 1:45, טרכינוס (Trajan), born "בליל תשעה באב", and the English edition has "the baby died on Hanukkah". Yerushalmi Sukkah 5:1 has a son born on 9 Av and a daughter who died on Chanukah, "והדליקו נירות". Bracket "[the Midrash names Trajan]" added after the Rav's "Adrianus".
+- **fn62 (Bnei Yissaschar; Sfas Emes)** — **UNCERTAIN**: no maamar given; not checked.
+- **fn63 (Rebbe Reb Bunim)** — **UNCERTAIN**: oral.
+- **fn64 (Sfas Emes / Kozhnitzer Maggid)** — **UNCERTAIN**: no location.
+- **Total:** 64 footnotes.
+  - 23 VERIFIED (fully or partly): fn4, 5, 6, 9, 11, 17, 18, 21, 22, 23, 28, 31, 35, 38, 41, 43, 44, 45, 46, 48, 51, 55, 61.
+  - 14 CORRECTED:
+    - fn3 SA 429:1 wording and MB 429:1 (body bracket)
+    - fn7 Rashi also says courtyard
+    - fn8 Rashi 45a/21b, Gittin
+    - fn12 olive-oil reason is the Kol Bo's
+    - fn14 היכרא לבני ביתו is not Tosafos
+    - fn24 Rema 671:7 wording (body bracket)
+    - fn25 Or Zarua II:323 "לא ידענא" (body bracket)
+    - fn26 half hour is MB 670:4
+    - fn33 משעת הסכנה ואילך → Kesubos "ומסכנה ואילך" (body bracket)
+    - fn36 Kesubos 3b wording
+    - fn42 AH does not cite the Ritva (body bracket)
+    - fn47 Tosefta 7:10, chicks only (body bracket)
+    - fn49 MB 426:21
+    - fn52 SA 675:1 has no twenty amos
+  - 27 UNCERTAIN/not checkable: fn1, 2, 10, 13, 15, 16, 19, 20, 27, 29, 30, 32, 34, 37, 39, 40, 50, 53, 54, 56, 57, 58, 59, 60, 62, 63, 64.
+  - Not on Sefaria or not reachable: Shu"t R' Shlomo Kluger, Ittur, Dvar Yehoshua, Mishneh Sachir, Minchas Asher, Ritva on Shabbos (fetch error).
+  - Body text changed: 8 bracketed clarifications (fn3, 24, 25, 33, 38, 42, 47, 61). The Rav's words are kept.
+  - Short citations updated: fn12, 18, 33, 36, 41, 46, 47, 49.
+  - Modified: final MM/2026-11-26 — הלכות חנוכה and פרסומי ניסא — The Rivash, the Talmidim of the Gra, and a Glass Box from Yerushalayim.html (backup at ~/tmpbuild/wk1126/en-pre-sefaria.html).
+
+---

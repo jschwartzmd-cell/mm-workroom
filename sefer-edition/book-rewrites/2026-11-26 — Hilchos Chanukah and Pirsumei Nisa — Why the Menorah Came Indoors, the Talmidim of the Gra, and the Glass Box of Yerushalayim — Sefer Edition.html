@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Hilchos Chanukah and Pirsumei Nisa — Why the Menorah Came Indoors, the Talmidim of the Gra, and the Glass Box of Yerushalayim — Sefer Edition</title>
+<style>
+  :root{
+    --blue:#1e3a8a;
+    --blue-soft:#2c5282;
+    --gold:#b8860b;
+    --gold-soft:#d4a017;
+    --ink:#1a1a1a;
+    --paper:#fdfaf3;
+    --rule:#c9a227;
+  }
+  *{box-sizing:border-box}
+  body{
+    font-family:"Georgia","Iowan Old Style","Times New Roman",serif;
+    background:var(--paper);
+    color:var(--ink);
+    max-width:820px;
+    margin:40px auto;
+    padding:0 28px 60px 28px;
+    line-height:1.7;
+    font-size:17px;
+  }
+  header.title{
+    text-align:center;
+    border-top:3px double var(--gold);
+    border-bottom:3px double var(--gold);
+    padding:22px 10px;
+    margin-bottom:36px;
+    background:linear-gradient(180deg,rgba(184,134,11,0.05),rgba(30,58,138,0.05));
+  }
+  header.title h1{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:isolate;
+    text-align:center;
+    color:var(--blue);
+    font-size:30px;
+    line-height:1.35;
+    margin:0 0 8px 0;
+    font-weight:700;
+  }
+  header.title .english-title{
+    font-family:"Georgia","Times New Roman",serif;
+    color:var(--gold);
+    font-size:15px;
+    font-style:italic;
+    margin-top:4px;
+  }
+  header.title .sub{
+    color:var(--gold);
+    font-size:14px;
+    font-style:italic;
+    letter-spacing:0.5px;
+    margin-top:6px;
+  }
+  header.title .date{
+    margin-top:10px;
+    color:var(--blue-soft);
+    font-size:13px;
+  }
+  .dedication{
+    text-align:center;
+    font-style:italic;
+    color:var(--blue-soft);
+    font-size:15px;
+    margin-bottom:34px;
+    padding:10px 0;
+    border-bottom:1px solid var(--rule);
+  }
+  h2{
+    color:var(--blue);
+    font-size:22px;
+    margin-top:40px;
+    margin-bottom:6px;
+    padding-bottom:6px;
+    border-bottom:2px solid var(--gold);
+    font-variant:small-caps;
+    letter-spacing:0.4px;
+  }
+  h3{
+    color:var(--gold);
+    font-size:18px;
+    margin-top:26px;
+    margin-bottom:4px;
+    font-style:italic;
+  }
+  .lead{
+    font-style:italic;
+    color:#444;
+    border-left:3px solid var(--gold);
+    padding:4px 14px;
+    margin:18px 0 26px 0;
+    background:rgba(184,134,11,0.04);
+  }
+  .heb{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:isolate;
+    color:var(--blue);
+  }
+  .heb-inline{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:embed;
+  }
+  em.term{font-style:italic;color:#2a2a2a;}
+  blockquote{
+    border-left:4px solid var(--blue);
+    background:rgba(30,58,138,0.04);
+    margin:18px 0;
+    padding:10px 18px;
+    color:#222;
+  }
+  blockquote .heb{font-size:19px;line-height:1.9;}
+  blockquote .trans{margin-top:8px;font-style:italic;color:#444;}
+  blockquote .source{margin-top:6px;font-size:13.5px;color:var(--gold);font-style:normal;}
+  .pullquote{
+    border:1px solid var(--gold);
+    padding:14px 18px;
+    margin:18px 0;
+    background:rgba(184,134,11,0.06);
+    border-radius:4px;
+  }
+  ul,ol{margin:8px 0 14px 22px;}
+  li{margin:4px 0;}
+  .mareh{
+    margin-top:50px;
+    border-top:3px double var(--gold);
+    padding-top:18px;
+  }
+  .mareh h2{text-align:center;border-bottom:none;margin-top:0;}
+  .mareh ol{margin:0 0 0 24px;list-style:decimal;}
+  .mareh li{margin:12px 0;padding-left:4px;}
+  .mareh li .short{font-weight:600;color:var(--blue);}
+  .mareh li .expanded{color:#2a2a2a;}
+  .mareh li .backref{color:var(--gold);text-decoration:none;margin-left:6px;font-size:0.85em;}
+  .mareh li .backref:hover{text-decoration:underline;}
+  .footnote-ref{color:var(--gold);text-decoration:none;font-size:0.85em;vertical-align:super;}
+  .footnote-ref:hover{text-decoration:underline;}
+  .divider{text-align:center;color:var(--gold);margin:30px 0;letter-spacing:8px;}
+  footer{margin-top:50px;text-align:center;color:#666;font-size:13px;font-style:italic;}
+  @media print{
+    body{max-width:none;margin:0;padding:18mm;font-size:12pt;}
+    .mareh{page-break-before:always;}
+    a.footnote-ref{color:#000;}
+  }
+
+  table.syn{width:100%;border-collapse:collapse;font-size:14px;margin:18px 0}
+  table.syn th{background:var(--blue);color:#fff;padding:7px 8px;text-align:left;font-size:12.5px}
+  table.syn td{padding:7px 8px;border-bottom:1px solid #e4dcc8;vertical-align:top}
+  .callout{background:#fbf4dd;border:1px solid var(--gold-soft);border-radius:6px;padding:12px 18px;margin:22px 0}
+  .callout .label{display:block;font-variant:small-caps;letter-spacing:.12em;color:var(--gold);font-size:.85rem;margin-bottom:6px}
+  .openq ol{margin:0 0 0 24px}
+  .dedication{text-align:center;font-style:italic;color:var(--blue-soft);font-size:15px;margin-bottom:30px;padding:10px 0;border-bottom:1px solid var(--rule)}
+  .confirm{color:#8a1c1c;font-style:normal;font-size:.88em}
+  em.term{font-style:italic}
+  blockquote .heb strong{color:var(--gold)}
+</style>
+</head>
+<body>
+
+<header class="title">
+  <h1 dir="rtl">הִלְכוֹת חֲנֻכָּה וּפִרְסוּמֵי נִיסָּא — מַדּוּעַ נִכְנְסָה הַמְּנוֹרָה לַבַּיִת, תַּלְמִידֵי הַגְּרָ״א, וְתֵבַת הַזְּכוּכִית שֶׁל יְרוּשָׁלַיִם</h1>
+  <div class="english-title">Hilchos Chanukah and Pirsumei Nisa — Why the Menorah Came Indoors, the Talmidim of the Gra, and the Glass Box of Yerushalayim</div>
+  <div class="sub">A Study in Halachah and History &mdash; From <em class="term">al pesach beiso mi’bachutz</em> (<span class="heb-inline">על פתח ביתו מבחוץ</span>) to Rav Teichtal’s Question: For Whom Is the Miracle Publicized?</div>
+  <div class="date">16 Kislev 5787 &nbsp;&middot;&nbsp; Sefer Edition</div>
+</header>
+
+<p class="dedication">This discourse is dedicated <span class="heb-inline">לעילוי נשמת</span> Menachem Mendel ben Yosef Binyamin (<span class="heb-inline">מנחם מענדל בן יוסף בנימין</span>), Aharon Yitzchak ben Tzvi Hirsh (<span class="heb-inline">אהרן יצחק בן צבי הירש</span>), and Beila Zlata bas Kalman (<span class="heb-inline">בילא זלאטא בת קלמן</span>), parents and grandparents whose <em class="term">yahrzeits</em> (<span class="heb-inline">יארצייטן</span>) fall very close to one another. In their merit (<em class="term">zechus</em> (<span class="heb-inline">זכות</span>)) we are <span class="heb-inline">מליץ יושר</span>; may every blessing said and every word of Torah learned, and the bond of friends who learn together (<span class="heb-inline">דיבוק חברים</span>), be for the elevation of their souls, <span class="heb-inline">תהא נשמתם צרורה בצרור החיים</span>.<a class="footnote-ref" id="ref1" href="#fn1">[1]</a></p>
+
+<p class="lead">The Gemara’s instruction is plain: the Chanukah light is placed at the doorway of the house, on the outside, so that every passer-by will see it and remember the miracle. Only in a time of danger, <em class="term">b’sha’as ha’sakanah</em> (<span class="heb-inline">בשעת הסכנה</span>), may it be set on the table indoors. For nearly two thousand years almost the whole of Israel has lit indoors, and in the lands of the dispersion it does so still, though no one fears that a lamp in the doorway will bring harm. This chapter asks why. The answers span eight or nine centuries and many lands. The Rivash (<span class="heb-inline">ריב״ש</span>) says that the nations still rule over us. The Kol Bo (<span class="heb-inline">כל בו</span>), in the name of some of the Geonim, says that the Gentiles would put the lights out. The Rema (<span class="heb-inline">רמ״א</span>) records simply that in our time everyone lights inside. The Or Zarua (<span class="heb-inline">אור זרוע</span>) confesses, <span class="heb-inline">לא ידענא מאי טעמא</span>, “I do not know why.” Then, in Eretz Yisrael (<span class="heb-inline">ארץ ישראל</span>), the talmidim of the Vilna Gaon (<span class="heb-inline">הגר״א</span>) carried the menorah back out to the street. A great posek of Tel Aviv ruled that those who light outside have not fulfilled the mitzvah at all, and Rav Elyashiv rejected the ruling. The Aruch HaShulchan (<span class="heb-inline">ערוך השלחן</span>) points to the wind and the snow, the Yaavetz (<span class="heb-inline">יעב״ץ</span>) to a lantern, and Rav Yehoshua Leib Diskin built a sealed box of glass so that the lighting itself would be kosher. At the end stands Rav Yissachar Shlomo Teichtal, who turns the question around: for whom was the miracle ever meant to be publicized? The chapter closes with a lesson in <em class="term">drush</em> (<span class="heb-inline">דרוש</span>): in a time of spiritual danger, the light belongs first in the home.</p>
+
+<h2>Part One &middot; The Question</h2>
+
+<h2>I. Learning the Laws Before the Festival, and Halachah Through History</h2>
+
+<p>There is a halachah that many do not know: <em class="term">sho’alin v’dorshin</em> (<span class="heb-inline">שואלין ודורשין</span>), one asks and expounds the laws of a festival before it arrives. The Gemara states it for Pesach (<span class="heb-inline">פסח</span>), thirty days before the festival, and the Shulchan Aruch (<span class="heb-inline">שולחן ערוך</span>) codifies it there.<a class="footnote-ref" id="ref2" href="#fn2">[2]</a> Whether the thirty days apply to the other festivals is disputed. The Mishnah Berurah (<span class="heb-inline">משנה ברורה</span>) cites views that the thirty-day obligation is for Pesach alone, and that for the other festivals it suffices to begin a few days before (<span class="heb-inline">די באיזה ימים קודם</span>), while on the festival itself all agree that its laws must be studied. Some Acharonim (<span class="heb-inline">אחרונים</span>), among them the Pnei Yehoshua (<span class="heb-inline">פני יהושע</span>) and, as the author cited him, Rav Shlomo Kluger (<span class="heb-inline">ר׳ שלמה קלוגר</span>), extend the duty of inquiry to Chanukah (<span class="heb-inline">חנוכה</span>) and Purim (<span class="heb-inline">פורים</span>) as well: though these festivals are only rabbinic, <span class="heb-inline">מדרבנן</span>, there is an <em class="term">inyan</em> (<span class="heb-inline">ענין</span>) of preparing for them. The Pnei Yehoshua writes that on Chanukah too <span class="heb-inline">מצוה לשאול ולדרוש מענינו של יום</span>, but he does not fix a thirty-day period for it.<a class="footnote-ref" id="ref3" href="#fn3">[3]</a> This discourse was given on the sixteenth of Kislev, a little over a week before the first light; its timing fits the Mishnah Berurah’s “a few days before” well.</p>
+
+<p>The subject is approached through a method that runs through all of the author’s work: to study halachah through the lens of Jewish history. A law may stand in one form in the days of Chazal (<span class="heb-inline">חז״ל</span>) and through the generations of the Savoraim (<span class="heb-inline">סבוראים</span>) and the Geonim (<span class="heb-inline">גאונים</span>), and then, in the days of the Rishonim (<span class="heb-inline">ראשונים</span>) and often of the early Acharonim, take on new forms and new shapes. When that happens, one is obliged to ask why. The change troubles many of the Acharonim, and it is important to specify, to pinpoint, and to be precise about what triggered it. The placement of the Chanukah light is a case in point.</p>
+
+<h2>II. The Baraisa: Al Pesach Beiso Mi’bachutz</h2>
+
+<p>There is very little Gemara on Chanukah. There is no tractate of Mishnah for it, only a single Mishnah in Bava Kamma (<span class="heb-inline">בבא קמא</span>) that mentions the Chanukah light in passing, and in the Bavli only two or three pages in Tractate Shabbos (<span class="heb-inline">שבת</span>).<a class="footnote-ref" id="ref4" href="#fn4">[4]</a> There, on daf 21b, the <em class="term">baraisa</em> (<span class="heb-inline">ברייתא</span>) reads:</p>
+
+<blockquote>
+<div class="heb">תָּנוּ רַבָּנַן: נֵר חֲנֻכָּה מִצְוָה לְהַנִּיחָהּ עַל פֶּתַח בֵּיתוֹ מִבַּחוּץ. אִם הָיָה דָּר בַּעֲלִיָּה, מַנִּיחָהּ בַּחַלּוֹן הַסְּמוּכָה לִרְשׁוּת הָרַבִּים. וּבִשְׁעַת הַסַּכָּנָה, מַנִּיחָהּ עַל שֻׁלְחָנוֹ וְדַיּוֹ.</div>
+<div class="trans">The Sages taught: It is a mitzvah to place the Chanukah light at the entrance of one’s house, on the outside. If he lived in an upper storey, he places it at the window adjoining the public domain. And in a time of danger, he places it on his table, and that suffices.</div>
+<div class="source">Shabbos 21b</div>
+</blockquote>
+
+<p>The <em class="term">takanah</em> (<span class="heb-inline">תקנה</span>) of Chazal was to light in order to publicize the miracle, <em class="term">pirsumei nisa</em> (<span class="heb-inline">פרסומי ניסא</span>): so that everyone who passes will see and say, “Tonight is Chanukah,” and remember the <em class="term">nes</em> (<span class="heb-inline">נס</span>). Its place, therefore, was <em class="term">al pesach beiso mi’bachutz</em> (<span class="heb-inline">על פתח ביתו מבחוץ</span>), outside the doorway.<a class="footnote-ref" id="ref5" href="#fn5">[5]</a></p>
+
+<p>What is meant by “outside”? In those days houses opened onto a shared courtyard, a <em class="term">chatzer</em> (<span class="heb-inline">חצר</span>), as is evident from many Mishnayos and Gemaros, and such courtyards may still be seen in parts of Eretz Yisrael. Many private homes opened onto the courtyard, and the courtyard had its own entrance to the <em class="term">reshus ha’rabim</em> (<span class="heb-inline">רשות הרבים</span>), the public domain. Does <span class="heb-inline">פתח ביתו</span> mean the door of one’s own home, or the gate of the courtyard onto the street? Rashi (<span class="heb-inline">רש״י</span>) and Tosafos (<span class="heb-inline">תוספות</span>) on the passage both speak of the courtyard: Rashi because the houses opened onto it, Tosafos ruling that where there is a courtyard before the house the light is placed at the courtyard’s entrance. The question is treated at length by the later Rishonim and the poskim, and it has many practical consequences (<span class="heb-inline">נפקא מינות הלכה למעשה</span>), but they are not the subject here.<a class="footnote-ref" id="ref6" href="#fn6">[6]</a></p>
+
+<p>One who lives upstairs, in an <em class="term">aliyah</em> (<span class="heb-inline">עלייה</span>), with no door onto the courtyard, places the menorah, the <em class="term">chanukiyah</em> (<span class="heb-inline">חנוכיה</span>) as it is called in Eretz Yisrael, at the window that faces the public domain, so that passers-by will see it. And in a time of danger, <span class="heb-inline">מניחה על שלחנו ודיו</span>: the menorah may stand on the table, and that suffices.</p>
+
+<h3>What was the danger?</h3>
+
+<p>This too is discussed by the Rishonim. It appears that in the time of the Gemara, and indeed already in the time of the Mishnah, since the source is a baraisa, there was a Persian cult, an <em class="term">avodah zarah</em> (<span class="heb-inline">עבודה זרה</span>), whose priests took away any lamp lit in the town that was not lit for their worship. The Gentiles were angered when Jews lit at their front doors or in their windows. The danger was a simple and real one, a <em class="term">sakanah</em> (<span class="heb-inline">סכנה</span>), perhaps even <em class="term">pikuach nefesh</em> (<span class="heb-inline">פיקוח נפש</span>). That is the plain meaning, the <em class="term">pshat</em> (<span class="heb-inline">פשט</span>), of the Gemara.<a class="footnote-ref" id="ref7" href="#fn7">[7]</a> And so the Shulchan Aruch rules, <span class="heb-inline">להלכה</span>, in <span class="heb-inline">סימן תרע״א</span>: in a time of danger the light is placed on the table, and that suffices.<a class="footnote-ref" id="ref8" href="#fn8">[8]</a></p>
+
+<h2>III. The Question: Is There a Sakanah Today?</h2>
+
+<p>Here is the great question. Is there any danger today in placing a menorah outside one’s door, or in a window? Why must it be inside the house?</p>
+
+<p>Chanukah has become the most visible Jewish festival throughout the world, and much of that is the work of the Lubavitcher Rebbe, who urged that menorahs be lit in public places everywhere. Chabad (<span class="heb-inline">חב״ד</span>) has, in a real sense, revolutionized how the festival is seen in exile, and even in Eretz Yisrael. Whatever one’s view of it, it is a portion, a <em class="term">shtikel</em> (<span class="heb-inline">שטיקל</span>), of pirsumei nisa.<a class="footnote-ref" id="ref9" href="#fn9">[9]</a></p>
+
+<p>But the question has troubled the Rishonim and the Acharonim alike. As far as can be seen, there is no danger whatsoever today. In Eretz Yisrael many people light outdoors. Why, then, does not every Jew in the Diaspora light outside the home, as the essential enactment, the <em class="term">ikar takanah</em> (<span class="heb-inline">עיקר תקנה</span>), of the mitzvah of the Chanukah light requires? The Rambam (<span class="heb-inline">רמב״ם</span>) writes: <span class="heb-inline">מצות נר חנוכה מצוה חביבה היא עד מאד</span>, the mitzvah of the Chanukah light is exceedingly beloved, and one must be careful in it so as to make the miracle known.<a class="footnote-ref" id="ref10" href="#fn10">[10]</a> Israel is meticulous, <em class="term">medakdek</em> (<span class="heb-inline">מדקדק</span>), in every stringency and every beautification of this mitzvah: olive oil (<span class="heb-inline">שמן זית</span>), the many fine points, <span class="heb-inline">מהדרין מן המהדרין</span>. No one settles for the minimum when it comes to Chanukah.<a class="footnote-ref" id="ref11" href="#fn11">[11]</a> Klal Yisrael (<span class="heb-inline">כלל ישראל</span>) is in love with this mitzvah, as the <em class="term">sefarim</em> (<span class="heb-inline">ספרים</span>) explain, because Chanukah is the miracle that has kept Israel alive and full of light through the long darkness of exile; Israel identifies with the miracle and with what it represents, the Oral Torah, <em class="term">Torah she’be’al peh</em> (<span class="heb-inline">תורה שבעל פה</span>). Chanukah has held Israel through many years of <em class="term">galus</em> (<span class="heb-inline">גלות</span>).<a class="footnote-ref" id="ref12" href="#fn12">[12]</a> Why, then, in the most fundamental detail of <span class="heb-inline">מצות הדלקת נר חנוכה</span>, is the ikar takanah set aside? Some light by a window, some by the door, but all indoors. Outside Eretz Yisrael, almost no one lights outdoors.</p>
+
+<h3>For whom is pirsumei nisa?</h3>
+
+<p>At this point one of those present, Reb Yitz, asked a question to which the chapter will return at its end: for whom is the pirsumei nisa? Read simply, the Gemara seems to mean anyone in the public domain, Jew and Gentile alike. When the light is set inside in a time of danger, for whom is the miracle publicized? Not for the Gentiles, and not even for the Jews of the street. It is only for the members of the household, the <em class="term">bnei ha’bayis</em> (<span class="heb-inline">בני הבית</span>): one’s wife and children, and perhaps a few guests. The essence of the mitzvah is reduced to five or six people, or a dozen or eighteen, instead of the hundreds or thousands who would pass by in the hours it burns. And it is reduced because, once, very long ago, there was a danger. Now there is none.<a class="footnote-ref" id="ref13" href="#fn13">[13]</a></p>
+
+<div class="callout">
+  <span class="label">The Menorah at Bondi Beach</span>
+  The author at once qualified his own “no danger.” On the first night of Chanukah a year earlier, at a public Chanukah gathering at Bondi Beach in Sydney, Jews were killed, <span class="heb-inline">השם ירחם</span>. A story told in Chabad, which the author had read in the news, concerns the family of one of the Chabad emissaries (<em class="term">shluchim</em> (<span class="heb-inline">שלוחים</span>)) there. After the attack the parents decided not to put up their large outdoor menorah that year: “Look what happened. We do not want to draw more terror to our home.” The author called the decision just and fair. The next morning their Christian neighbor from across the street knocked on the door and said: “We look forward the whole year to seeing the light in the Jewish homes. Please bring the menorah back.” The family repented of their hesitation and put up a larger and more beautiful menorah than before, “just to bring the light in. That is the pirsumei nisa.”<a class="footnote-ref" id="ref14" href="#fn14">[14]</a>
+</div>
+
+<h3>The Tarmuda’i</h3>
+
+<p>It was observed that the Gemara’s measure for the time of lighting, <em class="term">ad she’tichleh regel min ha’shuk</em> (<span class="heb-inline">עד שתכלה רגל מן השוק</span>), until the last feet have left the market, is explained as <em class="term">riglah d’Tarmuda’i</em> (<span class="heb-inline">ריגלא דתרמודאי</span>), the feet of the Tarmuda’i, and the Tarmuda’i were Gentiles. The Gemara thus seems to tie the publicity of the miracle to Gentile passers-by. The author answered that this is not compelling, <span class="heb-inline">מוכרח</span>: many Rishonim do not learn so, and it is only a <em class="term">siman</em> (<span class="heb-inline">סימן</span>), a marker of the hour, not a statement about the audience. Plainly, the publicity is for everyone.<a class="footnote-ref" id="ref15" href="#fn15">[15]</a> The question should trouble every Jew, and it has troubled the Rishonim and Acharonim for eight or nine hundred years. The answers that follow come from many lands, not from one region alone.</p>
+
+<h2>Part Two &middot; The Answers of the Rishonim</h2>
+
+<h2>IV. The Rivash: Yad Ha’umos Tekifah Aleinu</h2>
+
+<p>The Rivash, Rabbi Yitzchak bar Sheshes, was a Sefardi Rishon of the fourteenth century. In the author’s presentation he asks, in effect: what has happened to us? Why can we not light outside? There is no longer any danger; that era is over. His answer, which the author called a <em class="term">dochak</em> (<span class="heb-inline">דוחק</span>), a strained one, and which in the author’s reading the Rivash himself seems not fully satisfied with, is this: <span class="heb-inline">וכיון שעתה שיד האומות תקפה עלינו</span>, since now the hand of the nations is strong over us. Israel has no authority of its own; it lives in exile under the rule of others, and so the arrangement of the time of danger, the after-the-fact (<span class="heb-inline">בדיעבד</span>) way of lighting, has remained. The Rivash does not say that it is actually dangerous to light outside. He says that we are not in control. Perhaps in Eretz Yisrael, where Israel is in control, the mitzvah could be done as it was given.<a class="footnote-ref" id="ref16" href="#fn16">[16]</a></p>
+
+<div class="callout">
+  <span class="label">The Context of the Rivash: Lighting in the Synagogue</span>
+  The teshuvah of the Rivash (siman 111) is not, in fact, a question about the home. He was asked about the custom of lighting the Chanukah lights in the <em class="term">beis knesses</em> (<span class="heb-inline">בית הכנסת</span>), and he answers that it is a custom of the pious, <span class="heb-inline">מנהג ותיקין הוא משום פרסומי ניסא</span>, because at home, since the nations now rule over us, the light is kindled indoors, <span class="heb-inline">ואין כאן פרסומי ניסא כי אם לבני ביתו לבד</span>, and there is no publicity of the miracle except to the household alone. The indoor lighting is not his question; he takes it as given. What he explains is how Israel restored pirsumei nisa in another place: in the synagogue, before a public assembly. Seen this way, the history does not end with the menorah coming indoors. A new public lighting arose in its place, and that public was a congregation of Jews. This bears directly on the thesis of Rav Teichtal (Chapter XV), that the publicity of the miracle was always meant for Israel; the shul menorah of the Rishonim is pirsumei nisa addressed to Jews. The observation is the editor’s; it was not raised in the discourse.<a class="footnote-ref" id="ref17" href="#fn17">[17]</a>
+</div>
+
+<h3>Two attitudes to Jewish visibility in exile</h3>
+
+<p>The Rivash’s reason, the author suggested, may be understood through two stories about how visible a Jew ought to be among the nations. When the author was newly married and spent a Shabbos in Miami, he put on his <em class="term">tallis</em> (<span class="heb-inline">טלית</span>) to walk to shul, as people do in Brooklyn. His father-in-law (<span class="heb-inline">שווער</span>) stopped him: “No tallis.” He had a <em class="term">kabbalah</em> (<span class="heb-inline">קבלה</span>) from Rav Yaakov Kamenetsky (<span class="heb-inline">ר׳ יעקב קמנצקי</span>), <span class="heb-inline">זכר צדיק לברכה</span>, who said, on seeing a man walk in the street wrapped in his tallis on Shabbos: <span class="heb-inline">מען קען נישט ארויסשטעכן די אויגן פון דעם גוי</span>, “one may not poke out the eyes of the Gentile”; there is no need to be in his face. Perhaps Boro Park is different, the father-in-law said, but here one does not wear a tallis in the street. The author added that he does not know how relevant the instruction is today.<a class="footnote-ref" id="ref18" href="#fn18">[18]</a> Perhaps that is the idea behind the words of the Rivash: we do not light outside, deliberately. But today, the author held, it is impossible to make such a <em class="term">sevara</em> (<span class="heb-inline">סברא</span>).</p>
+
+<p>The opposite attitude is told of the Satmar Rav, <span class="heb-inline">זכותו יגן עלינו</span>. On his first Shabbos in America, in Williamsburg or Crown Heights (the author was not sure which), he walked in the street in <em class="term">shtreimel</em> (<span class="heb-inline">שטריימל</span>) and <em class="term">bekeshe</em> (<span class="heb-inline">בעקעשע</span>). At that time chassidim in America did not wear them. He was told: <span class="heb-inline">רבי, ס׳איז אמעריקע, מען קען נישט גיין מיט א שטריימל</span>, “Rebbe, this is America; one cannot go about in a shtreimel.” He answered: <span class="heb-inline">איך וועל אייך ווייזן</span>, “I will show you. The whole of Williamsburg will go in shtreimels and bekeshes.” And he was right: within a year or two everyone wore them, even people who had not worn them on Shabbos in the old country (<span class="heb-inline">היים</span>).<a class="footnote-ref" id="ref19" href="#fn19">[19]</a> Some <em class="term">gedolim</em> (<span class="heb-inline">גדולים</span>) held this view: one must be proud of who one is. Lubavitch too: one may not be lowly before the nations; today one must show <span class="heb-inline">נצח ישראל לא ישקר</span>. Other rabbanim did not share that approach. The well-known slogan was recalled: <span class="heb-inline">אמעריקע איז נישט אנדערש</span>, America is no different.<a class="footnote-ref" id="ref20" href="#fn20">[20]</a></p>
+
+<p>It was suggested that the reason might be <em class="term">chukas ha’goyim</em> (<span class="heb-inline">חוקת הגוים</span>): at Christmas the nations put up lights outside, and a Jew should not imitate them. The author did not accept that a public menorah transgresses the prohibition of <span class="heb-inline">ובחוקותיהם לא תלכו</span>. As a matter of outlook (<em class="term">hashkafah</em> (<span class="heb-inline">השקפה</span>)) he could hear it, but he was not satisfied with it as an answer.<a class="footnote-ref" id="ref21" href="#fn21">[21]</a></p>
+
+<h2>V. The Kol Bo: The Lights Put Out</h2>
+
+<p>A second answer is found in the Kol Bo, a work of the Rishonim from Christian Europe. The Kol Bo is anonymous; it is usually placed in Provence at the end of the thirteenth century or the beginning of the fourteenth. In the discourse it was placed in Ashkenaz, “I think somewhere in Germany,” in the 1200s. The Kol Bo does not give this reason in his own name. He brings it from some of the Geonim, <span class="heb-inline">וכתבו מקצת הגאונים</span>, so the explanation is older than the book that records it. It is not dangerous to light outside, he says; it is that the Gentiles who live among us put the lights out, <span class="heb-inline">מפני חשש שמא יכבוה הגוים הדרים בינינו</span>. One may imagine a time and place where the Gentiles simply amused themselves at the Jews’ expense and blew out their candles. Then one must relight, and with that one enters the whole <em class="term">sugya</em> (<span class="heb-inline">סוגיא</span>) of whether a light that went out must be rekindled, <span class="heb-inline">כבתה זקוק לה</span> or <span class="heb-inline">אין זקוק לה</span>, and whether the mitzvah is the kindling or the placing, <span class="heb-inline">הדלקה עושה מצוה</span> or <span class="heb-inline">הנחה עושה מצוה</span>. So, to avoid trouble, Israel lit inside: a technical, simple reason.<a class="footnote-ref" id="ref22" href="#fn22">[22]</a></p>
+
+<p>The answer was not found satisfying either. In the quiet neighborhoods of today no one is blowing out Jewish candles. Someone asked: never mind the Gentiles, what about the wind? That question is taken up below, in its place (Chapter XI).</p>
+
+<p>Taken together, the Rivash and the Kol Bo show the same practice in both great regions of medieval Jewry. In Sefarad (<span class="heb-inline">ספרד</span>) and in the lands of Christian Europe alike, no one lit outside. Lighting outdoors in Eretz Yisrael is, in the long view of history, a very new thing. Since the danger of the days of Chazal, the menorah has remained inside.</p>
+
+<h2>VI. The Rema: “In Our Time, Everyone”</h2>
+
+<p>The Rema, whose rulings are followed by Ashkenazi Jewry (<span class="heb-inline">ובני ישראל יוצאים ביד רמ״א</span>), writes clearly that in our time everyone lights inside. In the discourse his words were first given almost exactly, <span class="heb-inline">בזמנינו, הכל נוהגין להדליק בפנים</span>, and later expanded as <span class="heb-inline">נהגו כל ישראל בכל מקום</span>. The printed text reads:</p>
+
+<blockquote>
+<div class="heb">וּמִיהוּ בִּזְמַן הַזֶּה שֶׁכֻּלּוֹ מַדְלִיקִין בִּפְנִים וְאֵין הֶכֵּר לִבְנֵי רְשׁוּת הָרַבִּים כְּלָל, אֵין לָחוּשׁ כָּל כָּךְ אִם אֵין מַדְלִיקִין בְּטֶפַח הַסָּמוּךְ לַפֶּתַח... וּמִכָּל מָקוֹם הַמִּנְהָג לְהַדְלִיק בְּטֶפַח הַסָּמוּךְ לַפֶּתַח כְּמוֹ בִּימֵיהֶם.</div>
+<div class="trans">However, in our time, when everyone lights inside and there is no recognition at all for the people of the public domain, one need not be so concerned if the light is not placed within a handbreadth of the doorway… Nevertheless, the custom is to light within a handbreadth of the doorway, as in their days.</div>
+<div class="source">Rema, Orach Chaim 671:7</div>
+</blockquote>
+
+<p>Two things follow. First, the custom of which the Rema speaks was not to set the menorah on the table but to light inside, by the doorway, <span class="heb-inline">כמו בימיהם</span>, as in the days of Chazal; the indoor light kept its place at the door.<a class="footnote-ref" id="ref23" href="#fn23">[23]</a> Second, and this was the author’s point, a serious student of the Rema in the Shulchan Aruch knows that whenever the Rema, who came from Ashkenaz (<span class="heb-inline">אשכנז</span>), differs from the Beis Yosef (<span class="heb-inline">בית יוסף</span>), who came from Sefarad, he writes <span class="heb-inline">ובמדינותינו</span>, “and in our countries,” or <span class="heb-inline">ובמדינות אלו נוהגין</span>. Here he does not. He says “in our time,” of everyone. The Rema is fully aware that the whole of Israel does the same thing. And he does not explain why.</p>
+
+<h2>VII. The Or Zarua: “Lo Yada’na,” and the Answer of Custom</h2>
+
+<p>The Or Zarua, Rabbi Yitzchak of Vienna, writing in the first half of the thirteenth century, faced the same fact and recorded the same perplexity. In his laws of Chanukah he writes:</p>
+
+<blockquote>
+<div class="heb">וְהָאִידָּנָא דְּלֵיכָּא סַכָּנָה, לָא יָדַעְנָא מַאי טַעְמָא אֵין אָנוּ מַדְלִיקִין בַּחֲצֵרוֹת.</div>
+<div class="trans">And nowadays, when there is no danger, I do not know the reason why we do not light in the courtyards.</div>
+<div class="source">Or Zarua, vol. 2, siman 323</div>
+</blockquote>
+
+<p>This is the question of this chapter, asked by a Rishon some eight hundred years ago. It is a weighty datum in its own right: the question is as old as the practice it questions, and one of the great Rishonim of Ashkenaz left it unanswered.<a class="footnote-ref" id="ref24" href="#fn24">[24]</a></p>
+
+<p>The simplest way out of the difficulty, which the author cited in the name of the Or Zarua and the Ittur (<span class="heb-inline">עיטור</span>), is <em class="term">kivan she’nahagu, nahagu</em> (<span class="heb-inline">כיון שנהגו נהגו</span>): once it has become the custom, the custom stands. The reason may no longer hold, and it is not a time of danger; but there is a custom, and, as one of those present put it, <span class="heb-inline">מנהג אבותינו בידינו</span>. In the passage of the Or Zarua just cited the words are not found; he says only that he does not know the reason. Whether the Ittur gives the answer of custom remains to be checked.</p>
+
+<p>Does the answer of custom satisfy? The author found it weak, <em class="term">shvach</em> (<span class="heb-inline">שוואך</span>). Israel is stringent (<em class="term">machmir</em> (<span class="heb-inline">מחמיר</span>)) in every halachah, invests time and effort and money to fulfill (<em class="term">mekayem</em> (<span class="heb-inline">מקיים</span>)) every mitzvah, and here, in this beloved mitzvah, says only that the custom remained. One may appeal to <span class="heb-inline">מנהג אבותינו בידינו</span>, but many <em class="term">takanos</em> (<span class="heb-inline">תקנות</span>) of Chazal can be found that changed over time when their reason no longer held. <span class="heb-inline">כיון שנהגו נהגו</span> is used at times, but here it remains thin.</p>
+
+<p>It was objected that if the menorah is outside, the family cannot see the lights, the <em class="term">neiros</em> (<span class="heb-inline">נרות</span>). The answer was: stand outside. Put on a coat and gloves and stand with the family and sing. The author is himself a great advocate of sitting by the lights: in his home they sit by the menorah at least half an hour, looking at the lights and saying the psalms (<span class="heb-inline">מזמורים</span>). But that is no reason not to fulfill the mitzvah as the halachah prescribes.<a class="footnote-ref" id="ref25" href="#fn25">[25]</a></p>
+
+<h2>Part Three &middot; The Return to the Street</h2>
+
+<h2>VIII. “That Is Galus”: Bnei Brak and Flatbush</h2>
+
+<p>Anyone who has been in Eretz Yisrael over Chanukah knows that there is nothing more beautiful. The author moved as a boy of about eight and a half from Bnei Brak to Flatbush. In Bnei Brak, and anywhere in Eretz Yisrael, it was beautiful to walk the streets: every apartment and every entrance to a building had its pile of menorahs, above all on <em class="term">Zos Chanukah</em> (<span class="heb-inline">זאת חנוכה</span>), and the whole land was aflame with the light of Chanukah. In Flatbush, Chanukah fell in the season of the Gentile festival, called in Yiddish <span class="heb-inline">קראַצמעך</span>; one menorah could be seen, perhaps, through a window, and everywhere else were the decorations of the nations. The boy complained to his mother that he did not feel Chanukah. She said: “That is galus.” Even as a young child he understood the difference, and felt the difference, between America and Eretz Yisrael.</p>
+
+<p>In Eretz Yisrael, then, for some two hundred years many have lit outside, according to the essential law, the <em class="term">ikar ha’din</em> (<span class="heb-inline">עיקר הדין</span>). What happened? What changed?</p>
+
+<h2>IX. The Talmidim of the Gra Bring the Menorah Outside</h2>
+
+<p>The Vilna Gaon was, in the author’s description, one of the most messianic Jews who ever lived. It is often thought that the expectation of Mashiach (<span class="heb-inline">משיח</span>) belongs to Chabad; but whoever reads the Gaon’s writings and sees what he did will find that he himself sought to go up to Eretz Yisrael and believed that the redemption, the <em class="term">geulah</em> (<span class="heb-inline">גאולה</span>), would come when Jews came to the land. This is not Zionism in the modern sense; it is the conviction that the unity of Israel, <span class="heb-inline">אחדות ישראל</span>, in Eretz Yisrael would bring Mashiach. He urged his <em class="term">talmidim</em> (<span class="heb-inline">תלמידים</span>) to go up. The very idea of <em class="term">aliyah</em> (<span class="heb-inline">עלייה</span>) as a community travelling together to the land began with the talmidim of the Gaon and the talmidim of the Baal Shem Tov (<span class="heb-inline">בעל שם טוב</span>). The Gaon’s talmidim were not simple folk; they were great <em class="term">talmidei chachamim</em> (<span class="heb-inline">תלמידי חכמים</span>) from Vilna and its surrounding towns, and they made the long journey to Eretz Yisrael.<a class="footnote-ref" id="ref26" href="#fn26">[26]</a></p>
+
+<p>When they arrived, they grasped something. They had left their places (<em class="term">mekomos</em> (<span class="heb-inline">מקומות</span>)); they had their customs, <em class="term">minhagim</em> (<span class="heb-inline">מנהגים</span>), but they were no longer in those communities (<em class="term">kehillos</em> (<span class="heb-inline">קהילות</span>)). In Eretz Yisrael there was no fixed Ashkenazi custom, <span class="heb-inline">מנהג קבוע</span>, because until the nineteenth century the communities of the land had been mostly Sefardi. So they did something that has happened very seldom in Jewish history. They said: we will found new communities and decide their customs. We are not bound (<span class="heb-inline">משועבד</span>) to the customs of home. There is no local custom, <span class="heb-inline">מנהג המקום</span>, for Ashkenazi communities here; we are the first kehillah. And so we will bring back things that Klal Yisrael has long forgotten.</p>
+
+<p>One example is the priestly blessing. Outside Eretz Yisrael, Ashkenazim say <em class="term">Birkas Kohanim</em> (<span class="heb-inline">ברכת כהנים</span>) only on Yom Tov; Sefardim say it daily everywhere. The talmidim of the Gaon decided that the <em class="term">kohanim</em> (<span class="heb-inline">כהנים</span>) would ascend to bless (<em class="term">duchen</em> (<span class="heb-inline">דוכנ׳ען</span>)) every day, and in Eretz Yisrael Ashkenazim do so to this day.<a class="footnote-ref" id="ref27" href="#fn27">[27]</a> There is a whole list of such examples. The one that concerns this chapter is the menorah. The talmidim of the Gaon said: enough of lighting indoors. The halachah is to light outside, and there is no longer any danger. They are the ones who restored to its glory the ancient custom, the ancient takanah, the ancient halachah of lighting outdoors; and to this day many in Eretz Yisrael who follow the custom of the Gaon, <span class="heb-inline">מנהג הגר״א</span>, and many who do not, light outside.<a class="footnote-ref" id="ref28" href="#fn28">[28]</a></p>
+
+<p>It is reported that Rav Yehoshua Leib Diskin (<span class="heb-inline">ר׳ יהושע לייב דיסקין</span>), who came from Brisk in Lithuania and had always lit indoors, lit outdoors in his first Chanukah in Eretz Yisrael. So too the Chazon Ish (<span class="heb-inline">חזון איש</span>) when he came up from the Diaspora, and the Brisker Rav (<span class="heb-inline">בריסקער רב</span>), and many others. Why not? It is entirely right; it is what one should do; there is no danger.<a class="footnote-ref" id="ref29" href="#fn29">[29]</a></p>
+
+<h3>The Arizal: inside, by the doorway</h3>
+
+<p>Many chassidim and many Jews in Eretz Yisrael, especially those who follow Kabbalah (<span class="heb-inline">קבלה</span>) and chassidus (<span class="heb-inline">חסידות</span>), still light indoors. The reason is a teaching of the Arizal (<span class="heb-inline">אריז״ל</span>) that it is important to light specifically inside. Its kabbalistic grounds, <span class="heb-inline">על פי קבלה</span>, were not discussed. Those who follow the Arizal light indoors, but not on the table: he was particular (<em class="term">makpid</em> (<span class="heb-inline">מקפיד</span>)) to light by the doorway, <span class="heb-inline">על פתח ביתו</span>. This joins the teaching of the Gemara that the <em class="term">mezuzah</em> (<span class="heb-inline">מזוזה</span>) is on the right and the Chanukah light on the left, so that one is surrounded by mitzvos (<span class="heb-inline">מסובב במצוות</span>), together with the <em class="term">tzitzis</em> (<span class="heb-inline">ציצית</span>).<a class="footnote-ref" id="ref30" href="#fn30">[30]</a> But why did everyone else not return to the street, especially in Eretz Yisrael, where there is no “hand of the nations” of which the Rivash spoke? In the chareidi neighborhoods no one would object to a menorah at the door. Why do some still light indoors?</p>
+
+<h2>X. Rav Ehrenberg and Rav Elyashiv: Was the Takanah Uprooted?</h2>
+
+<p>Rav Yosef Shalom Elyashiv (<span class="heb-inline">ר׳ יוסף שלום אלישיב</span>) was one of the greatest <em class="term">poskim</em> (<span class="heb-inline">פוסקים</span>) of the past century, together with Rav Shlomo Zalman Auerbach (<span class="heb-inline">ר׳ שלמה זלמן אויערבאך</span>). He had a major dispute on this question with Rav Yehoshua Menachem Ehrenberg (<span class="heb-inline">ר׳ יהושע מנחם ארנברג</span>), one of the leading rabbanim of Tel Aviv. Rav Ehrenberg was a very great rav who came from Europe and wrote many <em class="term">teshuvos</em> (<span class="heb-inline">תשובות</span>) on practical halachah. In Eretz Yisrael he saw people lighting outside. He was not used to it; in Europe everyone had lit inside.<a class="footnote-ref" id="ref31" href="#fn31">[31]</a></p>
+
+<p>He wrote an entire teshuvah ruling that it is forbidden to light outside and that one must light inside only, and he expressed his astonishment that people had changed the mitzvah of Chanukah and were lighting outside. To which the obvious reply is that lighting outside <em>is</em> the mitzvah of Chanukah. His reasoning, which the author called an extreme view, is that when Chazal enacted that in a time of danger one lights indoors, they never restored the original takanah. That is a great novelty, a <em class="term">chiddush</em> (<span class="heb-inline">חידוש</span>), in the laws of the enactments of Chazal, <span class="heb-inline">הלכות תקנות חז״ל</span>. On his view Chazal uprooted the takanah of lighting outside; the enactment that remains is to light inside, and only inside. He finds this in the wording, “from the time of danger onward,” and reads the Chanukah baraisa in the light of the parallel in Tractate Kesubos (<span class="heb-inline">כתובות</span>), where that phrase appears. The Chanukah baraisa itself says only <span class="heb-inline">ובשעת הסכנה מניחה על שלחנו ודיו</span>; the words “from the time of danger onward” belong to Kesubos 3b, <span class="heb-inline">ומסכנה ואילך</span>.<a class="footnote-ref" id="ref32" href="#fn32">[32]</a> Therefore, says Rav Ehrenberg, all those who light outside, who think themselves pious and scrupulous (<span class="heb-inline">מהדר</span>), are exactly wrong, <span class="heb-inline">פונקט פארקערט</span>: they have not fulfilled the mitzvah at all, they are not <em class="term">yotzei</em> (<span class="heb-inline">יוצא</span>).</p>
+
+<p>It was objected that Chazal gave a reason for lighting inside, and once the reason no longer holds, why should the rule remain? Perhaps the indoor lighting arose gradually, as a response to circumstance, and never had the status of a formal takanah at all. The author answered that neither Rav Ehrenberg nor Rav Elyashiv learns so. Rav Ehrenberg held that there was a takanah of Chazal to light outside, that it was uprooted in the time of danger and never reinstated; and in the laws of the enactments of Chazal such a concept exists.<a class="footnote-ref" id="ref33" href="#fn33">[33]</a></p>
+
+<h3>The parallel: besulah nis’es l’yom ha’revi’i</h3>
+
+<p>Whoever has learned Kesubos, daf 3b, knows the parallel. The Mishnah says <em class="term">besulah nis’es l’yom ha’revi’i</em> (<span class="heb-inline">בתולה נשאת ליום הרביעי</span>): a maiden is married on Wednesday. Today weddings are held on Sunday night and on any night one wishes; yet the Mishnah fixes the wedding for Wednesday, for several reasons, among them that the courts sat on Thursday.<a class="footnote-ref" id="ref34" href="#fn34">[34]</a> The Gemara then tells that because of a danger the practice changed. The danger was <span class="heb-inline">תיבעל להגמון תחילה</span>: the local Roman governor, the <em class="term">hegmon</em> (<span class="heb-inline">הגמון</span>), would violate every maiden on the night of her wedding, <span class="heb-inline">לא עלינו</span>, and the day of the weddings was known. And so, the Gemara says, <span class="heb-inline">ומסכנה ואילך נהגו העם לכנוס בשלישי, ולא מיחו בידם חכמים</span>: from the time of the danger onward the people married on Tuesday, and the Sages did not protest.<a class="footnote-ref" id="ref35" href="#fn35">[35]</a></p>
+
+<p>Today, thank God, there is no such danger, and for many generations it has been over; yet the old rule has not returned, and people marry on any day. Why? The danger is over, just as with Chanukah. One of those present added the second day of Yom Tov. Here the discussion touched a sensitive point: is every enactment whose reason no longer holds to be set aside? That is a sensitive and dangerous road, and the author did not go down it.</p>
+
+<p>This, in the author’s presentation, is the dispute between Rav Elyashiv and Rav Ehrenberg: how to understand the sugya in Kesubos. Rav Elyashiv said: the takanah remains in force. The change was made for a technical reason, because of a danger at that time; but once the danger has passed (<span class="heb-inline">עבר דעבד</span>), the original takanah should be kept. On this view the real difficulty, the <em class="term">kashya</em> (<span class="heb-inline">קשיא</span>), is why the rule of the Wednesday wedding is not restored.</p>
+
+<div class="callout">
+  <span class="label">What the Daf in Kesubos Says</span>
+  On the same daf the Gemara itself asks the question on which Rav Ehrenberg’s argument turns, and answers it: <span class="heb-inline">תקנתא דרבנן מקמי שמדא לא עקרינן</span>, an enactment of the Rabbis is not uprooted on account of persecution. The danger permitted the people to marry on Tuesday, and the Sages did not object; but the enactment itself stood. Read the same way, <span class="heb-inline">בשעת הסכנה מניחה על שלחנו</span> is a permission that lapses when the danger lapses, which is Rav Elyashiv’s position. On its face, then, the text Rav Ehrenberg cites supports the other side. The difficulty about the Wednesday wedding may have a separate answer: the Mishnah’s own reason, that the courts sat on Monday and Thursday, has itself lapsed, so that the change in wedding days may come from the reason ceasing rather than from a danger made permanent. These observations are the editor’s and were not raised in the discourse; how Rav Ehrenberg deals with the daf is among the Open Questions.<a class="footnote-ref" id="ref36" href="#fn36">[36]</a>
+</div>
+
+<p>One of those present suggested a middle view: that Chazal changed the enactment for all places and all times because somewhere Jews would always be in danger, as, unhappily, is true even today in some places. The author recalled that one of the Rishonim says this, “I think the Orchos Chaim (<span class="heb-inline">ארחות חיים</span>).” It resembles the Gemara in Beitzah (<span class="heb-inline">ביצה</span>) that keeps a practice adopted because of danger lest the danger return: <span class="heb-inline">הזהרו במנהג אבותיכם בידיכם, זימנין דגזרו המלכות גזירה ואתי לאקלקולי</span>. On this view Chazal said: from now on, who knows what will happen; light inside. That, the author allowed, is fair enough.<a class="footnote-ref" id="ref37" href="#fn37">[37]</a></p>
+
+<p>But Rav Ehrenberg went further: one who lights outside is not yotzei. And so Rav Elyashiv opposed him sharply, for in Yerushalayim people had been lighting outside for a century and a half and more; and here a rav newly come from Galicia (<span class="heb-inline">גליציה</span>) declares that none of them has fulfilled the mitzvah of the Chanukah light. Rav Elyashiv wrote, in the author’s paraphrase: it is very well to seek merit (<span class="heb-inline">מלמד זכות</span>) for those who light inside, but to say that all of us, who keep the essential law, are not yotzei, <span class="heb-inline">חס ושלום</span>, that I do not accept.<a class="footnote-ref" id="ref38" href="#fn38">[38]</a> It was reported by one of those present that Rav Asher Weiss (<span class="heb-inline">ר׳ אשר וייס</span>) lights outside and then goes in and lights inside as well; the author suggested that perhaps the more scrupulous (<span class="heb-inline">מדקדקים</span>) do so.<a class="footnote-ref" id="ref39" href="#fn39">[39]</a></p>
+
+<h2>Part Four &middot; Wind, Glass, and the Sealed Box</h2>
+
+<h2>XI. The Aruch HaShulchan: Wind, Rain, and Snow</h2>
+
+<p>The question of the wind, deferred above, is the answer of the Aruch HaShulchan, Rabbi Yechiel Michel Epstein, the great Lithuanian rav of Novardok (<span class="heb-inline">נאווהרדאק</span>). His whole argument stands in a single <em class="term">se’if</em> (<span class="heb-inline">סעיף</span>):</p>
+
+<blockquote>
+<div class="heb">וְהִנֵּה עַתָּה אֵין אָנוּ מַדְלִיקִין בַּחוּץ. וְאַף שֶׁאֵין סַכָּנָה אֶצְלֵנוּ, מִכָּל מָקוֹם כִּמְעַט הוּא מֵהַנִּמְנָעוֹת, מִפְּנֵי שֶׁבְּכָל הַמְּדִינוֹת שֶׁלָּנוּ יְמֵי חֲנֻכָּה הֵם יְמֵי סַגְרִיר, גֶּשֶׁם וְשֶׁלֶג וְרוּחוֹת חֲזָקִים... וְאִי אֶפְשָׁר לְהַנִּיחָם בַּחוּץ, אִם לֹא לְהַסְגִּירָם בִּזְכוּכִית. וְכוּלֵּי הַאי לֹא אַטְרְחוּהוּ רַבָּנַן... וְעוֹד: דִּבְזֶה לֹא יִהְיֶה הֶכֵּר לַמִּצְוָה כָּל כָּךְ.</div>
+<div class="trans">Now we do not light outside. And although there is no danger among us, it is nonetheless almost impossible, because in all our lands the days of Chanukah are days of foul weather, rain and snow and strong winds… and they cannot be placed outside unless they are enclosed in glass; and the Rabbis did not impose so great a burden… Moreover, in this way the mitzvah would not be so recognizable.</div>
+<div class="source">Aruch HaShulchan, Orach Chaim 671:24</div>
+</blockquote>
+
+<p>We in our lands, he says, live in a cold climate, and Chanukah falls in the winter. On the very day of this discourse winds of sixty miles an hour were forecast; how can one light outside in such a wind?<a class="footnote-ref" id="ref40" href="#fn40">[40]</a> The author drew from this a broad definition: <span class="heb-inline">שעת הסכנה</span> does not mean only that a Gentile will come and beat one, steal the menorah, blow it out, or throw one in prison. It means any time when it is not fitting for a person to light outside. Chazal made the indoor lighting a valid <span class="heb-inline">בדיעבד</span> for such cases: <span class="heb-inline">לכתחילה</span>, if one wishes, one lights outside and makes the publicity greater, but one may limit the publicity for any justified cause, and wind and rain and snow are an excellent cause. That is why everyone lit indoors. The author presented this reading as based on the Ritva (<span class="heb-inline">ריטב״א</span>); the Aruch HaShulchan does not cite him in this siman, and the wide definition is the author’s formulation of the Aruch HaShulchan’s point.<a class="footnote-ref" id="ref41" href="#fn41">[41]</a></p>
+
+<p>In Eretz Yisrael there is wind and rain on Chanukah too. So what of it? “Says the Aruch HaShulchan, put it in a box!” The Aruch HaShulchan does indeed raise the glass enclosure himself, <span class="heb-inline">אם לא להסגירם בזכוכית</span>, and then gives two reasons not to require it: the Rabbis did not impose so great a burden, and behind glass the mitzvah would not be so recognizable. It is against this whole se’if that the Yaavetz and Rav Asher Weiss must be read.</p>
+
+<h2>XII. The Yaavetz’s Lantern: Torach Rav</h2>
+
+<p>The Yaavetz, Rabbi Yaakov Emden, son of the Chacham Tzvi (<span class="heb-inline">חכם צבי</span>), asked in a teshuvah written more than two and a half centuries ago: in the days of Chazal, how did they light outdoors, exposed to the elements? Did the lights not go out? Had they boxes of glass, as there are today? It is hard to imagine that in Bavel (<span class="heb-inline">בבל</span>), or wherever they lived, there was no wind for the whole of the hours the lights burned. Of course there was wind. So the Yaavetz concludes: it must be that they lit in enclosures, in lanterns.<a class="footnote-ref" id="ref42" href="#fn42">[42]</a></p>
+
+<p>If so, the author pressed, build a box. Make a glass box and light outside; what is the difficulty? Israel spends a thousand dollars on an <em class="term">esrog</em> (<span class="heb-inline">אתרוג</span>) and is scrupulous in every mitzvah. Why, then, did Chazal permit lighting indoors? The Yaavetz answers that it would be a great burden, <span class="heb-inline">וגם טורח רב יש בדבר והוצאה מרובה</span>, much trouble and much expense; in the discourse this was rendered, “Chazal did not want to trouble you” (<span class="heb-inline">מטריח</span>), close in substance to the Aruch HaShulchan’s <span class="heb-inline">לא אטרחוהו רבנן</span>. The author did not find it persuasive: everyone has glass boxes. The Acharonim, he noted, ask the same question.</p>
+
+<p>The Yaavetz brings a proof that a lantern is possible: the Gemara in Shabbos 23a speaks of an <em class="term">ashashis</em> (<span class="heb-inline">עששית</span>), a glass lamp or lantern, that burned all through Shabbos and is put out and relit for Chanukah on Motza’ei Shabbos.<a class="footnote-ref" id="ref43" href="#fn43">[43]</a> If a Chanukah light can be in a lantern, the question returns more sharply: why do we not do it? In Eretz Yisrael today every family buys a glass box, puts its menorah inside, and lights it. It was suggested that today’s menorahs, <span class="heb-inline">קיין עין הרע</span>, are so large that no box will hold them, while in Eretz Yisrael they are small. The author answered: one who can afford so large a menorah can afford a large box. Go outside in Eretz Yisrael and see families huddled together in their raincoats, a dozen boxes at a single entrance, lighting. Why not?</p>
+
+<h3>Rav Asher Weiss: then it must be only l’chatchilah</h3>
+
+<p>Rav Asher Weiss, in his sefer, draws a conclusion from the Yaavetz and the Aruch HaShulchan. If Chazal did not wish to burden people, then lighting outside must be only a beautification, a <em class="term">hiddur</em> (<span class="heb-inline">הידור</span>) <span class="heb-inline">לכתחילה</span>. For one is not exempt from a mitzvah on account of inconvenience, <em class="term">tircha</em> (<span class="heb-inline">טרחה</span>). The single exception is the sukkah (<span class="heb-inline">סוכה</span>), where one who is distressed is exempt, <span class="heb-inline">מצטער פטור מן הסוכה</span>. Elsewhere, distress does not exempt: one who is uncomfortable is not thereby free of <em class="term">tefillin</em> (<span class="heb-inline">תפילין</span>) or of Shabbos. The Holy One, <span class="heb-inline">הקדוש ברוך הוא</span>, wants the mitzvos done; they are a yoke, <span class="heb-inline">קבלת עול מלכות שמים, קבלת עול מצוות</span>. Therefore, if Chazal allowed the burden of the box to excuse one from lighting outside, the outdoor placement cannot be the core of the obligation. It must be a hiddur only, and the publicity within the home suffices for the mitzvah. The author found this, too, somewhat difficult, but that is what Rav Asher Weiss says.<a class="footnote-ref" id="ref44" href="#fn44">[44]</a></p>
+
+<h2>XIII. Seeing Through Glass</h2>
+
+<p>The Aruch HaShulchan’s second reason raises a question of its own: is a light behind glass still pirsumei nisa? He writes <span class="heb-inline">ועוד: דבזה לא יהיה היכר למצוה כל כך</span>, that in a glass enclosure the mitzvah would not be so recognizable. Some Acharonim explain that the glass of former times was not clear as it is now, but tinted, stained, or clouded. Today, the author held, plainly and in practice (<span class="heb-inline">פשיטות, אובדא</span>), it works; there should be no difficulty; and therefore one should use the glass box.<a class="footnote-ref" id="ref45" href="#fn45">[45]</a></p>
+
+<div class="callout">
+  <span class="label">Mitzvos Through Glass</span>
+  The question of the glass box led to a wider question: is a mitzvah that depends on sight fulfilled through a lens? The mitzvah of <em class="term">v’hadarta pnei zaken</em> (<span class="heb-inline">והדרת פני זקן</span>), <em class="term">mipnei seivah takum</em> (<span class="heb-inline">מפני שיבה תקום</span>), obliges one to rise to one’s full height when an elder (<em class="term">zaken</em> (<span class="heb-inline">זקן</span>)) enters, a Torah commandment often neglected. If one sees him only through spectacles, is there an obligation (<em class="term">chiyuv</em> (<span class="heb-inline">חיוב</span>))?<a class="footnote-ref" id="ref46" href="#fn46">[46]</a> Of Kiddush Levanah (<span class="heb-inline">קידוש לבנה</span>) the author cited the Maharshal (<span class="heb-inline">מהרש״ל</span>) that it should not be said through a window; the Mishnah Berurah prefers that it be said under the open sky, but allows one who cannot go out to say it through a window or doorway facing the moon.<a class="footnote-ref" id="ref47" href="#fn47">[47]</a> Of the examination of plagues, <em class="term">mar’os nega’im</em> (<span class="heb-inline">מראות נגעים</span>), it was asked whether a <em class="term">kohen</em> (<span class="heb-inline">כהן</span>) may examine a <em class="term">nega</em> (<span class="heb-inline">נגע</span>) wearing glasses; a well-known Tiferes Yisrael (<span class="heb-inline">תפארת ישראל</span>) in Tractate Nega’im treats it, and the Rogatchover (<span class="heb-inline">ראגאטשאווער</span>) forbids it with a proof from a Gemara in Chullin (<span class="heb-inline">חולין</span>); it is a large question among the Acharonim.<a class="footnote-ref" id="ref48" href="#fn48">[48]</a> And the reader of the Torah (<span class="heb-inline">בעל קורא</span>) does not see the letters (<span class="heb-inline">אותיות</span>) with his naked eye but through his glasses; is the reading valid? Today everyone wears glasses, and no one thinks twice about it: mitzvos and glasses are not in contradiction.<a class="footnote-ref" id="ref49" href="#fn49">[49]</a> Along the way the author recalled a Tosefta (<span class="heb-inline">תוספתא</span>) in the chapter of the ways of the Amorites, which permits placing iron among chicks because of thunder and lightning; he read it as an ancient form of the lightning rod, long before Benjamin Franklin. The Tosefta itself speaks only of iron among the chicks.<a class="footnote-ref" id="ref50" href="#fn50">[50]</a>
+</div>
+
+<h2>XIV. Rav Yehoshua Leib Diskin’s Box: Hadlakah Oseh Mitzvah</h2>
+
+<p>When Rav Yehoshua Leib Diskin came to Eretz Yisrael, he found a difficulty in the box itself. Why light in a box at all? So that the wind will not put out the lights. But the halachah is that the kindling makes the mitzvah, <span class="heb-inline">הדלקה עושה מצוה</span>, not the placing; the essential act of the mitzvah of the Chanukah light is the lighting. That is why one who lit inside and then carried the menorah out has done nothing, <span class="heb-inline">הדליקה בפנים והוציאה לא עשה כלום</span>. The author gave a further application: a menorah above twenty <em class="term">amos</em> (<span class="heb-inline">אמות</span>) is invalid (<em class="term">pasul</em> (<span class="heb-inline">פסול</span>)), and one who lit it there and then lowered it to its proper place would not be yotzei, since the lighting took place above twenty amos.<a class="footnote-ref" id="ref51" href="#fn51">[51]</a></p>
+
+<p>Rav Yehoshua Leib Diskin’s insight, so simple and so brilliant, was this. When people light in an open box and then close its door, at the moment of lighting the flame stood where the wind could take it. That is not a kosher <em class="term">hadlakah</em> (<span class="heb-inline">הדלקה</span>); only after the door is closed is the light protected. How is that different from lighting a menorah in an invalid place and moving it to a valid one? It was suggested that with the door open the light would most likely burn on, and that closing it only adds assurance. The author did not dwell on it.</p>
+
+<p>Out of this <em class="term">sevara</em>, and as a <em class="term">hiddur b’mitzvah</em> (<span class="heb-inline">הידור במצוה</span>), Rav Yehoshua Leib Diskin made what the author called a patent (<span class="heb-inline">פטנט</span>), and some in Eretz Yisrael use it today. He took time from his learning to build a box of glass sealed on every side and on top, with a few small holes at the bottom. The candles were put in and lit through the bottom, so that at the very moment of kindling the flame was already sheltered from the wind, and the hadlakah was kosher. Lighting as most people in Eretz Yisrael do, with the door open at the time of kindling and closed quickly afterwards, is on his view not a good hadlakah. If one lights in a box at all, this is the way. Even the box, then, has its limits.<a class="footnote-ref" id="ref52" href="#fn52">[52]</a></p>
+
+<h3>What did they do in the days of Chazal?</h3>
+
+<p>Reading the Yaavetz’s teshuvah, one sees him searching: it must be, he says, that they lit in an ashashis, a lantern. A participant recalled a view, perhaps of the Chasam Sofer (<span class="heb-inline">חתם סופר</span>), concerning how they lit outside. Another raised the ten miracles in the Beis HaMikdash (<span class="heb-inline">בית המקדש</span>), <span class="heb-inline">עשרה נסים</span>, one of which was that the wind did not prevail, <span class="heb-inline">ולא נצחה הרוח</span>; perhaps such miracles were absent in the Second Temple. The author heard it as the questioner’s own reasoning.<a class="footnote-ref" id="ref53" href="#fn53">[53]</a> Another possibility was raised in the Yaavetz’s name: perhaps a watchman (<em class="term">shomer</em> (<span class="heb-inline">שומר</span>)) was set for the whole time, a child of the house told to watch the menorah and relight it if it went out. The author rejected it as unworkable. The question deserves thought whenever the sugya of Chanukah is learned: what did they do so that the light would not go out?</p>
+
+<h2>Part Five &middot; For Whom Is the Miracle Publicized?</h2>
+
+<h2>XV. Rav Yissachar Shlomo Teichtal: Pirsumei Nisa for Israel</h2>
+
+<p>One last view requires a step back, to see the whole of Chanukah from above and ask what its essential mitzvah is. This too is Jewish history, the story of how things change.</p>
+
+<h3>His life</h3>
+
+<p>Rabbi Yissachar Shlomo Teichtal (<span class="heb-inline">ר׳ יששכר שלמה טייכטל</span>) was killed <span class="heb-inline">על קידוש השם</span> in January 1945, in Shevat 5705 (the discourse said 1944). Religious Zionists today build much of their outlook on his writings, though he came from a fervently chassidic and zealous (<em class="term">kana’i</em> (<span class="heb-inline">קנאי</span>)) background. His sefer <em class="term">Eim HaBanim Semeichah</em> (<span class="heb-inline">אם הבנים שמחה</span>) is a foundational work of religious Zionism. In Europe he was the rav of a city and a great zealot, close to the Munkatcher Rebbe (<span class="heb-inline">מונקאטשער רבי</span>), of whom it is told that when Herzl died he declared that he would not say <span class="heb-inline">שהחיינו</span>. These were the zealots of an earlier day, and Rav Teichtal stood with them.<a class="footnote-ref" id="ref54" href="#fn54">[54]</a></p>
+
+<p>Then he reversed his position, and the reversal is evident in his book. He wrote it in hiding from the Nazis, <span class="heb-inline">ימח שמם</span>, in Slovakia, and in it he says: I am changing my whole outlook. Israel needs a land, a country, and unity; we must draw the secular near (<em class="term">mekarev</em> (<span class="heb-inline">מקרב</span>)), and we must all be as one. The prevailing approach had been separation from the wicked, <span class="heb-inline">הבדלות מהרשעים</span>: if the secular are building the land, it is forbidden, <em class="term">treif</em> (<span class="heb-inline">טריף</span>), invalid. He turned his <em class="term">hashkafah</em> around and became an ardent religious Zionist, while remaining a <em class="term">gadol</em> (<span class="heb-inline">גדול</span>) and a <em class="term">tzaddik</em> (<span class="heb-inline">צדיק</span>). That is why some embrace his sefarim today and some hesitate before reading them.<a class="footnote-ref" id="ref55" href="#fn55">[55]</a> His descendants went different ways. There are Teichtal grandchildren in Lubavitch, and open-minded religious Zionist grandchildren who publish his works; and, in the author’s account, the most extreme zealot of the Eidah HaChareidis (<span class="heb-inline">העדה החרדית</span>) in his generation, Rav Meir Brandsdorfer (<span class="heb-inline">ר׳ מאיר בראנדסדארפער</span>), who died in 2009, was his grandson.<a class="footnote-ref" id="ref56" href="#fn56">[56]</a></p>
+
+<h3>His thesis</h3>
+
+<p>Rav Teichtal also wrote responsa, <em class="term">Mishneh Sachir</em> (<span class="heb-inline">משנה שכיר</span>), a very important work that rabbanim value for the clarity of its rulings.<a class="footnote-ref" id="ref57" href="#fn57">[57]</a> There he looks at Chanukah and turns everything around, and in doing so answers the question asked at the beginning of this chapter: for whom is the pirsumei nisa? Chazal speak of it again and again, and every child says “pirsumei nisa” a thousand times in the days of Chanukah; yet, he says, we misunderstand it. It is not for the Gentiles. It is only for the Jews. Why should the miracle be publicized to the nations?</p>
+
+<p>The author acknowledged that this may be thought contrary to the Chabad understanding of Chanukah, but asked that Rav Teichtal be heard, for he is a great authority. Whether Chabad in fact holds that the publicity is for everyone, the author was not sure; it would need to be checked in the Lubavitcher Rebbe’s talks (<span class="heb-inline">שיחות</span>). Their general approach is to be proud Jews.</p>
+
+<p>When Chazal made the takanah to light outside, Rav Teichtal says, most of the population of the cities were Jews. In the communities of the time of the Tannaim (<span class="heb-inline">תנאים</span>) and Amoraim (<span class="heb-inline">אמוראים</span>), Jews were the majority and Gentiles were few. He cites the Or Zarua: we think the great cities of our day have large communities, but in the days of the Tannaim and Amoraim a small village held more Jews than the largest community in the days of the Rishonim. The author did not know whether the demographic claim is correct, or where Rav Teichtal found his data; but this is his argument. Chazal did not have the Gentiles in mind at all. When they enacted lighting outside, it was for Jews alone.<a class="footnote-ref" id="ref58" href="#fn58">[58]</a></p>
+
+<p>From the moment Israel came to live in places where most of the population was Gentile, there was no purpose in publicizing the miracle to the street. Light inside. The “danger” was the trigger, but once the circumstances changed, and through most of the exile Jews have lived where the majority are Gentiles, the outdoor light lost its point: do it for the home. One could object that the Gemara’s Tarmuda’i suggest a Gentile audience. Rav Teichtal’s reply is: why should there be publicity for Gentiles? This is a <em class="term">chiddush</em>.<a class="footnote-ref" id="ref59" href="#fn59">[59]</a></p>
+
+<p>It was asked whether, if the publicity is only for Jews, it is meant for those who do not know it is Chanukah. Not only for them: when Jews walk down the street and see the lights in all the homes, it is a beautiful thing, and it publicizes the miracle in their own hearts. Another compared Purim; but there the publicity is the reading of the Megillah (<span class="heb-inline">קריאת המגילה</span>) in the synagogue, while here it is a light for all to see, <span class="heb-inline">עד שתכלה רגל מן השוק</span>.</p>
+
+<p>The Shulchan Aruch, Rav Teichtal observes, writes to light outside, and the Rema says that no one does. In the days of the Shulchan Aruch the practical difference was for one who lives in Eretz Yisrael, which is what the Shulchan Aruch had in mind: where most of the city is Jewish, one may do as Chazal did. It follows that in Eretz Yisrael today the indoor practice does not apply. In Bnei Brak, in Kiryat Sefer, in Yerushalayim, in any city of the land short of a Bedouin village in the Negev, the majority is Jewish, and so it makes sense that everyone there lights outside. In the Diaspora there is no reason whatever to light outside. That, on his view, is why through the generations the lighting was confined to the house.</p>
+
+<h3>The Midrash in Eichah</h3>
+
+<p>He adds a striking proof. The Midrash (<span class="heb-inline">מדרש</span>) in Eichah (<span class="heb-inline">איכה</span>) tells of one of the Caesars, one of the wicked (<span class="heb-inline">רשעים</span>) of the time of the destruction of the Temple (<span class="heb-inline">חורבן הבית</span>). In the discourse he was called Hadrian (<span class="heb-inline">אדריאנוס</span>); the Midrash names Trajan (<span class="heb-inline">טרכינוס</span>). A child was born to him on Tisha B’Av (<span class="heb-inline">תשעה באב</span>), when all the Jews were weeping over the destruction; and the child died on Chanukah, when all the Jews were lighting lights. The emperor was told that they had mourned his child’s birth and rejoiced at its death, and he decreed terrible punishment upon them.<a class="footnote-ref" id="ref60" href="#fn60">[60]</a> The danger, Rav Teichtal reads, is that this may return. Publicity before the nations once brought disaster on Israel. The miracle is to be publicized in the home, and that suffices.</p>
+
+<h2>XVI. In Drush: The Light Brought Inside</h2>
+
+<p>One more word, in the way of <em class="term">drush</em>, on why the light is kindled inside and not outside. The Bnei Yissaschar (<span class="heb-inline">בני יששכר</span>) brings it, and the Sfas Emes (<span class="heb-inline">שפת אמת</span>), and the works of chassidic thought (<span class="heb-inline">ספרי מחשבה</span>) on Chanukah generally, and it is the lesson to take from all of this: once, Israel had the strength (<em class="term">koach</em> (<span class="heb-inline">כח</span>)) to influence (<em class="term">mashpia</em> (<span class="heb-inline">משפיע</span>)) the world outside.<a class="footnote-ref" id="ref61" href="#fn61">[61]</a></p>
+
+<p>The Rebbe Reb Bunim of Peshischa (<span class="heb-inline">ר׳ בונם מפשיסחא</span>), a very wise Rebbe, once said: <span class="heb-inline">איך האב געמיינט איך קען טוישן די גאנצע וועלט</span>, when I was young I thought I could change the whole world. As I matured a little, I saw that I could not change the world, but at least my country. A little older, I thought: at least (<span class="heb-inline">כאטש</span>) my city. Then my neighborhood. Then: not the neighborhood, but at least my house, my home, my family. And I saw that I could not do even that. Where must it begin? I must first change myself. And when I change myself, I change my family, and then the city, and so on.<a class="footnote-ref" id="ref62" href="#fn62">[62]</a></p>
+
+<p>The Sfas Emes says, in the name of the Kozhnitzer Maggid (<span class="heb-inline">קאזשניצער מגיד</span>), that today we do not have the strength to change the world.<a class="footnote-ref" id="ref63" href="#fn63">[63]</a> This is not said, <span class="heb-inline">חס ושלום</span>, against the Lubavitcher Rebbe’s path (<span class="heb-inline">שיטה</span>) of Jews going out into the world, laying tefillin and lighting menorahs; that is all good. But the point is this. <span class="heb-inline">בשעת הסכנה</span>, when it is a time of danger in the spirit, do not worry so much about the world outside. Worry about your wife and your children. Bring the light of Torah, the light of the mitzvos, the light of Chanukah onto your table, to your window, to your doorway, inside your home. When a strong Jewish home has been built, with Jewish values, with the light of Torah and the light of Chanukah, then perhaps in years to come: go up to Eretz Yisrael, and light outdoors. May we merit (<span class="heb-inline">זוכה</span>) to celebrate Chanukah, and may our lives be full of light.</p>
+
+<h2>Summary of the Chapter</h2>
+
+<table class="syn">
+<tr><th>Answer</th><th>Why the light stayed indoors</th><th>Principal sources</th><th>How the discourse weighs it</th></tr>
+<tr><td>The baraisa</td><td>A real danger from the Persian priests; the table is a concession <span class="heb-inline">בשעת הסכנה</span></td><td>Shabbos 21b, 45a; Gittin 16b–17a; SA OC 671:5</td><td>The starting point: today there is no danger</td></tr>
+<tr><td>The Rivash</td><td><span class="heb-inline">יד האומות תקפה עלינו</span>: in exile Israel is not in control</td><td>Shu”t HaRivash 111 (on lighting in the synagogue)</td><td>A <em>dochak</em>; impossible as a reason today</td></tr>
+<tr><td>The Kol Bo</td><td>The Gentiles would put the lights out (in the name of some Geonim)</td><td>Kol Bo 44</td><td>A technical reason that no longer holds</td></tr>
+<tr><td>The Rema</td><td>“In our time everyone lights inside,” by the doorway; no reason given</td><td>Rema OC 671:7</td><td>A universal practice, not an Ashkenazi custom</td></tr>
+<tr><td>The Or Zarua; custom</td><td><span class="heb-inline">לא ידענא מאי טעמא</span>; <span class="heb-inline">כיון שנהגו נהגו</span></td><td>Or Zarua 2:323; the Ittur (as cited)</td><td>The question left open; the answer of custom “shvach”</td></tr>
+<tr><td>The talmidim of the Gra</td><td>No local custom in Eretz Yisrael; the ancient law restored</td><td>History of the Perushim</td><td>The return to the street</td></tr>
+<tr><td>Rav Ehrenberg</td><td>The outdoor takanah was uprooted; outside is not yotzei</td><td>Dvar Yehoshua; Kesubos 3b</td><td>An extreme view; Rav Elyashiv rejects it</td></tr>
+<tr><td>The Aruch HaShulchan</td><td>Wind, rain and snow; glass not required; less recognizable</td><td>Aruch HaShulchan OC 671:24</td><td>“Put it in a box!”</td></tr>
+<tr><td>The Yaavetz; Rav Asher Weiss</td><td><span class="heb-inline">טורח רב</span>; therefore outside is only a hiddur</td><td>She’ilas Yaavetz 1:149; Shabbos 23a; Sukkah 26a</td><td>“A little difficult to understand”</td></tr>
+<tr><td>Maharil Diskin</td><td>A box opened at the lighting is not a kosher hadlakah</td><td>Shabbos 22b–23a; SA OC 675:1</td><td>The sealed box lit from below</td></tr>
+<tr><td>Rav Teichtal</td><td>Pirsumei nisa was always for Jews; among Gentile majorities it lapses</td><td>Mishneh Sachir; Eichah Rabbah 1:45</td><td>“Flips everything around”; its demography doubted</td></tr>
+</table>
+
+<h3>Where the chapter comes to rest</h3>
+
+<p>The answers are not left on an equal footing. Each answer before Rav Teichtal’s is presented and then found wanting. The Rivash is a <em class="term">dochak</em> that cannot be said today. The Kol Bo’s Gentiles no longer blow out candles. The answer of custom is weak, and the Or Zarua himself did not know the reason. Rav Ehrenberg’s view is called extreme and is met by Rav Elyashiv. The Aruch HaShulchan’s weather is answered by the box. The Yaavetz’s burden is not persuasive when every household owns a glass box, and Rav Asher Weiss’s inference is called difficult. Rav Teichtal’s thesis is the last view brought and the only one that, in the author’s words, “turns everything around.” It answers the question with which the chapter began, for whom the miracle is publicized, and it accounts for the whole history at once: why the light went indoors in the lands of exile, and why the talmidim of the Gra could carry it out again in a land whose cities are Jewish. The author nonetheless left its premise open: he did not know whether its demography is correct, or where Rav Teichtal found it. The drush that follows does not decide the halachah. It gives the lesson: in a time of spiritual danger, the light belongs first in the home, and the street may come later, perhaps in Eretz Yisrael.</p>
+
+<p>No ruling was given on where one ought to light today outside Eretz Yisrael, and this edition supplies none. What the discourse affirms is narrower: that lighting outside is the essential law and is fully proper where there is no danger, as the talmidim of the Gra practised and Rav Elyashiv held against Rav Ehrenberg; that a clear glass enclosure does not, in the author’s view, take away the publicity; and that on Maharil Diskin’s view the flame should already be sheltered at the moment of kindling. The questions that remain are gathered in the Open Questions at the end of this chapter.</p>
+
+<section class="mareh">
+<h2><span class="heb">מראה מקומות</span> &nbsp;&middot;&nbsp; Mareh Mekomos</h2>
+<p style="text-align:center;font-style:italic;color:#555;font-size:14px;margin-bottom:18px;">Each note gives the source first, then the report or elaboration. Where a statement rests on the discourse as delivered or on a personal report, the note says so; where a point is the editor’s, it is marked as such.</p>
+<ol>
+<li id="fn1">
+  <span class="short">Dedication; the date of the discourse.</span>
+  <span class="expanded"> The discourse was given on Thursday, 16 Kislev 5787 (26 November 2026), a civil holiday, a little over a week before the first light of Chanukah on the night of 4 December. The sponsors are not named here. The name <span class="heb-inline">מנחם מענדל בן יוסף בנימין</span> also appears in the dedication of the discourse of 12 Kislev. <strong>Not checked:</strong> the spellings <span class="heb-inline">בילא זלאטא</span> and <span class="heb-inline">צבי הירש</span>, which should be confirmed with the family. As delivered, the author remarked that one of the yahrzeits had fallen the day before and exclaimed <span class="heb-inline">ארבעה בו ביום</span>; its sense is unclear. On the same morning a bris was celebrated for a grandson of a member of the congregation; the child was named Natan Tzadok, after Rav Tzadok HaKohen of Lublin (1823–1900), author of <span class="heb-inline">פרי צדיק</span> and <span class="heb-inline">צדקת הצדיק</span>.</span>
+  <a class="backref" href="#ref1" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn2">
+  <span class="short"><span class="heb-inline">פסחים ו׳ ע״א</span>; <span class="heb-inline">שולחן ערוך או״ח תכ״ט:א׳</span>; <span class="heb-inline">משנה ברורה תכ״ט:א׳</span>.</span>
+  <span class="expanded"> Pesachim 6a: <span class="heb-inline">שואלין ודורשין בהלכות הפסח קודם הפסח שלשים יום</span> (Rabban Shimon ben Gamliel: two weeks); the source from Moshe, <span class="heb-inline">שהרי משה עומד בפסח ראשון ומזהיר על הפסח שני</span>, is on 6b. Shulchan Aruch 429:1: <span class="heb-inline">שואלים בהלכות פסח קודם לפסח שלשים יום</span>. The Mishnah Berurah cites views that <span class="heb-inline">החיוב שלשים יום הוא רק בפסח</span> and that for other festivals <span class="heb-inline">די באיזה ימים קודם</span>, while on each festival itself all agree that its laws must be studied. <strong>Verified.</strong></span>
+  <a class="backref" href="#ref2" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn3">
+  <span class="short"><span class="heb-inline">פני יהושע מגילה ד׳ ע״א</span>; R’ Shlomo Kluger.</span>
+  <span class="expanded"> The Pnei Yehoshua (on Rashi, <span class="heb-inline">ד״ה שואלין ודורשין</span>): since the Gemara asks <span class="heb-inline">מאי איריא פורים אפי׳ י״ט נמי</span>, there is no distinction between Torah and rabbinic festivals, and <span class="heb-inline">בחנוכה נמי מצוה לשאול ולדרוש מענינו של יום</span>. <strong>Verified.</strong> He does not state a thirty-day period for Chanukah; in the same place he reads Tosafos as applying the thirty days to all the festivals. <strong>Not checked:</strong> the place in R’ Shlomo Kluger.</span>
+  <a class="backref" href="#ref3" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn4">
+  <span class="short"><span class="heb-inline">משנה בבא קמא ו׳:ו׳</span> (Bava Kamma 62b); Shabbos 21a–24a.</span>
+  <span class="expanded"> <span class="heb-inline">גמל שהיה טעון פשתן ועבר ברשות הרבים... רבי יהודה אומר, בנר חנוכה פטור</span>: the shopkeeper whose lamp set the flax alight is exempt if it was a Chanukah light, since he was permitted to place it outside. This is the classic evidence that the Chanukah light stood in the public domain. The main sugya of Chanukah in the Bavli is Shabbos 21a–24a. <strong>Verified.</strong></span>
+  <a class="backref" href="#ref4" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn5">
+  <span class="short"><span class="heb-inline">שבת כ״א ע״ב</span>: the baraisa; <span class="heb-inline">שבת כ״ג ע״ב</span>: <span class="heb-inline">פרסומי ניסא</span>.</span>
+  <span class="expanded"> The baraisa is quoted in the text. The same daf gives <span class="heb-inline">מצותה משתשקע החמה עד שתכלה רגל מן השוק</span>. The phrase <span class="heb-inline">נר חנוכה עדיף, משום פרסומי ניסא</span> is Rava’s, on 23b, in weighing the Chanukah light against wine for Kiddush. <strong>Verified.</strong></span>
+  <a class="backref" href="#ref5" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn6">
+  <span class="short"><span class="heb-inline">רש״י ותוספות שבת כ״א ע״ב</span>; <span class="heb-inline">שולחן ערוך או״ח תרע״א:ה׳</span>: the courtyard.</span>
+  <span class="expanded"> Rashi (ד״ה מבחוץ): <span class="heb-inline">משום פרסומי ניסא ולא ברה״ר אלא בחצרו שבתיהן היו פתוחין לחצר</span>. Tosafos (ד״ה מצוה להניחה על פתח ביתו מבחוץ): <span class="heb-inline">אבל אם יש חצר לפני הבית מצוה להניח על פתח חצר</span>. Shulchan Aruch 671:5: <span class="heb-inline">ואם יש חצר לפני הבית מניחו על פתח החצר</span>. <strong>Verified.</strong> As delivered, the question was described as “a big machlokes, Rashi and Tosafos and other Rishonim”; on the passage itself both Rashi and Tosafos speak of the courtyard, and the text is written accordingly. <strong>Not checked:</strong> the Tur.</span>
+  <a class="backref" href="#ref6" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn7">
+  <span class="short"><span class="heb-inline">שבת מ״ה ע״א</span> with Rashi; <span class="heb-inline">רש״י שבת כ״א ע״ב</span>; <span class="heb-inline">גיטין ט״ז ע״ב–י״ז ע״א</span>: the Persian priests.</span>
+  <span class="expanded"> Shabbos 45a: <span class="heb-inline">מהו לטלטולי שרגא דחנוכתא מקמי חברי בשבתא</span>. Rashi there gives two explanations: the light was placed where passers-by saw it, <span class="heb-inline">והם גזרו שלא להדליק</span>, or <span class="heb-inline">ביום חגם אין מניחין לדלוק אור אלא בבית ע״ז</span>. Rashi on 21b (ד״ה הסכנה): <span class="heb-inline">שהיה להם לפרסיים חוק ביום אידם שלא יבעירו נר אלא בבית ע״ז שלהם</span>. Gittin 16b–17a: when Rabbah bar bar Chanah lay ill, <span class="heb-inline">אתא ההוא חברא, שקלה לשרגא מקמייהו</span>, which matches the account in the text. <strong>Verified.</strong> That the danger already existed in the time of the Mishnah is the author’s inference from the source being a baraisa.</span>
+  <a class="backref" href="#ref7" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn8">
+  <span class="short"><span class="heb-inline">שולחן ערוך או״ח תרע״א:ה׳</span>: the table in a time of danger.</span>
+  <span class="expanded"> <span class="heb-inline">ובשעת הסכנה שאינו רשאי לקיים המצוה מניחו על שלחנו ודיו</span>, in the same se’if as the door, the courtyard and the window. <strong>Verified.</strong></span>
+  <a class="backref" href="#ref8" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn9">
+  <span class="short">The public-menorah campaign of the Lubavitcher Rebbe.</span>
+  <span class="expanded"> From the 1970s, at the Rebbe’s urging, Chabad emissaries lit large public menorahs; the first are commonly dated to Philadelphia (1974) and the national menorah near the White House (1979). <strong>Not checked:</strong> these dates are the editor’s.</span>
+  <a class="backref" href="#ref9" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn10">
+  <span class="short"><span class="heb-inline">רמב״ם הלכות מגילה וחנוכה ד׳:י״ב</span>.</span>
+  <span class="expanded"> <span class="heb-inline">מצות נר חנוכה מצוה חביבה היא עד מאד, וצריך אדם להזהר בה כדי להודיע הנס ולהוסיף בשבח האל והודיה לו על הנסים שעשה לנו</span>. The Rambam ties the mitzvah to <span class="heb-inline">להודיע הנס</span>. <strong>Verified.</strong></span>
+  <a class="backref" href="#ref10" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn11">
+  <span class="short"><span class="heb-inline">שבת כ״א ע״ב</span>; <span class="heb-inline">רמ״א או״ח תרע״ג:א׳</span>; <span class="heb-inline">כל בו סימן מ״ד</span>: mehadrin; olive oil.</span>
+  <span class="expanded"> Shabbos 21b: <span class="heb-inline">מצות חנוכה נר איש וביתו. והמהדרין נר לכל אחד ואחד</span>, and <span class="heb-inline">המהדרין מן המהדרין</span>. The Rema writes <span class="heb-inline">ומיהו שמן זית מצוה מן המובחר</span> but gives no reason; the reason is in the Kol Bo, one of his sources: <span class="heb-inline">המצוה המובחרת בשמן זית לפי שבו היה הנס</span>. <strong>Verified.</strong></span>
+  <a class="backref" href="#ref11" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn12">
+  <span class="short">Chanukah, the Oral Torah, and the light of exile.</span>
+  <span class="expanded"> The author referred generally to “the sefarim.” The theme is widespread in the Maharal’s <span class="heb-inline">נר מצוה</span> and in the Bnei Yissaschar’s <span class="heb-inline">מאמרי חדשי כסלו טבת</span>, among others; these are suggested places, not the author’s citation. <strong>Not located.</strong></span>
+  <a class="backref" href="#ref12" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn13">
+  <span class="short">Publicity to the household alone: <span class="heb-inline">רמ״א תרע״א:ז׳</span>; <span class="heb-inline">כל בו מ״ד</span>; <span class="heb-inline">שו״ת הריב״ש קי״א</span>.</span>
+  <span class="expanded"> The Rema: <span class="heb-inline">ואף כי אין היכר רק לבני הבית מ״מ היכר קצת מיהא בעיא</span>. The Kol Bo, citing R’ Yitzchak: <span class="heb-inline">דאנן דמדליקין מבפנים וליכא היכרא אלא לבני הבית</span>. The Rivash: <span class="heb-inline">ואין כאן פרסומי ניסא כי אם לבני ביתו לבד</span>. <strong>Verified.</strong> The figures given in the discourse (“1,800 years ago”; “the four hours that it is lit”) are round numbers; the halachic measure is oil for <span class="heb-inline">עד שתכלה רגל מן השוק</span>, about half an hour.</span>
+  <a class="backref" href="#ref13" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn14">
+  <span class="short">The Bondi Beach attack and the Chabad family’s menorah.</span>
+  <span class="expanded"> The attack took place on 14 December 2025 (24 Kislev 5786), at a public gathering for the first Chanukah light at Bondi Beach in Sydney, a little under a year before the discourse by the civil calendar. As delivered, the author said “a year and a week ago,” and at once corrected himself to “a year ago.” The story of the family and the neighbor was told from a news report that he did not name; the family is not identified here. In one hearing of the discourse the author also said that he was “not so sure this year that it’s not a sakanah”; the words are not clear in the other. <strong>Not checked:</strong> the details of the story.</span>
+  <a class="backref" href="#ref14" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn15">
+  <span class="short"><span class="heb-inline">שבת כ״א ע״ב</span>: <span class="heb-inline">עד דכליא ריגלא דתרמודאי</span>, with Rashi.</span>
+  <span class="expanded"> <span class="heb-inline">ועד כמה? אמר רבה בר בר חנה אמר רבי יוחנן: עד דכליא ריגלא דתרמודאי</span>. Rashi: <span class="heb-inline">שם אומה מלקטי עצים דקים ומתעכבין בשוק עד שהולכים בני השוק לבתיהם</span>. <strong>Verified.</strong> <strong>Not located:</strong> the Rishonim who treat the measure as “only a siman.”</span>
+  <a class="backref" href="#ref15" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn16">
+  <span class="short"><span class="heb-inline">שו״ת הריב״ש סימן קי״א</span> (R’ Yitzchak bar Sheshes, 1326–1408).</span>
+  <span class="expanded"> <span class="heb-inline">וכיון שעתה שיד האומות תקפה עלינו</span>; the text in the discourse, <span class="heb-inline">תקיפה</span>, is close to the printed <span class="heb-inline">תקפה</span>. <strong>Verified.</strong> The Rivash lived in Spain and, after the persecutions of 1391, in Algiers. That he is dissatisfied with his own answer is the author’s reading.</span>
+  <a class="backref" href="#ref16" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn17">
+  <span class="short">The Rivash on lighting in the synagogue.</span>
+  <span class="expanded"> The question put to the Rivash in siman 111 concerns the custom of lighting in the beis knesses. He answers that it is <span class="heb-inline">מנהג ותיקין הוא משום פרסומי ניסא</span>, since at home <span class="heb-inline">ואין כאן פרסומי ניסא כי אם לבני ביתו לבד</span>. <strong>Verified.</strong> The bearing of this on the history of indoor lighting and on Rav Teichtal’s thesis is the editor’s observation.</span>
+  <a class="backref" href="#ref17" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn18">
+  <span class="short">Rav Yaakov Kamenetsky (1891–1986) and the tallis in the street.</span>
+  <span class="expanded"> An oral tradition, received by the author from his father-in-law in Miami. The Yiddish wording was supplied in the room as the author searched for the word. <strong>Not located</strong> in writing.</span>
+  <a class="backref" href="#ref18" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn19">
+  <span class="short">The Satmar Rav, R’ Yoel Teitelbaum (1887–1979), and the shtreimel in America.</span>
+  <span class="expanded"> R’ Yoel Teitelbaum came to New York in 1946 and settled in Williamsburg (the date is the editor’s). The author was unsure whether the episode took place in Williamsburg or Crown Heights. The Yiddish of the reply is given as reconstructed from the discourse. An oral tradition; <strong>not located</strong> in writing.</span>
+  <a class="backref" href="#ref19" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn20">
+  <span class="short"><span class="heb-inline">שמואל א׳ ט״ו:כ״ט</span>; <span class="heb-inline">אמעריקע איז נישט אנדערש</span>.</span>
+  <span class="expanded"> <span class="heb-inline">וגם נצח ישראל לא ישקר ולא ינחם</span>. <strong>Verified.</strong> The slogan “America is no different” is associated with R’ Yaakov Yosef Herman and others who refused to compromise their observance in America; the association is the editor’s context.</span>
+  <a class="backref" href="#ref20" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn21">
+  <span class="short"><span class="heb-inline">ויקרא י״ח:ג׳</span>; <span class="heb-inline">שולחן ערוך יו״ד קע״ח:א׳</span>: chukas ha’goyim.</span>
+  <span class="expanded"> <span class="heb-inline">ובחקתיהם לא תלכו</span>; <span class="heb-inline">אין הולכין בחוקות העובדי כוכבים ולא מדמין להם</span>. <strong>Verified.</strong></span>
+  <a class="backref" href="#ref21" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn22">
+  <span class="short"><span class="heb-inline">כל בו סימן מ״ד</span> (Hilchos Chanukah): the lights put out; <span class="heb-inline">שבת כ״א ע״ב, כ״ב ע״ב–כ״ג ע״א</span>.</span>
+  <span class="expanded"> <span class="heb-inline">וכתבו מקצת הגאונים ז״ל דבזמן הזה שמדליקין מבפנים מפני חשש שמא יכבוה הגוים הדרים בינינו</span>. <strong>Verified.</strong> The Kol Bo brings the reason in the name of some of the Geonim. On a light that went out, <span class="heb-inline">כבתה אין זקוק לה</span> (21b); on <span class="heb-inline">הדלקה עושה מצוה או הנחה עושה מצוה</span> (22b–23a). The Kol Bo is anonymous and is generally placed in Provence, late thirteenth or early fourteenth century; in the discourse it was placed, with hesitation, in Germany in the 1200s. On that dating the Kol Bo precedes the Rivash, though the chapter treats the Rivash first, as the discourse did.</span>
+  <a class="backref" href="#ref22" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn23">
+  <span class="short"><span class="heb-inline">רמ״א או״ח תרע״א:ז׳</span>: “in our time, when everyone lights inside.”</span>
+  <span class="expanded"> The text is quoted in the chapter. The words <span class="heb-inline">נהגו כל ישראל בכל מקום</span> are not in the Rema; they are the author’s second, expansive rendering, while his first, <span class="heb-inline">בזמנינו, הכל נוהגין להדליק בפנים</span>, is close to the printed <span class="heb-inline">בזמן הזה שכולו מדליקין בפנים</span>. The author’s point stands: the Rema says “in our time,” of everyone, not <span class="heb-inline">ובמדינותינו</span>. <strong>Verified.</strong></span>
+  <a class="backref" href="#ref23" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn24">
+  <span class="short"><span class="heb-inline">אור זרוע ח״ב סימן שכ״ג</span>; <span class="heb-inline">ספר העיטור</span>.</span>
+  <span class="expanded"> The laws of Chanukah in the Or Zarua (R’ Yitzchak of Vienna, c. 1180–1250) are vol. 2, simanim 321–328. In 323: <span class="heb-inline">והאידנא דליכא סכנה לא ידענא מאי טעמא אין אנו מדליקין בחצירות</span>. <strong>Verified.</strong> The words <span class="heb-inline">כיון שנהגו נהגו</span> were not found in simanim 321–324. <strong>Not checked:</strong> the Ittur (R’ Yitzchak ben Abba Mari of Marseilles, twelfth century). The phrase <span class="heb-inline">מנהג אבותינו בידינו</span> was a participant’s.</span>
+  <a class="backref" href="#ref24" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn25">
+  <span class="short"><span class="heb-inline">שולחן ערוך או״ח תר״ע:א׳</span>; <span class="heb-inline">משנה ברורה תר״ע:ד׳</span>: the half hour by the lights.</span>
+  <span class="expanded"> <span class="heb-inline">ונוהגות הנשים שלא לעשות מלאכה בעוד שהנרות דולקות</span>, with <span class="heb-inline">ויש מי שאומר שאין להקל להם</span>. The half hour is in the Mishnah Berurah: <span class="heb-inline">כחצי שעה</span>. <strong>Verified.</strong> The connection to the author’s family practice is the editor’s.</span>
+  <a class="backref" href="#ref25" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn26">
+  <span class="short">The aliyah of the talmidim of the Gra (from 1808) and of the chassidim (1777).</span>
+  <span class="expanded"> The first groups of the Gaon’s students, the Perushim, arrived in 1808–1809 under R’ Menachem Mendel of Shklov and R’ Yisrael of Shklov, settling in Tzfas and then in Yerushalayim. Chassidim led by R’ Menachem Mendel of Vitebsk had come in 1777. The Gaon himself set out for Eretz Yisrael and turned back. On his messianic outlook, <span class="heb-inline">קול התור</span>, attributed to R’ Hillel Rivlin, is often cited; its authenticity is debated. These details are the editor’s.</span>
+  <a class="backref" href="#ref26" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn27">
+  <span class="short"><span class="heb-inline">רמ״א או״ח קכ״ח:מ״ד</span>: Birkas Kohanim only on Yom Tov.</span>
+  <span class="expanded"> <span class="heb-inline">נהגו בכל מדינות אלו שאין נושאין כפים אלא בי״ט</span>. <strong>Verified.</strong> The daily priestly blessing of Ashkenazim in Eretz Yisrael is commonly associated with the Perushim; the history is more complex. As delivered, the remark about the Sefardim was clarified in an exchange with the room; the sentence in the text states the facts plainly.</span>
+  <a class="backref" href="#ref27" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn28">
+  <span class="short">The Perushim and lighting outdoors.</span>
+  <span class="expanded"> The attribution of the return to outdoor lighting to the talmidim of the Gra is the author’s. Possible places to check are R’ Yechiel Michel Tukachinsky, <span class="heb-inline">עיר הקודש והמקדש</span>, and his <span class="heb-inline">ספר ארץ ישראל</span>. <strong>Not located.</strong></span>
+  <a class="backref" href="#ref28" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn29">
+  <span class="short">Maharil Diskin (1818–1898), the Chazon Ish, and the Brisker Rav lighting outdoors.</span>
+  <span class="expanded"> Maharil Diskin served as rav of Brisk among other cities and settled in Yerushalayim in 1877; the Chazon Ish came to Eretz Yisrael in 1933, the Brisker Rav in 1941. Their practice is given as reported in the discourse. <strong>Not located</strong> in writing; for the Chazon Ish, <span class="heb-inline">ארחות רבינו</span> may be checked.</span>
+  <a class="backref" href="#ref29" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn30">
+  <span class="short"><span class="heb-inline">שבת כ״ב ע״א</span>; <span class="heb-inline">מנחות מ״ג ע״ב</span>; the Arizal.</span>
+  <span class="expanded"> Shabbos 22a: <span class="heb-inline">והילכתא משמאל, כדי שתהא נר חנוכה משמאל ומזוזה מימין</span>. Menachos 43b: <span class="heb-inline">כל שיש לו תפילין בראשו ותפילין בזרועו וציצית בבגדו ומזוזה בפתחו, הכל בחיזוק שלא יחטא</span>. <strong>Verified.</strong> <strong>Not located:</strong> the Arizal’s teaching (perhaps <span class="heb-inline">שער הכוונות, דרושי חנוכה</span>); the author declined to discuss its reasons.</span>
+  <a class="backref" href="#ref30" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn31">
+  <span class="short">R’ Yehoshua Menachem Ehrenberg (1904–1976); <span class="heb-inline">שו״ת דבר יהושע</span>.</span>
+  <span class="expanded"> Born in Galicia, he survived the Holocaust and became Av Beis Din of Tel Aviv-Yafo. The author was unsure of his title. <strong>Not located:</strong> the volume and siman of the teshuvah in Dvar Yehoshua.</span>
+  <a class="backref" href="#ref31" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn32">
+  <span class="short">The phrase “from the time of danger onward”: <span class="heb-inline">שבת כ״א ע״ב</span>; <span class="heb-inline">כתובות ג׳ ע״ב</span>.</span>
+  <span class="expanded"> Shabbos 21b reads <span class="heb-inline">ובשעת הסכנה מניחה על שלחנו ודיו</span>; neither <span class="heb-inline">משעת הסכנה ואילך</span> nor <span class="heb-inline">התקינו שיהו מדליקין</span> appears there. Kesubos 3b reads <span class="heb-inline">ומסכנה ואילך נהגו העם לכנוס בשלישי</span>. <strong>Verified.</strong> As delivered, the author first said only that the Gemara says <span class="heb-inline">משעת הסכנה ואילך</span>, “from now on”; the fuller wording, <span class="heb-inline">משעת הסכנה ואילך התקינו שיהו מדליקין על שולחנו</span>, came later in an exchange with the room and may have been a participant’s. The text in Dvar Yehoshua was not checked.</span>
+  <a class="backref" href="#ref32" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn33">
+  <span class="short">Was the indoor lighting ever a formal takanah?</span>
+  <span class="expanded"> The objection was a participant’s; the author’s reply is given in the text. The name in the reply (“even Rav Elyashiv doesn’t learn like you”) was heard differently in another hearing of the discourse.</span>
+  <a class="backref" href="#ref33" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn34">
+  <span class="short"><span class="heb-inline">משנה כתובות א׳:א׳</span> (2a).</span>
+  <span class="expanded"> <span class="heb-inline">בתולה נשאת ליום הרביעי, ואלמנה ליום החמישי, שפעמים בשבת בתי דינין יושבין בעיירות, ביום השני וביום החמישי, שאם היה לו טענת בתולים, היה משכים לבית דין</span>. <strong>Verified.</strong></span>
+  <a class="backref" href="#ref34" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn35">
+  <span class="short"><span class="heb-inline">כתובות ג׳ ע״ב</span>: <span class="heb-inline">תיבעל להגמון תחילה</span>; <span class="heb-inline">ומסכנה ואילך</span>.</span>
+  <span class="expanded"> The Gemara asks <span class="heb-inline">מאי סכנה</span>, and Rabbah answers <span class="heb-inline">דאמרי: בתולה הנשאת ביום הרביעי תיבעל להגמון תחילה</span>. The baraisa: <span class="heb-inline">ומסכנה ואילך נהגו העם לכנוס בשלישי, ולא מיחו בידם חכמים</span>. <strong>Verified.</strong> In the discourse the change was rendered broadly, “get married whenever you want”; in the Gemara the people moved the wedding to Tuesday and the Sages did not object.</span>
+  <a class="backref" href="#ref35" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn36">
+  <span class="short"><span class="heb-inline">תקנתא דרבנן מקמי שמדא לא עקרינן</span> (Kesubos 3b); <span class="heb-inline">שולחן ערוך אבן העזר ס״ד</span>.</span>
+  <span class="expanded"> On the same daf: <span class="heb-inline">תקנתא דרבנן מקמי שמדא לא עקרינן</span>. <strong>Verified.</strong> The reading of this line as support for Rav Elyashiv’s side, and the suggestion that the Wednesday rule lapsed with its own reason, are the editor’s. <strong>Not checked:</strong> Even HaEzer 64 and its commentaries on whether, without fixed courts, one may marry on any day.</span>
+  <a class="backref" href="#ref36" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn37">
+  <span class="short"><span class="heb-inline">ארחות חיים, הלכות חנוכה</span>; <span class="heb-inline">ביצה ד׳ ע״ב</span>.</span>
+  <span class="expanded"> Beitzah 4b: <span class="heb-inline">הזהרו במנהג אבותיכם בידיכם, זימנין דגזרו המלכות גזירה ואתי לאקלקולי</span>. <strong>Verified.</strong> In the discourse the passage was cited as “Beitzah daf hey” with <span class="heb-inline">דילמא אתי מלכות</span>. <strong>Not checked:</strong> the Orchos Chaim (R’ Aharon HaKohen of Lunel, fourteenth century); the author himself was unsure that the view is his.</span>
+  <a class="backref" href="#ref37" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn38">
+  <span class="short">Rav Yosef Shalom Elyashiv (1910–2012) on Rav Ehrenberg.</span>
+  <span class="expanded"> Born in Šiauliai, Lithuania, he came to Eretz Yisrael as a child in 1922. His reply is given in the author’s paraphrase. <strong>Not located:</strong> the written source (perhaps among his <span class="heb-inline">הערות</span> or <span class="heb-inline">קובץ תשובות</span>).</span>
+  <a class="backref" href="#ref38" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn39">
+  <span class="short">Rav Asher Weiss lighting outside and inside.</span>
+  <span class="expanded"> A participant’s report, only partly audible; the author was surprised by it. <strong>Not checked.</strong></span>
+  <a class="backref" href="#ref39" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn40">
+  <span class="short"><span class="heb-inline">ערוך השלחן או״ח תרע״א:כ״ד</span>: the climate of “our lands.”</span>
+  <span class="expanded"> R’ Yechiel Michel Epstein (1829–1908), rav of Novardok. The text is quoted in the chapter. <strong>Verified.</strong> The forecast of sixty-mile-an-hour winds was for the day of the discourse.</span>
+  <a class="backref" href="#ref40" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn41">
+  <span class="short">The Ritva and the definition of <span class="heb-inline">שעת הסכנה</span>.</span>
+  <span class="expanded"> The Aruch HaShulchan, siman 671 (all twenty-eight se’ifim), does not cite the Ritva. <strong>Not checked:</strong> Chiddushei HaRitva on Shabbos 21b. The wide definition, “whenever it is not ideal to light outside,” is the author’s formulation; the Aruch HaShulchan speaks of weather and of the burden of an enclosure.</span>
+  <a class="backref" href="#ref41" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn42">
+  <span class="short"><span class="heb-inline">שאילת יעב״ץ ח״א סימן קמ״ט</span> (R’ Yaakov Emden, 1697–1776).</span>
+  <span class="expanded"> On lighting the Chanukah lights in a lantern, <span class="heb-inline">בפנסין מוקפין מחיצות זכות</span>: outdoors the wind puts out an unprotected light, with proof from the <span class="heb-inline">עששית</span> of Shabbos 23a. On the effort: <span class="heb-inline">וגם טורח רב יש בדבר והוצאה מרובה</span>. <strong>Verified.</strong> The phrase “Chazal did not want to trouble you” is the discourse’s paraphrase. As delivered, the proof from the ashashis came after the question “why not build a box?”, as a second step that sharpened it; the chapter follows that order.</span>
+  <a class="backref" href="#ref42" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn43">
+  <span class="short"><span class="heb-inline">שבת כ״ג ע״א</span>: <span class="heb-inline">עששית</span>.</span>
+  <span class="expanded"> <span class="heb-inline">עששית שהיתה דולקת והולכת כל היום כולו, למוצאי שבת מכבה ומדליקה</span>, leading to <span class="heb-inline">שמע מינה הדלקה עושה מצוה</span>. <strong>Verified.</strong> The Gemara uses the case for <span class="heb-inline">הדלקה עושה מצוה</span>; it is good evidence that a Chanukah light could burn in a lantern, and weaker evidence of how lights were placed outside.</span>
+  <a class="backref" href="#ref43" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn44">
+  <span class="short">Rav Asher Weiss: outdoors only a hiddur; <span class="heb-inline">סוכה כ״ו ע״א</span>.</span>
+  <span class="expanded"> Sukkah 26a: <span class="heb-inline">דאמר רבא: מצטער פטור מן הסוכה</span>. <strong>Verified.</strong> <strong>Not located:</strong> the sefer of Rav Asher Weiss, which was not named (perhaps Minchas Asher on the festivals, or his responsa); and whether he squares the inference with the Rema’s <span class="heb-inline">היכר קצת מיהא בעיא</span>.</span>
+  <a class="backref" href="#ref44" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn45">
+  <span class="short"><span class="heb-inline">ערוך השלחן או״ח תרע״א:כ״ד</span>: a light behind glass.</span>
+  <span class="expanded"> <span class="heb-inline">ועוד: דבזה לא יהיה היכר למצוה כל כך</span>. <strong>Verified.</strong> <strong>Not located:</strong> the Acharonim who say that older glass was tinted or clouded.</span>
+  <a class="backref" href="#ref45" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn46">
+  <span class="short"><span class="heb-inline">ויקרא י״ט:ל״ב</span>; <span class="heb-inline">קידושין ל״ג ע״א</span>; <span class="heb-inline">שולחן ערוך יו״ד רמ״ד:א׳–ב׳</span>.</span>
+  <span class="expanded"> <span class="heb-inline">מפני שיבה תקום והדרת פני זקן</span>. The Shulchan Aruch: <span class="heb-inline">מצות עשה לקום מפני כל חכם</span>, and before the aged; <span class="heb-inline">משיגיע לתוך ארבע אמותיו עד שיעברו מכנגד פניו</span>. Kiddushin 33a: <span class="heb-inline">איזוהי קימה שיש בה הידור, הוי אומר זה ארבע אמות</span>. <strong>Verified.</strong></span>
+  <a class="backref" href="#ref46" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn47">
+  <span class="short">Kiddush Levanah through a window: <span class="heb-inline">משנה ברורה תכ״ו:כ״א</span>; <span class="heb-inline">רמ״א תכ״ו:ד׳</span>; the Maharshal.</span>
+  <span class="expanded"> The Mishnah Berurah: one should say it under the sky, <span class="heb-inline">ואין זה דרך כבוד שיהא עומד תחת הגג</span>, and one who cannot go out may say it <span class="heb-inline">דרך חלון או פתח הפתוח נגד הלבנה</span>. The Rema: <span class="heb-inline">ואין מקדשין הלבנה תחת הגג</span>. <strong>Verified.</strong> <strong>Not located:</strong> the Maharshal cited in the discourse.</span>
+  <a class="backref" href="#ref47" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn48">
+  <span class="short">Seeing a nega through glasses: Tiferes Yisrael on Nega’im; the Rogatchover.</span>
+  <span class="expanded"> The Rogatchover Gaon is R’ Yosef Rosen (1858–1936), author of <span class="heb-inline">צפנת פענח</span>. The name was heard differently in another hearing of the discourse. <strong>Not located:</strong> the Tiferes Yisrael (perhaps Nega’im 2:3, Boaz), the Rogatchover’s source, and the Gemara in Chullin.</span>
+  <a class="backref" href="#ref48" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn49">
+  <span class="short"><span class="heb-inline">שולחן ערוך או״ח קל״ט:ג׳</span>: reading from the written text.</span>
+  <span class="expanded"> <span class="heb-inline">אסור לקרות אפי׳ אות אחת שלא מן הכתב</span>. <strong>Verified.</strong> The author raised the question of glasses and answered it from universal practice; the poskim on it were not cited.</span>
+  <a class="backref" href="#ref49" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn50">
+  <span class="short"><span class="heb-inline">תוספתא שבת ז׳:י׳</span> (the ways of the Amorites): iron among the chicks.</span>
+  <span class="expanded"> <span class="heb-inline">הכוברת אפרוחים בכברה [והנותנת ברזא] בין האפרוחים הרי זה מדרכי האמורי, אם מפני הרעמים [ואם] מפני הברק הרי זה מותר</span> (bracketed words as in the edition consulted). <strong>Verified.</strong> The Tosefta speaks of iron among chicks, not of rods on houses or coops; the reading as a lightning rod is the author’s. Shabbos 67b has a related list of Amorite practices. Benjamin Franklin invented the lightning rod about 1752 (and bifocals); the discourse’s other attributions to him were in jest.</span>
+  <a class="backref" href="#ref50" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn51">
+  <span class="short"><span class="heb-inline">שבת כ״ב ע״א–כ״ג ע״א</span>; <span class="heb-inline">שולחן ערוך או״ח תרע״ה:א׳</span>: <span class="heb-inline">הדלקה עושה מצוה</span>.</span>
+  <span class="expanded"> Shabbos 22a: <span class="heb-inline">נר של חנוכה שהניחה למעלה מעשרים אמה פסולה</span>. 22b: <span class="heb-inline">הדלקה עושה מצוה, או הנחה עושה מצוה</span>, and <span class="heb-inline">הדליקה בפנים והוציאה לא עשה כלום</span>. 23a: <span class="heb-inline">שמע מינה הדלקה עושה מצוה</span>. Shulchan Aruch 675:1: <span class="heb-inline">הדלקה עושה מצוה ולא הנחה</span>; one who lit inside and carried it out, or held it in his hand, <span class="heb-inline">לא יצא</span>. <strong>Verified.</strong> The case of a light kindled above twenty amos and then lowered is the author’s application of the principle; it is not stated in these places.</span>
+  <a class="backref" href="#ref51" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn52">
+  <span class="short">Maharil Diskin’s sealed glass box.</span>
+  <span class="expanded"> The box and its reasoning are given as described in the discourse. <strong>Not located</strong> in writing; it may be recorded in the collections of his teshuvos and practices or in the lore of Yerushalayim, and whether it is the same box in use today needs checking. A related din may bear on it: as recalled, the Magen Avraham and Mishnah Berurah on OC 673 hold that one who lights where the wind will surely put the light out has not fulfilled the mitzvah. <strong>Not checked.</strong> If so, the box follows from a recognized din, and the analogy of the twenty amos is not needed.</span>
+  <a class="backref" href="#ref52" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn53">
+  <span class="short"><span class="heb-inline">אבות ה׳:ה׳</span>; <span class="heb-inline">יומא כ״א ע״ב</span>; the watchman.</span>
+  <span class="expanded"> <span class="heb-inline">עשרה נסים נעשו לאבותינו בבית המקדש... ולא כבו גשמים אש של עצי המערכה, ולא נצחה הרוח את עמוד העשן</span>. Yoma 21b lists five things absent in the Second Temple. <strong>Verified.</strong> The miracle concerns the column of smoke from the altar, not the menorah; its application here was the participant’s. The mention of the Chasam Sofer could not be reconstructed from the discourse. The watchman was raised in the Yaavetz’s name; whether the suggestion is the Yaavetz’s or a participant’s is unclear, and it was not confirmed in She’ilas Yaavetz 1:149.</span>
+  <a class="backref" href="#ref53" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn54">
+  <span class="short">The Munkatcher Rebbe, R’ Chaim Elazar Shapira (1871–1937), and the death of Herzl (1904).</span>
+  <span class="expanded"> Told as a story. R’ Chaim Elazar Shapira became Munkatcher Rebbe only in 1913, after his father’s death; the story is told of other figures as well. Rav Teichtal’s closeness to the Munkatcher is commonly reported. <strong>Not located.</strong></span>
+  <a class="backref" href="#ref54" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn55">
+  <span class="short">R’ Yissachar Shlomo Teichtal (1885–1945); <span class="heb-inline">אם הבנים שמחה</span> (Budapest, 1943).</span>
+  <span class="expanded"> Rav of Pishtian (Piešťany), Slovakia. He wrote Eim HaBanim Semeichah in hiding, in Slovakia and in Budapest, and it was printed in Budapest in 1943. He was killed in January 1945 (Shevat 5705) on a deportation train, reportedly after defending a fellow Jew. The discourse gave the year as 1944 and placed the writing in an attic in Slovakia. The phrase used in the discourse for his reversal has been rendered here as “he reversed his position.” <strong>Not checked</strong> against a biography.</span>
+  <a class="backref" href="#ref55" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn56">
+  <span class="short">Rav Teichtal’s descendants; R’ Meir Brandsdorfer (d. 2009).</span>
+  <span class="expanded"> R’ Meir Brandsdorfer was a dayan of the Eidah HaChareidis in Yerushalayim, known for his extreme positions; he died in 2009, seventeen years before the discourse (the discourse said “up to ten years ago”). <strong>Not checked:</strong> that he was Rav Teichtal’s grandson, and the Teichtal family in Berlin recalled by a participant.</span>
+  <a class="backref" href="#ref56" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn57">
+  <span class="short"><span class="heb-inline">שו״ת משנה שכיר</span>.</span>
+  <span class="expanded"> In the discourse the title was given as “Mishneh Yissachar” and “Mishnas Sachir”; in another hearing it is “Mishne Sochir.” The responsa of Rav Teichtal are <span class="heb-inline">משנה שכיר</span>. <strong>Not located:</strong> the volume and siman of the teshuvah on Chanukah.</span>
+  <a class="backref" href="#ref57" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn58">
+  <span class="short">Or Zarua (cited by Rav Teichtal): Jewish majorities in the time of the Tannaim.</span>
+  <span class="expanded"> <strong>Not located:</strong> the Or Zarua’s Chanukah simanim (vol. 2, 321–324) were checked, and the claim is not there. The author himself questioned the demographic claim.</span>
+  <a class="backref" href="#ref58" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn59">
+  <span class="short">Rav Teichtal and the Gemara’s own markers: <span class="heb-inline">ריגלא דתרמודאי</span>; <span class="heb-inline">בבא קמא ס״ב ע״ב</span>.</span>
+  <span class="expanded"> A thesis that the publicity was only ever for Jews must account for the Tarmuda’i (Shabbos 21b), for the Mishnah’s <span class="heb-inline">בנר חנוכה פטור</span> (the light stood in the public domain), and for the Persian priests, who objected to the lights because they could see them. Whether Mishneh Sachir deals with these is not known; the observation is the editor’s.</span>
+  <a class="backref" href="#ref59" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn60">
+  <span class="short"><span class="heb-inline">איכה רבה א׳:מ״ה</span> (on <span class="heb-inline">על אלה אני בוכיה</span>); <span class="heb-inline">ירושלמי סוכה ה׳:א׳</span>.</span>
+  <span class="expanded"> Eichah Rabbah names the emperor <span class="heb-inline">טרכינוס</span>, Trajan: <span class="heb-inline">ילדה אשתו בליל תשעה באב</span>, the child died on Chanukah, the Jews lit, and they were punished. In the Midrash it is the emperor’s wife who tells him that the Jews mourned the birth and rejoiced at the death. The Yerushalmi, Sukkah 5:1 (end): <span class="heb-inline">נולד לו בן בתשעה באב והיו מתענין, מת בתו בחנוכה והדליקו נירות</span> (a son born, a daughter who died), with Trajan named in the surrounding passages. <strong>Verified.</strong> The discourse named Hadrian. The Midrash speaks of Jews punished for lighting while the emperor watched; it supports the danger of the lights being seen, which is the use Rav Teichtal makes of it.</span>
+  <a class="backref" href="#ref60" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn61">
+  <span class="short">Bnei Yissaschar and Sfas Emes on Chanukah: lighting inside as drush.</span>
+  <span class="expanded"> <strong>Not located:</strong> no specific maamar was given. Possible places are the Bnei Yissaschar, <span class="heb-inline">מאמרי חדשי כסלו טבת</span>, and the Sfas Emes on Chanukah (various years).</span>
+  <a class="backref" href="#ref61" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn62">
+  <span class="short">The Rebbe Reb Bunim of Peshischa (1765–1827): first change yourself.</span>
+  <span class="expanded"> An oral tradition; similar stories are told in the name of R’ Yisrael Salanter and others. <strong>Not located</strong> in writing.</span>
+  <a class="backref" href="#ref62" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn63">
+  <span class="short">The Sfas Emes in the name of the Kozhnitzer Maggid (R’ Yisrael Hopstein, 1737–1814).</span>
+  <span class="expanded"> <strong>Not located:</strong> no place was given.</span>
+  <a class="backref" href="#ref63" title="Return to text">&#x21A9;</a>
+</li>
+</ol>
+</section>
+
+<section class="mareh openq">
+<h2>Editorial Notes &nbsp;&middot;&nbsp; Open Questions</h2>
+<ol>
+<li>Where is Rav Ehrenberg’s teshuvah in Dvar Yehoshua (volume and siman), and what text does he actually read as “from the time of danger onward” (notes 31–32)? How does he deal with Kesubos 3b’s own <span class="heb-inline">תקנתא דרבנן מקמי שמדא לא עקרינן</span>, which seems to say the original takanah was never uprooted (notes 35–36)? Where is Rav Elyashiv’s reply (note 38)?</li>
+<li>The Or Zarua (2:323) says <span class="heb-inline">לא ידענא מאי טעמא</span>. Where does the answer <span class="heb-inline">כיון שנהגו נהגו</span> appear: in the Ittur, or in a later Rishon citing them (note 24)?</li>
+<li>Rivash 111 concerns lighting in the synagogue, because at home the publicity reaches only the household. Is the synagogue menorah the Rishonim’s real response to the indoor lighting, and does it support Rav Teichtal’s view that the publicity is addressed to Jews (notes 16–17)?</li>
+<li>Where in Mishneh Sachir is the teshuvah on Chanukah? Does Rav Teichtal address the Tarmuda’i, the Mishnah in Bava Kamma 62b (<span class="heb-inline">בנר חנוכה פטור</span>), and the Persian priests? Where is the Or Zarua he cites on Jewish majorities in the time of the Tannaim (notes 57–59)?</li>
+<li>Which Ritva did the author have in mind behind the wide reading of <span class="heb-inline">שעת הסכנה</span>, which the Aruch HaShulchan does not cite (note 41)?</li>
+<li>In which sefer does Rav Asher Weiss infer that lighting outside is only a hiddur, and how does he square it with the Rema’s <span class="heb-inline">היכר קצת מיהא בעיא</span>? Is the report of his own practice, lighting both outside and inside, accurate (notes 39, 44)?</li>
+<li>Where is Maharil Diskin’s sealed box recorded? Does his reasoning follow from the din, as recalled in the Magen Avraham and Mishnah Berurah on OC 673, that one who lights where the wind will surely put out the light has not fulfilled the mitzvah, or is it a separate chiddush on <span class="heb-inline">הדלקה עושה מצוה</span> (note 52)?</li>
+<li>Is it the Orchos Chaim who holds that Chazal changed the placement for all times and places, lest the danger return (note 37)?</li>
+<li>What are the written sources for the talmidim of the Gra restoring outdoor lighting, and for the practice of Maharil Diskin, the Chazon Ish and the Brisker Rav in Eretz Yisrael (notes 28–29)?</li>
+<li>Where are the Arizal’s instruction to light inside by the doorway (note 30), the Maharshal on Kiddush Levanah through a window (note 47), and the Tiferes Yisrael and the Rogatchover on examining a nega through glasses (note 48)?</li>
+<li>Biographical points to confirm: Rav Teichtal’s relationship to R’ Meir Brandsdorfer (note 56); the story of the Munkatcher Rebbe and Herzl (note 54); R’ Shlomo Kluger on preparing for Chanukah (note 3).</li>
+<li>Which maamarim of the Bnei Yissaschar, the Sfas Emes and the Kozhnitzer Maggid give the drush of lighting inside (notes 61, 63)?</li>
+</ol>
+</section>
+
+<footer>
+  Sefer Edition of Rabbi Ephrati’s discourse on Hilchos Chanukah, 16 Kislev 5787. The edition follows the Chanukah light from the doorway of the baraisa to the table of exile and back to the streets of Eretz Yisrael, presents personal reports as reports, gives the sources in their own words where the discourse paraphrased them (the Rema, OC 671:7; the Or Zarua, 2:323; the Aruch HaShulchan, OC 671:24; the Yaavetz, She’ilas Yaavetz 1:149; Kesubos 3b; the Tosefta, Shabbos 7:10; Eichah Rabbah 1:45), and records as open questions what could not be confirmed.
+</footer>
+
+</body>
+</html>
