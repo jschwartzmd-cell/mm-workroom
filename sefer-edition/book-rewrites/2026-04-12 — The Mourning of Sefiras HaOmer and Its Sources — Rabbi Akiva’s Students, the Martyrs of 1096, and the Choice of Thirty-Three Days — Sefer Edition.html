@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>The Mourning of Sefiras HaOmer and Its Sources — Rabbi Akiva’s Students, the Martyrs of 1096, and the Choice of Thirty-Three Days — Sefer Edition</title>
+<style>
+  :root{
+    --blue:#1e3a8a;
+    --blue-soft:#2c5282;
+    --gold:#b8860b;
+    --gold-soft:#d4a017;
+    --ink:#1a1a1a;
+    --paper:#fdfaf3;
+    --rule:#c9a227;
+  }
+  *{box-sizing:border-box}
+  body{
+    font-family:"Georgia","Iowan Old Style","Times New Roman",serif;
+    background:var(--paper);
+    color:var(--ink);
+    max-width:820px;
+    margin:40px auto;
+    padding:0 28px 60px 28px;
+    line-height:1.7;
+    font-size:17px;
+  }
+  header.title{
+    text-align:center;
+    border-top:3px double var(--gold);
+    border-bottom:3px double var(--gold);
+    padding:22px 10px;
+    margin-bottom:36px;
+    background:linear-gradient(180deg,rgba(184,134,11,0.05),rgba(30,58,138,0.05));
+  }
+  header.title h1{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:isolate;
+    text-align:center;
+    color:var(--blue);
+    font-size:30px;
+    line-height:1.35;
+    margin:0 0 8px 0;
+    font-weight:700;
+  }
+  header.title .english-title{
+    font-family:"Georgia","Times New Roman",serif;
+    color:var(--gold);
+    font-size:15px;
+    font-style:italic;
+    margin-top:4px;
+  }
+  header.title .sub{
+    color:var(--gold);
+    font-size:14px;
+    font-style:italic;
+    letter-spacing:0.5px;
+    margin-top:6px;
+  }
+  header.title .date{
+    margin-top:10px;
+    color:var(--blue-soft);
+    font-size:13px;
+  }
+  .dedication{
+    text-align:center;
+    font-style:italic;
+    color:var(--blue-soft);
+    font-size:15px;
+    margin-bottom:34px;
+    padding:10px 0;
+    border-bottom:1px solid var(--rule);
+  }
+  h2{
+    color:var(--blue);
+    font-size:22px;
+    margin-top:40px;
+    margin-bottom:6px;
+    padding-bottom:6px;
+    border-bottom:2px solid var(--gold);
+    font-variant:small-caps;
+    letter-spacing:0.4px;
+  }
+  h3{
+    color:var(--gold);
+    font-size:18px;
+    margin-top:26px;
+    margin-bottom:4px;
+    font-style:italic;
+  }
+  .lead{
+    font-style:italic;
+    color:#444;
+    border-left:3px solid var(--gold);
+    padding:4px 14px;
+    margin:18px 0 26px 0;
+    background:rgba(184,134,11,0.04);
+  }
+  .heb{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:isolate;
+    color:var(--blue);
+  }
+  .heb-inline{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:embed;
+  }
+  em.term{font-style:italic;color:#2a2a2a;}
+  blockquote{
+    border-left:4px solid var(--blue);
+    background:rgba(30,58,138,0.04);
+    margin:18px 0;
+    padding:10px 18px;
+    color:#222;
+  }
+  blockquote .heb{font-size:19px;line-height:1.9;}
+  blockquote .trans{margin-top:8px;font-style:italic;color:#444;}
+  blockquote .source{margin-top:6px;font-size:13.5px;color:var(--gold);font-style:normal;}
+  .pullquote{
+    border:1px solid var(--gold);
+    padding:14px 18px;
+    margin:18px 0;
+    background:rgba(184,134,11,0.06);
+    border-radius:4px;
+  }
+  ul,ol{margin:8px 0 14px 22px;}
+  li{margin:4px 0;}
+  .mareh{
+    margin-top:50px;
+    border-top:3px double var(--gold);
+    padding-top:18px;
+  }
+  .mareh h2{text-align:center;border-bottom:none;margin-top:0;}
+  .mareh ol{margin:0 0 0 24px;list-style:decimal;}
+  .mareh li{margin:12px 0;padding-left:4px;}
+  .mareh li .short{font-weight:600;color:var(--blue);}
+  .mareh li .expanded{color:#2a2a2a;}
+  .mareh li .backref{color:var(--gold);text-decoration:none;margin-left:6px;font-size:0.85em;}
+  .mareh li .backref:hover{text-decoration:underline;}
+  .footnote-ref{color:var(--gold);text-decoration:none;font-size:0.85em;vertical-align:super;}
+  .footnote-ref:hover{text-decoration:underline;}
+  .divider{text-align:center;color:var(--gold);margin:30px 0;letter-spacing:8px;}
+  footer{margin-top:50px;text-align:center;color:#666;font-size:13px;font-style:italic;}
+  @media print{
+    body{max-width:none;margin:0;padding:18mm;font-size:12pt;}
+    .mareh{page-break-before:always;}
+    a.footnote-ref{color:#000;}
+  }
+
+  table.syn{width:100%;border-collapse:collapse;font-size:14px;margin:18px 0}
+  table.syn th{background:var(--blue);color:#fff;padding:7px 8px;text-align:left;font-size:12.5px}
+  table.syn td{padding:7px 8px;border-bottom:1px solid #e4dcc8;vertical-align:top}
+  .callout{background:#fbf4dd;border:1px solid var(--gold-soft);border-radius:6px;padding:12px 18px;margin:22px 0}
+  .callout .label{display:block;font-variant:small-caps;letter-spacing:.12em;color:var(--gold);font-size:.85rem;margin-bottom:6px}
+  .openq ol{margin:0 0 0 24px}
+  .dedication{text-align:center;font-style:italic;color:var(--blue-soft);font-size:15px;margin-bottom:30px;padding:10px 0;border-bottom:1px solid var(--rule)}
+  .confirm{color:#8a1c1c;font-style:normal;font-size:.88em}
+  em.term{font-style:italic}
+  blockquote .heb strong{color:var(--gold)}
+</style>
+</head>
+<body>
+
+<header class="title">
+  <h1 dir="rtl">אבלות ימי הספירה ומקורותיה: תלמידי רבי עקיבא, קדושי תתנ״ו, ובחירת שלושים ושלושה הימים</h1>
+  <div class="english-title">The Mourning of <em>Sefiras HaOmer</em> and Its Sources &mdash; Rabbi Akiva&rsquo;s Students, the Martyrs of 1096, and the Choice of Thirty-Three Days</div>
+  <div class="sub">Studies in the Customs of the Year &mdash; A Discourse after Pesach</div>
+  <div class="date">25 Nissan 5786 &nbsp;&middot;&nbsp; Sefer Edition</div>
+</header>
+
+<div class="dedication">The discourse was sponsored by Reb Yanky, <span class="heb-inline">לעילוי נשמת</span> Reb Yona Ber ben Reb Yitzchak.</div>
+
+<p class="lead">On the Sunday after Pesach, with many of the regular participants still away, the series on the <em class="term">tefillos</em>, which had reached <em class="term">Ma&rsquo;ariv</em>, paused for a discourse on the customs of the days of the Omer. The halachos of the count itself had been taught on the preceding Shabbos; this discourse asked a different question: where do the customs of mourning between Pesach and Shavuos come from? The lecturer was explicit that his purpose was not to belittle any of them, only to trace each to its source. The answer runs through a story in the Gemara that carries no halachah, the silence of the great early codes, a single Gaon of Sura, the massacres of the First Crusade, a play on words in Rabbeinu Yerucham, and a variant reading of one word in the Gemara. It ends with the lecturer&rsquo;s practical guidance on weddings, music, singing, shaving and new clothing. His closing judgement was that the whole edifice is <span class="heb-inline">מנהג על גבי מנהג על גבי מנהג</span>: to be honoured, and not to be made heavier than it is.</p>
+
+<h2>I. A Story Without a Halachah</h2>
+
+<p>The starting point is a famous passage in <em class="term">Yevamos</em> (62b). Rabbi Akiva had twelve thousand pairs of students, twenty-four thousand in all, spread <span class="heb-inline">מגבת עד אנטיפרס</span>, across a broad stretch of the Land of Israel. All of them died within one period, <span class="heb-inline">מפני שלא נהגו כבוד זה לזה</span>, because they did not treat one another with honour.<a class="footnote-ref" id="ref1" href="#fn1">[1]</a> There are, the lecturer said, a thousand and one explanations of what this can mean, since these were holy men and great <em class="term">Tannaim</em>. Whatever its precise meaning, there was some failing between man and his fellow. A person may be the greatest scholar in the world, but if something is wrong in how he relates to other people his Torah is, in the Yiddish phrase, <span class="heb-inline">גארנישט ווערט</span>, worth nothing. <span class="heb-inline">דרך ארץ קדמה לתורה</span>: the Torah is meant to teach a person how to conduct himself with others, and without good <em class="term">middos</em>, tragedy can strike.</p>
+
+<p>The students did not die at random over many years. According to the Gemara, <span class="heb-inline">כולם מתו מפסח ועד עצרת</span>: they all died between Pesach and Shavuos. The loss was so great that <span class="heb-inline">והיה העולם שמם</span>, the world was left desolate of Torah. The Gemara names the death, <span class="heb-inline">אסכרה</span>. Some physicians, the lecturer noted, identify it with diphtheria, a contagious disease that closes the upper airways. A participant observed that vaccination has made it rare: only fifty-seven cases have been recorded in America since 1950.<a class="footnote-ref" id="ref2" href="#fn2">[2]</a></p>
+
+<p>The Gemara in <em class="term">Berachos</em> (8a) teaches that nine hundred and three kinds of death were created in the world, derived from the word <span class="heb-inline">תוצאות</span> in the verse <span class="heb-inline">למות תוצאות</span>, whose numerical value is 903.<a class="footnote-ref" id="ref3" href="#fn3">[3]</a> The lecturer cited the verse as from <em>Mishlei</em>; it is in <em>Tehillim</em>.<a class="footnote-ref" id="ref4" href="#fn4">[4]</a> The hardest of all is <span class="heb-inline">אסכרה</span>, likened to a thorn caught in a tangle of wool: it cannot be drawn out without dragging the fibres with it. The gentlest is death by a kiss, <span class="heb-inline">מיתת נשיקה</span>, likened to drawing a hair out of milk, smooth and clean. Whoever merits the latter stands on a high level. The students of Rabbi Akiva died the former death, by choking.</p>
+
+<blockquote>
+  <div class="heb">וכולן מתו בפרק אחד מפני שלא נהגו כבוד זה לזה, והיה העולם שמם, עד שבא רבי עקיבא אצל רבותינו שבדרום ושנאה להם.</div>
+  <div class="trans">All of them died in one period because they did not treat one another with honour, and the world was desolate, until Rabbi Akiva came to our masters in the south and taught it to them.</div>
+  <div class="source">Yevamos 62b</div>
+</blockquote>
+
+<p>What followed is the reason the story is told at all. Rabbi Akiva had no one left to teach. He went south and gathered five: Rabbi Meir, Rabbi Yehudah, Rabbi Yosei, Rabbi Shimon and Rabbi Elazar ben Shamua. He taught them Torah, and from those five came the Judaism of today: all of the Oral Torah. That is why the Oral Torah is associated with Rabbi Akiva, its father. He never gave up, as the lecturer had said on Shabbos HaGadol; had he despaired, there would be no Torah today.</p>
+
+<h2>II. The Silence of the Early Codes</h2>
+
+<p>Here the lecturer made his first surprising observation. The Gemara draws no halachic consequence from this episode at all. It does not say that because the students died one may not marry, take a haircut, listen to music, or observe any other form of mourning. It tells a story, nothing more. Nor do the great early codifiers from whom halachah is chiefly drawn: the Rif, the Rambam and the Rosh say nothing whatever about customs of mourning during the Omer.<a class="footnote-ref" id="ref5" href="#fn5">[5]</a></p>
+
+<p>The consequence is visible to this day. The Jews of Yemen trace their halachah to the Rambam, and adhere to him so closely that where the Shulchan Aruch rules otherwise they still follow the Rambam; hence many of the differences between Yemenite practice and that of the rest of the Diaspora. Many Yemenite Jews, to this day, treat the days of the Omer like any others, because the Rambam does not mention mourning. The lecturer presumed that the Rambam permitted the Jews of Egypt to marry and to hear music in this season, since nothing in their sources forbade it. A Yemenite community in Bnei Brak, whose rabbi was Rav Yitzchak Ratzabi (the lecturer believed he had recently passed away), became very observant after arriving in the Land of Israel and adopted many Ashkenazi customs, and some of its members began refraining from weddings in these weeks. The original Yemenite practice, however, followed the Rambam as written.<a class="footnote-ref" id="ref6" href="#fn6">[6]</a></p>
+
+<h2>III. The First Source: Rav Natronai Gaon</h2>
+
+<p>The first authority to mention the custom of not marrying during the Omer, the lecturer said, is Rav Natronai Gaon, son of Rav Hilai Gaon, head of the academy in Sura in southern Iraq, about eleven hundred and fifty years ago, in the 850s. Basing himself on the Gemara in <em>Yevamos</em>, he wrote: how can our people marry in such a tragic season, between Pesach and Atzeres, when all these students died? Therefore we do not marry.<a class="footnote-ref" id="ref7" href="#fn7">[7]</a></p>
+
+<p>A participant asked whether Rav Natronai was initiating the custom or recording one that already existed. The lecturer thanked him for the question: Rav Natronai calls it <span class="heb-inline">מנהג שנהגו בו ראשונים</span>, a custom kept by earlier generations. So already in the ninth century there was some tradition of refraining from marriage in these weeks out of mourning, and Rav Natronai incorporated it into his rulings. Yet the Rif, the Rambam, the Rosh and many other Geonim do not record it, and that is the puzzle. Once a Gaon had written it down, the people of Israel, who love to take on <em class="term">chumros</em>, adopted it, and so it entered the Shulchan Aruch.</p>
+
+<h2>IV. The Second Layer: 1096</h2>
+
+<p>Jewish history supplies an additional reason, which the lecturer called fascinating, recorded by the <em class="term">Turei Zahav</em> on the Shulchan Aruch.<a class="footnote-ref" id="ref8" href="#fn8">[8]</a> A thousand years after the students of Rabbi Akiva, in 1096, came the First Crusade. Pope Urban II proclaimed that Christendom must take back the Church of the Holy Sepulchre in the Christian Quarter of the Old City of Jerusalem from the Muslims, whom the Christians called infidels. A great host of soldiers and followers set out, and on their way they rode through Ashkenaz, beginning in the valley of the Rhine, where the participants had travelled two years earlier. They came to the three chief communities of Ashkenaz at the time, known in rabbinic literature as <span class="heb-inline">שו״ם</span>: Speyer, Worms (<span class="heb-inline">ורמיזא</span>) and Mainz (<span class="heb-inline">מגנצא</span>). Between Pesach and Shavuos of that year they slaughtered some twelve thousand Jews, by some accounts many more, and wiped out the three communities. Those communities were the nucleus of Ashkenazi Jewry, as the participants had heard from their guide, Yehuda Geber.<a class="footnote-ref" id="ref9" href="#fn9">[9]</a></p>
+
+<p>Twelve thousand, the lecturer said, may seem small to a generation that carries six million in its memory, but in those days twelve thousand was everything. And it is recorded: this was a time when Jews wrote, and the chroniclers set down the massacres in detail. The Crusaders demanded conversion or death. In many places, before the Christians could force them, the Jews took their own lives and the lives of their children. Their reasoning recalled the <em class="term">ben sorer u&rsquo;moreh</em>, who <span class="heb-inline">נידון על שם סופו</span>, is judged by his end: their children would be raised as Christians and come to every transgression in the Torah, and they judged it better that they die now.</p>
+
+<p>One chronicler, known to scholars as the Anonymous of Mainz, was an eyewitness. Among his accounts, which the lecturer said one cannot read without weeping, is that of a righteous woman named Rachel, the mother of four children, the youngest named Aaron. When she heard that the Crusaders were coming she killed her three older children so that they would not fall into Christian hands. Aaron saw his brothers slain, cried, &ldquo;Mother, do not touch me,&rdquo; and hid under the bed. She drew him out by his leg, saying, &ldquo;Aaron, you will not escape my sword,&rdquo; killed him, and then herself. They are holy martyrs, in Gan Eden.</p>
+
+<p>There is a great dispute among the Rishonim about such acts. Many held that they were murder, actual bloodshed. The Maharam of Rothenburg wrote that one may not speak against these people; they are holy, and one may not cast aspersions on Rishonim; they did what they had to do.<a class="footnote-ref" id="ref10" href="#fn10">[10]</a> Whether it was permitted to take one&rsquo;s own life and one&rsquo;s children&rsquo;s rather than fall into Christian hands is still debated among the Acharonim. But that is what happened, and it is part of our history: these are the forefathers of most of those present, who come from Ashkenaz. The survivors fled to France during the lifetime of Rashi, whose yeshiva and community grew from the refugees of the Rhine, though France too was struck. The whole episode took place between Pesach and Shavuos. Hence, says the <em>Turei Zahav</em>, not only did the twenty-four thousand students of Rabbi Akiva die in this season, but a later chapter of history added its dead, and that is why these are days of mourning and why we do not marry. There are two reasons, a thousand years apart.</p>
+
+<p>A participant asked whether one mourns those who died because they deserved to die. The lecturer answered that everyone who dies dies by Heaven&rsquo;s decree, and still we mourn; were that an objection, all the laws of mourning in the Shulchan Aruch would have to be removed. When a human court executes, that is a different matter, and there is a Mishnah about it in <em>Sanhedrin</em>. He added that the killings of 1096, like the deaths of the students, did not happen in a day but across the season between Pesach and Shavuos, and that the dates are known: the Crusaders reached Worms on Rosh Chodesh Sivan.</p>
+
+<h2>V. Av HaRachamim and the Memory of Hungary</h2>
+
+<p>The prayer <span class="heb-inline">אב הרחמים</span>, said every Shabbos after the reading of the Torah, was composed in that era to commemorate those killings. Many people skip it; it should not be skipped, the lecturer said, because it is a deeply emotional prayer. On the Shabbos just past, although Av HaRachamim is ordinarily not said in Nissan or on the Shabbos when the new month is blessed, it was said, because in the days of the Omer it is said even then, to recall the martyrs of the Crusades.<a class="footnote-ref" id="ref11" href="#fn11">[11]</a></p>
+
+<p>A participant added that Hungarian Jews hold these days dear for another reason. The lecturer agreed: in a Hungarian shul at this season five hundred people may be saying Kaddish together, for aunts, uncles and grandparents, and those of Hungarian descent know these days to be holy and full of meaning. Others noted Yom HaShoah later in the week and the historians&rsquo; varying estimates of the dead of 1096, from fifteen to fifty thousand in France and Germany. The lecturer was reserved about Yom HaShoah as such, though all remembrance of the martyrs is holy. Not six million, he said, not even a million; but at that time Ashkenaz was those three communities, and all of us descend from them.</p>
+
+<h2>VI. Days of Judgement and Days of Festival</h2>
+
+<p>A further reason, rooted in Kabbalah and found among the Rishonim, explains why these days are not only days of mourning but <span class="heb-inline">ימי דין</span>, days of judgement, and so why Heaven placed both tragedies in this season. Rabbeinu Yerucham, a great Rishon of France who is often quoted by the Beis Yosef, observes that the <em class="term">Omer</em> offering, which begins the count to Shavuos, is of barley, <span class="heb-inline">שעורים</span>. <span class="heb-inline">שעורה</span> is close to <span class="heb-inline">סערה</span>, a storm. The play on words suggests a storm of Heaven over this period, and since these are days of judgement one does not marry in them.<a class="footnote-ref" id="ref12" href="#fn12">[12]</a> A participant connected this to the Mishnah in <em>Rosh Hashanah</em>: <span class="heb-inline">בפסח על התבואה</span>, on Pesach the world is judged for its grain, so a measure of judgement attaches to Pesach.<a class="footnote-ref" id="ref13" href="#fn13">[13]</a> Another recalled that the world was created in Nissan by one view and in Tishrei by another.</p>
+
+<p>There is an irony here. The Ramban, in <em>Parshas Emor</em>, teaches the opposite: the counted days between Pesach and Shavuos are like <span class="heb-inline">חולו של מועד</span>, the intermediate days of a single long festival, with a holiness of their own.<a class="footnote-ref" id="ref14" href="#fn14">[14]</a> Before the students died, the lecturer said, this was the holiest time of the year, and it still is. But Jewish history overrode the Ramban and made these days of judgement and of mourning, and so, at least among those who follow Rabbeinu Yerucham, the custom is not to marry.</p>
+
+<h2>VII. Only Marriage</h2>
+
+<p>The lecturer stressed the point again. The only restriction the Rishonim mention is marriage, <span class="heb-inline">נישואין</span>. Nothing about haircuts, nothing about music, nothing about dancing, nothing about buying new clothing. None of that exists in the records of the Rishonim available today.</p>
+
+<h2>VIII. Where the Mourning Ends</h2>
+
+<p>On the simple reading of the Gemara the prohibition should run through the whole season. Yet the Acharonim began to limit these customs, and most people today stop at Lag BaOmer. That has nothing to do with Rabbi Shimon bar Yochai or with the festival made of Lag BaOmer in the Land of Israel. The lecturer added an aside: he tells his children not to dance around the bonfire, since the Tosefta in <em>Shabbos</em> counts one who dances toward a flame among <span class="heb-inline">דרכי האמורי</span>, the ways of the heathen, and <span class="heb-inline">ובחקתיהם לא תלכו</span>. He would not cast aspersions on the customs of the Land of Israel, where, as the Chasam Sofer writes, Lag BaOmer is a festival. For those outside the Land he called the celebration something of a <span class="heb-inline">משוגעת</span>, though Jews need some encouragement and may dance as much as they like.<a class="footnote-ref" id="ref15" href="#fn15">[15]</a></p>
+
+<p>The true source is a different reading of the same Gemara. Our text says <span class="heb-inline">מפסח ועד עצרת</span>; another version adds one word and changes everything: <span class="heb-inline">מפסח עד פרוס העצרת</span>. <span class="heb-inline">פרוס</span> means a slice or a half (as in <span class="heb-inline">מפרסת פרסה</span>, from the recent reading of <em>Shemini</em>), and the Rishonim prove from <em>Bechoros</em> that a <span class="heb-inline">פרס</span> before a festival is fifteen days, half a month.<a class="footnote-ref" id="ref16" href="#fn16">[16]</a> On this reading the students stopped dying fifteen days before Shavuos, around Lag BaOmer, and the mourning ends there. That is why the Shulchan Aruch adopts this version, &ldquo;thank God,&rdquo; the lecturer said; otherwise we would be without haircuts all the way to Shavuos.<a class="footnote-ref" id="ref17" href="#fn17">[17]</a></p>
+
+<p>The Rishonim record a further variation. The students did die from Pesach until Shavuos, but not on the days when Tachanun is not said. Count them: the days of Pesach, three days of Rosh Chodesh (two of Iyar and one of Sivan), and the Shabbosos. What remains, the lecturer said, comes to exactly thirty-three days on which the students died. Our custom takes those thirty-three and keeps them consecutively, though the deaths in fact continued until Shavuos. The practical difference between the two versions is small. The Biur HaGra notes that it bears on Rosh Chodesh, and the Magen Avraham records a much stricter view, which the lecturer set aside.<a class="footnote-ref" id="ref18" href="#fn18">[18]</a></p>
+
+<p>The Shulchan Aruch and the Rema dispute when one may marry or take a haircut. For Sefardim, following the Shulchan Aruch, only on the morning of the thirty-fourth day, on the principle that part of a day counts as the whole. Ashkenazim follow the Rema, who permits it on Lag BaOmer itself. In the Land of Israel, where the <em class="term">hillula</em> of Rabbi Shimon bar Yochai is celebrated, people are certainly more lenient. The Rishonim cite this terminus in the name of Rav Sherira Gaon.<a class="footnote-ref" id="ref19" href="#fn19">[19]</a></p>
+
+<h2>IX. Choosing Thirty-Three Days</h2>
+
+<p>The Rema provides what the lecturer called the practical key. One must keep thirty-three days of mourning, and there are two customs as to which: from after Pesach until Lag BaOmer, or from the beginning of Iyar until Shavuos.<a class="footnote-ref" id="ref20" href="#fn20">[20]</a> The lecturer finds the first easier: once Lag BaOmer comes he knows he can take a haircut for Shavuos and attend weddings. Others prefer a haircut after Pesach, at the end of Nissan, and for them the days remaining before Rosh Chodesh Iyar are the opportunity to keep the second count. According to the Rema either is entirely acceptable.</p>
+
+<p>May one switch from one to the other? Reb Moshe Feinstein, in a well-known responsum, permits it: both customs stem from the same story, the obligation is to mourn thirty-three days, and one is lenient as to which. One may switch from year to year.<a class="footnote-ref" id="ref21" href="#fn21">[21]</a> A participant remarked that once nobody married until after Lag BaOmer, whereas now weddings are made from Rosh Chodesh on. That leads to Reb Moshe&rsquo;s question: if my custom is the first count, or the second, and a friend invites me to a wedding during my own mourning, what do I do? Not a problem at all, Reb Moshe answers. It is the bride and groom who must not play <span class="heb-inline">תרתי דסתרי</span>, two contradictory positions; the guest may attend any wedding, this week or after Lag BaOmer, whichever count he holds. These are customs recorded in the Shulchan Aruch and must not be treated lightly, but where there is reason to be lenient, one is lenient.</p>
+
+<p>Reb Moshe brings support from the Chasam Sofer, who reports a proclamation of his predecessor in Pressburg, Reb Meshulam Igra. Reb Meshulam had been rabbi of Tysmenitz and was known as the Tismenitzer; he was one of the great men of his generation, and the lecturer felt he is too little spoken of, because his works are very difficult to study. When he died the Chasam Sofer was chosen in his place and brought his great yeshiva, which changed the whole region; the lecturer and his listeners are students of students of the Chasam Sofer. Reb Meshulam once posted a <span class="heb-inline">קול קורא</span> throughout the city protesting the <em>chutzpah</em> of people who went to weddings in the first count and in the second: <span class="heb-inline">תרתי דסתרי</span>; one cannot dance at two weddings; <span class="heb-inline">עד מתי אתם פוסחים על שתי הסעיפים</span>. The Chasam Sofer explains that the proclamation answered a particular year in which the whole period had become a matter of laxity. In principle, <span class="heb-inline">מעיקר הדין</span>, there is no problem: keep whichever count you wish.<a class="footnote-ref" id="ref22" href="#fn22">[22]</a></p>
+
+<p>Even the Shulchan Aruch, the lecturer noted, forbids only the wedding itself: betrothal is permitted. And it adds that one who &ldquo;jumps&rdquo; and marries in this period, <span class="heb-inline">מי שקפץ וכנס</span>, is not punished. Nobody would do so today, but the language shows that this is a custom and not a prohibition, as the Rishonim say.<a class="footnote-ref" id="ref23" href="#fn23">[23]</a> One of the Acharonim, perhaps Reb Meshulam Igra himself or the Chasam Sofer, raises the case of a rabbi asked to officiate at a wedding this week and at another after Lag BaOmer. The lecturer&rsquo;s answer was the same: it is for the bride and groom to decide which is their count; whoever is invited may rejoice with them, dance and sing. Among Chassidim in the Land of Israel, and those who follow the Arizal and Kabbalah, the whole period is treated as days of judgement and haircuts are avoided throughout; in Skver, the lecturer believed, haircuts are taken only on the eve of the festival. That is for each individual to decide.</p>
+
+<h2>X. Music</h2>
+
+<p>People err, the lecturer said, in thinking that listening to music is as grave as marrying. In practice the days of the Omer show themselves in three things: haircuts, weddings, and music. On the question of recorded music he cited, with all due respect, a lenient view of Rav Yitzchak Hutner of Yeshivas Chaim Berlin, which he said has not won much acceptance among the Orthodox <em class="term">poskim</em>. The prohibition of <span class="heb-inline">קול אשה</span> stated in the Gemara concerns a live voice, and most <em class="term">poskim</em> adopted the custom not to listen to a woman&rsquo;s singing even on the radio or a recording. Rav Hutner held that so long as it is not live it is not a problem. By the same logic, if recorded music is not considered an instrument or song, it would be permitted during the Omer as well. Most, the lecturer said, do not rule so: even what is not live is not listened to.<a class="footnote-ref" id="ref24" href="#fn24">[24]</a></p>
+
+<p>So the world listens to <em>a cappella</em>, and every store plays it in these weeks, since a Jew, the lecturer said wryly, cannot buy his meat for Shabbos without music in the background. Is it permitted? The participants answered: it is not music, it is people singing. Yet Reb Moshe, Rav Shmuel Wosner and many observant <em class="term">poskim</em> are reluctant: once a machine has recorded the singing, the machine itself becomes a <span class="heb-inline">כלי שיר</span>, an instrument, whatever comes out of it. The lecturer made no secret of finding this hard to understand: <span class="heb-inline">מען דארף נישט מחמיר זיין</span>, one need not be stringent. A participant argued that the device is an electronic instrument even if what it plays is voices, and that an instrument need not look like a trumpet; this, the lecturer said, is the reasoning attributed to the <em>Minchas Yitzchak</em> and Rav Wosner, and the point is a major dispute.<a class="footnote-ref" id="ref25" href="#fn25">[25]</a></p>
+
+<p>Rav Shmuel Kamenetsky, as recorded in the volumes of his rulings compiled in Flatbush (the lecturer named the family as Kleinman), rejects that reasoning: it is men singing, and one may listen. But he adds that there is the letter of the law and the spirit of the law, and the spirit of these days is mourning: must one have that music?<a class="footnote-ref" id="ref26" href="#fn26">[26]</a> Before the war in Europe, the <em>Maharshag</em>, Rav Shimon Greenfeld, a Hungarian authority who was rabbi of Semihaly, was a trailblazer here. In a famous responsum he ruled that one who is low and needs some music for his mental and emotional health, to lift him, is not listening to the music that was forbidden, which is music that leads to dancing.<a class="footnote-ref" id="ref27" href="#fn27">[27]</a> <em>Poskim</em> today apply this, for example, to music on a treadmill. The lecturer told of his own household. When asked whether music on the treadmill is permitted during the Omer and the Three Weeks, he at first said no, quoting <span class="heb-inline">פאר יענעם נישט פאר דיר</span>, a leniency for others and not for yourself. When told it was genuinely needed, he allowed it, suggesting <em>a cappella</em>; and what kind of music it is, he added, is no one else&rsquo;s business. As for live music at a wedding, played through amplifiers, a participant suggested it too is &ldquo;not live&rdquo;; the lecturer called the argument weak, since those are instruments being amplified.</p>
+
+<h2>XI. Singing</h2>
+
+<p>Rav Shmuel Wosner went further and forbade singing during the Omer, a stringency many find hard to accept, and the lecturer called it <span class="heb-inline">א פלא עצום</span>: one may not play music, dance to music at a wedding, or take a haircut, but who said one may not sing? Yet there is a source. The <em>Leket Yosher</em>, by a student of the <em>Terumas HaDeshen</em>, records his teacher&rsquo;s practice day by day, and writes that on the Motzaei Shabbos of the Omer his teacher did not sing <span class="heb-inline">אליהו הנביא</span>.<a class="footnote-ref" id="ref28" href="#fn28">[28]</a> Shabbos itself is not a time of mourning. The lecturer used the occasion to lament that singing after Havdalah has largely disappeared. In his home they still sing <span class="heb-inline">אליהו הנביא</span> and <span class="heb-inline">המבדיל בין קודש לחול</span>, holy <em>piyutim</em> that are part of Yiddishkeit; <span class="heb-inline">ויתן לך</span> is said rather than sung. A Sefardi participant reported that in his community <span class="heb-inline">אליהו הנביא</span> is sung many times over.</p>
+
+<h2>XII. Haircuts and Shaving</h2>
+
+<p>Many, the lecturer said, refrain from haircuts unless they need one for work, and some hold a leniency to shave. A participant reported in the name of Rav Kalish that the restriction applies only to haircuts, <span class="heb-inline">להסתפר</span>, and not to shaving, and that Rav Kalish had once asked him why he was not shaving and, told that his wife did not like the beard, said he should shave. The lecturer welcomed the report: in the early Rishonim nobody mentions refraining from shaving, and the whole matter is custom built on custom, which the community of Israel observes to a certain extent. Another participant reported that Reb Moshe permitted shaving to one who shaves all year, and the lecturer recalled that Rav Yosef Ber Soloveitchik was lenient even during the Three Weeks (a participant added: on Fridays, in honour of Shabbos), with a proof he drew from the Tur.<a class="footnote-ref" id="ref29" href="#fn29">[29]</a></p>
+
+<h2>XIII. New Clothing</h2>
+
+<p>Many believe that one may not buy new clothing during the Omer. That, the lecturer said, confuses the Omer with the Three Weeks. In the Three Weeks one does not buy new clothing or new fruit because of <span class="heb-inline">שהחיינו</span>, which cannot be said in a time of national mourning.<a class="footnote-ref" id="ref30" href="#fn30">[30]</a> He offered two reasons why the comparison fails. First, the mourning of the Three Weeks is <span class="heb-inline">דינא דגמרא</span>, rooted in the Gemara, while the mourning of the Omer is in neither the Gemara nor most of the Rishonim; it rests on a source here and a source there, adopted by the Shulchan Aruch, and its foundation is not the same. Second, the restriction depends on <span class="heb-inline">שהחיינו</span>, and nobody today says <span class="heb-inline">שהחיינו</span> on a new suit. A century ago a man bought a suit once in two years, and it was a joy worthy of the blessing; today people own many. So buying new clothing when needed is no problem. One of the Acharonim calls the contrary view <span class="heb-inline">שיחת נשים</span>, folk talk. The lecturer added that the Rashba writes in a responsum that traditions heard from old women should not be dismissed, since they may carry a <em class="term">mesorah</em>; but for the most part this is not halachah.<a class="footnote-ref" id="ref31" href="#fn31">[31]</a></p>
+
+<p>He closed by saying that he hoped he had done some justice to the history of the customs and to their laws, and he left the participants with a practical word for the week: for one who keeps the second count, shaving this week, before Rosh Chodesh Iyar, is no problem at all. He ended with <span class="heb-inline">רבי חנניה בן עקשיא</span> and Kaddish.</p>
+
+<div class="divider">&middot; &middot; &middot;</div>
+<section class="mareh">
+<h2>Mareh Mekomos &nbsp;&middot;&nbsp; <span class="heb-inline">מראה מקומות</span></h2>
+<ol>
+<li id="fn1">
+  <span class="short">Yevamos 62b.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): <span class="heb-inline">שנים עשר אלף זוגים תלמידים היו לו לרבי עקיבא מגבת עד אנטיפרס, וכולן מתו בפרק אחד מפני שלא נהגו כבוד זה לזה</span>; <span class="heb-inline">תנא, כולם מתו מפסח ועד עצרת</span>; <span class="heb-inline">כולם מתו מיתה רעה. מאי היא? אמר רב נחמן: אסכרה</span>; and the five names. The lecturer said <span class="heb-inline">זה בזה</span>.</span>
+  <a class="backref" href="#ref1" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn2">
+  <span class="short">Diphtheria.</span>
+  <span class="expanded"> The identification is the lecturer&rsquo;s report of what physicians have written; the figure of fifty-seven American cases since 1950 is a participant&rsquo;s, from an internet search that morning. <strong>Not checked.</strong></span>
+  <a class="backref" href="#ref2" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn3">
+  <span class="short">Berachos 8a.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): an anonymous baraita, <span class="heb-inline">תניא נמי הכי: תשע מאות ושלשה מיני מיתה נבראו בעולם</span>, from <span class="heb-inline">למות תוצאות</span>; <span class="heb-inline">אסכרא דמיא כחיזרא בגבבא דעמרא</span>; <span class="heb-inline">נשיקה דמיא כמשחל בניתא מחלבא</span>.</span>
+  <a class="backref" href="#ref3" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn4">
+  <span class="short">Tehillim 68:21.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): <span class="heb-inline">האל לנו אל למושעות ולה׳ אדני למות תוצאות</span>. The lecturer attributed the verse to <em>Mishlei</em>. The value of <span class="heb-inline">תוצאות</span> as spelled in the Gemara (with both vavs) is 903.</span>
+  <a class="backref" href="#ref4" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn5">
+  <span class="short">The Rif, the Rambam and the Rosh.</span>
+  <span class="expanded"> The lecturer&rsquo;s statement. The Rambam&rsquo;s laws of the count, Hilchos Temidin uMusafin 7:22, <strong>verified</strong> (Sefaria): the commandment to count, with no mention of mourning. The silence of the Rif and the Rosh was <strong>not checked</strong> beyond this.</span>
+  <a class="backref" href="#ref5" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn6">
+  <span class="short">The Jews of Yemen; Rav Yitzchak Ratzabi.</span>
+  <span class="expanded"> The lecturer&rsquo;s report; not a matter for Sefaria. He was unsure whether Rav Ratzabi had passed away.</span>
+  <a class="backref" href="#ref6" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn7">
+  <span class="short">Rav Natronai Gaon.</span>
+  <span class="expanded"> The Tur and the Beis Yosef on Orach Chayim 493, <strong>verified</strong> (Sefaria), record the custom with <span class="heb-inline">וכזה הורו הגאונים</span> but do not name Rav Natronai. His responsum and the phrase <span class="heb-inline">מנהג שנהגו בו ראשונים</span> were <strong>not located</strong>.</span>
+  <a class="backref" href="#ref7" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn8">
+  <span class="short">Turei Zahav, Orach Chayim 493:2.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): the remaining mourning is kept <span class="heb-inline">מחמת גזרת תתנ״ו שהיתה באשכנז בין פסח לעצר׳</span>. The Taz gives only the year; the Crusade context is the lecturer&rsquo;s.</span>
+  <a class="backref" href="#ref8" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn9">
+  <span class="short">The First Crusade and the communities of Shum.</span>
+  <span class="expanded"> Historical; <strong>not checked</strong>. The figure of twelve thousand and the participants&rsquo; fifteen to fifty thousand are given as stated. The Anonymous of Mainz and the account of Rachel are recorded in the Hebrew chronicles of 1096, which are not on Sefaria.</span>
+  <a class="backref" href="#ref9" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn10">
+  <span class="short">The Maharam of Rothenburg on the martyrs.</span>
+  <span class="expanded"> The lecturer&rsquo;s citation. <strong>Not located.</strong></span>
+  <a class="backref" href="#ref10" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn11">
+  <span class="short">Rema, Orach Chayim 284:7.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): Av HaRachamim is not said <span class="heb-inline">כשמברכין</span> the month, <span class="heb-inline">מלבד בימי הספירה</span>, and <span class="heb-inline">והולכין בכל זה אחר המנהג</span>. The link to the martyrs of 1096 is the accepted explanation; the Rema gives no reason there.</span>
+  <a class="backref" href="#ref11" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn12">
+  <span class="short">Rabbeinu Yerucham.</span>
+  <span class="expanded"> The wordplay <span class="heb-inline">שעורה / סערה</span> was <strong>not located</strong>. The Beis Yosef on 493 (<strong>verified</strong>) cites Rabbeinu Yerucham for the Geonim&rsquo;s ruling on marriage and, in the name of Rav Hai Gaon, for the custom of not working from Pesach to Atzeres, but not for this. Rabbeinu Yerucham was born in Provence and worked in Spain.</span>
+  <a class="backref" href="#ref12" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn13">
+  <span class="short">Mishnah Rosh Hashanah 1:2.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): <span class="heb-inline">בארבעה פרקים העולם נדון, בפסח על התבואה, בעצרת על פירות האילן</span>. The participant quoted it as <span class="heb-inline">ארבעה ראשי שנים הם</span>, the opening of 1:1.</span>
+  <a class="backref" href="#ref13" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn14">
+  <span class="short">Ramban, Vayikra 23:36.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): <span class="heb-inline">והימים הספורים בינתים כחולו של מועד בין הראשון והשמיני בחג</span>.</span>
+  <a class="backref" href="#ref14" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn15">
+  <span class="short">Tosefta Shabbos 7.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria, chapter 7 in its numbering): <span class="heb-inline">המספק והמטפח והמרקד לשלהבת הרי זה מדרכי האמורי</span>. The Chasam Sofer&rsquo;s responsum on Lag BaOmer as a festival of the Land of Israel was <strong>not located</strong>.</span>
+  <a class="backref" href="#ref15" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn16">
+  <span class="short">Bechoros 57b&ndash;58a.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): the Mishnah&rsquo;s <span class="heb-inline">בפרס הפסח, בפרס העצרת, בפרס החג</span>; on 58a, Rabbi Yosei son of Rabbi Yehudah, <span class="heb-inline">אין פרס פחות מחמשה עשר יום</span>, and Rabbi Abahu, <span class="heb-inline">פרוס</span> as <span class="heb-inline">פלגא</span>, half of the thirty days before Pesach in which its laws are taught. Counting fifteen days back from Shavuos leaves thirty-four days of the Omer; hence &ldquo;around&rdquo; Lag BaOmer, and the Shulchan Aruch&rsquo;s morning of the thirty-fourth.</span>
+  <a class="backref" href="#ref16" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn17">
+  <span class="short">Beis Yosef, Orach Chayim 493.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): from a Midrash, <span class="heb-inline">שמתו מפסח עד פרוס העצרת והוא ט״ו יום קודם העצרת</span>. The source of the reading in Rishonim beyond this was <strong>not checked</strong>.</span>
+  <a class="backref" href="#ref17" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn18">
+  <span class="short">The thirty-three days.</span>
+  <span class="expanded"> The Beis Yosef on 493 (<strong>verified</strong>) reaches thirty-three by subtracting from the forty-nine days the days <span class="heb-inline">שאין אבלות נוהג בהם</span>: the seven of Pesach, the seven Shabbosos and two of Rosh Chodesh. The lecturer counted three days of Rosh Chodesh and spoke of days without Tachanun. The Biur HaGra and the Magen Avraham were <strong>not checked</strong>.</span>
+  <a class="backref" href="#ref18" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn19">
+  <span class="short">Shulchan Aruch, Orach Chayim 493:2.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): <span class="heb-inline">ואין להסתפר עד יום ל״ד בבוקר</span>; the Rema permits a haircut on Lag BaOmer itself. The citation in the name of Rav Sherira Gaon was <strong>not located</strong>.</span>
+  <a class="backref" href="#ref19" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn20">
+  <span class="short">Rema, Orach Chayim 493:3.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): places that keep the mourning from Rosh Chodesh Iyar, and <span class="heb-inline">שאין לנהוג היתר בשתיהן</span>; a single city should not keep part of one custom and part of the other (<span class="heb-inline">לא תתגודדו</span>). The individual&rsquo;s freedom to choose is the lecturer&rsquo;s reading.</span>
+  <a class="backref" href="#ref20" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn21">
+  <span class="short">Reb Moshe Feinstein on switching and on guests.</span>
+  <span class="expanded"> The lecturer&rsquo;s citation of a well-known responsum (often given as Igros Moshe, Orach Chayim I:159). Igros Moshe is not on Sefaria; <strong>not located</strong>.</span>
+  <a class="backref" href="#ref21" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn22">
+  <span class="short">The Chasam Sofer on Reb Meshulam Igra&rsquo;s proclamation.</span>
+  <span class="expanded"> The lecturer&rsquo;s report, as cited by Reb Moshe. Attempts to reach the Chasam Sofer&rsquo;s responsa on Sefaria failed; <strong>not located</strong>.</span>
+  <a class="backref" href="#ref22" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn23">
+  <span class="short">Shulchan Aruch, Orach Chayim 493:1.</span>
+  <span class="expanded"> <strong>Verified</strong> (Sefaria): <span class="heb-inline">מפני שבאותו זמן מתו תלמידי ר׳ עקיבא</span>; <span class="heb-inline">אבל לארס ולקדש שפיר דמי</span>; <span class="heb-inline">ומי שקפץ וכנס אין עונשין אותו</span>.</span>
+  <a class="backref" href="#ref23" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn24">
+  <span class="short">Rav Yitzchak Hutner on recordings.</span>
+  <span class="expanded"> The lecturer&rsquo;s attribution, presented by him as a minority view. <strong>Not located</strong>; no written source was given.</span>
+  <a class="backref" href="#ref24" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn25">
+  <span class="short">Reb Moshe, Rav Shmuel Wosner and the Minchas Yitzchak on <em>a cappella</em>.</span>
+  <span class="expanded"> The lecturer&rsquo;s report. <strong>Not located</strong>: Igros Moshe, Shevet HaLevi and Minchas Yitzchak are not on Sefaria.</span>
+  <a class="backref" href="#ref25" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn26">
+  <span class="short">Rav Shmuel Kamenetsky.</span>
+  <span class="expanded"> The lecturer named the compiler as a Rabbi Kleinman of Flatbush, &ldquo;his son,&rdquo; who writes the Kovetz Halachos. The compiler and the passage were <strong>not located</strong>.</span>
+  <a class="backref" href="#ref26" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn27">
+  <span class="short">The Maharshag.</span>
+  <span class="expanded"> Rav Shimon Greenfeld (Grünfeld) of Semihaly, Hungary, author of the responsa Maharshag. The lecturer&rsquo;s citation; <strong>not located</strong> (not on Sefaria).</span>
+  <a class="backref" href="#ref27" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn28">
+  <span class="short">Leket Yosher.</span>
+  <span class="expanded"> By Rav Yosef ben Moshe, student of the Terumas HaDeshen (Rav Yisrael Isserlein, fifteenth century; the lecturer said &ldquo;the 1300s&rdquo;). <strong>Not located</strong> (not on Sefaria).</span>
+  <a class="backref" href="#ref28" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn29">
+  <span class="short">Rav Kalish, Reb Moshe and Rav Soloveitchik on shaving.</span>
+  <span class="expanded"> Oral reports by participants and the lecturer. <strong>Not located.</strong></span>
+  <a class="backref" href="#ref29" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn30">
+  <span class="short">The Three Weeks and <span class="heb-inline">שהחיינו</span>.</span>
+  <span class="expanded"> The lecturer&rsquo;s explanation. The ruling in the Shulchan Aruch (Orach Chayim 551) was <strong>not checked</strong>.</span>
+  <a class="backref" href="#ref30" title="Return to text">&#x21A9;</a>
+</li>
+<li id="fn31">
+  <span class="short"><span class="heb-inline">שיחת נשים</span>; the Rashba.</span>
+  <span class="expanded"> The Acharon who calls the clothing restriction <span class="heb-inline">שיחת נשים</span> was not named; the Rashba&rsquo;s responsum on the traditions of old women was <strong>not located</strong>.</span>
+  <a class="backref" href="#ref31" title="Return to text">&#x21A9;</a>
+</li>
+</ol>
+</section>
+<section class="mareh openq">
+<h2>Editorial Notes &nbsp;&middot;&nbsp; Open Questions</h2>
+<ol>
+<li>Where is Rav Natronai Gaon&rsquo;s responsum on marriage between Pesach and Atzeres, and does he call it <span class="heb-inline">מנהג שנהגו בו ראשונים</span> (note 7)?</li>
+<li>Where does Rabbeinu Yerucham connect <span class="heb-inline">שעורה</span> with <span class="heb-inline">סערה</span> (note 12)?</li>
+<li>Where does the Maharam of Rothenburg forbid speaking against the martyrs of 1096 (note 10)?</li>
+<li>Which responsa of Reb Moshe permit switching counts, attending weddings in another&rsquo;s count, and shaving, and which teshuvah of the Chasam Sofer records Reb Meshulam Igra&rsquo;s proclamation (notes 21, 22, 29)?</li>
+<li>Where does Rav Yitzchak Hutner permit recordings of a woman&rsquo;s voice, and was it written or oral (note 24)?</li>
+<li>Who compiled the volume of Rav Shmuel Kamenetsky&rsquo;s rulings that the lecturer cited (note 26)?</li>
+<li>Which responsum of the Maharshag permits music for one who needs it for his wellbeing (note 27)?</li>
+<li>Which Acharon calls the clothing restriction <span class="heb-inline">שיחת נשים</span>, and where is the Rashba on the traditions of old women (note 31)?</li>
+</ol>
+</section>
+
+<footer>
+  Sefer Edition of Rabbi Ephrati&rsquo;s discourse on the customs of mourning during the Omer, 25 Nissan 5786, drawn from both parts of the recording. The edition follows the order of the discourse. It keeps its history in full, presents the lecturer&rsquo;s reports as reports and the participants&rsquo; contributions as theirs, restores the attributions he made (Reb Moshe Feinstein, Rav Yitzchak Hutner, the Maharshag, the Maharam of Rothenburg), and marks each source as verified against Sefaria or not located.
+</footer>
+
+</body>
+</html>
