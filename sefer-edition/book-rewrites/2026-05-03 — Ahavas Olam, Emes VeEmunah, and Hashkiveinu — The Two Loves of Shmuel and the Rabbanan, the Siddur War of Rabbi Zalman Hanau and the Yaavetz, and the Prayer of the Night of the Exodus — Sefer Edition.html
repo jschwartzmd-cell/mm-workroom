@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ahavas Olam, Emes VeEmunah, and Hashkiveinu — The Two Loves of Shmuel and the Rabbanan, the Siddur War of Rabbi Zalman Hanau and the Yaavetz, and the Prayer of the Night of the Exodus — Sefer Edition</title>
+<style>
+  :root{
+    --blue:#1e3a8a;
+    --blue-soft:#2c5282;
+    --gold:#b8860b;
+    --gold-soft:#d4a017;
+    --ink:#1a1a1a;
+    --paper:#fdfaf3;
+    --rule:#c9a227;
+  }
+  *{box-sizing:border-box}
+  body{
+    font-family:"Georgia","Iowan Old Style","Times New Roman",serif;
+    background:var(--paper);
+    color:var(--ink);
+    max-width:820px;
+    margin:40px auto;
+    padding:0 28px 60px 28px;
+    line-height:1.7;
+    font-size:17px;
+  }
+  header.title{
+    text-align:center;
+    border-top:3px double var(--gold);
+    border-bottom:3px double var(--gold);
+    padding:22px 10px;
+    margin-bottom:36px;
+    background:linear-gradient(180deg,rgba(184,134,11,0.05),rgba(30,58,138,0.05));
+  }
+  header.title h1{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:isolate;
+    text-align:center;
+    color:var(--blue);
+    font-size:30px;
+    line-height:1.35;
+    margin:0 0 8px 0;
+    font-weight:700;
+  }
+  header.title .english-title{
+    font-family:"Georgia","Times New Roman",serif;
+    color:var(--gold);
+    font-size:15px;
+    font-style:italic;
+    margin-top:4px;
+  }
+  header.title .sub{
+    color:var(--gold);
+    font-size:14px;
+    font-style:italic;
+    letter-spacing:0.5px;
+    margin-top:6px;
+  }
+  header.title .date{
+    margin-top:10px;
+    color:var(--blue-soft);
+    font-size:13px;
+  }
+  .dedication{
+    text-align:center;
+    font-style:italic;
+    color:var(--blue-soft);
+    font-size:15px;
+    margin-bottom:34px;
+    padding:10px 0;
+    border-bottom:1px solid var(--rule);
+  }
+  h2{
+    color:var(--blue);
+    font-size:22px;
+    margin-top:40px;
+    margin-bottom:6px;
+    padding-bottom:6px;
+    border-bottom:2px solid var(--gold);
+    font-variant:small-caps;
+    letter-spacing:0.4px;
+  }
+  h3{
+    color:var(--gold);
+    font-size:18px;
+    margin-top:26px;
+    margin-bottom:4px;
+    font-style:italic;
+  }
+  .lead{
+    font-style:italic;
+    color:#444;
+    border-left:3px solid var(--gold);
+    padding:4px 14px;
+    margin:18px 0 26px 0;
+    background:rgba(184,134,11,0.04);
+  }
+  .heb{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:isolate;
+    color:var(--blue);
+  }
+  .heb-inline{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:embed;
+  }
+  em.term{font-style:italic;color:#2a2a2a;}
+  blockquote{
+    border-left:4px solid var(--blue);
+    background:rgba(30,58,138,0.04);
+    margin:18px 0;
+    padding:10px 18px;
+    color:#222;
+  }
+  blockquote .heb{font-size:19px;line-height:1.9;}
+  blockquote .trans{margin-top:8px;font-style:italic;color:#444;}
+  blockquote .source{margin-top:6px;font-size:13.5px;color:var(--gold);font-style:normal;}
+  .pullquote{
+    border:1px solid var(--gold);
+    padding:14px 18px;
+    margin:18px 0;
+    background:rgba(184,134,11,0.06);
+    border-radius:4px;
+  }
+  ul,ol{margin:8px 0 14px 22px;}
+  li{margin:4px 0;}
+  .mareh{
+    margin-top:50px;
+    border-top:3px double var(--gold);
+    padding-top:18px;
+  }
+  .mareh h2{text-align:center;border-bottom:none;margin-top:0;}
+  .mareh ol{margin:0 0 0 24px;list-style:decimal;}
+  .mareh li{margin:12px 0;padding-left:4px;}
+  .mareh li .short{font-weight:600;color:var(--blue);}
+  .mareh li .expanded{color:#2a2a2a;}
+  .mareh li .backref{color:var(--gold);text-decoration:none;margin-left:6px;font-size:0.85em;}
+  .mareh li .backref:hover{text-decoration:underline;}
+  .footnote-ref{color:var(--gold);text-decoration:none;font-size:0.85em;vertical-align:super;}
+  .footnote-ref:hover{text-decoration:underline;}
+  .divider{text-align:center;color:var(--gold);margin:30px 0;letter-spacing:8px;}
+  footer{margin-top:50px;text-align:center;color:#666;font-size:13px;font-style:italic;}
+  @media print{
+    body{max-width:none;margin:0;padding:18mm;font-size:12pt;}
+    .mareh{page-break-before:always;}
+    a.footnote-ref{color:#000;}
+  }
+
+  table.syn{width:100%;border-collapse:collapse;font-size:14px;margin:18px 0}
+  table.syn th{background:var(--blue);color:#fff;padding:7px 8px;text-align:left;font-size:12.5px}
+  table.syn td{padding:7px 8px;border-bottom:1px solid #e4dcc8;vertical-align:top}
+  .callout{background:#fbf4dd;border:1px solid var(--gold-soft);border-radius:6px;padding:12px 18px;margin:22px 0}
+  .callout .label{display:block;font-variant:small-caps;letter-spacing:.12em;color:var(--gold);font-size:.85rem;margin-bottom:6px}
+  .openq ol{margin:0 0 0 24px}
+  .dedication{text-align:center;font-style:italic;color:var(--blue-soft);font-size:15px;margin-bottom:30px;padding:10px 0;border-bottom:1px solid var(--rule)}
+  .confirm{color:#8a1c1c;font-style:normal;font-size:.88em}
+  em.term{font-style:italic}
+  blockquote .heb strong{color:var(--gold)}
+</style></head>
+<body>
+
+<header class="title">
+  <h1 dir="rtl">אהבת עולם, אמת ואמונה והשכיבנו: שתי האהבות של שמואל ורבנן, מלחמת הסידור של ר׳ זלמן הענא והיעב״ץ, ותפילת ליל יציאת מצרים</h1>
+  <div class="english-title"><em>Ahavas Olam</em>, <em>Emes VeEmunah</em>, and <em>Hashkiveinu</em> &mdash; The Two Loves of Shmuel and the Rabbanan, the Siddur War of Rabbi Zalman Hanau and the Yaavetz, and the Prayer of the Night of the Exodus</div>
+  <div class="sub">Studies in the Weekday <em class="term">Maariv</em> (<span class="heb-inline">תפילת ערבית</span>)</div>
+  <div class="date">16 Iyar 5786 &nbsp;&middot;&nbsp; Sefer Edition</div>
+</header>
+
+<p class="dedication">The discourse was sponsored by Reb David Appelman in honor of the congregation&rsquo;s new partnership with Adopt-A-Kollel of <em class="term">Yeshivat Shavei Chevron</em> (<span class="heb-inline">ישיבת שבי חברון</span>), with thanks to Reb Chaim Yeshaya and to Reb Chaim Miller.</p>
+
+<p class="lead">The first blessing of the evening Shema, <em class="term">Maariv Aravim</em> (<span class="heb-inline">מעריב ערבים</span>), having been treated at length, the series turns to the blessings that surround the Shema at night: the second blessing before it, <em class="term">Ahavas Olam</em> (<span class="heb-inline">אהבת עולם</span>), and the two blessings after it, <em class="term">Emes VeEmunah</em> (<span class="heb-inline">אמת ואמונה</span>) and <em class="term">Hashkiveinu</em> (<span class="heb-inline">השכיבנו</span>). Each holds a dispute that runs deep: a Talmudic disagreement over two words for love, settled differently by the Geonim of Babylonia and the Tosafists of France; an eighteenth-century war over the vowels of the siddur, whose traces are audible in every congregation today; and a teaching of the Rishonim that the words <em class="term">Hashkiveinu Hashem Elokeinu leshalom</em> (<span class="heb-inline">השכיבנו ה׳ אלקינו לשלום</span>) were first spoken on the night of the Exodus. The ultimate aim of the series is to set the weekday evening prayer beside that of Shabbos; the weekday order must first be understood on its own terms.</p>
+
+<h2>I. Two Blessings Before, Two After</h2>
+
+<p>The Mishnah fixes the frame: <em class="term">bashachar mevarech shetayim lefaneha ve'achas le'achareha, uva'erev shetayim lefaneha ushetayim le'achareha</em> (<span class="heb-inline">בשחר מברך שתים לפניה ואחת לאחריה ובערב שתים לפניה ושתים לאחריה</span>), &ldquo;in the morning one blesses two before it and one after it, and in the evening two before it and two after it.&rdquo;<a class="footnote-ref" id="ref1" href="#fn1">[1]</a> As in the morning, so at night, two blessings precede the Shema. The first is <em class="term">Maariv Aravim</em> (<span class="heb-inline">מעריב ערבים</span>); the second is <em class="term">Ahavas Olam Beis Yisrael amcha ahavta</em> (<span class="heb-inline">אהבת עולם בית ישראל עמך אהבת</span>).</p>
+
+<p>The second blessing of the evening is a shorter, abridged form of the morning&rsquo;s <em class="term">Ahavah Rabbah</em> (<span class="heb-inline">אהבה רבה</span>). In the morning one asks at length that the Holy One grant understanding <em class="term">lilmod ulelamed lishmor vela'asos</em> (<span class="heb-inline">ללמוד וללמד לשמור ולעשות</span>); at night the request is brief. Here one thanks and praises Him for the Torah, <em class="term">beshochveinu uvekumeinu</em> (<span class="heb-inline">בשכבנו ובקומנו</span>), and declares <em class="term">ki hem chayeinu ve'orech yameinu uvahem nehgeh yomam valaylah</em> (<span class="heb-inline">כי הם חיינו ואורך ימינו ובהם נהגה יומם ולילה</span>): &ldquo;for they are our life and the length of our days, and on them we shall meditate day and night.&rdquo; The words of Torah are not a discipline beside life; they are life itself.</p>
+
+<h2>II. <em>Ahavah Rabbah</em> or <em>Ahavas Olam</em></h2>
+
+<p>The Gemara records a dispute over the opening words of this blessing. <em class="term">Rav Yehudah</em> (<span class="heb-inline">רב יהודה</span>) said in the name of <em class="term">Shmuel</em> (<span class="heb-inline">שמואל</span>): <em class="term">Ahavah Rabbah</em> (<span class="heb-inline">אהבה רבה</span>), &ldquo;a great love&rdquo;; and so too did Rabbi Elazar instruct his son Rabbi Pedas. The <em class="term">Rabbanan</em> (<span class="heb-inline">רבנן</span>) say <em class="term">Ahavas Olam</em> (<span class="heb-inline">אהבת עולם</span>), &ldquo;an eternal love,&rdquo; as the verse says, <em class="term">ve'ahavas olam ahavtich al ken meshachtich chased</em> (<span class="heb-inline">ואהבת עולם אהבתיך על כן משכתיך חסד</span>).<a class="footnote-ref" id="ref2" href="#fn2">[2]</a></p>
+
+<p>The difference is not merely one of style. <em class="term">Ahavah Rabbah</em> (<span class="heb-inline">אהבה רבה</span>) describes a love of great intensity, but a love that is, in principle, measured. <em class="term">Ahavas Olam</em> (<span class="heb-inline">אהבת עולם</span>) is a love without end, and it is drawn from the words of the prophet Yirmiyahu, through whom the Holy One tells Israel: &ldquo;with an eternal love I have loved you.&rdquo;<a class="footnote-ref" id="ref3" href="#fn3">[3]</a> For the Rabbanan this is the greater praise, and it alone befits the blessing.</p>
+
+<h3>The Compromise of Tosafos and the Way of Rav Papa</h3>
+
+<p>How is the halachah decided between Shmuel and the Rabbanan? Tosafos rule that both are said: <em class="term">halachach tikkenu lomar beshacharis Ahavah Rabbah uve'arvis Ahavas Olam</em> (<span class="heb-inline">הלכך תקינו לומר בשחרית אהבה רבה ובערבית אהבת עולם</span>), &ldquo;therefore they instituted to say <em>Ahavah Rabbah</em> in the morning and <em>Ahavas Olam</em> in the evening.&rdquo;<a class="footnote-ref" id="ref4" href="#fn4">[4]</a></p>
+
+<p>This manner of settling a dispute recalls <em class="term">Rav Papa</em> (<span class="heb-inline">רב פפא</span>), who in many places in the Talmud, when the Amoraim differed over the wording of a blessing, ruled <em class="term">halachach nimrinhu letarvaihu</em> (<span class="heb-inline">הלכך נימרינהו לתרווייהו</span>), &ldquo;therefore let us say them both,&rdquo; incorporating both versions into the text.<a class="footnote-ref" id="ref5" href="#fn5">[5]</a> The lecturer connected this with the custom, at every <em class="term">siyum</em> (<span class="heb-inline">סיום</span>) of a tractate, of reciting the names of the ten sons of Rav Papa, as discussed by the <em class="term">Maharsha</em> (<span class="heb-inline">מהרש״א</span>) and the <em class="term">Yam Shel Shlomo</em> (<span class="heb-inline">ים של שלמה</span>) on Bava Kamma: Rav Papa made peace among many disputes in halachah, in liturgy and in nusach, and in that merit was granted ten sons, all of them <em class="term">talmidei chachamim</em> (<span class="heb-inline">תלמידי חכמים</span>). &ldquo;There is, of course, more depth to it,&rdquo; the lecturer added; but the theme of peace is plain.</p>
+
+<h3>Why the Eternal Love Belongs to the Night</h3>
+
+<p>Why should the compromise assign <em class="term">Ahavah Rabbah</em> (<span class="heb-inline">אהבה רבה</span>) to the morning and <em class="term">Ahavas Olam</em> (<span class="heb-inline">אהבת עולם</span>) to the night, and not the reverse? Many of the later authorities discuss the question. The plainest explanation, in the lecturer&rsquo;s view, emerges from the verse from which the words are drawn, read in full, as every verse must be read to be understood. It opens: <em class="term">meirachok Hashem nirah li</em> (<span class="heb-inline">מרחוק ה׳ נראה לי</span>), &ldquo;from afar Hashem appeared to me,&rdquo; and only then continues, &ldquo;with an eternal love I have loved you.&rdquo;</p>
+
+<p>The evening prayer is the prayer of faith, of <em class="term">emunah</em> (<span class="heb-inline">אמונה</span>). It is said in the dark, at the hour of the <em class="term">mazikin</em> (<span class="heb-inline">מזיקין</span>), when a person stands on uncertain ground; night is the image of exile, not of redemption. Precisely then one says: though I am far, though it is night and the Holy One seems distant, from afar I see Him. When there is only <em class="term">hester panim</em> (<span class="heb-inline">הסתר פנים</span>), the hiding of the Divine face, I believe that He is there; and just as He loved me yesterday, He loves me today, and tomorrow, and forever. To give voice to that faith, it is at night specifically that one says <em class="term">ve'ahavas olam ahavtich</em> (<span class="heb-inline">ואהבת עולם אהבתיך</span>).</p>
+
+<h3>From the Geonim to the Arizal</h3>
+
+<p>Those who pray in <em class="term">Nusach Sefard</em> (<span class="heb-inline">נוסח ספרד</span>) say <em class="term">Ahavas Olam</em> (<span class="heb-inline">אהבת עולם</span>) morning and night; they did not adopt the compromise of Tosafos. <em class="term">Nusach Ashkenaz</em> (<span class="heb-inline">נוסח אשכנז</span>) did adopt it, and says <em class="term">Ahavah Rabbah</em> (<span class="heb-inline">אהבה רבה</span>) in the morning and <em class="term">Ahavas Olam</em> (<span class="heb-inline">אהבת עולם</span>) at night.</p>
+
+<p>The compromise is far older than Tosafos. It reaches back some twelve hundred years, to the period of the <em class="term">Geonim</em> (<span class="heb-inline">גאונים</span>) in Babylonia. <em class="term">Mar Rav Sar Shalom Gaon</em> (<span class="heb-inline">מר רב שר שלום גאון</span>), of the ninth century, taught his students that <em class="term">Ahavah Rabbah</em> (<span class="heb-inline">אהבה רבה</span>) is said in the morning and <em class="term">Ahavas Olam</em> (<span class="heb-inline">אהבת עולם</span>) at night: a compromise in the manner of Rav Papa.<a class="footnote-ref" id="ref6" href="#fn6">[6]</a> After him <em class="term">Mar Kohen Tzedek</em> (<span class="heb-inline">מר כהן צדק</span>), who headed the academy (the lecturer noted that the title <em>Gaon</em> derives from the academy called <em class="term">Geon Yaakov</em> (<span class="heb-inline">גאון יעקב</span>)), taught likewise. About a hundred and fifty years later, <em class="term">Rav Sherira Gaon</em> (<span class="heb-inline">רב שרירא גאון</span>) and his son <em class="term">Rav Hai Gaon</em> (<span class="heb-inline">רב האי גאון</span>), the great Geonim through whom later generations came to understand the literature of the Geonate, denied that any such practice had ever been instituted. The halachah, they held, follows the Rabbanan: <em class="term">Ahavas Olam</em> (<span class="heb-inline">אהבת עולם</span>) is the greater praise, and it is to be said morning and evening alike.<a class="footnote-ref" id="ref7" href="#fn7">[7]</a> Many communities adopted their view.</p>
+
+<p>The <em class="term">Arizal</em> (<span class="heb-inline">אריז״ל</span>) adds a further distinction: even one who says <em class="term">Ahavas Olam</em> (<span class="heb-inline">אהבת עולם</span>) on weekday mornings says <em class="term">Ahavah Rabbah</em> (<span class="heb-inline">אהבה רבה</span>) on Shabbos morning. Those who pray according to the Arizal follow this; its reason lies in the hidden wisdom, <em class="term">al pi sod</em> (<span class="heb-inline">על פי סוד</span>), and was not explained.<a class="footnote-ref" id="ref8" href="#fn8">[8]</a></p>
+
+<div class="callout"><span class="label">The Signature of Rabbi Meir Simcha of Dvinsk</span>
+<p><em class="term">Rabbi Meir Simcha HaKohen of Dvinsk</em> (<span class="heb-inline">ר׳ מאיר שמחה הכהן מדווינסק</span>), author of the <em class="term">Meshech Chochmah</em> (<span class="heb-inline">משך חכמה</span>) and the <em class="term">Or Same&rsquo;ach</em> (<span class="heb-inline">אור שמח</span>), one of the greatest Torah scholars of the past century, once wrote a letter to a friend whom he loved dearly. Most of the letter was given to words of Torah. Where one would expect the customary close, <em class="term">hakosev vehachosem</em> (<span class="heb-inline">הכותב והחותם</span>), &ldquo;he who writes and signs,&rdquo; he wrote instead: <em class="term">hachosem kiShmuel veRabbanan</em> (<span class="heb-inline">החותם כשמואל ורבנן</span>), &ldquo;he who signs like Shmuel and the Rabbanan,&rdquo; Meir Simcha HaKohen of Dvinsk. The recipient went about for years unable to understand it, until a Torah scholar explained: in the entire Babylonian Talmud there is, he said, only one dispute between Shmuel and the Rabbanan, and it is this one, in Berachos 11b: one says <em class="term">Ahavah Rabbah</em> (<span class="heb-inline">אהבה רבה</span>), the other <em class="term">Ahavas Olam</em> (<span class="heb-inline">אהבת עולם</span>). Rabbi Meir Simcha was telling his friend, in the riddling manner of scholars, &ldquo;I love you with a great love and with an eternal love.&rdquo;<a class="footnote-ref" id="ref9" href="#fn9">[9]</a> (The lecturer gave the scholar&rsquo;s claim with a hedge, &ldquo;maybe I&rsquo;m wrong&rdquo;; its accuracy is a question in its own right.)</p></div>
+
+<h2>III. The Shema of Night and Day: One Commandment or Two?</h2>
+
+<p>The Shema itself had been treated in the study of the morning prayer. One question, however, belongs to the evening: the Torah&rsquo;s command <em class="term">uveshochbecha uvekumecha</em> (<span class="heb-inline">ובשכבך ובקומך</span>) obligates a person to recite the Shema, to accept the yoke of Heaven&rsquo;s kingship and of the commandments, twice daily. Is this a single commandment performed twice, or two separate commandments? The lecturer reported, as he recalled it, that the <em class="term">Rambam</em> (<span class="heb-inline">רמב״ם</span>) counts one commandment,<a class="footnote-ref" id="ref10" href="#fn10">[10]</a> while the <em class="term">Ramban</em> (<span class="heb-inline">רמב״ן</span>) and the <em class="term">Sefer HaChinuch</em> (<span class="heb-inline">ספר החינוך</span>) count two; that the question becomes a dispute between the <em class="term">Shaagas Aryeh</em> (<span class="heb-inline">שאגת אריה</span>) (whose treatment was much loved by Rabbi Kalisch, of blessed memory) and the <em class="term">Tzlach</em> (<span class="heb-inline">צל״ח</span>); that it may be connected with the dispute of Beis Shammai and Beis Hillel in the Mishnah of Berachos; and that its roots lie in a sugya of <em class="term">Menachos</em> (<span class="heb-inline">מנחות</span>).<a class="footnote-ref" id="ref11" href="#fn11">[11]</a> Asked from the floor whether there should then be a third, <em class="term">uvelechtecha vaderech</em> (<span class="heb-inline">ובלכתך בדרך</span>), he answered that there is no obligation to recite Shema whenever one travels; <em class="term">uveshochbecha uvekumecha</em> (<span class="heb-inline">ובשכבך ובקומך</span>) defines the reading. The question has many practical consequences and could fill a day of <em class="term">lomdus</em> (<span class="heb-inline">למדנות</span>); the Sunday series is devoted to the nusach of prayer and its history, and the question was left for another occasion.</p>
+
+<h2>IV. <em>Emes VeEmunah</em>: The Past Redemption and the Future</h2>
+
+<p>The Gemara rules: <em class="term">kol shelo amar emes veyatziv shacharis ve&rsquo;emes ve&rsquo;emunah arvis lo yatza yedei chovaso</em> (<span class="heb-inline">כל שלא אמר אמת ויציב שחרית ואמת ואמונה ערבית לא יצא ידי חובתו</span>), &ldquo;whoever did not say <em>Emes VeYatziv</em> in the morning and <em>Emes VeEmunah</em> in the evening has not fulfilled his obligation.&rdquo;<a class="footnote-ref" id="ref12" href="#fn12">[12]</a> The Sages made these blessings part and parcel of the reading of the Shema. The blessing does not open with <em class="term">Baruch</em> (<span class="heb-inline">ברוך</span>), for it is a <em class="term">berachah hasemuchah lachaverta</em> (<span class="heb-inline">ברכה הסמוכה לחברתה</span>), a blessing joined to the one before it; the preceding blessing has already closed with <em class="term">Baruch Atah Hashem ohev amo Yisrael</em> (<span class="heb-inline">ברוך אתה ה׳ אוהב עמו ישראל</span>).</p>
+
+<p>What is the essence of this blessing? It is not apparent on its surface. Read plainly, it praises the Holy One for what He has already done: <em class="term">hapodenu miyad melachim</em> (<span class="heb-inline">הפודנו מיד מלכים</span>), <em class="term">hago&rsquo;alenu mikaf kol aritzim</em> (<span class="heb-inline">הגואלנו מכף כל עריצים</span>), <em class="term">hasam nafshenu bachayim</em> (<span class="heb-inline">השם נפשנו בחיים</span>), <em class="term">hamakeh ve&rsquo;evraso kol bechorei Mitzrayim</em> (<span class="heb-inline">המכה בעברתו כל בכורי מצרים</span>). It would seem to be thanks for the miracles of the past. <em class="term">Rashi</em> (<span class="heb-inline">רש״י</span>), however, writes that it is more: <em class="term">uvirkas Emes VeYatziv kulah al chesed she&rsquo;asah im avoseinu</em> (<span class="heb-inline">וברכת אמת ויציב כולה על חסד שעשה עם אבותינו</span>), &ldquo;the blessing <em>Emes VeYatziv</em> is entirely about the kindness He did with our fathers,&rdquo; whereas <em class="term">uvirkas Emes VeEmunah medaber bah af al ha&rsquo;asidos she&rsquo;anu metzapim sheyekayem lanu havtachaso ve&rsquo;emunaso lego&rsquo;alenu</em> (<span class="heb-inline">וברכת אמת ואמונה מדבר בה אף על העתידות שאנו מצפים שיקיים לנו הבטחתו ואמונתו לגאלנו</span>), &ldquo;in <em>Emes VeEmunah</em> one speaks also of the future, for which we hope, that He will fulfil His promise and His faithfulness to redeem us.&rdquo;<a class="footnote-ref" id="ref13" href="#fn13">[13]</a></p>
+
+<p>The morning blessing, which runs at length until <em class="term">ga&rsquo;al Yisrael</em> (<span class="heb-inline">גאל ישראל</span>), concerns chiefly the miracles of the past. At night a person ends his day and enters the night, which is exile, the time of <em class="term">dinim</em> (<span class="heb-inline">דינים</span>), of strict judgment. It is not enough, then, to thank the Holy One for the past; one asks that just as He saved us then, He will save us in the future, from every trouble and from every exile. The closing, <em class="term">Baruch Atah Hashem ga&rsquo;al Yisrael</em> (<span class="heb-inline">ברוך אתה ה׳ גאל ישראל</span>), nonetheless remains in the past tense and seems to refer to the redemption from Egypt. The <em class="term">Bach</em> (<span class="heb-inline">ב״ח</span>) explains that the core of the blessing is indeed the Exodus from Egypt, and that the requests for the future are included within it: <em class="term">keshem shega&rsquo;al osanu miMitzrayim ken yig&rsquo;alenu</em> (<span class="heb-inline">כשם שגאל אותנו ממצרים כן יגאלנו</span>), &ldquo;as He redeemed us from Egypt, so may He redeem us.&rdquo;<a class="footnote-ref" id="ref14" href="#fn14">[14]</a> The past redemption is the guarantee on which the plea for the future rests.</p>
+
+<h2>V. <em>Zeh Keili Anu VeAmru</em></h2>
+
+<p>Within this blessing, recalling the splitting of the sea, one says <em class="term">Mi chamochah ba&rsquo;eilim Hashem</em> (<span class="heb-inline">מי כמכה באלים ה׳</span>) and continues: <em class="term">malchuscha ra&rsquo;u vanecha, boke&rsquo;a yam lifnei Moshe, zeh Keili anu ve&rsquo;amru: Hashem yimloch le&rsquo;olam va&rsquo;ed</em> (<span class="heb-inline">מלכותך ראו בניך בוקע ים לפני משה זה אלי ענו ואמרו ה׳ ימלך לעולם ועד</span>): &ldquo;Your children beheld Your kingship as You split the sea before Moshe; &lsquo;This is my God!&rsquo; they answered, and said: &lsquo;Hashem shall reign forever and ever.&rsquo;&rdquo;</p>
+
+<p>The lecturer recounted how he came upon a dispute in these words. For several years he served as rabbi of a <em class="term">beis midrash</em> (<span class="heb-inline">בית מדרש</span>) in Miami frequented in the winter months, when the &ldquo;snowbirds&rdquo; come south, chiefly by chassidim of Satmar. (The transcripts differ on the place and on where he first heard it: the bilingual record names Key Biscayne and Kiryas Yoel, the machine transcript a Kerestirer beis midrash.) Praying among them, he came to know their customs; having prayed with chassidim for ten years, he said, to this day when he prays privately he uses the chassidic pronunciation he grew accustomed to there, though when he reads the Torah publicly he reads as he was raised. There he heard, for the first time in his life, the word <em class="term">ve&rsquo;amru</em> (<span class="heb-inline">ואמרו</span>) pronounced differently, in <em class="term">zeh Keili anu ve&rsquo;amru</em> (<span class="heb-inline">זה אלי ענו ואמרו</span>) and likewise in the morning&rsquo;s <em class="term">yachad kulam hodu vehimlichu ve&rsquo;amru</em> (<span class="heb-inline">יחד כולם הודו והמליכו ואמרו</span>), the difference turning on the vowel under the <span class="heb-inline">מ</span>, a <span class="heb-inline">קמץ</span> or a <span class="heb-inline">שוא</span>. (Some present reported that their fathers had pronounced it so as well, even at Maariv; the lecturer said he was not sure of the source of that.) At first it struck his ear as a gross error; he investigated, and found a great dispute, one that turns on how one understands what one is saying.</p>
+
+<p>The question is this. Does <em class="term">ve&rsquo;amru</em> (<span class="heb-inline">ואמרו</span>) refer back to <em class="term">zeh Keili</em> (<span class="heb-inline">זה אלי</span>), so that what they &ldquo;answered and said&rdquo; at the sea was &ldquo;This is my God,&rdquo; and <em class="term">Hashem yimloch le&rsquo;olam va&rsquo;ed</em> (<span class="heb-inline">ה׳ ימלך לעולם ועד</span>) is a new declaration? Or does it introduce what follows: &ldquo;&lsquo;This is my God,&rsquo; they answered; and they said: &lsquo;Hashem shall reign&rsquo;&rdquo;? In truth they said both; the question is whether the word looks back or forward, past or future. The congregant who praises the Holy One for the sea every day ought to know which he is saying. In most printed siddurim, where <em class="term">Hashem yimloch</em> (<span class="heb-inline">ה׳ ימלך</span>) is set in large type, everyone pauses before it in any case.</p>
+
+<h2>VI. The Forgotten Discipline of <em>Dikduk</em></h2>
+
+<p>The study of Hebrew grammar, <em class="term">dikduk</em> (<span class="heb-inline">דקדוק</span>), was once a central rabbinic discipline. Most people today skip the grammatical comments of Rashi on the Chumash, the <em class="term">dikduk Rashi&rsquo;s</em> (<span class="heb-inline">דקדוק רש״י</span>), as long, tedious and technical; to those who enter it, it is a majestic world, for it is the study of our own holy tongue, <em class="term">lashon hakodesh</em> (<span class="heb-inline">לשון הקודש</span>), the language of the Tanach and of the Prophets, which is not like other languages. The lecturer recalled that his grandfather loved dikduk and taught it to his grandchildren.</p>
+
+<p>He told how, years earlier in Miami, he tutored nightly the bar-mitzvah son of a friend who had formerly lived in Boro Park. One evening the father opened a closet in his book-room, and the lecturer, being curious, looked in: shelves upon shelves of old books on dikduk. The father, who knew no dikduk himself, collected them as a pastime. One could fill a library with books on dikduk, the lecturer observed, and almost no one reads them: a few scholars in the Land of Israel, perhaps some Hebrew teachers in America. The father promised a gift of these rare volumes; the next day he presented three of them, photocopied at a copy centre. &ldquo;I was hoping for something worth a couple of thousand dollars,&rdquo; the lecturer said, &ldquo;but I have them till today.&rdquo; One of the three was the work of a more famous grammarian, whose story follows.</p>
+
+<h2>VII. Rabbi Zalman Hanau and the Yaavetz</h2>
+
+<p><em class="term">Rabbi Shlomo Zalman Hanau</em> (<span class="heb-inline">ר׳ שלמה זלמן הענא</span>) took his name from the German town of Hanau, where he was born.<a class="footnote-ref" id="ref15" href="#fn15">[15]</a> He was an expert in Hebrew grammar without peer, and the author of several works. At a certain point he resolved to publish a new siddur, <em class="term">Shaarei Tefillah</em> (<span class="heb-inline">שערי תפלה</span>), in which he altered many of the prayers and blessings, their texts and their vowels, according to the rules of grammar; he was, in matters of dikduk, a revolutionary. He also composed a work of grammar entitled <em class="term">Tzohar LaTeivah</em> (<span class="heb-inline">צהר לתבה</span>), a play on the command to Noach, <em class="term">tzohar ta&rsquo;aseh lateivah</em> (<span class="heb-inline">צהר תעשה לתבה</span>): since <em class="term">teivah</em> (<span class="heb-inline">תבה</span>) means both &ldquo;ark&rdquo; and &ldquo;word,&rdquo; the title promises a window of light upon the word.<a class="footnote-ref" id="ref16" href="#fn16">[16]</a> Some regard him as one of the first <em class="term">maskilim</em> (<span class="heb-inline">משכילים</span>), and the lecturer spoke of him with caution for that reason, for the Haskalah, which was much devoted to grammar, is a movement the observant community does not embrace; yet Hanau preceded the Haskalah. A new siddur that changed the words and vowels of the prayers caused an uproar.</p>
+
+<p>The uproar came from <em class="term">Rabbi Yaakov Emden</em> (<span class="heb-inline">ר׳ יעקב עמדין</span>), the <em class="term">Yaavetz</em> (<span class="heb-inline">יעב״ץ</span>).<a class="footnote-ref" id="ref17" href="#fn17">[17]</a> The Yaavetz was a warrior, among the greatest fighters the Jewish people has had. Whenever something displeased him, especially if it bore the scent of Shabbetai Tzvi or of heresy, he went to war. He owned a printing press in his own home, and wrote book after book with a sharp tongue and a sharper pen; a person can sit for hours reading him and find his Judaism come alive, for these men cared about every small change. The Yaavetz was a conservative in these matters and would not tolerate any change. He went out against Hanau <em class="term">becherev uvachanis</em> (<span class="heb-inline">בחרב ובחנית</span>), with sword and spear, calling him a maskil who altered what our forefathers had prayed for generations.</p>
+
+<p>He composed an entire book against Hanau&rsquo;s emendations, entitled <em class="term">Luach Eres</em> (<span class="heb-inline">לוח ארש</span>). In the lecturer&rsquo;s account that book developed and grew into the Yaavetz&rsquo;s own siddur, which cites <em class="term">Luach Eres</em> (<span class="heb-inline">לוח ארש</span>) hundreds of times; and the siddur of the Yaavetz is today among the most respected of all siddurim. In that sense, the lecturer said, we owe a debt to Rabbi Zalman Hanau, whose controversial siddur compelled the Yaavetz to write his own.</p>
+
+<h3>The Disputed Approbation</h3>
+
+<p>Hanau&rsquo;s siddur bore an approbation, a <em class="term">haskamah</em> (<span class="heb-inline">הסכמה</span>), from the <em class="term">Chacham Tzvi</em> (<span class="heb-inline">חכם צבי</span>), the great sage of his generation and father of the Yaavetz, despite the revolutionary changes it contained. The Yaavetz, crowning his attack, declared that the approbation was a forgery: anyone could have written it. A son&rsquo;s testimony about his own father seemed decisive.</p>
+
+<p>The matter is not so simple. In Amsterdam stands one of the great libraries of Europe, the <em class="term">Bibliotheca Rosenthaliana</em> (<span class="heb-inline">ביבליותקה רוזנטליאנה</span>), founded on the collection of a Jew named Rosenthal who gathered books and bequeathed them to his children, who in turn built the largest collection of ancient manuscripts, which remains in Amsterdam to this day. According to the lecturer, the chief librarian of that library recently published a paper reporting a manuscript he had examined, which in his reading supports the authenticity of the approbation and thereby defends Hanau against the Yaavetz&rsquo;s charge.<a class="footnote-ref" id="ref18" href="#fn18">[18]</a></p>
+
+<p>Whatever the Yaavetz thought of him, Hanau was widely received. The <em class="term">Baal HaTanya</em> (<span class="heb-inline">בעל התניא</span>), the <em class="term">Vilna Gaon</em> (<span class="heb-inline">הגאון מווילנא</span>), the <em class="term">Pri Megadim</em> (<span class="heb-inline">פרי מגדים</span>), and the <em class="term">Mishnah Berurah</em> (<span class="heb-inline">משנה ברורה</span>) quote him, as do many later authorities. &ldquo;If the Chafetz Chaim quotes him,&rdquo; the lecturer observed, &ldquo;he was not a maskil.&rdquo;</p>
+
+<h3>Three Words in Dispute</h3>
+
+<p><strong><em class="term">Shehakol nihyeh bidvaro</em> (<span class="heb-inline">שהכל נהיה בדברו</span>).</strong> Is the word <em class="term">nihyeh</em> (<span class="heb-inline">נִהְיֶה</span>), a present tense, &ldquo;by whose word all comes into being,&rdquo; or <em class="term">nihyah</em> (<span class="heb-inline">נִהְיָה</span>), a past, &ldquo;came into being&rdquo;? Hanau held the present, for the other blessings over food are in the present: <em class="term">borei minei mezonos</em> (<span class="heb-inline">בורא מיני מזונות</span>), <em class="term">hamotzi lechem min ha&rsquo;aretz</em> (<span class="heb-inline">המוציא לחם מן הארץ</span>). According to the lecturer, the Mishnah Berurah quotes him and rules accordingly.<a class="footnote-ref" id="ref19" href="#fn19">[19]</a> The Yaavetz protested that the words were nonsense, and that his father the Chacham Tzvi used to mock those who said <em class="term">nihyeh</em> (<span class="heb-inline">נִהְיֶה</span>); there are, after all, many blessings in the past tense, such as <em class="term">asher bara sasson vesimchah</em> (<span class="heb-inline">אשר ברא ששון ושמחה</span>) and <em class="term">asher yatzar es ha&rsquo;adam bechochmah</em> (<span class="heb-inline">אשר יצר את האדם בחכמה</span>). &ldquo;If my father and my grandfather said it so, so it is.&rdquo; The <em class="term">Alter Rebbe</em> (<span class="heb-inline">אדמו״ר הזקן</span>) adopted the reading of the Yaavetz, and Chabad chassidim say <em class="term">nihyah</em> (<span class="heb-inline">נִהְיָה</span>) to this day; most of the world follows Hanau. It is, the lecturer said, a fascinating dispute that passes through our mouths many times a day. (A listener offered a parallel: in the Shema, <em class="term">ve&rsquo;ahavta</em> (<span class="heb-inline">ואהבת</span>) must be stressed on its final syllable, for it is a command; stressed otherwise, it becomes the past.)</p>
+
+<p><strong><em class="term">Yisgadal veyiskadash</em> (<span class="heb-inline">יתגדל ויתקדש</span>).</strong> Hanau, who sought to restore every word of the siddur to the language of Scripture, required <em class="term">yisgadeil veyiskadeish</em> (<span class="heb-inline">יִתְגַּדֵּל וְיִתְקַדֵּשׁ</span>) with a <em class="term">tzeirei</em> (<span class="heb-inline">צירי</span>), as the Hebrew form would have it. The Yaavetz retorted that the Kaddish is Aramaic, and that the Rishonim and Geonim had always said <em class="term">yisgadal veyiskadash</em> (<span class="heb-inline">יִתְגַּדַּל וְיִתְקַדַּשׁ</span>): &ldquo;what new things are you inventing?&rdquo; The meaning is the same; the question is whether one must be exact in grammar. The Mishnah Berurah rules for the <em class="term">tzeirei</em> (<span class="heb-inline">צירי</span>), <em class="term">ki hu ivri velo targum</em> (<span class="heb-inline">כי הוא עברי ולא תרגום</span>), &ldquo;for it is Hebrew and not Aramaic.&rdquo;<a class="footnote-ref" id="ref20" href="#fn20">[20]</a> Asked for the view of the Vilna Gaon, the lecturer said he did not remember it.</p>
+
+<p><strong><em class="term">Anu ve&rsquo;amru</em> (<span class="heb-inline">ענו ואמרו</span>).</strong> Here the two return to the words with which the discussion began. In Rabbi Zalman Hanau&rsquo;s reading, <em class="term">zeh Keili anu ve&rsquo;amru</em> (<span class="heb-inline">זה אלי ענו ואמרו</span>) is one phrase: at the sea they answered and said &ldquo;This is my God&rdquo;; and <em class="term">Hashem yimloch le&rsquo;olam va&rsquo;ed</em> (<span class="heb-inline">ה׳ ימלך לעולם ועד</span>) is a new matter. The Yaavetz reads <em class="term">zeh Keili anu</em> (<span class="heb-inline">זה אלי ענו</span>), then a pause, and <em class="term">ve&rsquo;amru</em> (<span class="heb-inline">ואמרו</span>), &ldquo;and they said,&rdquo; introduces what follows. The Satmar chassidim, the lecturer observed, say it as Rabbi Zalman Hanau did, as do Hungarian Jews generally. When the lecturer lived in Bnei Brak he prayed in the minyan of <em class="term">Rabbi Chaim Kanievsky</em> (<span class="heb-inline">ר׳ חיים קניבסקי</span>), of blessed memory. Once a prayer leader, singing, said <em class="term">zeh Keili anu</em> (<span class="heb-inline">זה אלי ענו</span>), paused, and continued <em class="term">ve&rsquo;amru Hashem yimloch le&rsquo;olam va&rsquo;ed</em> (<span class="heb-inline">ואמרו ה׳ ימלך לעולם ועד</span>). After the prayer, Rabbi Chaim went to him and gave him a special <em class="term">yasher ko&rsquo;ach</em> (<span class="heb-inline">יישר כח</span>): &ldquo;You are one of the few who say it correctly.&rdquo; Most people run <em class="term">anu ve&rsquo;amru</em> (<span class="heb-inline">ענו ואמרו</span>) together, and then the words make no sense, for <em class="term">ve&rsquo;amru</em> (<span class="heb-inline">ואמרו</span>) refers to what follows. One may pause; but there must be a comma.<a class="footnote-ref" id="ref21" href="#fn21">[21]</a> The lecturer suggested that a prayer leader might consider adopting the practice, but added that he did not wish to change anything, Heaven forbid: &ldquo;let the Yaavetz be upset with us.&rdquo; A wrong word, he confessed, pains his ear as an off-key note pains a musician.</p>
+
+<h2>VIII. <em>Hashkiveinu</em>: Counsel Before Sleep</h2>
+
+<p>The last of the blessings of the evening Shema is <em class="term">Hashkiveinu Hashem Elokeinu leshalom</em> (<span class="heb-inline">השכיבנו ה׳ אלקינו לשלום</span>): one asks the Holy One to lay us down in peace as is fitting, to raise us up in peace, <em class="term">uferos aleinu sukkas shelomecha</em> (<span class="heb-inline">ופרוש עלינו סוכת שלומך</span>). Its essence follows from the nature of night, which, as the <em class="term">Tur</em> (<span class="heb-inline">טור</span>) writes in the laws of the evening prayer, <em class="term">tzerichah shimur min hamazikin</em> (<span class="heb-inline">צריכה שימור מן המזיקין</span>), requires protection from harmful forces.<a class="footnote-ref" id="ref22" href="#fn22">[22]</a></p>
+
+<p>Within the blessing are the words <em class="term">vesakneinu be&rsquo;etzah tovah milfanecha</em> (<span class="heb-inline">ותקננו בעצה טובה מלפניך</span>): &ldquo;set us aright with good counsel from before You.&rdquo; Why ask for counsel at night? The <em class="term">Abudraham</em> (<span class="heb-inline">אבודרהם</span>), one of the Rishonim who most fully explained the laws and wording of the blessings, explains: a Jew has said the evening prayer and must go to sleep. Until sleep comes may take ten, fifteen, twenty minutes; for some, hours. What does a person think of in those moments? What happened today, and what he will do tomorrow. Those moments are precious: when all is quiet and still, when the eyes close, a person plans the next day and resolves its problems; that stillness, tranquility and serenity are when serious decisions are made, about children, livelihood, matches for one&rsquo;s children. Before those moments one asks the Holy One: guide us well; teach us how to think, how to plan the coming day, how to give thanks for the day that has passed.<a class="footnote-ref" id="ref23" href="#fn23">[23]</a> The lecturer noted the special force of this in an age when the hours before sleep are spent with a small device in the hand.</p>
+
+<h3>Rabbeinu Avraham ben HaRambam on the Hour Before Sleep</h3>
+
+<p>The Rambam had a son, <em class="term">Rabbeinu Avraham ben HaRambam</em> (<span class="heb-inline">רבינו אברהם בן הרמב״ם</span>), whose work <em class="term">HaMaspik LeOvdei Hashem</em> (<span class="heb-inline">המספיק לעובדי ה׳</span>) was composed in Judeo-Arabic.<a class="footnote-ref" id="ref24" href="#fn24">[24]</a> It is now available in English in a translation published by Feldheim, the work of <em class="term">Rabbi</em> (<span class="heb-inline">ר׳</span>) Yaakov Wincelberg of Miami Beach, who spent a year or two studying classical Arabic in order to translate it properly. Like the sons of many great men (the Ksav Sofer beside the Chasam Sofer), Rabbeinu Avraham was eclipsed by his father, and deserves more attention than he receives.</p>
+
+<p>He writes of the hour before sleep. The lecturer&rsquo;s father would tell him, when he could not fall asleep, to review what he had learned that day; the lecturer tells his own children the same, and within a minute they are asleep. Why let the mind wander with idle thoughts, when one could hold <em class="term">machshavos kedoshos</em> (<span class="heb-inline">מחשבות קדושות</span>), holy thoughts? But not everyone can think in learning while falling asleep, and Rabbeinu Avraham, who much valued the power of imagination, <em class="term">koach hadimyon</em> (<span class="heb-inline">כח הדמיון</span>), offers counsel: imagine the <em class="term">Beis HaMikdash</em> (<span class="heb-inline">בית המקדש</span>); imagine the coming of <em class="term">Mashiach</em> (<span class="heb-inline">משיח</span>), Eliyahu the Prophet, the shofar, the offerings. Use the imagination for good.</p>
+
+<p>The <em class="term">Beis Yisrael</em> (<span class="heb-inline">בית ישראל</span>) of Ger said a remarkable thing: when a person lies horizontal, the evil inclination has added power over him; he is more like an animal than when he stands upright.<a class="footnote-ref" id="ref25" href="#fn25">[25]</a> The Gemara teaches that in three things a person is like the angels and in three like the beasts: <em class="term">ochlin veshosin kivhemah, ufarin veravin kivhemah</em> (<span class="heb-inline">אוכלין ושותין כבהמה ופרין ורבין כבהמה</span>), he eats and drinks like a beast and multiplies like a beast.<a class="footnote-ref" id="ref26" href="#fn26">[26]</a> Lying in bed, a person is in that state; let him guard himself by turning the power of thought to holy things.</p>
+
+<h2>IX. The Prayer of the Night of the Exodus</h2>
+
+<p>When were the words <em class="term">Hashkiveinu Hashem Elokeinu leshalom</em> (<span class="heb-inline">השכיבנו ה׳ אלקינו לשלום</span>) first spoken by Jews? The answer is a novel one, and its source, the lecturer stressed, is neither a Midrash, nor the Yerushalmi, nor the Zohar, but the Rishonim. When Israel was commanded concerning the Pesach in Egypt, to place the blood on the lintel and the doorposts, they were told <em class="term">ve&rsquo;atem lo setz&rsquo;u ish mipesach beiso ad boker</em> (<span class="heb-inline">ואתם לא תצאו איש מפתח ביתו עד בקר</span>), &ldquo;none of you shall go out of the door of his house until morning,&rdquo;<a class="footnote-ref" id="ref27" href="#fn27">[27]</a> for the destroyer was passing through to strike the firstborn. Then, the <em class="term">Talmidei Rabbeinu Yonah</em> (<span class="heb-inline">תלמידי רבינו יונה</span>) write, as Hashem passed through to smite Egypt, they were afraid, and prayed to the Creator: <em class="term">shebesha&rsquo;ah she&rsquo;avar Hashem lingof es Mitzrayim hayu mefachadin umispallelin laBorei</em> (<span class="heb-inline">שבשעה שעבר השם לנגוף את מצרים היו מפחדין ומתפללין לבורא</span>). That, in the lecturer&rsquo;s account, was when Israel in unison first said the blessing of <em class="term">Hashkiveinu</em> (<span class="heb-inline">השכיבנו</span>).<a class="footnote-ref" id="ref28" href="#fn28">[28]</a></p>
+
+<p>The lecturer raised a strong question. <em class="term">Hashkiveinu</em> (<span class="heb-inline">השכיבנו</span>) means &ldquo;lay us down to sleep.&rdquo; Did the Jews sleep on the night of the Exodus? At midnight every firstborn of Egypt was dying; <em class="term">ein bayis asher ein sham mes</em> (<span class="heb-inline">אין בית אשר אין שם מת</span>); there was chaos in Egypt, the noise could be heard everywhere, Pharaoh was running through the night in search of Moshe. Who would sleep? They stood with their coats on, their dough bound in their garments, ready to depart. How could they have been saying &ldquo;lay us down&rdquo;?</p>
+
+<p>The difficulty is sharpened by a further teaching. The <em class="term">Zohar HaKadosh</em> (<span class="heb-inline">זוהר הקדוש</span>), as the lecturer cited it, reads the verse <em class="term">velaylah kayom ya&rsquo;ir kachasheichah ka&rsquo;orah</em> (<span class="heb-inline">ולילה כיום יאיר כחשיכה כאורה</span>), &ldquo;the night shines as the day; darkness is as light,&rdquo;<a class="footnote-ref" id="ref29" href="#fn29">[29]</a> of the night of the Exodus: that night there was light, a great miracle. The <em class="term">Or HaChaim HaKadosh</em> (<span class="heb-inline">אור החיים הקדוש</span>) makes it part of the telling of the Exodus itself. On the verse <em class="term">vehigadta levincha bayom hahu</em> (<span class="heb-inline">והגדת לבנך ביום ההוא</span>), &ldquo;you shall tell your son on that day,&rdquo; he writes that this night is to be called day and not night, <em class="term">ki halaylah hahu yom yikarei lo laylah</em> (<span class="heb-inline">כי הלילה ההוא יום יקרא לא לילה</span>), citing the same verse, <em class="term">velaylah kayom ya&rsquo;ir</em> (<span class="heb-inline">ולילה כיום יאיר</span>); he adds that the Torah did not fear one would mistake it for a literal day, for the Haggadah is said at night.<a class="footnote-ref" id="ref30" href="#fn30">[30]</a> If there was light outside, and noise outside, and the firstborn dying, and Israel preparing to leave, why ask <em class="term">Hashkiveinu</em> (<span class="heb-inline">השכיבנו</span>)? The lecturer left the question open: &ldquo;I don&rsquo;t know what it means, but it is a good question.&rdquo; What is clear is that they asked the Holy One for a peaceful night: they needed peace, they needed to walk out; that no dog should bark, as it is written <em class="term">ulechol bnei Yisrael lo yecheratz kelev leshono</em> (<span class="heb-inline">ולכל בני ישראל לא יחרץ כלב לשנו</span>).<a class="footnote-ref" id="ref31" href="#fn31">[31]</a></p>
+
+<p>Since that was the first time <em class="term">Hashkiveinu</em> (<span class="heb-inline">השכיבנו</span>) was said, it is said every night in commemoration. The blessings around the evening Shema speak throughout of the redemption from Egypt: the <em class="term">tzitzis</em> (<span class="heb-inline">ציצית</span>) passage, <em class="term">Emes VeEmunah</em> (<span class="heb-inline">אמת ואמונה</span>), <em class="term">Ezras avoseinu</em> (<span class="heb-inline">עזרת אבותינו</span>), <em class="term">Somech umoshia</em> (<span class="heb-inline">סומך ומושיע</span>). The Gemara calls the whole a <em class="term">ge&rsquo;ulah arichta</em> (<span class="heb-inline">גאולה אריכתא</span>), a long redemption: <em class="term">keivan detakkinu Rabbanan Hashkiveinu, kige&rsquo;ulah arichta damya</em> (<span class="heb-inline">כיון דתקינו רבנן השכיבנו כגאולה אריכתא דמיא</span>), and so it does not interrupt between redemption and prayer.<a class="footnote-ref" id="ref32" href="#fn32">[32]</a> That long redemption culminates in <em class="term">Hashkiveinu Hashem Elokeinu leshalom</em> (<span class="heb-inline">השכיבנו ה׳ אלקינו לשלום</span>), just as Israel asked that night, <em class="term">hoshi&rsquo;enu meheirah lema&rsquo;an shemecha</em> (<span class="heb-inline">הושיענו מהרה למען שמך</span>), and closes <em class="term">shomer amo Yisrael la&rsquo;ad</em> (<span class="heb-inline">שומר עמו ישראל לעד</span>).</p>
+
+<p>The differences between the <em class="term">Hashkiveinu</em> (<span class="heb-inline">השכיבנו</span>) of Shabbos and that of the weekday were left for the following week.</p>
+
+<div class="divider">&#10086; &#10086; &#10086;</div>
+
+<section class="mareh">
+<h2>Mareh Mekomos &nbsp;&middot;&nbsp; <span class="heb-inline">מראה מקומות</span></h2>
+<ol>
+<li id="fn1"><span class="short">Mishnah Berachos 1:4.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">בשחר מברך שתים לפניה ואחת לאחריה ובערב שתים לפניה ושתים לאחריה</span>.</span> <a class="backref" href="#ref1" title="Return to text">&#x21A9;</a></li>
+<li id="fn2"><span class="short">Berachos 11b.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">אמר רב יהודה אמר שמואל אהבה רבה, וכן אורי ליה רבי אלעזר לרבי פדת בריה אהבה רבה</span>; <span class="heb-inline">ורבנן אמרי אהבת עולם, וכן הוא אומר ואהבת עולם אהבתיך על כן משכתיך חסד</span>.</span> <a class="backref" href="#ref2" title="Return to text">&#x21A9;</a></li>
+<li id="fn3"><span class="short">Yirmiyahu 31:3.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">מרחוק ה׳ נראה לי ואהבת עולם אהבתיך על כן משכתיך חסד</span>. The weekly write-up had 31:2, which is <span class="heb-inline">כה אמר ה׳ מצא חן במדבר</span>; corrected.</span> <a class="backref" href="#ref3" title="Return to text">&#x21A9;</a></li>
+<li id="fn4"><span class="short">Tosafos, Berachos 11b, s.v. <span class="heb-inline">ורבנן אמרי אהבת עולם</span>.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">הלכך תקינו לומר בשחרית אהבה רבה ובערבית אהבת עולם</span>. The weekly write-up gave the heading as <span class="heb-inline">ולא פליגי</span>; corrected. Tosafos here do not name a Gaon as the source of the compromise.</span> <a class="backref" href="#ref4" title="Return to text">&#x21A9;</a></li>
+<li id="fn5"><span class="short">Rav Papa, <span class="heb-inline">הלכך נימרינהו לתרווייהו</span>; Berachos 59a; the ten sons of Rav Papa.</span> <span class="expanded"><strong>Verified</strong> (Sefaria) for the formula in Rav Papa&rsquo;s name at Berachos 59a; on 11b itself the related <span class="heb-inline">הלכך לימרינהו לכולהו</span> closes the sugya of the blessing over Torah. The connection between his peacemaking and his ten sons, which the lecturer attributed to the discussions of the Maharsha and the Yam Shel Shlomo on Bava Kamma, is a tradition of derush, not a statement of the Gemara; the exact places were <strong>not located.</strong> Citations given in the weekly draft (Bava Kamma 65b, Bava Basra 65a, Pesachim 114b, &ldquo;Rema YD 246&rdquo;) were unsupported and are omitted.</span> <a class="backref" href="#ref5" title="Return to text">&#x21A9;</a></li>
+<li id="fn6"><span class="short">Mar Rav Sar Shalom Gaon; Mar Kohen Tzedek.</span> <span class="expanded">The lecturer&rsquo;s account of the Geonic origin of the compromise. Mar Rav Sar Shalom headed the academy of Sura in the ninth century (the lecturer also mentioned Nehardea). The Geonic responsum itself was <strong>not located.</strong></span> <a class="backref" href="#ref6" title="Return to text">&#x21A9;</a></li>
+<li id="fn7"><span class="short">Rav Sherira Gaon (c. 906&ndash;1006) and Rav Hai Gaon (939&ndash;1038).</span> <span class="expanded">The last great Geonim of Pumbedita. Their ruling that <span class="heb-inline">אהבת עולם</span> is said morning and evening, and their denial that the compromise was ever instituted, are reported by the lecturer; the responsum was <strong>not located.</strong></span> <a class="backref" href="#ref7" title="Return to text">&#x21A9;</a></li>
+<li id="fn8"><span class="short">The Arizal on <span class="heb-inline">אהבה רבה</span> on Shabbos morning.</span> <span class="expanded">Reported by the lecturer, <span class="heb-inline">על פי סוד</span>. The weekly draft pointed to <span class="heb-inline">פרי עץ חיים, שער קריאת שמע</span>; <strong>not located.</strong></span> <a class="backref" href="#ref8" title="Return to text">&#x21A9;</a></li>
+<li id="fn9"><span class="short">Rabbi Meir Simcha HaKohen of Dvinsk (1843&ndash;1926), author of the Or Same&rsquo;ach and the Meshech Chochmah.</span> <span class="expanded">An oral anecdote, told by the lecturer. The weekly draft named the Maor VaShemesh in place of the Meshech Chochmah; corrected from the recording. The claim that this is the only dispute in the Babylonian Talmud between Shmuel and the Rabbanan is the decoder&rsquo;s and was hedged by the lecturer; it has not been checked.</span> <a class="backref" href="#ref9" title="Return to text">&#x21A9;</a></li>
+<li id="fn10"><span class="short">Rambam, Sefer HaMitzvos, Positive Commandment 10.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">היא שצונו לקרוא קריאת שמע ערבית ושחרית</span>, counted as one commandment. The passage itself does not discuss whether evening and morning are one commandment or two.</span> <a class="backref" href="#ref10" title="Return to text">&#x21A9;</a></li>
+<li id="fn11"><span class="short">Ramban; Sefer HaChinuch; Shaagas Aryeh; Tzlach; Menachos; Mishnah Berachos 1:3.</span> <span class="expanded">The lecturer&rsquo;s recollection, offered with hesitation and a self-correction in mid-sentence. <strong>Not located.</strong> The weekly draft named the Bahag, who is not mentioned in the recording.</span> <a class="backref" href="#ref11" title="Return to text">&#x21A9;</a></li>
+<li id="fn12"><span class="short">Berachos 12a.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">כל שלא אמר אמת ויציב שחרית ואמת ואמונה ערבית לא יצא ידי חובתו</span>, said by Rabba bar Chinena Sava in the name of Rav.</span> <a class="backref" href="#ref12" title="Return to text">&#x21A9;</a></li>
+<li id="fn13"><span class="short">Rashi, Berachos 12a, s.v. <span class="heb-inline">כל מי</span>.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">וברכת אמת ויציב כולה על חסד שעשה עם אבותינו היא שהוציאם ממצרים</span>; <span class="heb-inline">וברכת אמת ואמונה מדבר בה אף על העתידות שאנו מצפים שיקיים לנו הבטחתו ואמונתו לגאלנו</span>. The weekly draft gave the heading <span class="heb-inline">וחותם באמת ואמונה</span>; corrected.</span> <a class="backref" href="#ref13" title="Return to text">&#x21A9;</a></li>
+<li id="fn14"><span class="short">Bach, Orach Chaim 236.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): the Bach speaks of the future redemption in <span class="heb-inline">אמת ואמונה</span> (<span class="heb-inline">אנו מצפים שיקיים לנו הבטחתו ואמונתו לגאלינו מיד עריצים</span>) and of the closing <span class="heb-inline">גאל ישראל</span> as <span class="heb-inline">כשם שגאל אותנו ממצרים כן יגאלנו</span>. The weekly draft cited Orach Chaim 67; corrected. The bilingual transcript reads &ldquo;Rabbeinu Bachya,&rdquo; the machine transcript &ldquo;the Bach&rdquo;; the Bach is confirmed by the source.</span> <a class="backref" href="#ref14" title="Return to text">&#x21A9;</a></li>
+<li id="fn15"><span class="short">Rabbi Shlomo Zalman Hanau (1687&ndash;1746).</span> <span class="expanded">The dates are the standard ones; the lecturer placed him, from memory, in the late 1700s and early 1800s. Not checked against Sefaria.</span> <a class="backref" href="#ref15" title="Return to text">&#x21A9;</a></li>
+<li id="fn16"><span class="short">Shaarei Tefillah; Tzohar LaTeivah.</span> <span class="expanded">Bibliographic details (Shaarei Tefillah is usually dated Jessnitz 1725) were not verified; the weekly draft gave conflicting dates for the siddur and for Tzohar LaTeivah.</span> <a class="backref" href="#ref16" title="Return to text">&#x21A9;</a></li>
+<li id="fn17"><span class="short">Rabbi Yaakov Emden, the Yaavetz (1697&ndash;1776); Luach Eres; his siddur.</span> <span class="expanded">Biographical. The account of Luach Eres as the seed of the Yaavetz&rsquo;s siddur is the lecturer&rsquo;s; the usual dating of Luach Eres (Altona 1769) and of the siddur (1740s) does not obviously fit it, and the relation between the two works needs checking.</span> <a class="backref" href="#ref17" title="Return to text">&#x21A9;</a></li>
+<li id="fn18"><span class="short">The Bibliotheca Rosenthaliana and the approbation of the Chacham Tzvi.</span> <span class="expanded">The lecturer&rsquo;s report of a recent paper by the library&rsquo;s chief librarian. The paper was <strong>not located.</strong> The Chacham Tzvi died in 1718, before the 1725 printing; how the approbation came to be printed is part of the question. A citation in the weekly draft to Wolf&rsquo;s Bibliotheca Hebraea (1715) as an account of the dispute predates the siddur and is omitted.</span> <a class="backref" href="#ref18" title="Return to text">&#x21A9;</a></li>
+<li id="fn19"><span class="short">Mishnah Berurah on <span class="heb-inline">שהכל נהיה בדברו</span>.</span> <span class="expanded">As reported by the lecturer. <strong>Not located.</strong> Mishnah Berurah 204, checked on Sefaria, does not discuss it. The weekly draft had placed this dispute in <span class="heb-inline">יהיו לרצון</span> with a citation to &ldquo;Mishnah Berurah 122:2&rdquo;; the recording speaks of <span class="heb-inline">שהכל</span>.</span> <a class="backref" href="#ref19" title="Return to text">&#x21A9;</a></li>
+<li id="fn20"><span class="short">Mishnah Berurah 56:2.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">בצירי כי הוא עברי ולא תרגום</span>, citing the Beis Yosef. The weekly draft attributed to the Vilna Gaon a ruling for the Aramaic form; the lecturer did not remember the Gaon&rsquo;s view, and the Mishnah Berurah does not cite him here.</span> <a class="backref" href="#ref20" title="Return to text">&#x21A9;</a></li>
+<li id="fn21"><span class="short">Rabbi Chaim Kanievsky and the pause after <span class="heb-inline">ענו</span>.</span> <span class="expanded">The lecturer&rsquo;s own eyewitness recollection. The weekly draft moved the episode to <span class="heb-inline">זה אלי ואנוהו</span> in the Song of the Sea and asserted an <span class="heb-inline">אתנחתא</span> under <span class="heb-inline">ואנוהו</span>; <strong>Verified</strong> (Sefaria): the <span class="heb-inline">אתנחתא</span> of Shemos 15:2 falls on <span class="heb-inline">לישועה</span>.</span> <a class="backref" href="#ref21" title="Return to text">&#x21A9;</a></li>
+<li id="fn22"><span class="short">Tur, Orach Chaim 236.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">שניה השכיבנו וחותם שומר את עמו ישראל לעד מפני שלילה צריכה שימור מן המזיקין</span>.</span> <a class="backref" href="#ref22" title="Return to text">&#x21A9;</a></li>
+<li id="fn23"><span class="short">Abudraham on <span class="heb-inline">ותקננו בעצה טובה מלפניך</span>.</span> <span class="expanded">As explained by the lecturer. The passage was <strong>not located.</strong></span> <a class="backref" href="#ref23" title="Return to text">&#x21A9;</a></li>
+<li id="fn24"><span class="short">Rabbeinu Avraham ben HaRambam, HaMaspik LeOvdei Hashem; English translation by Rabbi Yaakov Wincelberg (Feldheim).</span> <span class="expanded">The lecturer&rsquo;s report of the content; the passage was <strong>not located.</strong> Bibliographic details not verified.</span> <a class="backref" href="#ref24" title="Return to text">&#x21A9;</a></li>
+<li id="fn25"><span class="short">The Beis Yisrael of Ger.</span> <span class="expanded">An oral teaching, reported by the lecturer. <strong>Not located.</strong></span> <a class="backref" href="#ref25" title="Return to text">&#x21A9;</a></li>
+<li id="fn26"><span class="short">Chagigah 16a.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">אוכלין ושותין כבהמה, ופרין ורבין כבהמה</span>.</span> <a class="backref" href="#ref26" title="Return to text">&#x21A9;</a></li>
+<li id="fn27"><span class="short">Shemos 12:22.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">ואתם לא תצאו איש מפתח ביתו עד בקר</span>.</span> <a class="backref" href="#ref27" title="Return to text">&#x21A9;</a></li>
+<li id="fn28"><span class="short">Rabbeinu Yonah on the Rif, Berachos 2b (Rif pagination; on the Gemara of 4b).</span> <span class="expanded"><strong>Verified</strong> (Sefaria) (Rabbeinu Yonah on Berakhot 2b:4): <span class="heb-inline">ואע״ג דצריך לומר השכיבנו בגאולה כגאולה אריכתא דמיא</span>; <span class="heb-inline">שבשעה שעבר השם לנגוף את מצרים היו מפחדין ומתפללין לבורא</span>. The lecturer attributes it to the Talmidei Rabbeinu Yonah. The text speaks of their fear and prayer that night; that the words of <span class="heb-inline">השכיבנו</span> themselves were said then is the lecturer&rsquo;s formulation. The weekly draft gave &ldquo;4a&rdquo;; corrected.</span> <a class="backref" href="#ref28" title="Return to text">&#x21A9;</a></li>
+<li id="fn29"><span class="short">Tehillim 139:12; the Zohar.</span> <span class="expanded"><strong>Verified</strong> (Sefaria) for the verse: <span class="heb-inline">גם חשך לא יחשיך ממך ולילה כיום יאיר כחשיכה כאורה</span>. The Zohar passage reading it of the night of the Exodus was <strong>not located.</strong></span> <a class="backref" href="#ref29" title="Return to text">&#x21A9;</a></li>
+<li id="fn30"><span class="short">Or HaChaim, Shemos 13:8.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">כי הלילה ההוא יום יקרא לא לילה</span>, with <span class="heb-inline">ולילה כיום יאיר</span> as support, and <span class="heb-inline">ולא חש שתטעה לומר יום ממש</span>. The weekly draft placed this on Shemos 12:42 (<span class="heb-inline">ליל שמורים</span>), where the Or HaChaim speaks of five redemptions at night and not of light; corrected. The Or HaChaim speaks of the night being called day; the light is the lecturer&rsquo;s report of the Zohar.</span> <a class="backref" href="#ref30" title="Return to text">&#x21A9;</a></li>
+<li id="fn31"><span class="short">Shemos 11:7.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">ולכל בני ישראל לא יחרץ כלב לשנו למאיש ועד בהמה</span>.</span> <a class="backref" href="#ref31" title="Return to text">&#x21A9;</a></li>
+<li id="fn32"><span class="short">Berachos 4b.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">כיון דתקינו רבנן השכיבנו כגאולה אריכתא דמיא</span>, in answer to the objection of Mar the son of Ravina.</span> <a class="backref" href="#ref32" title="Return to text">&#x21A9;</a></li>
+</ol>
+</section>
+
+<section class="mareh openq">
+<h2>Editorial Notes &nbsp;&middot;&nbsp; Open Questions</h2>
+<ol>
+<li>Where does the Mishnah Berurah quote Rabbi Zalman Hanau on <span class="heb-inline">שהכל נהיה</span>, and where does the Yaavetz report the Chacham Tzvi&rsquo;s view (note 19)?</li>
+<li>Who is the Rosenthaliana librarian, and where is the paper on the approbation of the Chacham Tzvi? How was an approbation by a sage who died in 1718 printed in a siddur of 1725 (note 18)?</li>
+<li>How does the account of Luach Eres growing into the Yaavetz&rsquo;s siddur fit the usual dates of the two works (note 17)?</li>
+<li>Which vowel belongs to which reading of <span class="heb-inline">ואמרו</span>, and how does the morning&rsquo;s <span class="heb-inline">יחד כולם הודו והמליכו ואמרו</span> fit the Yaavetz&rsquo;s reading? The transcripts do not preserve the vowels reliably.</li>
+<li>Where is the Geonic responsum of Mar Rav Sar Shalom (or Mar Kohen Tzedek) on the morning/evening compromise, and where do Rav Sherira and Rav Hai reject it (notes 6, 7)?</li>
+<li>Where are the Arizal on <span class="heb-inline">אהבה רבה</span> on Shabbos morning, the Abudraham on <span class="heb-inline">ותקננו בעצה טובה</span>, the Zohar on <span class="heb-inline">ולילה כיום יאיר</span> and the Beis Yisrael (notes 8, 23, 25, 29)?</li>
+<li>Is the Shmuel&ndash;Rabbanan dispute of Berachos 11b in fact the only one of its kind in the Babylonian Talmud (note 9)?</li>
+<li>Who holds that the evening and morning Shema are two commandments, and where do the Shaagas Aryeh and the Tzlach dispute it (note 11)?</li>
+<li>Which beis midrash in Miami did the lecturer serve, and where did he first hear the Satmar pronunciation (the transcripts disagree)?</li>
+</ol>
+</section>
+
+<footer>
+  Sefer Edition of Rabbi Ephrati&rsquo;s discourse on the blessings of the evening Shema, 16 Iyar 5786. The edition follows the order of the discourse except that the material on Rabbi Zalman Hanau and the Yaavetz is gathered into one chapter after the question of <em>ve&rsquo;amru</em>; it presents the lecturer&rsquo;s reports as reports, preserves the historical narrative in full, leaves open the question the lecturer left open, and marks each source as verified against Sefaria or not located.
+</footer>
+
+</body>
+</html>

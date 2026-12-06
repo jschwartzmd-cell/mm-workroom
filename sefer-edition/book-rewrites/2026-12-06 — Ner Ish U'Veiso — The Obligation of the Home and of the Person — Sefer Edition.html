@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ner Ish U'Veiso — The Obligation of the Home and of the Person — Sefer Edition</title>
+<style>
+  :root{
+    --blue:#1e3a8a;
+    --blue-soft:#2c5282;
+    --gold:#b8860b;
+    --gold-soft:#d4a017;
+    --ink:#1a1a1a;
+    --paper:#fdfaf3;
+    --rule:#c9a227;
+  }
+  *{box-sizing:border-box}
+  body{
+    font-family:"Georgia","Iowan Old Style","Times New Roman",serif;
+    background:var(--paper);
+    color:var(--ink);
+    max-width:820px;
+    margin:40px auto;
+    padding:0 28px 60px 28px;
+    line-height:1.7;
+    font-size:17px;
+  }
+  header.title{
+    text-align:center;
+    border-top:3px double var(--gold);
+    border-bottom:3px double var(--gold);
+    padding:22px 10px;
+    margin-bottom:36px;
+    background:linear-gradient(180deg,rgba(184,134,11,0.05),rgba(30,58,138,0.05));
+  }
+  header.title h1{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:isolate;
+    text-align:center;
+    color:var(--blue);
+    font-size:30px;
+    line-height:1.35;
+    margin:0 0 8px 0;
+    font-weight:700;
+  }
+  header.title .english-title{
+    font-family:"Georgia","Times New Roman",serif;
+    color:var(--gold);
+    font-size:15px;
+    font-style:italic;
+    margin-top:4px;
+  }
+  header.title .sub{
+    color:var(--gold);
+    font-size:14px;
+    font-style:italic;
+    letter-spacing:0.5px;
+    margin-top:6px;
+  }
+  header.title .date{
+    margin-top:10px;
+    color:var(--blue-soft);
+    font-size:13px;
+  }
+  .dedication{
+    text-align:center;
+    font-style:italic;
+    color:var(--blue-soft);
+    font-size:15px;
+    margin-bottom:34px;
+    padding:10px 0;
+    border-bottom:1px solid var(--rule);
+  }
+  h2{
+    color:var(--blue);
+    font-size:22px;
+    margin-top:40px;
+    margin-bottom:6px;
+    padding-bottom:6px;
+    border-bottom:2px solid var(--gold);
+    font-variant:small-caps;
+    letter-spacing:0.4px;
+  }
+  h3{
+    color:var(--gold);
+    font-size:18px;
+    margin-top:26px;
+    margin-bottom:4px;
+    font-style:italic;
+  }
+  .lead{
+    font-style:italic;
+    color:#444;
+    border-left:3px solid var(--gold);
+    padding:4px 14px;
+    margin:18px 0 26px 0;
+    background:rgba(184,134,11,0.04);
+  }
+  .heb{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:isolate;
+    color:var(--blue);
+  }
+  .heb-inline{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:embed;
+  }
+  em.term{font-style:italic;color:#2a2a2a;}
+  blockquote{
+    border-left:4px solid var(--blue);
+    background:rgba(30,58,138,0.04);
+    margin:18px 0;
+    padding:10px 18px;
+    color:#222;
+  }
+  blockquote .heb{font-size:19px;line-height:1.9;}
+  blockquote .trans{margin-top:8px;font-style:italic;color:#444;}
+  blockquote .source{margin-top:6px;font-size:13.5px;color:var(--gold);font-style:normal;}
+  .pullquote{
+    border:1px solid var(--gold);
+    padding:14px 18px;
+    margin:18px 0;
+    background:rgba(184,134,11,0.06);
+    border-radius:4px;
+  }
+  ul,ol{margin:8px 0 14px 22px;}
+  li{margin:4px 0;}
+  .mareh{
+    margin-top:50px;
+    border-top:3px double var(--gold);
+    padding-top:18px;
+  }
+  .mareh h2{text-align:center;border-bottom:none;margin-top:0;}
+  .mareh ol{margin:0 0 0 24px;list-style:decimal;}
+  .mareh li{margin:12px 0;padding-left:4px;}
+  .mareh li .short{font-weight:600;color:var(--blue);}
+  .mareh li .expanded{color:#2a2a2a;}
+  .mareh li .backref{color:var(--gold);text-decoration:none;margin-left:6px;font-size:0.85em;}
+  .mareh li .backref:hover{text-decoration:underline;}
+  .footnote-ref{color:var(--gold);text-decoration:none;font-size:0.85em;vertical-align:super;}
+  .footnote-ref:hover{text-decoration:underline;}
+  .divider{text-align:center;color:var(--gold);margin:30px 0;letter-spacing:8px;}
+  footer{margin-top:50px;text-align:center;color:#666;font-size:13px;font-style:italic;}
+  @media print{
+    body{max-width:none;margin:0;padding:18mm;font-size:12pt;}
+    .mareh{page-break-before:always;}
+    a.footnote-ref{color:#000;}
+  }
+
+  table.syn{width:100%;border-collapse:collapse;font-size:14px;margin:18px 0}
+  table.syn th{background:var(--blue);color:#fff;padding:7px 8px;text-align:left;font-size:12.5px}
+  table.syn td{padding:7px 8px;border-bottom:1px solid #e4dcc8;vertical-align:top}
+  .callout{background:#fbf4dd;border:1px solid var(--gold-soft);border-radius:6px;padding:12px 18px;margin:22px 0}
+  .callout .label{display:block;font-variant:small-caps;letter-spacing:.12em;color:var(--gold);font-size:.85rem;margin-bottom:6px}
+  .openq ol{margin:0 0 0 24px}
+  .dedication{text-align:center;font-style:italic;color:var(--blue-soft);font-size:15px;margin-bottom:30px;padding:10px 0;border-bottom:1px solid var(--rule)}
+  .confirm{color:#8a1c1c;font-style:normal;font-size:.88em}
+  em.term{font-style:italic}
+  blockquote .heb strong{color:var(--gold)}
+</style>
+</head>
+<body>
+
+<header class="title">
+  <h1 dir="rtl">נֵר אִישׁ וּבֵיתוֹ — חוֹבַת הַבַּיִת וְחוֹבַת הַגַּבְרָא</h1>
+  <div class="english-title">Ner Ish U'Veiso — The Obligation of the Home and of the Person</div>
+  <div class="sub">A Study in Halachah and Lomdus &mdash; The Rambam and the Ran, Tosafos and the Bach, and a Traveller Whose Wife Lights Before His Chanukah Has Begun; with the Ramban on the Lamps That Endure</div>
+  <div class="date">26 Kislev 5787 &nbsp;&middot;&nbsp; The Second Day of Chanukah &nbsp;&middot;&nbsp; Sefer Edition</div>
+</header>
+
+<p class="lead">The Beraisa (<span class="heb-inline">ברייתא</span>) that founds the mitzvah of the Chanukah light speaks in four words, <em class="term">ner ish u'veiso</em> (<span class="heb-inline">נר איש וביתו</span>), "a light, a man and his house," and leaves open which of the two is obligated. If the obligation rests on the house, the light is like the mezuzah (<span class="heb-inline">מזוזה</span>), which one without a house need not affix; if it rests on the man, the light is like tefillin (<span class="heb-inline">תפילין</span>) and shofar (<span class="heb-inline">שופר</span>), which go with him wherever he is. The Rambam (<span class="heb-inline">רמב״ם</span>) writes that its mitzvah is "that each and every house kindle one light." The Ran (<span class="heb-inline">ר״ן</span>) writes of the guest, "even though he has no house, he is obligated; do not say that the law of the Chanukah light is like the law of mezuzah." Tosafos (<span class="heb-inline">תוספות</span>) explains the berachah of the one who sees the lights by both reasons at once. The Bach (<span class="heb-inline">ב״ח</span>) finds in the halachah both a debt of the house and a debt of the person, and the Magen Avraham (<span class="heb-inline">מגן אברהם</span>) refutes him from the Gemara itself. This chapter brings the question to bear on a case that modern travel has made common: a husband in America whose wife, in Eretz Yisrael (<span class="heb-inline">ארץ ישראל</span>), kindles the light in their home seven hours before his own day has reached evening. It closes with the reason the Sages may have chosen the house: through the Ramban's (<span class="heb-inline">רמב״ן</span>) reading of the consolation given to Aharon (<span class="heb-inline">אהרן</span>), a Jewish home on Chanukah becomes a Mikdash (<span class="heb-inline">מקדש</span>), and the one who kindles in it stands in the place of the kohen at the Menorah.</p>
+
+<h2>Part One &middot; The Question</h2>
+
+<h2>I. A Question at Minchah on Erev Shabbos Chanukah</h2>
+
+<p>This discourse was given on the morning of the second day of Chanukah (<span class="heb-inline">חנוכה</span>), the twenty-sixth of Kislev, after a long family celebration in Brooklyn the night before. The author had considered not giving it, and then reasoned that the whole point of Chanukah is that the light of Torah, the <em class="term">ohr ha'Torah</em> (<span class="heb-inline">אור התורה</span>), should shine, and that to cancel the learning of Chanukah would be to hand the Yevanim (<span class="heb-inline">יוונים</span>) the victory they sought, as is said in the yeshivos (<span class="heb-inline">ישיבות</span>).<a class="footnote-ref" id="ref1" href="#fn1">[1]</a> It opened with a word of blessing to Rav Tzvi on a <em class="term">simchah</em> (<span class="heb-inline">שמחה</span>) that had been announced in shul on Shabbos in his absence: that he see much <em class="term">nachas</em> (<span class="heb-inline">נחת</span>) from Avi, and continued <em class="term">simchos</em>.<a class="footnote-ref" id="ref2" href="#fn2">[2]</a></p>
+
+<p>The question of the morning had been put to the author two days earlier, on Friday afternoon, as he walked in to the early Minchah (<span class="heb-inline">מנחה</span>) before the first light. Reb Chaim Yeshaya asked it, and the author noted that the <em class="term">poskim</em> (<span class="heb-inline">פוסקים</span>) have dealt with it many times, because it touches the foundations of the obligation. A man who lives in Eretz Yisrael is travelling in America, and his wife is at home. She lights at the proper time, half past four in the afternoon in Eretz Yisrael; for him it is ten o'clock in the morning. If it is Erev Chanukah, Chanukah has not yet begun where he is; if it is a later day, the night of the new candle has not yet come. A wife may light for her husband: the Gemara (<span class="heb-inline">גמרא</span>) relates that Rabbi Zeira (<span class="heb-inline">רבי זירא</span>), after he married, relied on the light kindled for him in his house.<a class="footnote-ref" id="ref3" href="#fn3">[3]</a> But can she light for him before his own time has come? Is he <em class="term">yotzei</em> (<span class="heb-inline">יוצא</span>) with her lighting?</p>
+
+<p>The author limited the case. If the husband is settled in one place, a <em class="term">makom kavua</em> (<span class="heb-inline">מקום קבוע</span>), for the whole of Chanukah, he should light there. The question concerns a man in transit, who cannot light where he is, while his wife lights at home.<a class="footnote-ref" id="ref4" href="#fn4">[4]</a></p>
+
+<h2>II. The Sugyos of Chanukah</h2>
+
+<p>The answer, the author said, depends on how the Sages framed the mitzvah, and that is learned from the Chanukah passage in Maseches Shabbos (<span class="heb-inline">מסכת שבת</span>), from daf twenty-one to daf twenty-three. "If you don't learn Shabbos <span class="heb-inline">דף כ״א</span> through <span class="heb-inline">דף כ״ג</span> on Chanukah, you don't taste the Chanukah." In the yeshivos, he recalled, whatever <em class="term">masechta</em> (<span class="heb-inline">מסכתא</span>) was being learned, Bava Kamma (<span class="heb-inline">בבא קמא</span>) or another, the learning paused at Chanukah for these <em class="term">sugyos</em> (<span class="heb-inline">סוגיות</span>), so that the students might enter the spirit of the day and understand the mitzvah.<a class="footnote-ref" id="ref5" href="#fn5">[5]</a></p>
+
+<h2>Part Two &middot; The Chakirah</h2>
+
+<h2>III. Ner Ish U'Veiso, and the Analogy of Mezuzah</h2>
+
+<blockquote>
+  <div class="heb">תנו רבנן: מצות חנוכה נר איש וביתו, והמהדרין נר לכל אחד ואחד, והמהדרין מן המהדרין... יום ראשון מדליק אחת, מכאן ואילך מוסיף והולך.</div>
+  <div class="trans">The Sages taught: the mitzvah of Chanukah is a light for a man and his household; those who beautify it, a light for each and every one; and those who beautify it beyond, … on the first day one lights one, and from then on he adds.</div>
+  <div class="source">Shabbos 21b</div>
+</blockquote>
+
+<p>By the letter of the law, <em class="term">me'ikar ha'din</em> (<span class="heb-inline">מעיקר הדין</span>), one light burns in each house each night. The <em class="term">mehadrin</em> (<span class="heb-inline">מהדרין</span>) light one for each member of the household; the <em class="term">mehadrin min ha'mehadrin</em> (<span class="heb-inline">מהדרין מן המהדרין</span>) add one each night, from one to eight. Ashkenazi practice, following the Rema (<span class="heb-inline">רמ״א</span>), joins the two: every member of the house lights, and each adds night by night, so that in this matter, the author observed, all Jews are <em class="term">mehadrin min ha'mehadrin</em>.<a class="footnote-ref" id="ref6" href="#fn6">[6]</a></p>
+
+<p>The words <span class="heb-inline">נר איש וביתו</span>, however, suggest that the mitzvah rests on the home, and the comparison that comes to mind is mezuzah. Mezuzah, too, is written of the house, <span class="heb-inline">וכתבתם על מזזות ביתך ובשעריך</span>, and the Gemara defines it as <span class="heb-inline">מזוזה חובת הדר היא</span>, an obligation of the one who dwells. One of those present remarked that the house will not affix it by itself; that is true, but the obligation falls on the man only because he lives in a house. A man who, <em class="term">lo aleinu</em> (<span class="heb-inline">לא עלינו</span>), has no house has no mezuzah to affix. He remains obligated in tefillin, in hearing the shofar, in taking the lulav (<span class="heb-inline">לולב</span>), for those are mitzvos of the person; but a mitzvah that depends on a house does not reach him. If the Chanukah light is such a mitzvah, a man without a house is not obligated to light at all.<a class="footnote-ref" id="ref7" href="#fn7">[7]</a> Which of the two it is, the author said, has many practical consequences, <em class="term">nafka minos</em> (<span class="heb-inline">נפקא מינות</span>).</p>
+
+<h2>IV. The Rambam: "Each and Every House"</h2>
+
+<blockquote>
+  <div class="heb">כמה נרות הוא מדליק בחנוכה? מצותה שיהיה כל בית ובית מדליק נר אחד, בין שהיו אנשי הבית מרובין בין שלא היה בו אלא אדם אחד.</div>
+  <div class="trans">How many lights does one kindle on Chanukah? Its mitzvah is that each and every house kindle one light, whether the people of the house are many or there is only one person in it.</div>
+  <div class="source">Rambam, Hilchos Chanukah 4:1</div>
+</blockquote>
+
+<p>"It can't be clearer than that," the author said. The Rambam sets down as halachah that the house is <em class="term">mechuyav</em> (<span class="heb-inline">מחוייב</span>). By the letter of the law, one person in the house exempts the whole family with a single light each night; all the rest, even the eight lights of the last night, is <em class="term">hiddur</em> (<span class="heb-inline">הידור</span>). There is no obligation on each person in the house.<a class="footnote-ref" id="ref8" href="#fn8">[8]</a> One who asked whether the Rambam actually compares the light to mezuzah was answered that he does not say so; but that the obligation is a <em class="term">chovas ha'bayis</em> (<span class="heb-inline">חובת הבית</span>) is the plain sense of his words, and needs no <em class="term">pilpul</em> (<span class="heb-inline">פלפול</span>). The author added that the Biur Halachah (<span class="heb-inline">ביאור הלכה</span>) understands the Rambam to mean "a <span class="heb-inline">דין ממש</span>, just like mezuzah."<a class="footnote-ref" id="ref9" href="#fn9">[9]</a></p>
+
+<p>The Rambam's own law of the guest belongs here, though it was not cited in the discourse:</p>
+
+<blockquote>
+  <div class="heb">אורח שמדליקין עליו בתוך ביתו אינו צריך להדליק עליו במקום שנתארח בו. אין לו בית להדליק עליו בו, צריך להדליק במקום שנתארח בו, ומשתתף עמהן בשמן.</div>
+  <div class="trans">A guest for whom they kindle in his own house need not kindle in the place where he is a guest. If he has no house in which they kindle for him, he must kindle in the place where he is a guest, and he joins with them in the oil.</div>
+  <div class="source">Rambam, Hilchos Chanukah 4:11</div>
+</blockquote>
+
+<p>The first clause fits the household reading exactly: the light in his own house discharges him though he is elsewhere. The second shows that, even for the Rambam, a man without a house of his own is not simply exempt. The house where he lodges becomes, for this purpose, his house, and he joins in its light. The man who is truly without a <em class="term">bayis</em> (<span class="heb-inline">בית</span>), on this reading, is one who has no roof over him at all; and that, as will be seen, is exactly the case that came before Rav Shlomo Zalman Auerbach.<a class="footnote-ref" id="ref10" href="#fn10">[10]</a></p>
+
+<h2>V. The Ran: "Do Not Say That It Is Like Mezuzah"</h2>
+
+<p>Not everyone reads the Beraisa so. The Ran, in Maseches Shabbos, comments on the <em class="term">sugya</em> of the <em class="term">achsanai</em> (<span class="heb-inline">אכסנאי</span>), the guest in another man's house who has no light of his own. Rav Sheshes rules that the guest is obligated, and Rabbi Zeira tells that as a student away from home he would join his host with a coin, a <em class="term">perutah</em> (<span class="heb-inline">פרוטה</span>), to share in the oil.</p>
+
+<h3>The wicks of former days</h3>
+<p>The author paused on the guest's menorah. Today a guest brings his own, with candles or cups of oil ready-made. He recalled his father sitting half an hour on Chanukah afternoons rolling wicks by hand, with the cotton balls of those years, and the whole household covered in oil: <span class="heb-inline">די גוטע אלטע צייטן</span>, "the good old days." It was a whole <em class="term">avodah</em> (<span class="heb-inline">עבודה</span>), and there was a sweetness in it, <span class="heb-inline">אזוי געשמאק</span>: one appreciates a mitzvah far more when one puts one's strength into it, <span class="heb-inline">מ׳לייגט אריין די כחות</span>.</p>
+
+<blockquote>
+  <div class="heb">אורח, אף על פי שאין לו בית... דלא תימא דין נר חנוכה כדין מזוזה.</div>
+  <div class="trans">A guest, even though he has no house, [is obligated in the Chanukah light], so that you should not say that the law of the Chanukah light is like the law of mezuzah.</div>
+  <div class="source">Ran on the Rif, Shabbos 10a (on Shabbos 23a)</div>
+</blockquote>
+
+<p>The ruling of Rav Sheshes, says the Ran, is needed precisely to prevent the comparison with mezuzah. Were the light like mezuzah, a guest without a house would owe nothing. He is obligated because the obligation rests on the <em class="term">gavra</em> (<span class="heb-inline">גברא</span>), the person: every Jew bears a <em class="term">chovas gavra</em> (<span class="heb-inline">חובת גברא</span>) to light, and if he has no menorah, or is in another's house, he fulfils it by joining in his host's light. Here, then, is a great <em class="term">machlokes</em> (<span class="heb-inline">מחלוקת</span>) between the Rambam and the Ran over how the Sages ordained the mitzvah.<a class="footnote-ref" id="ref11" href="#fn11">[11]</a></p>
+
+<p>In the light of the Rambam's law of the guest (Chapter IV), the distance between the two narrows. Both obligate the houseless guest. The question between them is whether he is obligated because a man must light wherever he is, or because the house in which he lodges is, for now, his house.</p>
+
+<h2>VI. Soldiers in the Field: Rav Shlomo Zalman Auerbach</h2>
+
+<p>The difference is not academic. The night before the discourse the author had been sent a short film of soldiers kindling a menorah in Lebanon, on a bridge or a fortification, and it brought to mind a question once put to Rav Shlomo Zalman Auerbach (<span class="heb-inline">ר׳ שלמה זלמן אויערבאך</span>).<a class="footnote-ref" id="ref12" href="#fn12">[12]</a> Soldiers, <em class="term">chayalim</em> (<span class="heb-inline">חיילים</span>), at the front have houses at home but are not in them. Some are in tents; some sleep under the open sky, <span class="heb-inline">כיפת השמים</span>; some, as the question described, lie in a trench, which may have walls of earth but has no roof. Are they obligated to light?</p>
+
+<p>Rav Shlomo Zalman, as the author reported, ruled according to the Rambam, against the Ran, that the obligation is a law of the house, and that a soldier who has no house at the front is not obligated. He may not light with a berachah, for that would be a <em class="term">berachah l'vatalah</em> (<span class="heb-inline">ברכה לבטלה</span>); if he wishes to light he may, but it is not a mitzvah. Let him ask his wife, if he has one, or his yeshivah, if he belongs to one, to light at home with him in mind. If he is in a place with a ceiling, that is his house, and he lights there. One of those present noted that a tent, or a camp, might be a house; the author agreed that it depends on what the house is, and that the ruling concerns only one who has none.<a class="footnote-ref" id="ref13" href="#fn13">[13]</a> Such a soldier may also fulfil the special law of the one who sees the light, the <em class="term">ro'eh</em> (<span class="heb-inline">רואה</span>), and say its berachos.</p>
+
+<h2>VII. Tosafos: The Berachah of the One Who Sees</h2>
+
+<blockquote>
+  <div class="heb">אמר רב יהודה: יום ראשון, הרואה מברך שתים, ומדליק מברך שלש.</div>
+  <div class="trans">Rav Yehudah said: on the first day, one who sees blesses two, and one who lights blesses three.</div>
+  <div class="source">Shabbos 23a</div>
+</blockquote>
+
+<p>Tosafos in Sukkah (<span class="heb-inline">סוכה</span>) asks why the Sages instituted a berachah for seeing the Chanukah light, when one who sees a lulav or a sukkah says none. One who walks in the street and sees another kindle says a berachah; no other mitzvah has the like. Tosafos answers:</p>
+
+<blockquote>
+  <div class="heb">משום חביבות הנס, וגם משום שיש כמה בני אדם שאין להם בתים.</div>
+  <div class="trans">Because of the dearness of the miracle, and also because there are many people who have no houses.</div>
+  <div class="source">Tosafos, Sukkah 46a, s.v. <span class="heb-inline">הרואה נר של חנוכה</span></div>
+</blockquote>
+
+<p>The first reason is simple. The Rambam calls the Chanukah light <span class="heb-inline">מצוה חביבה היא עד מאד</span>, a mitzvah exceedingly dear; Klal Yisrael (<span class="heb-inline">כלל ישראל</span>) loves the miracle, rejoices whenever it sees the lights, and so blesses. The author compared the ruling, brought by the Maggid Mishneh (<span class="heb-inline">מגיד משנה</span>), that a poor man must sell his garment for oil, which the Maggid Mishneh derives from the four cups of Pesach, <span class="heb-inline">ד׳ כוסות</span>: there too the reason is <em class="term">pirsumei nisa</em> (<span class="heb-inline">פרסומי ניסא</span>), though how to define the comparison precisely, the author said, he did not know.<a class="footnote-ref" id="ref14" href="#fn14">[14]</a></p>
+
+<p>The second reason assumes that people without houses cannot fulfil the mitzvah and are not obligated in it. The Sages, feeling for them, gave them a berachah of their own, so that seeing another's light they too should have a share. The author read the two reasons as two answers that divide on the chakirah: the first stands on its own, while the second presupposes that the obligation rests on the house. He had introduced this Tosafos as holding "like the Ran, not like the Rambam"; on his own explanation, however, it is the second reason that follows the household view, and his conclusion was that the two reasons of Tosafos leave the question open.<a class="footnote-ref" id="ref15" href="#fn15">[15]</a></p>
+
+<h3>Questions from those present</h3>
+<p>One asked: is a hotel a house? That, the author answered, depends, and is a well-known question in Siman 677 (<span class="heb-inline">תרע״ז</span>) of the Shulchan Aruch (<span class="heb-inline">שולחן ערוך</span>): the distinction in the <em class="term">poskim</em> is whether it is a <em class="term">bayis kavua</em> (<span class="heb-inline">בית קבוע</span>), a place where one stays for all eight days. Another asked why, on Tosafos' second reason, a homeless man does not bless on seeing another's mezuzah; the author allowed that a distinction must be drawn. A third suggested that the berachah of the <em class="term">ro'eh</em> itself proves the obligation rests on the person: the Sages ordained <span class="heb-inline">נר איש וביתו</span>, and because the mitzvah is the man's, they gave the man without a house a berachah. "That's a very nice <em class="term">chiddush</em> (<span class="heb-inline">חידוש</span>)," the author said, "but it is not the plain sense of Tosafos."<a class="footnote-ref" id="ref16" href="#fn16">[16]</a></p>
+
+<h2>VIII. The Bach: Two Obligations, and the Shehecheyanu of the Second Night</h2>
+
+<p>"You have to learn the Bach," the author said. The Bach always says the boldest <em class="term">chiddush</em> in a <em class="term">sugya</em>, and for that reason many of the Acharonim (<span class="heb-inline">אחרונים</span>) dispute him; his own son-in-law, the Taz (<span class="heb-inline">ט״ז</span>), often cites him in order to differ. Among the commentators on the Tur (<span class="heb-inline">טור</span>) he is the most creative.<a class="footnote-ref" id="ref17" href="#fn17">[17]</a></p>
+
+<p>As the author presented him, the Bach holds that the Rambam and the Ran are both right: there are two laws in the Chanukah light. There is a law of the house, like mezuzah: every Jewish house is to be lit with the light of <em class="term">pirsumei nisa</em>, when people live in it. And there is a law of the person. The practical difference is Shehecheyanu (<span class="heb-inline">שהחיינו</span>). A man was travelling on the first night, and his wife lit at home for him. He comes home on the second night and lights for the first time himself. If the obligation were the house's alone, he was already <em class="term">yotzei</em> the night before, and a Shehecheyanu now would be superfluous. The Bach, however, says that he does say it: the house's obligation was discharged on the first night, but now he is privileged for the first time to fulfil his own.</p>
+
+<blockquote>
+  <div class="heb">מידי ברכת שהחיינו לא נפטר.</div>
+  <div class="trans">From the berachah of Shehecheyanu he was not exempted.</div>
+  <div class="source">Bach, Orach Chaim 676</div>
+</blockquote>
+
+<p>In the Bach's own words, the lighting is an obligation <span class="heb-inline">המוטל על ממונו</span>, laid on a man's property, to publicize the miracle, and others can discharge it for him; the berachah of thanks and Shehecheyanu is <span class="heb-inline">בחיוב על גופו</span>, an obligation on his person, which another's lighting does not reach. The Bach's "person" is therefore a berachah rather than a second lighting, and the author's "two laws, of the house and of the person" is the lomdish frame in which this distinction is best understood. The author stressed that on the Bach's view the wife is not her husband's agent, a <em class="term">shaliach</em> (<span class="heb-inline">שליח</span>), lighting for him with his coin; the mitzvah is the house's, and it makes no difference whether she lights a menorah of her own on the second night and he another. He set aside, too, the principle <span class="heb-inline">אשתו כגופו</span>, that a man's wife is as himself.</p>
+
+<p>"We don't pasken like the Bach," the author said three times; "the Magen Avraham wipes the floor with him." The Magen Avraham quotes the Bach, <span class="heb-inline">דאשתו אינה פוטרת גופו אלא ביתו</span>, and rejects him, and his proof is the very Gemara with which this chapter began:</p>
+
+<blockquote>
+  <div class="heb">וכ״מ בר׳ זירא דסמך על אשתו, ואי ס״ד לא לפטר גופו, אם כן ה״ל להשתתף ליפטור גופו; אלא ע״כ נפטר לגמרי.</div>
+  <div class="trans">So it appears from Rabbi Zeira, who relied on his wife: if you thought she did not exempt his person, he should have joined [with a coin] to exempt his person. It must be that he was exempt entirely.</div>
+  <div class="source">Magen Avraham 676:2</div>
+</blockquote>
+
+<p>The Mishnah Berurah (<span class="heb-inline">משנה ברורה</span>) rules accordingly: a wife's lighting in his house is <span class="heb-inline">כמו שהדליק בעצמו</span>, as though he had lit himself, and when he comes home on the second night he does not say Shehecheyanu; against those who would require it, <span class="heb-inline">ספק ברכות להקל</span>. For the author's own obligation, then, there is one obligation, and on the first night it was fulfilled.<a class="footnote-ref" id="ref18" href="#fn18">[18]</a></p>
+
+<h2>Part Three &middot; The Answer</h2>
+
+<h2>IX. The Wife in Eretz Yisrael and the Husband in America</h2>
+
+<div class="callout"><span class="label">Halachah requires lomdus</span>
+<p>Before answering, the author made a general point. People think that halachah is a matter of dry details. It is not. To understand halachah properly, to compare one case with another, <span class="heb-inline">מדמה מילתא למילתא</span>, and to tell them apart, one must be a <em class="term">lamdan</em> (<span class="heb-inline">למדן</span>).</p></div>
+
+<p>The traveller in the airport telephones home. "Are you lighting?" "Yes." It is half past four in Eretz Yisrael and ten in the morning where he stands; it is not yet Chanukah for him. Is he <em class="term">yotzei</em> with her lighting in their house? It depends, the author said, on whether one rules like the Rambam or like the Ran.</p>
+
+<p>According to the Rambam the obligation is not on him but on his house. For now he has no house; his wife, or his eldest son, lights in his house for him. Though it is not his time, though for him it is not yet Chanukah, the law is the house's, and in the house it is Chanukah: <span class="heb-inline">פשיטא דהוא יוצא</span>, he is certainly <em class="term">yotzei</em>. According to the Ran, he is not: the obligation is on him, and where he is it is not yet Chanukah, so that her lighting does nothing for him. To one who found the result strange, the author answered: "That is precisely the <em class="term">nafka mina</em>." And since we rule like the Rambam, as Rav Shlomo Zalman ruled for the soldiers, the novel conclusion follows: a woman in Eretz Yisrael may light on behalf of her husband even though Chanukah has not yet begun where he is, because she is at home.<a class="footnote-ref" id="ref19" href="#fn19">[19]</a></p>
+
+<h3>When he arrives</h3>
+<p>Asked what the husband does when he reaches his destination and Chanukah begins there, the author answered that he may light, but without a berachah.<a class="footnote-ref" id="ref20" href="#fn20">[20]</a></p>
+
+<h3>The light in the synagogue</h3>
+<p>One who lit the menorah in shul the night before does not thereby discharge his obligation at home. The lighting in the Beis HaKnesses (<span class="heb-inline">בית הכנסת</span>) is a separate enactment, of <em class="term">pirsumei nisa</em>; it is a law of its own, with its own obligation, and has nothing to do with the individual's being <em class="term">yotzei</em>. He must light again at home.<a class="footnote-ref" id="ref21" href="#fn21">[21]</a></p>
+
+<h3>The husband who comes home late</h3>
+<p>One of those present then turned the conclusion back on itself. It happens often that a man comes home late from work, and his wife, unwilling to wait (she should wait, the author said), has already lit on his behalf. If the obligation is the house's, his house is already <em class="term">yotzei</em>; why should he light with a berachah when he comes in? The author did not dismiss the question: "If she did. Theoretically, could be you're right. I don't know; I didn't think of that." The question is gathered among the Open Questions at the end of this chapter.<a class="footnote-ref" id="ref22" href="#fn22">[22]</a></p>
+
+<h2>Part Four &middot; The Home as Mikdash</h2>
+
+<h2>X. The Lamps That Endure: The Ramban on the Consolation of Aharon</h2>
+
+<p>Why should the Sages have placed the obligation on the house? The author answered with a <em class="term">derush</em> (<span class="heb-inline">דרוש</span>) that he cited from Rav Shlomo Zalman Auerbach, a man of halachah who here explained the enactment of <span class="heb-inline">נר איש וביתו</span>.<a class="footnote-ref" id="ref23" href="#fn23">[23]</a> It rests on Rashi (<span class="heb-inline">רש״י</span>) and the Ramban at the beginning of Parshas Beha'aloscha (<span class="heb-inline">בהעלותך</span>), read on Chanukah together with the offerings of the princes, the <em class="term">nesi'im</em> (<span class="heb-inline">נשיאים</span>).</p>
+
+<blockquote>
+  <div class="heb">לפי שכשראה אהרן חנוכת הנשיאים חלשה אז דעתו... אמר לו הקב״ה: חייך, שלך גדולה משלהם, שאתה מדליק ומטיב את הנרות.</div>
+  <div class="trans">When Aharon saw the dedication-offerings of the princes, he was disheartened… The Holy One, blessed be He, said to him: By your life, yours is greater than theirs, for you kindle and prepare the lamps.</div>
+  <div class="source">Rashi, Bamidbar 8:2</div>
+</blockquote>
+
+<p>The Ramban asks how the kindling of the lamps should outweigh all the offerings of the princes, and answers that it alludes to another dedication, the Chanukah of the Chashmonaim:</p>
+
+<blockquote>
+  <div class="heb">אבל הנרות לעולם אל מול פני המנורה יאירו... אבל לא רמזו אלא לנרות חנוכת חשמונאי, שהיא נוהגת אף לאחר החורבן בגלותנו.</div>
+  <div class="trans">But the lamps shall shine forever toward the face of the Menorah… the allusion is only to the lights of the Chanukah of the Chashmonaim, which is observed even after the Destruction, in our exile.</div>
+  <div class="source">Ramban, Bamidbar 8:2</div>
+</blockquote>
+
+<p>The offerings ended with the Destruction; the lamps did not. The mitzvah of Aharon HaKohen (<span class="heb-inline">אהרן הכהן</span>), which began with the Menorah of the Mishkan (<span class="heb-inline">משכן</span>) and continued in the Beis HaMikdash (<span class="heb-inline">בית המקדש</span>), continues through the generations whenever a Jew kindles a light in his home. It follows from the Ramban, said Rav Shlomo Zalman, that not only the mitzvah continues, but the sanctity of the Mikdash, <span class="heb-inline">קדושת המקדש</span>, with it. That is why the obligation is the house's: the house in which the light is kindled becomes a place of the Mikdash, and the one who kindles it stands where Aharon stood. <span class="heb-inline">שלך גדולה משלהם</span>, for this mitzvah endures forever.</p>
+
+<div class="callout"><span class="label">"Tonight I am going to be a Kohen Gadol"</span>
+<p>The author told of a conversation on the Friday before. After the two o'clock Minchah, a neighbour, Yanky, whom the author called the <em class="term">tzaddik</em> (<span class="heb-inline">צדיק</span>) of the neighbourhood, insisted on walking him home, though he lived in the other direction. The author asked what he was looking forward to on Chanukah. Yanky answered, with a seriousness that moved the author and his son: "Tonight, before Shabbos, I am going to be a Kohen Gadol (<span class="heb-inline">כהן גדול</span>). My home is going to be the Beis HaMikdash, and I am going to light the Menorah in the Beis HaMikdash." Words that come from the heart enter the heart, <span class="heb-inline">דברים היוצאים מן הלב נכנסים אל הלב</span>; and the Gemara teaches, <span class="heb-inline">כל אדם שיש בו יראת שמים דבריו נשמעין</span>. One may talk Torah all day, but without fear of Heaven the words do not reach the listener; Yanky's two minutes did.<a class="footnote-ref" id="ref24" href="#fn24">[24]</a> "That's what the Ramban says."</p></div>
+
+<p>A Jewish house has held such status before. Of the Pesach offered in Egypt the Gemara says, <span class="heb-inline">שלשה מזבחות היו שם: על המשקוף ועל שתי המזוזות</span>: the lintel and the two doorposts of every Jewish house were altars.<a class="footnote-ref" id="ref25" href="#fn25">[25]</a> On Chanukah, likewise, the house is transformed into a Mikdash. That is the depth of the Rambam's ruling that the mitzvah is the house's: it is not on the person, whether with the Bach or without him, but on the home.</p>
+
+<p>The last question of the morning came from this image. If the house is the Mikdash and the one who kindles is the Kohen Gadol, how may a wife, or anyone who is not a <em class="term">kohen</em>, light? The author referred the questioner to the Rambam and to a well-known piece of Rav Chaim HaLevi of Brisk (<span class="heb-inline">ר׳ חיים הלוי</span>) on it: the kindling of the Menorah is valid by a non-kohen, a <em class="term">zar</em> (<span class="heb-inline">זר</span>). <span class="heb-inline">עיין שם ותמצא נחת</span>.<a class="footnote-ref" id="ref26" href="#fn26">[26]</a></p>
+
+<h2>Part Five &middot; The Light Within the Home</h2>
+
+<h2>XI. Daughters, and the Chasam Sofer</h2>
+
+<p>In the course of the discourse the author turned to a question raised by Reb Dovid. In many homes today every daughter lights her own menorah; in earlier generations, among the <span class="heb-inline">היימישע אידן</span>, older girls did not. The little ones come home from school with menorahs they have made and light them with excitement; why did the older girls not light? The author asked those present about their own homes, and about the custom in Chabad (<span class="heb-inline">חב״ד</span>), and heard a variety of answers.<a class="footnote-ref" id="ref27" href="#fn27">[27]</a> The Chasam Sofer (<span class="heb-inline">חתם סופר</span>) explains:</p>
+
+<blockquote>
+  <div class="heb">אין כבודה לצאת בחוץ ברה״ר לעתותי ערב ולהדליק בין האנשים.</div>
+  <div class="trans">It is not in keeping with her dignity to go out into the public street at evening and light among the men.</div>
+  <div class="source">Chiddushei Chasam Sofer, Shabbos 21b, s.v. <span class="heb-inline">והמהדרין</span></div>
+</blockquote>
+
+<p>When the custom of <em class="term">mehadrin</em> began, each lit at the doorway, outside; and the dignity of a daughter of Israel is within, <span class="heb-inline">כל כבודה בת מלך פנימה</span>. The author called it a <span class="heb-inline">דבר נורא עד מאוד</span>: not that the girl would dress or act immodestly, but simply that the whole world sees what is outside. The words show how far later generations have come from earlier ones. "We are modern Jews," the author said. "Let us at least acknowledge that we are modern, and try to aspire and to strive to be like the generations before us."<a class="footnote-ref" id="ref28" href="#fn28">[28]</a></p>
+
+<h2>XII. Dinah, the Music Outside, and the Education of Children</h2>
+
+<p>So it was with Dinah. <span class="heb-inline">ותצא דינה</span>, and Rashi comments that she was called "the daughter of Leah" because she, like her mother, went out. The whole episode of Shechem ben Chamor (<span class="heb-inline">שכם בן חמור</span>) began with that going out.<a class="footnote-ref" id="ref29" href="#fn29">[29]</a> The Midrash (<span class="heb-inline">מדרש</span>) tells how Shechem drew her out: he brought girls who played and drummed outside, and Dinah went out to see them. She spoke with them, and what followed brought Shimon (<span class="heb-inline">שמעון</span>) and Levi (<span class="heb-inline">לוי</span>) to put the city to the sword.<a class="footnote-ref" id="ref30" href="#fn30">[30]</a></p>
+
+<div class="callout"><span class="label">Romeo and Juliet in Bnei Brak</span>
+<p>The author, apologizing for the comparison, recalled the serenade beneath Juliet's window. He had read Shakespeare as a boy in Bnei Brak. His mother, an American, wished her children to know the classics; such books could not be had in Bnei Brak, where the classics were read in modern Hebrew translation, and every Friday she went to a library in Ramat Gan to bring them books in English. To the astonishment of one listener that an eight-year-old should read Romeo and Juliet, he replied in Yiddish that he had read far worse.<a class="footnote-ref" id="ref31" href="#fn31">[31]</a></p></div>
+
+<p>From the Midrash the author drew a lesson for the education of children, a lesson, he said, that must be stated with care. If Dinah was drawn out by music, there was no music within. Yaakov Avinu (<span class="heb-inline">יעקב אבינו</span>), as it were, had no instrument in the house for his children. If we do not want our children to be drawn to the street, the <span class="heb-inline">גאס</span>, we must give them something within the home that delights them: a musical instrument, good books, something that keeps them within its four cubits, its <span class="heb-inline">ד׳ אמות</span>, with its values, its fear of Heaven and its Yiddishkeit (<span class="heb-inline">אידישקייט</span>). That does not mean an iPad all day, <span class="heb-inline">ה׳ ירחם</span>, filled with foolishness. But we do not live in a ghetto; we live, as it is called today, in a single global village, and children cannot be locked away. Give them something within, and they will not look for it without.<a class="footnote-ref" id="ref32" href="#fn32">[32]</a></p>
+
+<h2>Summary of the Chapter</h2>
+<table class="syn">
+<tr><th>Question</th><th>Rambam (house)</th><th>Ran (person)</th><th>Bach</th></tr>
+<tr><td>Basis</td><td><span class="heb-inline">כל בית ובית מדליק נר אחד</span></td><td><span class="heb-inline">דלא תימא דין נר חנוכה כדין מזוזה</span></td><td>Lighting on the house (<span class="heb-inline">ממונו</span>), berachah on the person (<span class="heb-inline">גופו</span>)</td></tr>
+<tr><td>Guest without a house</td><td>Lights where he lodges, joins in the oil (4:11)</td><td>Obligated; joins with a perutah</td><td>—</td></tr>
+<tr><td>Soldier with no roof</td><td>Not obligated; no berachah (Rav Shlomo Zalman)</td><td>Obligated</td><td>—</td></tr>
+<tr><td>Wife lit on the first night</td><td>He is exempt (Magen Avraham; Mishnah Berurah)</td><td>Exempt (Rabbi Zeira, who relied on his house)</td><td>He says Shehecheyanu on the second</td></tr>
+<tr><td>Wife lights before his time</td><td><span class="heb-inline">פשיטא דהוא יוצא</span></td><td>Not <em class="term">yotzei</em></td><td>—</td></tr>
+</table>
+
+<h3>Where the chapter comes to rest</h3>
+<p>The chapter rules with the Rambam, as the author did, and the Rambam yields its novel conclusion: the traveller whose wife lights at home is <em class="term">yotzei</em> though his own day has not reached evening, and when Chanukah begins where he is he lights without a berachah. Three things qualify the clean division between the house and the person. The Rambam himself obligates the guest without a house. The Bach's "person" concerns a berachah. And the Magen Avraham shows from Rabbi Zeira that the house discharges the man entirely. The house, in the end, is where a man's light is kindled, and the reason the Sages chose it is the one Rav Shlomo Zalman drew from the Ramban: on Chanukah every Jewish house is a Mikdash, and every Jew who kindles in it is Aharon at the Menorah.</p>
+
+<section class="mareh">
+<h2><span class="heb">מראה מקומות</span> &nbsp;&middot;&nbsp; Mareh Mekomos</h2>
+<p style="text-align:center;font-style:italic;color:#555;font-size:14px;margin-bottom:18px;">Each note gives the source first, then the report or elaboration. Where a statement rests on the discourse as delivered or on a personal report, the note says so; where a point is the editor's, it is marked as such.</p>
+<ol>
+<li id="fn1"><span class="short">The date; the Yevanim.</span><span class="expanded"> Sunday, 26 Kislev 5787 (6 December 2026), the second day of Chanukah; the first light was kindled on Friday afternoon, 4 December. "The Yevanim won" is a yeshivah saying, not a source: the Greek decree was against Torah, and to stop learning on Chanukah is to concede it.</span><a class="backref" href="#ref1" title="Return to text">&#x21A9;</a></li>
+<li id="fn2"><span class="short">The mazel tov.</span><span class="expanded"> As recorded. <strong>Not checked:</strong> the names (Rav Tzvi; Avi) and the nature of the simchah.</span><a class="backref" href="#ref2" title="Return to text">&#x21A9;</a></li>
+<li id="fn3"><span class="short">Shabbos 23a.</span><span class="expanded"> <span class="heb-inline">אמר רבי זירא: מריש כי הוינא בי רב משתתפנא בפריטי בהדי אושפיזא; בתר דנסיבי איתתא אמינא, השתא ודאי לא צריכנא, דקא מדליקי עלי בגו ביתאי</span>. The discourse cited "daf 21"; the passage is on 23a.</span><a class="backref" href="#ref3" title="Return to text">&#x21A9;</a></li>
+<li id="fn4"><span class="short">Shulchan Aruch OC 677:1–3.</span><span class="expanded"> 677:1, the guest <span class="heb-inline">צריך לתת פרוטה לבעל הבית להשתתף עמו</span>; 677:3, <span class="heb-inline">אפילו מדליקין עליו בתוך ביתו</span>, one in a place without Jews lights with berachos, and the Rema permits one who wishes to be stringent to light separately with a berachah. The limitation to a traveller in transit is the author's. The time-zone case has been discussed by contemporary <em>poskim</em>; none was cited in the discourse, and none is cited here.</span><a class="backref" href="#ref4" title="Return to text">&#x21A9;</a></li>
+<li id="fn5"><span class="short">Shabbos 21b–23b.</span><span class="expanded"> The Chanukah passage runs from <span class="heb-inline">מאי חנוכה</span> (21b) to <span class="heb-inline">הרגיל בנר</span> (23b). The yeshivah custom is the author's recollection.</span><a class="backref" href="#ref5" title="Return to text">&#x21A9;</a></li>
+<li id="fn6"><span class="short">Shabbos 21b; Shulchan Aruch and Rema OC 671:2.</span><span class="expanded"> The Rema: <span class="heb-inline">וי״א דכל אחד מבני הבית ידליק</span>, <span class="heb-inline">וכן המנהג פשוט</span>, citing the Rambam.</span><a class="backref" href="#ref6" title="Return to text">&#x21A9;</a></li>
+<li id="fn7"><span class="short">Devarim 6:9; Bava Metzia 101b.</span><span class="expanded"> <span class="heb-inline">אמר רב משרשיא: מזוזה חובת הדר היא</span>. The pairing <span class="heb-inline">חובת הבית / חובת גברא</span> is the language of the yeshivos, not a quotation.</span><a class="backref" href="#ref7" title="Return to text">&#x21A9;</a></li>
+<li id="fn8"><span class="short">Rambam, Hilchos Chanukah 4:1.</span><span class="expanded"> <span class="heb-inline">מצותה שיהיה כל בית ובית מדליק נר אחד, בין שהיו אנשי הבית מרובין בין שלא היה בו אלא אדם אחד</span>; the levels of <em>hiddur</em> follow in the same halachah.</span><a class="backref" href="#ref8" title="Return to text">&#x21A9;</a></li>
+<li id="fn9"><span class="short">"The Biur Halachah understands the Rambam… just like mezuzah."</span><span class="expanded"> The author promised to show the source and did not return to it. The Biur Halachah on Siman 677 cites the Rambam (4:11) on the guest and the open entrance, but in the text checked it contains no comparison with mezuzah and no discussion of one who has no house. <strong>Not located.</strong></span><a class="backref" href="#ref9" title="Return to text">&#x21A9;</a></li>
+<li id="fn10"><span class="short">Rambam, Hilchos Chanukah 4:11.</span><span class="expanded"> Quoted in full in the body; the second clause, <span class="heb-inline">אין לו בית להדליק עליו בו, צריך להדליק במקום שנתארח בו, ומשתתף עמהן בשמן</span>, was not cited in the discourse, and the inference drawn from it is the editor's.</span><a class="backref" href="#ref10" title="Return to text">&#x21A9;</a></li>
+<li id="fn11"><span class="short">Ran on the Rif, Shabbos 10a; Shabbos 23a.</span><span class="expanded"> <span class="heb-inline">אורח אע״פ שאין לו בית… דלא תימא דין נר חנוכה כדין מזוזה</span>, on <span class="heb-inline">אמר רב ששת: אכסנאי חייב בנר חנוכה</span>. The bracketed words in the translation, "is obligated in the Chanukah light," follow the author's reading of the Ran.</span><a class="backref" href="#ref11" title="Return to text">&#x21A9;</a></li>
+<li id="fn12"><span class="short">The film from Lebanon.</span><span class="expanded"> As described by the author; place and date not identified. The author added that he had himself "slept recently in a tent."</span><a class="backref" href="#ref12" title="Return to text">&#x21A9;</a></li>
+<li id="fn13"><span class="short">Rav Shlomo Zalman Auerbach (5670–5755) on soldiers in the field.</span><span class="expanded"> Reported in the discourse without a location. <strong>Not checked</strong> against a printed source; the ruling is not on Sefaria. The reasoning from the Rambam, the prohibition of a berachah, the advice to have wife or yeshivah light, and the ceiling as the mark of a house are all as the author reported them.</span><a class="backref" href="#ref13" title="Return to text">&#x21A9;</a></li>
+<li id="fn14"><span class="short">Rambam, Hilchos Chanukah 4:12; Maggid Mishneh there.</span><span class="expanded"> <span class="heb-inline">אפילו אין לו מה יאכל אלא מן הצדקה, שואל או מוכר כסותו ולוקח שמן ונרות ומדליק</span>. The Maggid Mishneh: <span class="heb-inline">נראה שלמדו ממה שנתבאר פ״ז מהל׳ חמץ ומצה שאפילו עני שבישראל לא יפחות מד׳ כוסות</span>, because of <em>pirsumei nisa</em>, and Chanukah <span class="heb-inline">דעדיף מקדוש היום</span>. The author referred to having spoken of this "yesterday"; that talk is not part of this recording.</span><a class="backref" href="#ref14" title="Return to text">&#x21A9;</a></li>
+<li id="fn15"><span class="short">Tosafos, Sukkah 46a.</span><span class="expanded"> In Tosafos the two reasons are joined, <span class="heb-inline">משום חביבות הנס וגם משום</span>, and Tosafos adds a further explanation (that no berachah is instituted for the onlooker where the doer himself does not bless). Reading them as two answers that divide on the chakirah is the author's. On his own explanation the second reason follows the Rambam's household view; the opening description of this Tosafos as "like the Ran" is therefore not followed here.</span><a class="backref" href="#ref15" title="Return to text">&#x21A9;</a></li>
+<li id="fn16"><span class="short">Shulchan Aruch OC 677; Biur Halachah there; Chiddushei Chasam Sofer, Shabbos 23a.</span><span class="expanded"> The Biur Halachah (s.v. <span class="heb-inline">במקום שאוכל</span>) discusses one who goes with his whole household to his father's or father-in-law's house <span class="heb-inline">בקביעות</span>. On the listener's chiddush, compare the Chasam Sofer on Shabbos 23a, that the obligation of seeing the Chanukah light rests on the person <span class="heb-inline">משום חבוב הנס</span> (the editor's cross-reference).</span><a class="backref" href="#ref16" title="Return to text">&#x21A9;</a></li>
+<li id="fn17"><span class="short">The Bach and the Taz.</span><span class="expanded"> R' Yoel Sirkis (1561–1640), author of the Bayis Chadash (<span class="heb-inline">בית חדש</span>) on the Tur; his son-in-law R' David HaLevi Segal (c. 1586–1667), author of the Turei Zahav (<span class="heb-inline">טורי זהב</span>), who cites him as <span class="heb-inline">מו״ח ז״ל</span>, often to disagree. The formula the author quoted, "<span class="heb-inline">דלא כמורי חמי הב״ח</span>," is his own rendering and has not been checked.</span><a class="backref" href="#ref17" title="Return to text">&#x21A9;</a></li>
+<li id="fn18"><span class="short">Bach OC 676; Magen Avraham 676:2; Mishnah Berurah 676:6–7.</span><span class="expanded"> Bach: <span class="heb-inline">מידי ברכת שהחיינו לא נפטר</span>; <span class="heb-inline">המוטל על ממונו</span>; <span class="heb-inline">בחיוב על גופו</span>; if he was present and answered amen he is exempt. Magen Avraham: <span class="heb-inline">דאשתו אינה פוטרת גופו אלא ביתו [ב״ח]. ול״נ פשוט…</span>, with the proof from Rabbi Zeira quoted in the body. Mishnah Berurah 676:7: <span class="heb-inline">חשוב כמו שהדליק בעצמו… אינו צריך לברך ברכת שהחיינו</span>; 676:6: <span class="heb-inline">ספק ברכות להקל</span>. In the discourse a further reason was given, that Shehecheyanu is <em>klali</em> (<span class="heb-inline">כללי</span>), "general"; the words are unclear in the recording.</span><a class="backref" href="#ref18" title="Return to text">&#x21A9;</a></li>
+<li id="fn19"><span class="short">The time-zone case.</span><span class="expanded"> The application of the Rambam and the Ran to the case is the author's own analysis; no posek was cited for it.</span><a class="backref" href="#ref19" title="Return to text">&#x21A9;</a></li>
+<li id="fn20"><span class="short">Biur Halachah 677, s.v. <span class="heb-inline">ולהדליק בפ״ע</span>.</span><span class="expanded"> A traveller who lights for himself in such a case does so without a berachah, and should try to hear the berachos from one who is obligated to light: <span class="heb-inline">ויהדר לשמוע הברכות ממי שחייב להדליק</span>.</span><a class="backref" href="#ref20" title="Return to text">&#x21A9;</a></li>
+<li id="fn21"><span class="short">Shulchan Aruch OC 671:7 and Rema (Rivash 111).</span><span class="expanded"> <span class="heb-inline">מדליקין ומברכין בבית הכנסת משום פרסומי ניסא</span>; Rema: <span class="heb-inline">ואין אדם יוצא בנרות של בית הכנסת, וצריך לחזור ולהדליק בביתו</span>. The Rivash's teshuvah was the subject of the chapter of 16 Kislev (26 November).</span><a class="backref" href="#ref21" title="Return to text">&#x21A9;</a></li>
+<li id="fn22"><span class="short">The husband who comes home late.</span><span class="expanded"> Compare Mishnah Berurah 676:7 (a wife's lighting counts <span class="heb-inline">כמו שהדליק בעצמו</span>) and, for the guest, the Rema 677:3, who permits one who wishes to be stringent to light separately with a berachah. These cross-references are the editor's; the question was left open.</span><a class="backref" href="#ref22" title="Return to text">&#x21A9;</a></li>
+<li id="fn23"><span class="short">Rav Shlomo Zalman Auerbach's derush.</span><span class="expanded"> As reported; <strong>source not given</strong> and not checked.</span><a class="backref" href="#ref23" title="Return to text">&#x21A9;</a></li>
+<li id="fn24"><span class="short">Berachos 6b; "words from the heart."</span><span class="expanded"> <span class="heb-inline">אמר רבי חלבו אמר רב הונא: כל אדם שיש בו יראת שמים דבריו נשמעין</span> (Berachos 6b; the discourse cited "6a"). <span class="heb-inline">דברים היוצאים מן הלב נכנסים אל הלב</span> is not from Chazal; it is usually traced to R' Moshe ibn Ezra and popularly cited from the Sefer HaYashar attributed to Rabbeinu Tam (<strong>not checked</strong>). The neighbour's family name is uncertain in the recording.</span><a class="backref" href="#ref24" title="Return to text">&#x21A9;</a></li>
+<li id="fn25"><span class="short">Pesachim 96a.</span><span class="expanded"> <span class="heb-inline">תנא רב יוסף: שלשה מזבחות היו שם: על המשקוף ועל שתי המזוזות</span>.</span><a class="backref" href="#ref25" title="Return to text">&#x21A9;</a></li>
+<li id="fn26"><span class="short">Rambam, Hilchos Bi'as HaMikdash 9:7; Chiddushei Rabbeinu Chaim HaLevi.</span><span class="expanded"> <span class="heb-inline">וכן הדלקת הנרות כשרה בזרים, לפיכך אם הטיב הכהן את הנרות והוציאן לחוץ מותר לזר להדליקן</span>. The discourse said "Hilchos Avodas HaMikdash." Rav Chaim's piece distinguishes the preparation of the lamps (<em>hatavah</em>), which requires a kohen, from the kindling (<em>hadlakah</em>), which does not; its place in his Chiddushim was <strong>not checked</strong>. The question itself is reconstructed from the answer.</span><a class="backref" href="#ref26" title="Return to text">&#x21A9;</a></li>
+<li id="fn27"><span class="short">The poll of those present; the custom of Chabad.</span><span class="expanded"> Some daughters lit, some lit only when young or in high school. A later question about Chabad custom was set aside by the author ("that's a different she'eilah").</span><a class="backref" href="#ref27" title="Return to text">&#x21A9;</a></li>
+<li id="fn28"><span class="short">Chiddushei Chasam Sofer, Shabbos 21b; Tehillim 45:14.</span><span class="expanded"> The Chasam Sofer continues: where a man of the household lights, <span class="heb-inline">אין מן החסידות שתחמיר על עצמה בזה ותביא עצמה לידי חשדא</span>. The verse <span class="heb-inline">כל כבודה בת מלך פנימה</span> is the author's summary; the Chasam Sofer's own word is <span class="heb-inline">כבודה</span>.</span><a class="backref" href="#ref28" title="Return to text">&#x21A9;</a></li>
+<li id="fn29"><span class="short">Bereishis 34:1 and Rashi.</span><span class="expanded"> <span class="heb-inline">על שם יציאתה נקראת בת לאה, שאף היא יצאנית היתה</span>.</span><a class="backref" href="#ref29" title="Return to text">&#x21A9;</a></li>
+<li id="fn30"><span class="short">Pirkei d'Rabbi Eliezer 38.</span><span class="expanded"> <span class="heb-inline">מה עשה שכם בן חמור? הביא נערות משחקות חוצה לו מתופפות, ויצאה דינה לראות בבנות הארץ המשחקות</span>. The author did not name the Midrash; the identification is the editor's. In the discourse the music was a violin under her window, an image from Romeo and Juliet; the Midrash speaks of girls with drums. One listener mentioned Serach bas Asher, who in Sefer HaYashar played the harp for Yaakov; she came later, the author replied.</span><a class="backref" href="#ref30" title="Return to text">&#x21A9;</a></li>
+<li id="fn31"><span class="short">The author's childhood.</span><span class="expanded"> As he told it. The Yiddish reply is unclear in the recording.</span><a class="backref" href="#ref31" title="Return to text">&#x21A9;</a></li>
+<li id="fn32"><span class="short">"Universal village."</span><span class="expanded"> The author's phrase was "universal village," as it is called today: Marshall McLuhan's "global village" (editor's context).</span><a class="backref" href="#ref32" title="Return to text">&#x21A9;</a></li>
+</ol>
+</section>
+
+<section class="mareh openq">
+<h2>Editorial Notes &nbsp;&middot;&nbsp; Open Questions</h2>
+<ol>
+<li>The Rambam (4:11) obligates the guest who has no house to light where he lodges and share the oil. Is the "homeless" man of Tosafos' second reason and of Rav Shlomo Zalman's ruling only one who has no roof at all? And if so, how far apart are the Rambam and the Ran (Chapters IV–V, notes 10–11)?</li>
+<li>The Bach's obligation "on the person" concerns a berachah. On the Bach, is the traveller in America obligated to light anything, or only to bless when he sees a light (note 18)?</li>
+<li>On the Rambam, why does the traveller light at all when he arrives, even without a berachah, if his house was already <em>yotzei</em>? Is it for <em>pirsumei nisa</em> where he now is, or out of concern for the Ran (note 20)?</li>
+<li>The listener's question: if the wife lit before her husband came home, on what basis does he light with a berachah? Is it that her lighting is his only when he relies on it, as the Mishnah Berurah's <span class="heb-inline">כמו שהדליק בעצמו</span> suggests (note 22)?</li>
+<li>Even on the Ran, the household's lighting discharges the absent husband (Rabbi Zeira). Whose time governs, then: that of the one who lights, or that of the one for whom she lights?</li>
+<li>Which Biur Halachah did the author mean, that reads the Rambam "just like mezuzah" (note 9)? Where is Rav Shlomo Zalman Auerbach's ruling on soldiers printed, and where his derush on the Ramban (notes 13, 23)?</li>
+<li>To be confirmed: the names in the mazel tov (note 2); the neighbour's family name (note 24); the place of Rav Chaim's piece on Bi'as HaMikdash 9:7 (note 26).</li>
+</ol>
+</section>
+
+<footer>
+  Sefer Edition of Rabbi Ephrati's discourse on the obligation of the Chanukah light, given on the second day of Chanukah, 26 Kislev 5787. The edition follows a single question, a traveller whose wife lights at home before his own day has reached evening, through the chakirah of <span class="heb-inline">נר איש וביתו</span>. It gives the sources in their own words where the discourse paraphrased them (Shabbos 21b and 23a; Rambam, Hilchos Chanukah 4:1, 4:11 and 4:12; the Ran on the Rif, Shabbos 10a; Tosafos, Sukkah 46a; Bach, Magen Avraham and Mishnah Berurah, Orach Chaim 676; Ramban, Bamidbar 8:2). It marks the editor's observations as such and records as open questions what could not be confirmed. It is the third of the chapters on Chanukah, after those of 16 and 19 Kislev.
+</footer>
+
+</body>
+</html>

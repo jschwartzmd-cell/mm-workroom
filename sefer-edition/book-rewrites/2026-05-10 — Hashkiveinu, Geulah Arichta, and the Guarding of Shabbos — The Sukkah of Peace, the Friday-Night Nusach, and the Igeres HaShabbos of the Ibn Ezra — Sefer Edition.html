@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Hashkiveinu, Geulah Arichta, and the Guarding of Shabbos — The Sukkah of Peace, the Friday-Night Nusach, and the Igeres HaShabbos of the Ibn Ezra — Sefer Edition</title>
+<style>
+  :root{
+    --blue:#1e3a8a;
+    --blue-soft:#2c5282;
+    --gold:#b8860b;
+    --gold-soft:#d4a017;
+    --ink:#1a1a1a;
+    --paper:#fdfaf3;
+    --rule:#c9a227;
+  }
+  *{box-sizing:border-box}
+  body{
+    font-family:"Georgia","Iowan Old Style","Times New Roman",serif;
+    background:var(--paper);
+    color:var(--ink);
+    max-width:820px;
+    margin:40px auto;
+    padding:0 28px 60px 28px;
+    line-height:1.7;
+    font-size:17px;
+  }
+  header.title{
+    text-align:center;
+    border-top:3px double var(--gold);
+    border-bottom:3px double var(--gold);
+    padding:22px 10px;
+    margin-bottom:36px;
+    background:linear-gradient(180deg,rgba(184,134,11,0.05),rgba(30,58,138,0.05));
+  }
+  header.title h1{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:isolate;
+    text-align:center;
+    color:var(--blue);
+    font-size:30px;
+    line-height:1.35;
+    margin:0 0 8px 0;
+    font-weight:700;
+  }
+  header.title .english-title{
+    font-family:"Georgia","Times New Roman",serif;
+    color:var(--gold);
+    font-size:15px;
+    font-style:italic;
+    margin-top:4px;
+  }
+  header.title .sub{
+    color:var(--gold);
+    font-size:14px;
+    font-style:italic;
+    letter-spacing:0.5px;
+    margin-top:6px;
+  }
+  header.title .date{
+    margin-top:10px;
+    color:var(--blue-soft);
+    font-size:13px;
+  }
+  .dedication{
+    text-align:center;
+    font-style:italic;
+    color:var(--blue-soft);
+    font-size:15px;
+    margin-bottom:34px;
+    padding:10px 0;
+    border-bottom:1px solid var(--rule);
+  }
+  h2{
+    color:var(--blue);
+    font-size:22px;
+    margin-top:40px;
+    margin-bottom:6px;
+    padding-bottom:6px;
+    border-bottom:2px solid var(--gold);
+    font-variant:small-caps;
+    letter-spacing:0.4px;
+  }
+  h3{
+    color:var(--gold);
+    font-size:18px;
+    margin-top:26px;
+    margin-bottom:4px;
+    font-style:italic;
+  }
+  .lead{
+    font-style:italic;
+    color:#444;
+    border-left:3px solid var(--gold);
+    padding:4px 14px;
+    margin:18px 0 26px 0;
+    background:rgba(184,134,11,0.04);
+  }
+  .heb{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:isolate;
+    color:var(--blue);
+  }
+  .heb-inline{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:embed;
+  }
+  em.term{font-style:italic;color:#2a2a2a;}
+  blockquote{
+    border-left:4px solid var(--blue);
+    background:rgba(30,58,138,0.04);
+    margin:18px 0;
+    padding:10px 18px;
+    color:#222;
+  }
+  blockquote .heb{font-size:19px;line-height:1.9;}
+  blockquote .trans{margin-top:8px;font-style:italic;color:#444;}
+  blockquote .source{margin-top:6px;font-size:13.5px;color:var(--gold);font-style:normal;}
+  .pullquote{
+    border:1px solid var(--gold);
+    padding:14px 18px;
+    margin:18px 0;
+    background:rgba(184,134,11,0.06);
+    border-radius:4px;
+  }
+  ul,ol{margin:8px 0 14px 22px;}
+  li{margin:4px 0;}
+  .mareh{
+    margin-top:50px;
+    border-top:3px double var(--gold);
+    padding-top:18px;
+  }
+  .mareh h2{text-align:center;border-bottom:none;margin-top:0;}
+  .mareh ol{margin:0 0 0 24px;list-style:decimal;}
+  .mareh li{margin:12px 0;padding-left:4px;}
+  .mareh li .short{font-weight:600;color:var(--blue);}
+  .mareh li .expanded{color:#2a2a2a;}
+  .mareh li .backref{color:var(--gold);text-decoration:none;margin-left:6px;font-size:0.85em;}
+  .mareh li .backref:hover{text-decoration:underline;}
+  .footnote-ref{color:var(--gold);text-decoration:none;font-size:0.85em;vertical-align:super;}
+  .footnote-ref:hover{text-decoration:underline;}
+  .divider{text-align:center;color:var(--gold);margin:30px 0;letter-spacing:8px;}
+  footer{margin-top:50px;text-align:center;color:#666;font-size:13px;font-style:italic;}
+  @media print{
+    body{max-width:none;margin:0;padding:18mm;font-size:12pt;}
+    .mareh{page-break-before:always;}
+    a.footnote-ref{color:#000;}
+  }
+
+  table.syn{width:100%;border-collapse:collapse;font-size:14px;margin:18px 0}
+  table.syn th{background:var(--blue);color:#fff;padding:7px 8px;text-align:left;font-size:12.5px}
+  table.syn td{padding:7px 8px;border-bottom:1px solid #e4dcc8;vertical-align:top}
+  .callout{background:#fbf4dd;border:1px solid var(--gold-soft);border-radius:6px;padding:12px 18px;margin:22px 0}
+  .callout .label{display:block;font-variant:small-caps;letter-spacing:.12em;color:var(--gold);font-size:.85rem;margin-bottom:6px}
+  .openq ol{margin:0 0 0 24px}
+  .dedication{text-align:center;font-style:italic;color:var(--blue-soft);font-size:15px;margin-bottom:30px;padding:10px 0;border-bottom:1px solid var(--rule)}
+  .confirm{color:#8a1c1c;font-style:normal;font-size:.88em}
+  em.term{font-style:italic}
+  blockquote .heb strong{color:var(--gold)}
+</style></head>
+<body>
+
+<header class="title">
+  <h1 dir="rtl">השכיבנו, גאולה אריכתא ושמירת שבת: סוכת השלום, נוסח ליל שבת, ואגרת השבת לראב״ע</h1>
+  <div class="english-title"><em>Hashkiveinu</em>, <em>Geulah Arichta</em>, and the Guarding of Shabbos &mdash; The Sukkah of Peace, the Friday-Night Nusach, and the <em>Igeres HaShabbos</em> of the Ibn Ezra</div>
+  <div class="sub">Studies in the Weekday <em class="term">Maariv</em> (<span class="heb-inline">תפילת ערבית</span>)</div>
+  <div class="date">23 Iyar 5786 &nbsp;&middot;&nbsp; Sefer Edition</div>
+</header>
+
+<p class="dedication">The discourse was sponsored by Reb Chesky Rubin in honour of those who record the Sunday discourses and make them available to all, and was delivered on 10 May 2026, some three weeks before Shavuos.</p>
+
+<p class="lead">The blessing <em class="term">Hashkiveinu</em> (<span class="heb-inline">השכיבנו</span>), &ldquo;lay us down in peace,&rdquo; stands between the blessing of redemption and the Amidah of the evening prayer. The discourse asks why it is there at all, when the Sages require that redemption be joined to prayer without interruption; why it opens without <em class="term">Baruch</em> (<span class="heb-inline">ברוך</span>); what a sukkah has to do with peace; and why on Friday night its closing no longer speaks of guarding. The answer to the last question, that Shabbos is itself the guardian of Israel, leads to the poem of the Ibn Ezra, <span class="heb-inline">כי אשמרה שבת אל ישמרני</span>, and from there to the story of the night in London when the Ibn Ezra rose to defend the Sabbath of the Sages against a reading that would have begun it in the morning.</p>
+
+<h2>I. Seven Praises a Day</h2>
+
+<p>A Jew recites seven blessings each day around the reading of the <em class="term">Shema</em> (<span class="heb-inline">קריאת שמע</span>): in the morning two before it and one after, in the evening two before and two after.<a class="footnote-ref" id="ref1" href="#fn1">[1]</a> The Jerusalem Talmud finds the number in the verse <span class="heb-inline">שבע ביום הללתיך על משפטי צדקך</span>, &ldquo;seven times a day I praise You for Your just laws&rdquo;: these are the seven holy blessings of the <em class="term">Shema</em>.<a class="footnote-ref" id="ref2" href="#fn2">[2]</a></p>
+
+<p>The second blessing after the evening <em class="term">Shema</em> is <span class="heb-inline">השכיבנו ה׳ אלקינו לשלום</span>. Its plain meaning, which some of the Rishonim give, is simple. Night is a time of darkness and of harmful forces (<em class="term">mazikin</em>, <span class="heb-inline">מזיקין</span>). In darkness a person is more liable to stumble, quite literally; electric light has not changed the fact that darkness calls for an added measure of protection (<em class="term">shemirah</em>, <span class="heb-inline">שמירה</span>), and so at night we ask for it.</p>
+
+<h3>The Minutes Before Sleep</h3>
+
+<p>Within the blessing are the words <span class="heb-inline">ותקננו בעצה טובה מלפניך</span>, &ldquo;set us aright with good counsel from before You.&rdquo; The Abudraham explains them from common experience.<a class="footnote-ref" id="ref3" href="#fn3">[3]</a> A person lying in bed does not fall asleep at once; in those minutes his mind turns to what he must do in the morning. That is the moment to ask the Holy One for a settled mind (<em class="term">yishuv hadaas</em>, <span class="heb-inline">ישוב הדעת</span>) and good counsel, for <span class="heb-inline">עצת ה׳ לעולם תעמוד</span>, &ldquo;the counsel of Hashem stands forever.&rdquo;<a class="footnote-ref" id="ref4" href="#fn4">[4]</a> The lecturer, who had taught this the week before, said that he had since found himself praying these words with new intent: in the five or ten minutes, sometimes half an hour, between putting away the telephone and falling asleep, when the unanswered letters and unsolved problems of the day return, a Jew may ask for good counsel for the morrow. It is, he said, a very meaningful part of the blessing.</p>
+
+<h2>II. A Blessing Without <em>Baruch</em></h2>
+
+<p>Why does <em class="term">Hashkiveinu</em> not open with <span class="heb-inline">ברוך אתה ה׳</span>? Because it is a <em class="term">berachah hasemuchah lachaverta</em> (<span class="heb-inline">ברכה הסמוכה לחברתה</span>), a blessing juxtaposed to the one before it, which relies on the opening <em class="term">Baruch</em> of its predecessor. The Gemara lists this among the exceptions to the rule that every blessing opens and closes with <em class="term">Baruch</em>,<a class="footnote-ref" id="ref5" href="#fn5">[5]</a> and the principle recurs throughout the prayer book.</p>
+
+<h2>III. Joining Redemption to Prayer</h2>
+
+<p>The Gemara in Berachos teaches that one must join redemption to prayer, <em class="term">somech geulah litefillah</em> (<span class="heb-inline">סומך גאולה לתפילה</span>): the blessing that closes <span class="heb-inline">גאל ישראל</span> is followed at once by the Amidah, and of one who does so at the evening prayer it is said that he is a son of the World to Come.<a class="footnote-ref" id="ref6" href="#fn6">[6]</a> Of the morning prayer the Gemara elsewhere promises that one who joins redemption to prayer at sunrise will come to no harm all that day.<a class="footnote-ref" id="ref7" href="#fn7">[7]</a> In the morning we do exactly this. At night we seemingly do not: between <span class="heb-inline">גאל ישראל</span> and the Amidah stands <em class="term">Hashkiveinu</em>. Is it not an interruption (<em class="term">hefsek</em>, <span class="heb-inline">הפסק</span>)?</p>
+
+<p>First, what is the point of joining them? The disciples of Rabbeinu Yonah explain that the redemption from Egypt was for the sake of service.<a class="footnote-ref" id="ref8" href="#fn8">[8]</a> The Holy One told Moshe, <span class="heb-inline">בהוציאך את העם ממצרים תעבדון את האלקים על ההר הזה</span>, &ldquo;when you bring the people out of Egypt, you shall serve God upon this mountain,&rdquo;<a class="footnote-ref" id="ref9" href="#fn9">[9]</a> and the message to Pharaoh was <span class="heb-inline">שלח את עמי ויעבדני</span>, &ldquo;send out My people, that they may serve Me.&rdquo; The purpose of the Exodus was the giving of the Torah, which is why Pesach leads to Shavuos. In the days of the Temple that service was the offerings; today it is prayer. Twice daily, therefore, the Sages require a Jew to relive the Exodus and to pass from it straight into prayer, recognising the bond between the redemption from Egypt and the service of God.</p>
+
+<h3>The Extended Redemption</h3>
+
+<p>The Gemara answers that <em class="term">Hashkiveinu</em> is no interruption: since the Sages instituted it, it counts as an extended redemption, <em class="term">geulah arichta</em> (<span class="heb-inline">גאולה אריכתא</span>).<a class="footnote-ref" id="ref10" href="#fn10">[10]</a> What does that mean? As the lecturer had explained the previous week, the words <span class="heb-inline">השכיבנו</span> were first spoken on the night of the Exodus itself. That night all Israel were afraid. Blood was on the lintel and the doorposts, and the Holy One passed over every Jewish home; yet, as the commentators on the Torah indicate, one who was outside his home that night was in danger, for the destroyer was abroad and the plague of the firstborn was striking. Hence the command <span class="heb-inline">ואתם לא תצאו איש מפתח ביתו עד בקר</span>, &ldquo;none of you shall go out of the door of his house until morning.&rdquo;<a class="footnote-ref" id="ref11" href="#fn11">[11]</a> In their fear they asked, &ldquo;lay us down, Hashem our God, in peace.&rdquo; <em class="term">Hashkiveinu</em> is thus a longer description of the redemption, a reliving of the night of the Exodus, and it belongs to the redemption rather than interrupting it.</p>
+
+<h3>Why the Night</h3>
+
+<p>Why is the redemption extended at night, while in the morning <span class="heb-inline">גאל ישראל</span> passes directly to the Amidah? Because the redemption from Egypt began at night, at midnight, and continued until the morning, when Israel left the land. To commemorate it, the night has the longer redemption.</p>
+
+<h3>Kaddish and the Other Interruptions</h3>
+
+<p>Other texts also stand between the blessing of redemption and the evening Amidah: <span class="heb-inline">ברוך ה׳ לעולם</span>, <span class="heb-inline">יראו עינינו וישמח לבנו</span>, and on Shabbos <span class="heb-inline">ושמרו בני ישראל</span>. These the lecturer reserved for another time. Kaddish too is apparently an interruption, yet it is itself redemption, for it says <span class="heb-inline">ויצמח פורקנה ויקרב משיחה</span>, &ldquo;may His salvation flourish and His anointed draw near.&rdquo; And for those of <em class="term">Nusach Ashkenaz</em> (<span class="heb-inline">נוסח אשכנז</span>), who do not say these words? Its opening, <span class="heb-inline">יתגדל ויתקדש שמה רבא</span>, is itself redemption: the Name of the Holy One will be whole and complete only with the complete redemption.</p>
+
+<h2>IV. &ldquo;Our Father,&rdquo; and the Gift of Sleep</h2>
+
+<p>The Abudraham records a version that reads <span class="heb-inline">השכיבנו אבינו לשלום</span>, &ldquo;lay us down, our Father, in peace.&rdquo;<a class="footnote-ref" id="ref12" href="#fn12">[12]</a> The prayer books in use today do not have it, but the idea is precious. Everyone knows the small child who is cranky or unwell and will not go to sleep. The father takes him on his shoulders and walks round and round the table, singing to him, <em>gey shlofn, mein kind</em>, until he settles. So we ask our Father in heaven: as a father puts to sleep a child who cannot fall asleep, caresses and comforts him, lay us down in peace.</p>
+
+<h3>A Lullaby for a Jewish Child</h3>
+
+<p>And what does one sing to the child? The <em>Kav HaYashar</em> (<span class="heb-inline">קב הישר</span>) laments that in his day parents taught their young children other languages instead of the holy tongue, and sang them the lullabies of the gentiles.<a class="footnote-ref" id="ref13" href="#fn13">[13]</a> The lecturer applied it bluntly to the nursery rhymes of today: rather than a foreign song, sing <span class="heb-inline">המלאך הגואל אותי</span>. A child should be oriented from the very beginning to be a Jew, in the sounds and words that surround him in his cradle.</p>
+
+<h3>Sleep and the Return of Kingship</h3>
+
+<p>Sleep, moreover, is a gift; it does not come automatically, as one learns with age, whatever pills one may take. That is why we bless the Holy One with <span class="heb-inline">המפיל</span>, for the gift of sleep from which we rise to function in the morning.<a class="footnote-ref" id="ref14" href="#fn14">[14]</a> The blessing continues <span class="heb-inline">והעמידנו מלכנו לחיים טובים ולשלום</span>, &ldquo;and raise us up, our King, to good life and peace.&rdquo; The Gemara says that sleep is one-sixtieth of death,<a class="footnote-ref" id="ref15" href="#fn15">[15]</a> and we thank Him each morning who restores souls to the lifeless. The Holy One is of course King always; but while we sleep His Kingship is not recognised in us, for <span class="heb-inline">לא המתים יהללו י־ה</span>, &ldquo;the dead do not praise God.&rdquo;<a class="footnote-ref" id="ref16" href="#fn16">[16]</a> We ask, therefore, that when we wake it be to good life and peace, and that we accept again the Kingship of our King.</p>
+
+<h2>V. The Sukkah of Peace</h2>
+
+<p><span class="heb-inline">ופרוש עלינו סוכת שלומך</span>, &ldquo;spread over us the sukkah of Your peace.&rdquo; The Abudraham connects these words too with redemption. <em class="term">Hashkiveinu</em> is a continuation of <span class="heb-inline">גאל ישראל</span>, of the redemption from Egypt, and we ask that as He saved us then from the destroyer, He spread His shelter over us now. The language is that of Ruth to Boaz on the threshing floor: <span class="heb-inline">ופרשת כנפך על אמתך כי גאל אתה</span>, &ldquo;spread your wing over your handmaid, for you are a redeemer.&rdquo;<a class="footnote-ref" id="ref17" href="#fn17">[17]</a> In that age, to spread one's wing over a woman was to marry and protect her; Boaz was the <em class="term">go&rsquo;el</em> (<span class="heb-inline">גואל</span>), and Ruth's request was a request for redemption. So we ask the Holy One to be our Redeemer and to spread His wing over us.</p>
+
+<p>Why a sukkah, and why peace? The lecturer repeated a light-hearted saying he had heard in the name of the Avnei Nezer (<span class="heb-inline">אבני נזר</span>) of Sochatchov.<a class="footnote-ref" id="ref18" href="#fn18">[18]</a> At home, even in a home of true <em class="term">shalom bayis</em> (<span class="heb-inline">שלום בית</span>), voices are sometimes raised. In the sukkah no one shouts: the neighbours are a few feet away, and in Brooklyn, Bnei Brak and Jerusalem the sukkahs are stacked one above the other. In the sukkah there is peace. But in the blessing, the lecturer said, the words mean something far more significant: the sukkah of peace is the redemption itself, the shelter of the Clouds of Glory under which Israel left Egypt. A participant added that the Torah places the first sukkah in Yaakov's life, <span class="heb-inline">ויעקב נסע סכתה</span>, immediately before the words <span class="heb-inline">ויבא יעקב שלם</span>, &ldquo;and Yaakov arrived whole.&rdquo;<a class="footnote-ref" id="ref19" href="#fn19">[19]</a></p>
+
+<h2>VI. Friday Night: Shabbos as the Guardian</h2>
+
+<p>The purpose of these studies is to compare the Maariv of the weekday with that of Shabbos, and here they differ. On a weeknight the blessing closes <span class="heb-inline">ברוך אתה ה׳ שומר עמו ישראל לעד</span>, &ldquo;who guards His people Israel forever&rdquo;; on Friday night we say <span class="heb-inline">ופרוש עלינו סוכת רחמים וחיים ושלום</span> and close <span class="heb-inline">הפורס סוכת שלום עלינו ועל כל עמו ישראל ועל ירושלים</span>. Why the change? The whole weekday blessing is guarding, protection from harmful forces. The Tur, in the laws of the Sabbath evening prayer, writes that one does not close with <em class="term">shomer amo Yisrael</em>, as it says in the Midrash, that on Shabbos there is no need of guarding.<a class="footnote-ref" id="ref20" href="#fn20">[20]</a> The source, the lecturer found, is the Zohar, and the change of nusach is already found in the era of the Geonim.<a class="footnote-ref" id="ref21" href="#fn21">[21]</a> During the week there is no protection of Shabbos; on Shabbos there is, and one need not ask the Holy One to be <em class="term">shomer amo Yisrael</em>, because Shabbos is the guardian. Hence there is no mention of guarding in the closing of the blessing. The Zohar teaches that on Shabbos the harmful forces are stilled, and that every Jew on Shabbos enjoys the same protection as one who stood within the Beis HaMikdash. The Mishnah Berurah rules that one who concluded on Friday night with the weekday formula and corrects himself immediately should continue with <span class="heb-inline">הפורס</span>.<a class="footnote-ref" id="ref22" href="#fn22">[22]</a></p>
+
+<p>So it is said: more than Israel have kept the Sabbath, the Sabbath has kept Israel. The Ibn Ezra put it in the hymn sung at every Shabbos table, <span class="heb-inline">כי אשמרה שבת אל ישמרני</span>, &ldquo;for if I keep the Sabbath, God will keep me.&rdquo;<a class="footnote-ref" id="ref23" href="#fn23">[23]</a> Shabbos guards the one who guards it.</p>
+
+<h3>Rulers Who Honoured the Sabbath</h3>
+
+<p>The discourse was given in a week in which the President of the United States had publicly called on Jews to keep the Sabbath, and the Chief Rabbi of Israel, Rabbi David Yosef, had responded. The lecturer was intrigued but unmoved: Jews keep Shabbos because the Torah commands it, not because a president says so. Yet it is not the first time, he noted, that gentile rulers recognised the Sabbath of the Jews. Josephus records that Roman rulers, beginning with Julius Caesar and Augustus, acknowledged the Sabbath and exempted Jews from obligations that would violate it; the lecturer named Constantine as well.<a class="footnote-ref" id="ref24" href="#fn24">[24]</a> And long before them, the Midrash relates that Moshe persuaded Pharaoh that slaves who never rest will die, and was permitted to give them one day in seven, the day he chose being Shabbos; and that Israel had scrolls in which they delighted every Sabbath, telling them that the Holy One would redeem them.<a class="footnote-ref" id="ref25" href="#fn25">[25]</a></p>
+
+<h2>VII. The Ibn Ezra</h2>
+
+<p>Rabbi Avraham ben Meir ibn Ezra (<span class="heb-inline">ר׳ אברהם בן מאיר אבן עזרא</span>), author of <span class="heb-inline">כי אשמרה שבת</span>, was one of the great Rishonim, a contemporary of Rabbeinu Tam. He was born, the lecturer said, about 1089, in Toledo in Spain.<a class="footnote-ref" id="ref26" href="#fn26">[26]</a> Every student knows his commentary on the Torah: very brief, very concise, very terse, and very difficult. Yet a Jew must learn the Ibn Ezra.</p>
+
+<h3>A Wanderer</h3>
+
+<p>Unlike most Rishonim, who lived and died where they were, the Ibn Ezra wandered his entire life, like the <span class="heb-inline">נע ונד</span> of Kayin, <em>lehavdil</em>. He writes of himself that he had terrible fortune; he went from place to place dependent on others, sometimes honoured and sometimes ignored. We know this from his poetry, for he was a major poet, and in his poems he describes the persecutions and humiliations he endured. He travelled throughout Spain, then to North Africa, to Algiers, Tunisia and Morocco; then to Italy, which he crossed from end to end, and to France. Some say he reached the Land of Israel and is buried there; the lecturer dismissed the claim. There is no grave of the Ibn Ezra in the Land of Israel, he said, though people visit a site at Kfar Kabul (<span class="heb-inline">כפר כבול</span>).</p>
+
+<h3>Poet, Mathematician, and Friend of Rabbeinu Tam</h3>
+
+<p>He was a genius not only in Torah but in mathematics, astronomy, astrology, poetry and philosophy; the lecturer, whose wife is a mathematician, credited him with anticipating the sequence the world knows by the name of Fibonacci. One field he did not claim: Rabbi Yaakov Emden, in <em>Mitpachas Sefarim</em> (<span class="heb-inline">מטפחת ספרים</span>), writes that those who call the Ibn Ezra a kabbalist do not know what they are saying, for <span class="heb-inline">אין לו יד בקבלה</span>.<a class="footnote-ref" id="ref27" href="#fn27">[27]</a> He was a close friend of Rabbi Yehudah HaLevi and of Rabbeinu Tam, whom he came to know in his travels through France. Tosafos records a question that the Ibn Ezra put to Rabbeinu Tam and Rabbeinu Tam's reply.<a class="footnote-ref" id="ref28" href="#fn28">[28]</a></p>
+
+<p>His travels left their mark on his commentary. On <span class="heb-inline">וימש חשך</span>, the darkness of Egypt that could be felt, the Ibn Ezra writes that in the great ocean a darkness sometimes falls so thick that one cannot tell day from night, lasting at times five days, and adds, <span class="heb-inline">ואני הייתי שם פעמים רבות</span>, &ldquo;and I have been there many times.&rdquo;<a class="footnote-ref" id="ref29" href="#fn29">[29]</a> At the end of his life he came to England; he calls London <span class="heb-inline">לונדריש</span>.</p>
+
+<h3>His End</h3>
+
+<p>Where he died and is buried, the lecturer said, no one knows, as with Moshe Rabbeinu; in his view the Ibn Ezra died in London, his grave unknown. He cited a manuscript note, found some centuries ago, that the Ibn Ezra died at seventy-five, and that he applied to himself the verse <span class="heb-inline">ואברהם בן חמש שנים ושבעים שנה בצאתו מחרן</span>, reading <span class="heb-inline">מחרן</span> as <span class="heb-inline">מחרון אף</span>, &ldquo;when he went forth from the wrath,&rdquo; for his life had been full of suffering.<a class="footnote-ref" id="ref30" href="#fn30">[30]</a></p>
+
+<h2>VIII. A Sabbath That Began in the Morning</h2>
+
+<p>In the Ibn Ezra's day there was a movement to change the Sabbath. The halachah, received from the Sages, is that the day follows the night: Shabbos begins on Friday evening and ends at its close, <span class="heb-inline">ויהי ערב ויהי בקר</span>, evening and then morning. The Baitusim, the Tzedukim and the Karaites, the lecturer said, did not accept this; they held that the night follows the day, and so their Sabbath began on Saturday morning and ran through the following night.</p>
+
+<h3>The Communities of Cyprus</h3>
+
+<p>Rabbi Binyamin of Tudela (<span class="heb-inline">ר׳ בנימין מטודלה</span>), the twelfth-century traveller, writes that in Cyprus he found Jews, thousands of them by the lecturer's account, who kept the Sabbath from Saturday morning to the following morning; and he writes of them that they are all sectarians and heretics, and all Israel excommunicate them.<a class="footnote-ref" id="ref31" href="#fn31">[31]</a></p>
+
+<h3>The Rashbam and the Plain Meaning</h3>
+
+<p>Where did such a reading find support? Astonishingly, in the commentary of a giant. The Rashbam (<span class="heb-inline">רשב״ם</span>), Rabbi Shmuel ben Meir, was the elder brother of Rabbeinu Tam and the eldest grandson of Rashi, with whom he learned as a young man; Rashi was niftar when the Rashbam was in his twenties. On Parashas Vayeshev the Rashbam writes that he argued with his grandfather, and that Rashi conceded to him: <span class="heb-inline">והודה לי זקני</span>. The argument, as the lecturer put it, was this: &ldquo;Grandfather, you write too many Midrashim on the Torah; write the plain meaning.&rdquo; And Rashi agreed that, had he the time, he would write another commentary according to the plain meaning as it is newly understood each day.<a class="footnote-ref" id="ref32" href="#fn32">[32]</a> That is the fundamental difference between them: Rashi brings Midrashim; the Rashbam insists on <em class="term">peshuto shel mikra</em> (<span class="heb-inline">פשוטו של מקרא</span>). Every word of Rashi is holy, the lecturer stressed. Rabbeinu Tam is reported to have said that his grandfather's commentary on the Talmud he too could have written, but not his commentary on the Torah, which was written with holy inspiration. Rashi's concession was partial: that he had dwelt more on Midrash than on the plain sense.</p>
+
+<p>On <span class="heb-inline">ויהי ערב ויהי בקר יום אחד</span> the Rashbam writes, as the plain meaning of the verse, that the evening of the first day came, and the morning, which completed the night and ended the first day; the second day then began.<a class="footnote-ref" id="ref33" href="#fn33">[33]</a> At the level of literary reading this makes the day run from morning to morning, against the halachah, against the Sages, and against what every Jew knows, that each day begins at night. No one should tear the comment from his <em>Mikraos Gedolos</em>, the lecturer said; it is all holy.</p>
+
+<h2>IX. The Letter of the Sabbath</h2>
+
+<h3>The Dream</h3>
+
+<p>The Ibn Ezra himself records the date, the hour and the place. It was the fourteenth of Teves, in the year 1158, in London, on a Friday night.<a class="footnote-ref" id="ref34" href="#fn34">[34]</a> After midnight he dreamed that a messenger came to him, the angel of the Sabbath, saying: I bring you a letter from the Sabbath. In his dream he bowed and thanked the Holy One that the Sabbath had sent him a letter. He opened it and read a poem, <span class="heb-inline">אני שבת עטרת דת יקרה</span>, &ldquo;I am the Sabbath, crown of the precious faith,&rdquo; extolling the gift of the Sabbath and the protection it gives to those who keep it. (In our generation the poem was set to music by Yossi Green and sung by Mordechai Ben David.) The letter was sweet as honey, he writes, until its last lines, at which his heart sank. For there the Sabbath said: you, Avraham ibn Ezra, have in your house a book that is against the Sabbath of the Sages, a book that would have Jews profane the Sabbath on Friday night. Remove it from your house, and write to all Israel that they must keep the Sabbath from Friday evening to its close.</p>
+
+<h3>The Book in the House</h3>
+
+<p>He woke after midnight, and <span class="heb-inline">חמתו בערה בו</span>, in the language of the Megillah, his wrath burned within him: a book in his house that taught the profanation of Shabbos? Then he remembered that on that Friday his students had brought him a new book: the Rashbam's commentary on the Torah. He took it out and opened it to <span class="heb-inline">ויהי ערב ויהי בקר יום אחד</span>, and there he saw the reading that the day begins in the morning. He almost tore it then and there, on Shabbos, he writes. He restrained himself; though he reflected that perhaps it would have been right to profane one Sabbath so that many Sabbaths would be kept, <span class="heb-inline">מוטב שיחלל שבת אחת ואל יחלל שבתות הרבה</span>. After Shabbos he removed the book from his house and wrote a long essay, the <em>Igeres HaShabbos</em> (<span class="heb-inline">אגרת השבת</span>), proving, largely from astronomy, that according to our tradition the day must begin at night, and sent it throughout Israel. The episode is cited by the Or HaChaim on <span class="heb-inline">את שבתתי תשמרו</span>, and by the Chida in his <em>Shem HaGedolim</em>.<a class="footnote-ref" id="ref35" href="#fn35">[35]</a> The lecturer marvelled that an entire long poem could be read in a dream and remembered after the Sabbath.</p>
+
+<h3>Why the Ibn Ezra Wrote as He Did</h3>
+
+<p>A difficulty remains. The Ibn Ezra was a close friend of Rabbeinu Tam; he travelled in France; he knew that the Rashbam, Rashi's grandson, was the leading sage of the generation. How could he call the Rashbam's words a source of heresy and fear that people would err because of them? The answer lies in the Rashbam's method. He explains verses according to their plain meaning, and the Ibn Ezra himself often explains verses against the halachah, for <span class="heb-inline">אין מקרא יוצא מידי פשוטו</span>. The Torah has layers, <em class="term">peshat</em>, <em class="term">derash</em>, <em class="term">remez</em> and <em class="term">sod</em>, and the halachah sometimes adopts the <em class="term">derash</em>; the Torah is complex and interconnected and cannot be grasped at a glance. The Rashbam never intended to change the halachah; he certainly kept Shabbos from Friday night, as a Jew must. But he held that this was the plain sense of the verse. The Ibn Ezra did not want such an explanation in circulation, because many had already erred, and whole communities kept the wrong Sabbath; therefore he wrote his letter. In matters of practice the halachah governs, and the plain meaning remains a commentary.</p>
+
+<h2>X. Two Sabbaths, and the Learning of Its Laws</h2>
+
+<p>The Gemara says that if Israel kept two Sabbaths properly they would be redeemed at once.<a class="footnote-ref" id="ref36" href="#fn36">[36]</a> No one today is tempted to begin the Sabbath on Saturday morning, the lecturer said; but our own keeping of the Sabbath must be as it should be. It is easy to come to the <em>kiddush</em> club and eat herring and feel oneself a Sabbath Jew; a Jew must keep the laws of the Sabbath.</p>
+
+<p>The Chafetz Chaim, in his introduction to the laws of Shabbos in the Mishnah Berurah, quotes Rabbi Yonasan Eybeschutz: one who does not regularly study the laws of the Sabbath cannot avoid profaning it.<a class="footnote-ref" id="ref37" href="#fn37">[37]</a> It is impossible to keep the Sabbath fully without knowing its laws, and many things are done on Shabbos in error. Many congregations, therefore, set aside a few minutes each week, on Friday night or during the Sabbath, for a known or less-known halachah, and the lecturer proposed that one of his own weekly talks be devoted to it. The Sabbath is the gift of the Holy One; one who keeps it properly does not need <span class="heb-inline">שומר עמו ישראל לעד</span>.</p>
+
+<h2>XI. The Bach, the Chazzanim, and the Taz</h2>
+
+<p>Even on Friday night, before the closing <span class="heb-inline">הפורס סוכת שלום</span>, our congregations say <span class="heb-inline">ושמור צאתנו ובואנו</span> and <span class="heb-inline">כי אל שומרנו ומצילנו</span>. But did not the Ibn Ezra teach <span class="heb-inline">כי אשמרה שבת אל ישמרני</span>? Why ask for protection? The Bach (<span class="heb-inline">ב״ח</span>), on the Tur, objects.<a class="footnote-ref" id="ref38" href="#fn38">[38]</a> The Levush and others had justified the practice, and the Bach writes that he is not comfortable with their words. The custom, he explains, reached us from unworthy prayer leaders, chosen for their pleasant voices though they knew nothing of the laws of prayer; and the hand of the wealthy prevailed over the sages of the generation in this as well. It is fitting, he concludes, to restore the custom to its original form. The lecturer, careful to exempt the learned and refined chazzanim of his own congregation, drew attention to the Bach's protest that the wealthy should have more power over the prayer than the rabbis. He recalled that the Bach served as rabbi in several communities, Belz and Cracow among them, and in Medzhybizh long before the Baal Shem Tov; beside the Baal Shem Tov's synagogue there a sign still marks the Bach's.</p>
+
+<p>The discourse closed as the lecturer opened the Taz (<span class="heb-inline">ט״ז</span>), and he deferred it to the following week. The Taz's words may be given here.<a class="footnote-ref" id="ref39" href="#fn39">[39]</a> He too finds our custom of <span class="heb-inline">ושמור צאתנו</span> contrary to the halachah as the Tur states it, and the Levush's explanation insufficient. His own understanding is that Shabbos guards those who keep it as they should; since we do not, <span class="heb-inline">צריכין אנו להתפלל על השמירה</span>, we must still pray for protection. What we do not say is the closing <span class="heb-inline">שומר עמו ישראל לעד</span>, which describes Him as the One who guards us always; we close instead <span class="heb-inline">הפורס סוכת שלום</span>, the Presence that shelters us on the Sabbath.</p>
+
+<div class="divider">&middot; &middot; &middot;</div>
+
+<table class="syn">
+<tr><th>Element of the evening blessings</th><th>Explanation given in the discourse</th></tr>
+<tr><td>Seven blessings of the <em>Shema</em></td><td><span class="heb-inline">שבע ביום הללתיך</span> (Yerushalmi)</td></tr>
+<tr><td><span class="heb-inline">השכיבנו</span> without <span class="heb-inline">ברוך</span></td><td><span class="heb-inline">ברכה הסמוכה לחברתה</span></td></tr>
+<tr><td><span class="heb-inline">השכיבנו</span> between <span class="heb-inline">גאל ישראל</span> and the Amidah</td><td><span class="heb-inline">גאולה אריכתא</span>: the words of the night of the Exodus; the redemption ran from midnight to morning</td></tr>
+<tr><td><span class="heb-inline">ותקננו בעצה טובה</span></td><td>Good counsel in the minutes before sleep (Abudraham)</td></tr>
+<tr><td><span class="heb-inline">השכיבנו אבינו</span></td><td>A father putting a restless child to sleep (Abudraham's version)</td></tr>
+<tr><td><span class="heb-inline">והעמידנו מלכנו</span></td><td>On waking, to accept His Kingship anew</td></tr>
+<tr><td><span class="heb-inline">סוכת שלומך</span></td><td>Ruth's <span class="heb-inline">ופרשת כנפך … כי גאל אתה</span>; the sukkah as redemption; the Avnei Nezer's vort</td></tr>
+<tr><td>Friday night: <span class="heb-inline">הפורס סוכת שלום</span></td><td>Shabbos is the guardian (Tur, Midrash/Zohar); <span class="heb-inline">ושמור צאתנו</span> questioned by the Bach and the Taz</td></tr>
+</table>
+
+<section class="mareh">
+<h2>Mareh Mekomos &nbsp;&middot;&nbsp; <span class="heb-inline">מראה מקומות</span></h2>
+<p>Each note states whether the source was verified against Sefaria, corrected, not located, or is the lecturer&rsquo;s own report.</p>
+<ol>
+<li id="fn1"><span class="short">Mishnah Berachos 1:4 (Bavli 11a).</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">בשחר מברך שתים לפניה ואחת לאחריה, ובערב מברך שתים לפניה ושתים לאחריה</span>.</span> <a class="backref" href="#ref1" title="Return to text">&#x21A9;</a></li>
+<li id="fn2"><span class="short">Yerushalmi Berachos 1:5; Tehillim 119:164.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): R' Yose b. R' Avun in the name of R' Yehoshua ben Levi cites <span class="heb-inline">שבע ביום הללתיך על משפטי צדקך</span> as the reason for the blessings around the <em>Shema</em>. The lecturer cited &ldquo;the Yerushalmi&rdquo;; the weekly write-up had cited only the Mishnah.</span> <a class="backref" href="#ref2" title="Return to text">&#x21A9;</a></li>
+<li id="fn3"><span class="short">Abudraham, Seder Arvis, on <span class="heb-inline">ותקננו בעצה טובה</span>.</span> <span class="expanded">The lecturer's report of the Abudraham (R' David Abudraham, Seville, 14th century). <strong>Not located</strong>: the work is not on Sefaria.</span> <a class="backref" href="#ref3" title="Return to text">&#x21A9;</a></li>
+<li id="fn4"><span class="short">Tehillim 33:11.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">עצת ה׳ לעולם תעמד</span>.</span> <a class="backref" href="#ref4" title="Return to text">&#x21A9;</a></li>
+<li id="fn5"><span class="short">Berachos 46a.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): all blessings open and close with <em>Baruch</em> &ldquo;except for blessings over fruit, blessings over mitzvos, and a blessing juxtaposed to another blessing.&rdquo; The Gemara's context is <em>HaTov VeHaMeitiv</em> in Birkas HaMazon; the term <span class="heb-inline">ברכה הסמוכה לחברתה</span> is the later usage.</span> <a class="backref" href="#ref5" title="Return to text">&#x21A9;</a></li>
+<li id="fn6"><span class="short">Berachos 4b.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): R' Yochanan, <span class="heb-inline">איזהו בן העולם הבא, זה הסומך גאולה לתפלה של ערבית</span>.</span> <a class="backref" href="#ref6" title="Return to text">&#x21A9;</a></li>
+<li id="fn7"><span class="short">Berachos 9b.</span> <span class="expanded"><strong>Corrected</strong> (location): the weekly write-up placed <span class="heb-inline">אינו ניזוק כל היום כולו</span> on 4b; it is on 9b, R' Yosei ben Elyakim testifying in the name of the holy community of Jerusalem regarding one who joins redemption to prayer at sunrise (R' Zeira then reports that he was harmed). <strong>Verified</strong>.</span> <a class="backref" href="#ref7" title="Return to text">&#x21A9;</a></li>
+<li id="fn8"><span class="short">Talmidei Rabbeinu Yonah on the Rif, Berachos 2b (Rif pagination), on Bavli 4b.</span> <span class="expanded"><strong>Corrected</strong> (location; the write-up had &ldquo;ד׳ ע״א מדפי הרי״ף&rdquo;) and <strong>verified</strong> (Sefaria, Rabbeinu Yonah on Berakhot 2b:2): He redeemed us to be His servants, <span class="heb-inline">כי עבדי הם אשר הוצאתי אותם מארץ מצרים</span>, and prayer is service (<span class="heb-inline">ועבדתם את ה׳ אלהיכם</span>, <span class="heb-inline">זו היא תפלה</span>); a second reason, from the Midrash, is trust. The verses the lecturer quoted (Shemos 3:12; 7:16) are his own illustration of the same idea.</span> <a class="backref" href="#ref8" title="Return to text">&#x21A9;</a></li>
+<li id="fn9"><span class="short">Shemos 3:12.</span> <span class="expanded"><strong>Verified</strong> (Sefaria). <span class="heb-inline">שלח את עמי ויעבדני</span> recurs in the warnings to Pharaoh (e.g. Shemos 7:16); <strong>not fetched</strong>.</span> <a class="backref" href="#ref9" title="Return to text">&#x21A9;</a></li>
+<li id="fn10"><span class="short">Berachos 4b.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">כיון דתקינו רבנן השכיבנו, כגאולה אריכתא דמיא</span>, &ldquo;it is considered one extended blessing of redemption.&rdquo; That <span class="heb-inline">השכיבנו</span> was first said on the night of the Exodus is the lecturer's explanation from the previous week.</span> <a class="backref" href="#ref10" title="Return to text">&#x21A9;</a></li>
+<li id="fn11"><span class="short">Shemos 12:22.</span> <span class="expanded"><strong>Corrected</strong> (verse; the write-up had 12:23) and <strong>verified</strong> (Sefaria): the command not to leave the house until morning closes 12:22; 12:23 is the passing over and the destroyer.</span> <a class="backref" href="#ref11" title="Return to text">&#x21A9;</a></li>
+<li id="fn12"><span class="short">Abudraham, the version <span class="heb-inline">השכיבנו אבינו לשלום</span>.</span> <span class="expanded">The lecturer's report; <strong>not located</strong> (not on Sefaria). The lecturer had participants check <em>Nusach Edot HaMizrach</em>, which reads as ours.</span> <a class="backref" href="#ref12" title="Return to text">&#x21A9;</a></li>
+<li id="fn13"><span class="short">Kav HaYashar, ch. 82; R' Tzvi Hirsch Kaidanover (first printed Frankfurt am Main, 1705).</span> <span class="expanded"><strong>Corrected</strong> (the write-up had ch. 52 and 1710; the lecturer named the author &ldquo;Shmuel Koidonover,&rdquo; his father's name) and <strong>verified</strong> (Sefaria): <span class="heb-inline">שצריך האדם ללמד עם בניו כשהן קטנים כל דבר בלשון הקודש</span>, lamenting <span class="heb-inline">שמרגילין הקטנים לדבר בלשון צרפת ובשארי לשונות</span>. The gentile lullabies are the lecturer's report; <strong>not located</strong> in that chapter.</span> <a class="backref" href="#ref13" title="Return to text">&#x21A9;</a></li>
+<li id="fn14"><span class="short">Berachos 60b.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): the blessing on going to bed, <span class="heb-inline">המפיל חבלי שינה על עיני</span>. The lecturer deferred to another time why some do not say it today.</span> <a class="backref" href="#ref14" title="Return to text">&#x21A9;</a></li>
+<li id="fn15"><span class="short">Berachos 57b.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">שינה אחד משישים למיתה</span>.</span> <a class="backref" href="#ref15" title="Return to text">&#x21A9;</a></li>
+<li id="fn16"><span class="short">Tehillim 115:17.</span> <span class="expanded"><span class="heb-inline">לא המתים יהללו י־ה</span>; <strong>not fetched</strong>.</span> <a class="backref" href="#ref16" title="Return to text">&#x21A9;</a></li>
+<li id="fn17"><span class="short">Ruth 3:9.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">ופרשת כנפך על אמתך כי גאל אתה</span>. The machine summary's <span class="heb-inline">שטחי כנפך</span> is a mis-hearing. The connection of <span class="heb-inline">סוכת שלומך</span> to redemption is the lecturer's report of the Abudraham; <strong>not located</strong>.</span> <a class="backref" href="#ref17" title="Return to text">&#x21A9;</a></li>
+<li id="fn18"><span class="short">The Avnei Nezer (R' Avraham Bornsztain of Sochatchov, 1838&ndash;1910).</span> <span class="expanded">The lecturer &ldquo;heard this vort in the name of&rdquo; the Avnei Nezer and called it a cute vort; <strong>not located</strong>.</span> <a class="backref" href="#ref18" title="Return to text">&#x21A9;</a></li>
+<li id="fn19"><span class="short">Bereishis 33:17&ndash;18.</span> <span class="expanded">A participant's observation (<span class="heb-inline">ויעקב נסע סכתה … ויבא יעקב שלם</span>); <strong>not fetched</strong>.</span> <a class="backref" href="#ref19" title="Return to text">&#x21A9;</a></li>
+<li id="fn20"><span class="short">Tur, Orach Chayim 267.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">ואין חותמין שומר עמו ישראל לעד כדאיתא במדרש שבשבת אין צריכין שמירה</span>; also the custom of reciting <span class="heb-inline">ושמרו בני ישראל</span>, <span class="heb-inline">לומר שאם ישמרו שבת אין צריכין שמירה</span>. The lecturer said &ldquo;רס״ז I think&rdquo;; correct.</span> <a class="backref" href="#ref20" title="Return to text">&#x21A9;</a></li>
+<li id="fn21"><span class="short">The Zohar; the Geonim.</span> <span class="expanded">The lecturer's identification of the Tur's Midrash with the Zohar, and the Zohar on the protection of the Beis HaMikdash on Shabbos; <strong>not located</strong>. The weekly write-up's &ldquo;Terumah, Emor&rdquo; is unverified.</span> <a class="backref" href="#ref21" title="Return to text">&#x21A9;</a></li>
+<li id="fn22"><span class="short">Mishnah Berurah 267:7&ndash;9.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): s.k. 7, <span class="heb-inline">דבשבת א״צ שמירה כי השבת בעצמו הוא השומר אותנו</span>; s.k. 9, one who concluded <span class="heb-inline">שומר עמו ישראל לעד</span> and recalls within <span class="heb-inline">תוך כדי דיבור</span> says <span class="heb-inline">הפורס</span>, otherwise he does not repeat. The lecturer cited &ldquo;רס״ז סעיף ח׳&rdquo; in answer to a participant.</span> <a class="backref" href="#ref22" title="Return to text">&#x21A9;</a></li>
+<li id="fn23"><span class="short">The zemer <span class="heb-inline">כי אשמרה שבת</span>.</span> <span class="expanded">By the Ibn Ezra (the acrostic gives his name); the lecturer added that the Abudraham cites it. <strong>Not checked</strong>. The saying &ldquo;more than Israel have kept the Sabbath&rdquo; is commonly attributed to Ahad Ha'am; the lecturer did not attribute it.</span> <a class="backref" href="#ref23" title="Return to text">&#x21A9;</a></li>
+<li id="fn24"><span class="short">Josephus on Roman decrees concerning the Sabbath.</span> <span class="expanded">The lecturer's report; the decrees of Julius Caesar and Augustus are in <em>Antiquities</em> books 14 and 16 (<strong>not checked</strong>; not on Sefaria). &ldquo;Constantine&rdquo; is the lecturer's and is doubtful, since Constantine's legislation concerned Sunday. The current-events occasion (May 2026) is recorded as the lecturer described it.</span> <a class="backref" href="#ref24" title="Return to text">&#x21A9;</a></li>
+<li id="fn25"><span class="short">Shemos Rabbah 1:28; 5:18.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): 1:28, Moshe obtained a day of rest and <span class="heb-inline">הלך משה ותקן להם את יום השבת לנוח</span>; 5:18, <span class="heb-inline">מגלות שהיו משתעשעין בהם משבת לשבת</span> (Sefaria's English: &ldquo;every Shabbat&rdquo;), that the Holy One would redeem them.</span> <a class="backref" href="#ref25" title="Return to text">&#x21A9;</a></li>
+<li id="fn26"><span class="short">The Ibn Ezra (c. 1089&ndash;c. 1164/1167).</span> <span class="expanded">The lecturer said Toledo; most biographies give Tudela. His itinerary and the London period are as commonly reported; <strong>not checked</strong>.</span> <a class="backref" href="#ref26" title="Return to text">&#x21A9;</a></li>
+<li id="fn27"><span class="short">R' Yaakov Emden, <em>Mitpachas Sefarim</em>.</span> <span class="expanded">The lecturer's quotation; <strong>not located</strong>. The Fibonacci attribution is the lecturer's.</span> <a class="backref" href="#ref27" title="Return to text">&#x21A9;</a></li>
+<li id="fn28"><span class="short">Tosafos, Rosh Hashanah 13a.</span> <span class="expanded"><strong>Verified</strong> (Sefaria, 13a:8:1): <span class="heb-inline">הקשה ר׳ אברהם אבן עזרא הא ממחרת הפסח</span> &hellip; <span class="heb-inline">והשיב לו ר״ת</span>. The lecturer said &ldquo;י״ז or י״ג, I don't remember.&rdquo;</span> <a class="backref" href="#ref28" title="Return to text">&#x21A9;</a></li>
+<li id="fn29"><span class="short">Ibn Ezra, Shemos 10:22.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">בים אוקינוס יבא חשך עב שלא יוכל אדם להפריש בין יום ובין לילה, ויעמוד זה לפעמים חמשה ימים</span>, <span class="heb-inline">ואני הייתי שם פעמים רבות</span>. The lecturer placed it on the voyage to London, which the comment does not state.</span> <a class="backref" href="#ref29" title="Return to text">&#x21A9;</a></li>
+<li id="fn30"><span class="short">The Ibn Ezra's death; Bereishis 12:4.</span> <span class="expanded">The manuscript note and the death in London are the lecturer's report; <strong>not located</strong>. Biographies generally give c. 1164&ndash;1167, place uncertain.</span> <a class="backref" href="#ref30" title="Return to text">&#x21A9;</a></li>
+<li id="fn31"><span class="short">Binyamin of Tudela, <em>Masaos</em>, on Cyprus.</span> <span class="expanded">The lecturer's quotation; <strong>not located</strong> (not on Sefaria). The weekly write-up's statement that the Karaites generally kept the Sabbath from morning to morning is <strong>doubtful</strong>: Karaite practice reckons from evening; the morning-to-morning Sabbath belongs to the sect described in Cyprus. The Baitusim, Tzedukim and Karaites are named here as the lecturer named them.</span> <a class="backref" href="#ref31" title="Return to text">&#x21A9;</a></li>
+<li id="fn32"><span class="short">Rashbam, Bereishis 37:2.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): Rashi, <span class="heb-inline">אבי אמי</span>, admitted <span class="heb-inline">שאילו היה לו פנאי, היה צריך לעשות פירושים אחרים לפי הפשטות המתחדשים בכל יום</span>. Rabbeinu Tam's saying is the lecturer's report; <strong>not located</strong>.</span> <a class="backref" href="#ref32" title="Return to text">&#x21A9;</a></li>
+<li id="fn33"><span class="short">Rashbam, Bereishis 1:5.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): the morning completes the night, ending the first day, and the second day begins. A participant noted that of the seventh day the Torah does not say <span class="heb-inline">ויהי ערב ויהי בקר</span>.</span> <a class="backref" href="#ref33" title="Return to text">&#x21A9;</a></li>
+<li id="fn34"><span class="short"><em>Igeres HaShabbos</em>, 14 Teves 4919 (winter 1158).</span> <span class="expanded">The date and narrative as the lecturer gave them (he first said 1164, then corrected himself to 1158); the text is <strong>not on Sefaria</strong>. Whether the commentary that provoked it was the Rashbam's is debated by historians, since the Ibn Ezra does not name its author; the lecturer, following the received account, identified it as the Rashbam's.</span> <a class="backref" href="#ref34" title="Return to text">&#x21A9;</a></li>
+<li id="fn35"><span class="short">Or HaChaim, Vayikra 19:3; Chida, <em>Shem HaGedolim</em>.</span> <span class="expanded">Or HaChaim <strong>verified</strong> (Sefaria): <span class="heb-inline">מעשה שבימי רבי אברהם אבן עזרא עמד טועה אחד</span> &hellip; <span class="heb-inline">כי יום שבת יקדים בו היום ואחר כך הלילה</span> &hellip; (<span class="heb-inline">אגרת שבת</span>). Shem HaGedolim <strong>not checked</strong>. The rule <span class="heb-inline">חלל עליו שבת אחת כדי שישמור שבתות הרבה</span> is the Gemara's in the context of saving life; its use here is the Ibn Ezra's reflection as the lecturer reported it.</span> <a class="backref" href="#ref35" title="Return to text">&#x21A9;</a></li>
+<li id="fn36"><span class="short">Shabbos 118b.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): R' Yochanan in the name of R' Shimon bar Yochai, <span class="heb-inline">אלמלי משמרין ישראל שתי שבתות כהלכתן מיד נגאלים</span>. The lecturer added that Israel kept one and the <em>mekoshesh</em> broke the second; the Gemara there (Rav) says the <em>first</em> Sabbath was broken, by those who went out to gather the manna (Shemos 16:27).</span> <a class="backref" href="#ref36" title="Return to text">&#x21A9;</a></li>
+<li id="fn37"><span class="short">Mishnah Berurah, introduction to vol. 3 (Hilchos Shabbos).</span> <span class="expanded">The lecturer's report of the Chafetz Chaim quoting R' Yonasan Eybeschutz; <strong>not checked</strong> (not on Sefaria).</span> <a class="backref" href="#ref37" title="Return to text">&#x21A9;</a></li>
+<li id="fn38"><span class="short">Bach, Orach Chayim 267.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">ואין לומר כי אל שומרנו וכו׳ ושמור צאתנו ובואנו</span>; on the Levush, <span class="heb-inline">ואין דעתי הענייה כמוני נוחה מדבריו</span>; <span class="heb-inline">הגיע אלינו מהש״צ שאינם מהוגנים</span>; <span class="heb-inline">ויד העשירים תקפה על חכמי הדור גם בזה</span>; <span class="heb-inline">הגון הוא לחזור המנהג על כנו הראשון</span>. The Bach's communities are as the lecturer gave them; <strong>not checked</strong>.</span> <a class="backref" href="#ref38" title="Return to text">&#x21A9;</a></li>
+<li id="fn39"><span class="short">Taz, Orach Chayim 267.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">ומן התימה על מנהגנו שאומרים ושמור צאתנו וכו׳ הפך הדין</span>; on the Levush, <span class="heb-inline">ואין זה מספיק</span>; <span class="heb-inline">שאם ישמרו את השבת השבת ישמור אותם</span>, hence <span class="heb-inline">צריכין אנו להתפלל על השמירה</span>; <span class="heb-inline">אין לחתום כן אלא יחתום בפורס סוכת</span>. <strong>Corrected</strong>: the weekly write-up had the Taz distinguishing praise (permitted) from petition (forbidden), which the text does not say; the Taz does not name the Bach here. The lecturer did not reach the Taz in this discourse.</span> <a class="backref" href="#ref39" title="Return to text">&#x21A9;</a></li>
+</ol>
+</section>
+
+<section class="mareh openq">
+<h2>Editorial Notes &nbsp;&middot;&nbsp; Open Questions</h2>
+<ol>
+<li>Where in the Abudraham are the reading of <span class="heb-inline">ותקננו בעצה טובה</span>, the version <span class="heb-inline">השכיבנו אבינו</span>, and the link of <span class="heb-inline">סוכת שלומך</span> to redemption (notes 3, 12, 17)? Where is the Avnei Nezer's vort (note 18)?</li>
+<li>Where is the Zohar that on Shabbos every Jew is protected as in the Beis HaMikdash, and which Geonim first changed the closing (note 21)?</li>
+<li>The lecturer's &ldquo;why the night&rdquo; may be compared with Berachos 9a, R' Elazar ben Azaryah and R' Akiva on whether the redemption was at night or by day; not discussed in the recording and not fetched.</li>
+<li>Which manuscript records the Ibn Ezra's death at seventy-five, and what is the source for his death in London (note 30)? Toledo or Tudela (note 26)?</li>
+<li>Did the lecturer mean Constantine, and which passages of Josephus (note 24)?</li>
+<li>What did the lecturer intend to bring from the Taz the following week (note 39)?</li>
+<li>The weekly write-up's colophon places the discourse &ldquo;in Miami&rdquo;; the recording does not say where it was given. To be confirmed.</li>
+</ol>
+</section>
+
+<footer>
+  Sefer Edition of Rabbi Ephrati&rsquo;s discourse on <em>Hashkiveinu</em> and the Friday-night evening prayer, 23 Iyar 5786. The text follows the primary bilingual transcript; it presents the lecturer&rsquo;s reports as reports, preserves the historical narrative of the Ibn Ezra and the Rashbam in full, and marks each source as verified, corrected, or not located.
+</footer>
+
+</body>
+</html>

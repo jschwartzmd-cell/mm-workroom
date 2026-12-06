@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>HaMaariv Aravim — A Machlokes in the House of the Rosh, the Rindfleisch Massacres, and Maariv as the Prayer of Emunah — Sefer Edition</title>
+<style>
+  :root{
+    --blue:#1e3a8a;
+    --blue-soft:#2c5282;
+    --gold:#b8860b;
+    --gold-soft:#d4a017;
+    --ink:#1a1a1a;
+    --paper:#fdfaf3;
+    --rule:#c9a227;
+  }
+  *{box-sizing:border-box}
+  body{
+    font-family:"Georgia","Iowan Old Style","Times New Roman",serif;
+    background:var(--paper);
+    color:var(--ink);
+    max-width:820px;
+    margin:40px auto;
+    padding:0 28px 60px 28px;
+    line-height:1.7;
+    font-size:17px;
+  }
+  header.title{
+    text-align:center;
+    border-top:3px double var(--gold);
+    border-bottom:3px double var(--gold);
+    padding:22px 10px;
+    margin-bottom:36px;
+    background:linear-gradient(180deg,rgba(184,134,11,0.05),rgba(30,58,138,0.05));
+  }
+  header.title h1{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:isolate;
+    text-align:center;
+    color:var(--blue);
+    font-size:30px;
+    line-height:1.35;
+    margin:0 0 8px 0;
+    font-weight:700;
+  }
+  header.title .english-title{
+    font-family:"Georgia","Times New Roman",serif;
+    color:var(--gold);
+    font-size:15px;
+    font-style:italic;
+    margin-top:4px;
+  }
+  header.title .sub{
+    color:var(--gold);
+    font-size:14px;
+    font-style:italic;
+    letter-spacing:0.5px;
+    margin-top:6px;
+  }
+  header.title .date{
+    margin-top:10px;
+    color:var(--blue-soft);
+    font-size:13px;
+  }
+  .dedication{
+    text-align:center;
+    font-style:italic;
+    color:var(--blue-soft);
+    font-size:15px;
+    margin-bottom:34px;
+    padding:10px 0;
+    border-bottom:1px solid var(--rule);
+  }
+  h2{
+    color:var(--blue);
+    font-size:22px;
+    margin-top:40px;
+    margin-bottom:6px;
+    padding-bottom:6px;
+    border-bottom:2px solid var(--gold);
+    font-variant:small-caps;
+    letter-spacing:0.4px;
+  }
+  h3{
+    color:var(--gold);
+    font-size:18px;
+    margin-top:26px;
+    margin-bottom:4px;
+    font-style:italic;
+  }
+  .lead{
+    font-style:italic;
+    color:#444;
+    border-left:3px solid var(--gold);
+    padding:4px 14px;
+    margin:18px 0 26px 0;
+    background:rgba(184,134,11,0.04);
+  }
+  .heb{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:isolate;
+    color:var(--blue);
+  }
+  .heb-inline{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:embed;
+  }
+  em.term{font-style:italic;color:#2a2a2a;}
+  blockquote{
+    border-left:4px solid var(--blue);
+    background:rgba(30,58,138,0.04);
+    margin:18px 0;
+    padding:10px 18px;
+    color:#222;
+  }
+  blockquote .heb{font-size:19px;line-height:1.9;}
+  blockquote .trans{margin-top:8px;font-style:italic;color:#444;}
+  blockquote .source{margin-top:6px;font-size:13.5px;color:var(--gold);font-style:normal;}
+  .pullquote{
+    border:1px solid var(--gold);
+    padding:14px 18px;
+    margin:18px 0;
+    background:rgba(184,134,11,0.06);
+    border-radius:4px;
+  }
+  ul,ol{margin:8px 0 14px 22px;}
+  li{margin:4px 0;}
+  .mareh{
+    margin-top:50px;
+    border-top:3px double var(--gold);
+    padding-top:18px;
+  }
+  .mareh h2{text-align:center;border-bottom:none;margin-top:0;}
+  .mareh ol{margin:0 0 0 24px;list-style:decimal;}
+  .mareh li{margin:12px 0;padding-left:4px;}
+  .mareh li .short{font-weight:600;color:var(--blue);}
+  .mareh li .expanded{color:#2a2a2a;}
+  .mareh li .backref{color:var(--gold);text-decoration:none;margin-left:6px;font-size:0.85em;}
+  .mareh li .backref:hover{text-decoration:underline;}
+  .footnote-ref{color:var(--gold);text-decoration:none;font-size:0.85em;vertical-align:super;}
+  .footnote-ref:hover{text-decoration:underline;}
+  .divider{text-align:center;color:var(--gold);margin:30px 0;letter-spacing:8px;}
+  footer{margin-top:50px;text-align:center;color:#666;font-size:13px;font-style:italic;}
+  @media print{
+    body{max-width:none;margin:0;padding:18mm;font-size:12pt;}
+    .mareh{page-break-before:always;}
+    a.footnote-ref{color:#000;}
+  }
+
+  table.syn{width:100%;border-collapse:collapse;font-size:14px;margin:18px 0}
+  table.syn th{background:var(--blue);color:#fff;padding:7px 8px;text-align:left;font-size:12.5px}
+  table.syn td{padding:7px 8px;border-bottom:1px solid #e4dcc8;vertical-align:top}
+  .callout{background:#fbf4dd;border:1px solid var(--gold-soft);border-radius:6px;padding:12px 18px;margin:22px 0}
+  .callout .label{display:block;font-variant:small-caps;letter-spacing:.12em;color:var(--gold);font-size:.85rem;margin-bottom:6px}
+  .openq ol{margin:0 0 0 24px}
+  .dedication{text-align:center;font-style:italic;color:var(--blue-soft);font-size:15px;margin-bottom:30px;padding:10px 0;border-bottom:1px solid var(--rule)}
+  .confirm{color:#8a1c1c;font-style:normal;font-size:.88em}
+  em.term{font-style:italic}
+  blockquote .heb strong{color:var(--gold)}
+</style></head>
+<body>
+
+<header class="title">
+  <h1 dir="rtl">המעריב ערבים: מחלוקת בבית הרא״ש, גזירות רינדפלייש, ותפילת ערבית כתפילת האמונה</h1>
+  <div class="english-title"><em>HaMaariv Aravim</em> &mdash; A Machlokes in the House of the Rosh, the Rindfleisch Massacres, and Maariv as the Prayer of Emunah</div>
+  <div class="sub">Studies in the Weekday <em class="term">Maariv</em> (<span class="heb-inline">תפילת ערבית</span>)</div>
+  <div class="date">9 Iyar 5786 &nbsp;&middot;&nbsp; Sefer Edition</div>
+</header>
+
+<p class="lead">The Sunday series, in the midst of the Shabbos prayers, had turned aside to the weekday evening service, which had never been studied in depth; having treated <em class="term">Vehu Rachum</em> (<span class="heb-inline">והוא רחום</span>) and <em class="term">Barchu</em> (<span class="heb-inline">ברכו</span>), it arrived at the first blessing before the evening <em class="term">Shema</em>, <em class="term">HaMaariv Aravim</em> (<span class="heb-inline">המעריב ערבים</span>). The discourse follows a single disputed sentence at the close of that blessing, <span class="heb-inline">אל חי וקיים תמיד ימלוך עלינו לעולם ועד</span>, from a dispute between the Rosh and his eldest son recorded by the Tur, through the history of that family &mdash; the imprisonment of the Maharam of Rothenburg, the Rindfleisch massacres of 1298, and the Rosh&rsquo;s flight from Ashkenaz to Toledo &mdash; to a question about the very nature of the evening prayer: why the prayer instituted by Yaakov Avinu, the chosen of the Patriarchs, was in its origin only optional. The answer, drawn from Rabbi Tzadok HaKohen of Lublin, is that the evening prayer is the prayer of <em class="term">emunah</em> (<span class="heb-inline">אמונה</span>), and that faith in the dark is not something that can be commanded; it must be acquired.</p>
+
+<h2>I. Two Blessings Before and Two After</h2>
+
+<p>The Mishnah in the first chapter of Berachos sets out the frame: <span class="heb-inline">בשחר מברך שתים לפניה ואחת לאחריה, ובערב מברך שתים לפניה ושתים לאחריה</span> &mdash; in the morning one blesses two blessings before the <em class="term">Shema</em> and one after it, and in the evening two before it and two after.<a class="footnote-ref" id="ref1" href="#fn1">[1]</a> The first of the two evening blessings before the <em class="term">Shema</em> is <span class="heb-inline">אשר בדברו מעריב ערבים, בחכמה פותח שערים</span>, &ldquo;who by His word brings on the evenings, with wisdom opens the gates.&rdquo; There is, in passing, another version of this blessing preserved among the Geonim; the version said today is the one that begins <span class="heb-inline">אשר בדברו מעריב ערבים</span>.</p>
+
+<h2>II. Day at Night, and Night by Day</h2>
+
+<p>The Gemara in Berachos asks a question that every attentive reader of the siddur must ask.<a class="footnote-ref" id="ref2" href="#fn2">[2]</a> Why does the morning blessing, which praises the Creator of light, say <span class="heb-inline">יוצר אור ובורא חושך</span>, &ldquo;who forms light and creates darkness&rdquo;? And why does the evening blessing, which concerns the coming of night, say <span class="heb-inline">בורא יום ולילה, גולל אור מפני חושך וחושך מפני אור</span>, &ldquo;who creates day and night, who rolls away light before darkness and darkness before light&rdquo;? The morning blessing ought to be about light alone, and the evening blessing about night alone; why is everything &mdash; day and night, light and darkness &mdash; mingled in both? The Gemara answers that when the Sages instituted the blessings that surround the <em class="term">Shema</em>, the <em class="term">Birchos Krias Shema</em> (<span class="heb-inline">ברכות קריאת שמע</span>), they ordained that one should mention <span class="heb-inline">מדת יום בלילה ומדת לילה ביום</span>, the attribute of day at night and the attribute of night by day.</p>
+
+<p>Why should this be so? The Talmidei Rabbeinu Yonah (<span class="heb-inline">תלמידי רבינו יונה</span>) &mdash; the work on Berachos written down by the disciples of Rabbeinu Yonah in his academy, which, whichever disciple held the pen, transmits their master&rsquo;s teaching &mdash; explain it by reference to the Gemara in Chullin.<a class="footnote-ref" id="ref3" href="#fn3">[3]</a> In antiquity the heretics, the <em class="term">minim</em> (<span class="heb-inline">מינים</span>) and <em class="term">apikorsim</em> (<span class="heb-inline">אפיקורסים</span>), claimed that there were two powers: one who created day and light, and another who created night and darkness. They even twisted the verse in Yeshayahu, <span class="heb-inline">יוצר אור ובורא חושך</span>, to mean that the One who forms light is not the One who creates darkness &mdash; <span class="heb-inline">עפרא לפומיה</span>, dust in the mouth of whoever would say it. In the Gemara in Chullin a heretic argues in just this way before Rebbi, from a verse in Amos: &ldquo;He who formed the mountains did not create the wind.&rdquo; Rebbi sends him to the end of the verse: <span class="heb-inline">ה׳ אלקי צבאות שמו</span> &mdash; one Creator of both.<a class="footnote-ref" id="ref4" href="#fn4">[4]</a></p>
+
+<p>To negate the opinion of the heretics, the Sages built the answer into the daily prayers. When a Jew praises the Creator of the morning, <span class="heb-inline">יוצר אור</span>, he does not forget that He is the same One who is <span class="heb-inline">בורא חושך</span>; and when at night he says <span class="heb-inline">גולל אור מפני חושך וחושך מפני אור</span>, he declares that the Holy One, blessed is He, is one, that the unity of the Creator, <em class="term">achdus haBorei</em> (<span class="heb-inline">אחדות הבורא</span>), is absolute, and that whether by day or by night it is the same God. It may be added that the words with which the heretic of Chullin was answered, <span class="heb-inline">ה׳ צבאות שמו</span>, are the very words that stand in the evening blessing just before the sentence whose place in it is the subject of this chapter.</p>
+
+<h2>III. The Reading of the Arizal</h2>
+
+<p>Almost everyone, the lecturer included, reads the opening of the blessing in one way: <span class="heb-inline">אשר בדברו מעריב ערבים, בחכמה פותח שערים, ובתבונה משנה עתים, ומחליף את הזמנים</span> &mdash; &ldquo;who by His word brings on the evenings; with wisdom He opens the gates [of heaven]; with understanding He changes the times.&rdquo; The Shaarei Teshuvah, in the laws of the evening prayer, quotes in the name of the Arizal (<span class="heb-inline">האריז״ל</span>) that the words are to be joined otherwise:</p>
+
+<blockquote><div class="heb" dir="rtl">אשר בדברו מעריב ערבים בחכמה, פותח שערים בתבונה, משנה עתים ומחליף את הזמנים</div><div class="trans">who by His word brings on the evenings with wisdom, opens the gates with understanding, changes the times and alternates the seasons.</div><div class="source">Shaarei Teshuvah, Orach Chayim 236:2, in the name of the Arizal</div></blockquote>
+
+<p>The whole is then a single description of the Holy One, blessed is He, changing the times. The Shaarei Teshuvah adds a clever turn of phrase: <span class="heb-inline">ובזה רבים שנו ומעריבים ערבים</span> &mdash; &ldquo;in this many err, and <em>mix up</em> the evenings,&rdquo; for the root <span class="heb-inline">ערב</span> also means to mingle; the lecturer gave it as <span class="heb-inline">רוב העולם מערבבים ערבים</span>.<a class="footnote-ref" id="ref5" href="#fn5">[5]</a> Yet the Shaarei Teshuvah himself records that he could not find the instruction in the writings of the Arizal, and that the <em class="term">Pri Etz Chaim</em> (<span class="heb-inline">פרי עץ חיים</span>) gives the order that is customarily said; and the whole Jewish people, and every printed siddur apart from the siddur of the Arizal, punctuate it in the familiar way. Whether the difference is a matter of grammar or of something more esoteric, the lecturer confessed that he did not fully appreciate it, and left it for another occasion.</p>
+
+<h2>IV. The House of the Rosh</h2>
+
+<p>At the close of the blessing one says: <span class="heb-inline">ומעביר יום ומביא לילה, ומבדיל בין יום ובין לילה, ה׳ צבאות שמו. אל חי וקיים תמיד ימלוך עלינו לעולם ועד. ברוך אתה ה׳ המעריב ערבים</span> &mdash; He removes the day and brings the night, and separates between day and night; the Lord of Hosts is His name. The living and enduring God shall always reign over us, forever and ever. Blessed are You, Hashem, who brings on the evenings. The Tur, in the laws of the evening prayer, records a dispute over the sentence <span class="heb-inline">אל חי וקיים</span> between his father and his brother.<a class="footnote-ref" id="ref6" href="#fn6">[6]</a> To appreciate it one must know who they were.</p>
+
+<p>The <em class="term">Arba&rsquo;ah Turim</em> (<span class="heb-inline">ארבעה טורים</span>) was written by Rabbeinu Yaakov, son of the Rosh (<span class="heb-inline">הרא״ש</span>). The Rosh, Rabbeinu Asher ben Yechiel, was among the greatest of the Rishonim. He had a number of sons, three of them famous. The eldest was named for the Rosh&rsquo;s own father: Rabbeinu Yechiel (<span class="heb-inline">רבינו יחיאל</span>), whom the Tur quotes often, and who, according to the lecturer, took over his father&rsquo;s academy in Toledo after the Rosh&rsquo;s passing.<a class="footnote-ref" id="ref7" href="#fn7">[7]</a> Though the more famous son is the younger, the Baal HaTurim, Rabbeinu Yechiel was the firstborn and a towering scholar.</p>
+
+<h3>A Father Who Stood for His Son</h3>
+
+<p>The Chida (<span class="heb-inline">החיד״א</span>), in the laws of honoring parents, raises a question. If a man&rsquo;s son is a great <em class="term">talmid chacham</em> (<span class="heb-inline">תלמיד חכם</span>), the son is obligated to honor his father; but because the son is a great scholar, the father is obligated to honor him. When the son enters the room, must the father rise? The question is rooted in the Gemara in Kiddushin, where Rabbi Yehoshua ben Levi says that he does not rise before his son on account of the son&rsquo;s Torah, since he is the father; and the halachah, as the Shulchan Aruch codifies it, is that where the father is the son&rsquo;s disciple each stands before the other, the Rema adding that the Maharam conducted himself so with his own father.<a class="footnote-ref" id="ref8" href="#fn8">[8]</a> It is for the Torah that one rises, not for the person. Those present at the discourse debated the source of the obligation: honoring parents is a commandment of the Torah, while the honor of scholars is derived from the extra word <span class="heb-inline">את</span> in <span class="heb-inline">את ה׳ אלקיך תירא</span>, <span class="heb-inline">לרבות תלמידי חכמים</span>,<a class="footnote-ref" id="ref9" href="#fn9">[9]</a> and from the Mishnah in Avos, <span class="heb-inline">מורא רבך כמורא שמים</span>. They asked, too, whether one stands for one&rsquo;s mother, or for an elderly woman under <span class="heb-inline">מפני שיבה תקום</span>, a question much discussed among the Acharonim, and recalled the Bartenura in Bikkurim, that all rose before those who brought their first fruits to the Temple because they were engaged in a mitzvah.</p>
+
+<p>The Chida, who often preserves traditions received from his teachers and theirs, records that when Rabbeinu Yechiel entered the room, the Rosh, the leader of the generation, rose to his full height to honor him.<a class="footnote-ref" id="ref10" href="#fn10">[10]</a> One may only imagine what the son felt. The lecturer blessed those present that they merit to stand for their own children, for every parent wishes for children and grandchildren greater than himself: <span class="heb-inline">אין אדם מתקנא בבנו</span>, a father is never jealous of his son. Would that we all had the predicament of not knowing whether to stand for our children or they for us.</p>
+
+<h2>V. The Rosh and the Maharam of Rothenburg</h2>
+
+<p>Before the dispute can be understood, the Rosh&rsquo;s place in Jewish history must be appreciated; for Jewish history, the lecturer insisted, is not told for its stories alone, but because it informs the halachah that grew out of it. The Rosh lived first in Ashkenaz, in Germany, and was the foremost disciple, <em class="term">talmid muvhak</em> (<span class="heb-inline">תלמיד מובהק</span>), of the Maharam of Rothenburg (<span class="heb-inline">מהר״ם מרוטנבורג</span>).</p>
+
+<p>In 1286 the Maharam was thrown into prison by Rudolf I, ruler of Germany. The Rosh, his most beloved and cherished disciple, set out to collect the ransom &mdash; twenty thousand francs, in the lecturer&rsquo;s telling &mdash; to fulfill the mitzvah of redeeming captives, <em class="term">pidyon shvuyim</em> (<span class="heb-inline">פדיון שבויים</span>).<a class="footnote-ref" id="ref11" href="#fn11">[11]</a> According to the well-known account, the Maharam forbade it. He relied on the Mishnah in Gittin, <span class="heb-inline">אין פודין את השבויים יותר מכדי דמיהן מפני תיקון העולם</span>: to pay such a sum would give the gentiles an incentive to go on seizing Jews and demanding ransom.<a class="footnote-ref" id="ref12" href="#fn12">[12]</a> It is a sad chapter that has repeated itself through Jewish history, and that the Jewish people lived through again in Gaza for some five or six hundred days &mdash; not for ransom there, but in the same pattern. The Rosh accepted the ruling: my master told me not to, and I cannot. The Maharshal (<span class="heb-inline">מהרש״ל</span>), in his <em class="term">Yam Shel Shlomo</em> (<span class="heb-inline">ים של שלמה</span>) on Gittin, disputes the account and says that it is not true.<a class="footnote-ref" id="ref13" href="#fn13">[13]</a> Whatever the details, the Maharam died in prison, in 1293.</p>
+
+<p>Recovering his body was a saga of its own. In the end a great sum had to be paid, and a wealthy Jew undertook to pay it on condition that he be buried beside the Maharam. Two years before this discourse, a group from the lecturer&rsquo;s own beis medrash visited the cemetery at Worms and saw the Maharam&rsquo;s grave, and beside it the grave of that householder &mdash; Alexander ben Shlomo Wimpfen, who redeemed the body in 1307<a class="footnote-ref" id="ref14" href="#fn14">[14]</a> &mdash; a man who chose to honor the Torah and the leader of his generation and to bring him to Jewish burial. It is among the most moving stories of the age of the Rishonim.</p>
+
+<h2>VI. The Rindfleisch Massacres</h2>
+
+<p>After the Maharam&rsquo;s death the Rosh became, as a matter of course, the leader of the generation and the chief rabbi of Germany. Then, in 1298, beginning on the seventh of Iyar &mdash; in the very days of the year in which this discourse was given, on the ninth of Iyar &mdash; there broke out in that region one of the most horrific persecutions in Jewish history, the Rindfleisch massacres.<a class="footnote-ref" id="ref15" href="#fn15">[15]</a> <em>Rindfleisch</em> means cattle meat in Yiddish and German. The gentile who began them, <span class="heb-inline">ימח שמו וזכרו</span>, bore that name, whether as his true name or as a byname; and true to his name, he slaughtered Jews like cattle. The prayer <span class="heb-inline">אב הרחמים</span>, said on Shabbos morning, stems in part from this catastrophe and in part from others like it.</p>
+
+<p>In those massacres, in the region where the Rosh lived, his closest friend, Rabbeinu Mordechai ben Hillel &mdash; the <em class="term">Mordechai</em> (<span class="heb-inline">מרדכי</span>) printed at the back of every Gemara, one of the great Rishonim &mdash; was killed together with his wife Zelda and their five children, <span class="heb-inline">ה׳ יקום דמם</span>. Between twenty and forty thousand Jews, by the lecturer&rsquo;s figures, were slaughtered, and one hundred and forty-six communities, in every village, town and city of the region, were wholly destroyed. Christians came to the synagogues and burned them, and burned the people inside alive. There are records of women and children leaping into the fires with song. And yet the Jewish people came through it, as it has come through everything; it is still here, thriving, still learning the Torah of the Maharam, the Torah of the Mordechai and the Torah of the Rosh. <span class="heb-inline">עם ישראל חי, נצח ישראל לא ישקר</span>.</p>
+
+<h2>VII. The Livelihood of the Rosh</h2>
+
+<p>As the most prominent rabbi of the region, the Rosh became a hunted man, pursued by the authorities. He had also been a wealthy man, and he lost a great deal. How is his livelihood known? Because the Rosh himself tells it. The Tur, in Yoreh De&rsquo;ah, in the laws of mourning, in a discussion of what may be done on Chol HaMoed when a loss would otherwise result, quotes his father: in Ashkenaz the God-fearing did not lend to gentiles at interest on Chol HaMoed, <span class="heb-inline">ואני התרתי בביתי להלוות לעכו״ם שרגילין תמיד להלוות בביתי, שאם לא ילוו להם ילכו לבתים אחרים</span> &mdash; &ldquo;but I permitted lending in my house to the gentiles who regularly borrowed there, for if they were not lent to, they would go to other houses.&rdquo;<a class="footnote-ref" id="ref16" href="#fn16">[16]</a> It was a <em class="term">davar ha&rsquo;aved</em> (<span class="heb-inline">דבר האבד</span>), a loss that cannot be recovered. So the leader of the generation sat in his home on Chol HaMoed, gentile customers coming and going all day, eating his festive meal, learning Torah, and lending at interest.</p>
+
+<p>In those days Christians were forbidden to lend at interest; moneylending was a Jewish livelihood, acknowledged by the Church, and the Rosh held an official licence to lend to gentiles at interest. It drew hostility, of course &mdash; though the same authorities that granted the permission would, time and again, void the loans outright, a pattern recurrent enough that whole books have been written about it. In the Rindfleisch years not only lives were taken; the entire Jewish economy of the region was destroyed. Jews have always known how to rebuild, but in that era the Rosh lost everything and found himself fleeing the authorities.</p>
+
+<h2>VIII. From Ashkenaz to Sefarad</h2>
+
+<p>The Rosh went first to France and then on to Spain.<a class="footnote-ref" id="ref17" href="#fn17">[17]</a> It was without precedent that the leader of the Jews of Ashkenaz should go to Sefarad. He did not become a Sefardi; he remained an Ashkenazi Jew. But he passed through Barcelona, where the Rashba (<span class="heb-inline">הרשב״א</span>) was the leader of the generation, and the Rashba, having met him, declared him one of the most remarkable scholars he had ever known, and told the Sefardic Jews &mdash; though Ashkenaz and Sefarad had little to do with one another &mdash; to receive him. The Sefardic community of Toledo, called <span class="heb-inline">טוליטולא</span> in the writings of the Rishonim, took the Rosh as its rabbi; it was, perhaps, the first and last time that the Sefardim took an Ashkenazi rabbi. And the Rosh became the leader of the generation for the Sefardim as well.</p>
+
+<p>Herein lies his significance. The Rosh carried with him everything he had learned in Ashkenaz &mdash; its teachings, its customs, its Torah &mdash; and in Sefarad he lived among the great Sefardic scholars, and he joined the two. There are different customs and different versions of the prayers, but the Rosh stands at a turning point in the development of halachah because he integrated both, taking from the Ashkenazim and joining to it what he learned later in life from the Sefardim. Hence the Tur, the foundation of the Shulchan Aruch, written by the son of the Rosh, who had learned from his father how to unite both worlds. That is the halachah of the Jewish people today. Sefardim and Ashkenazim are not as far apart as is supposed, and the Jewish people owes the Rosh a debt for bringing together two worlds that had stood apart.</p>
+
+<h2>IX. The Dispute over the Close of the Blessing</h2>
+
+<h3>The Objection of Rabbeinu Yechiel</h3>
+
+<p>Now the dispute can be appreciated. Rabbeinu Yechiel had been with his father in Ashkenaz and had gone with him to Sefarad. When he came to the synagogue in Sefarad, he found that the Sefardim did not say <span class="heb-inline">אל חי וקיים תמיד ימלוך עלינו לעולם ועד</span>; they went straight from <span class="heb-inline">ה׳ צבאות שמו</span> to <span class="heb-inline">ברוך אתה ה׳ המעריב ערבים</span>. In Ashkenaz, he remembered, the sentence had been said. And he said to his father: the Ashkenazim are mistaken; we should do as the Sefardim do. The Tur records his words: <span class="heb-inline">ויותר נכון נוסח ספרד, כי אין זה מעין חתימה סמוך לחתימה</span>.<a class="footnote-ref" id="ref18" href="#fn18">[18]</a></p>
+
+<p>His reason is a rule of the laws of blessings. A long blessing must close <span class="heb-inline">מעין חתימה סמוך לחתימתה</span>: the words immediately before <span class="heb-inline">ברוך אתה ה׳</span> must treat the same matter as the closing formula.<a class="footnote-ref" id="ref19" href="#fn19">[19]</a> What has <span class="heb-inline">אל חי וקיים תמיד ימלוך עלינו</span> to do with <span class="heb-inline">המעריב ערבים</span>? The blessing has just said that He separates between day and night; it should pass directly to the close, <span class="heb-inline">המעריב ערבים</span>. The Sefardim, said Rabbeinu Yechiel, are following the halachah.</p>
+
+<h3>The Defense of the Rosh</h3>
+
+<p>Here is the beauty of the matter. The Rosh, though he now prayed in the Sefardic manner in Toledo, undertook to defend the Ashkenazic version &mdash; the version said to this day, even by those who pray <em class="term">Nusach Sefard</em>. Why make so much of a single sentence? Because the question is whether it belongs to the essence of the blessing. For Rabbeinu Yechiel it does not, and therefore the Sefardim are right. For the Rosh it does, and his defense sheds light on the essence of the evening prayer itself.</p>
+
+<p>The Tur preserves the Rosh&rsquo;s words: we pray <span class="heb-inline">ה׳ ימלוך לעולם ועד</span>, and that the verse <span class="heb-inline">והיה לעת ערב יהיה אור</span>, &ldquo;and it shall come to pass that at evening time there shall be light,&rdquo; be fulfilled; and so the sentence is, in some measure, <span class="heb-inline">מעין חתימה</span> after all.<a class="footnote-ref" id="ref20" href="#fn20">[20]</a> The verse is from the closing prophecy of Zechariah, the chapter of the End of Days, in which <span class="heb-inline">והיה ה׳ למלך על כל הארץ</span>. The lecturer unfolded it so. When one says <span class="heb-inline">המעריב ערבים</span>, one declares that the Holy One, blessed is He, who is our King by day, is the same King by night. But there is a deeper meaning. Day is the time of redemption, <em class="term">geulah</em> (<span class="heb-inline">גאולה</span>); night is the time of exile and darkness, <em class="term">galus</em> (<span class="heb-inline">גלות</span>). Every night is, in its way, an aspect of exile. As day passes into night, a Jew asks that the God who was with him by day and gave him <em class="term">chesed</em> (<span class="heb-inline">חסד</span>) &mdash; for <em class="term">chesed</em> is like the day &mdash; should remain his King as night comes on: <span class="heb-inline">תמיד ימלוך עלינו לעולם ועד</span>. It is one matter with <span class="heb-inline">המעריב ערבים</span>.</p>
+
+<p>If a Jew has the proper intention at Maariv when he says these words, he is asking: You gave kindness through the day; there was sunlight, the birds sang, the world was alive. Now it is quiet; now there is gloom and darkness. But we ask that You reign over us always, even into the night. That is the essence of the blessing, and with it one may close <span class="heb-inline">המעריב ערבים</span>: that even at evening, <span class="heb-inline">תמיד ימלוך עלינו</span>. It is a beautiful explanation with which the Rosh defended the version of Ashkenaz.</p>
+
+<h2>X. Why Was Yaakov&rsquo;s Prayer Optional?</h2>
+
+<p>The Bach (<span class="heb-inline">הב״ח</span>) adds that this is the very essence of Maariv.<a class="footnote-ref" id="ref21" href="#fn21">[21]</a> Who instituted the evening prayer? Yaakov Avinu, as the Gemara derives from <span class="heb-inline">ויפגע במקום</span>.<a class="footnote-ref" id="ref22" href="#fn22">[22]</a> The Gemara teaches that Shacharis and Mincha are obligatory, while the evening prayer is <em class="term">tefillas reshus</em> (<span class="heb-inline">תפילת רשות</span>), optional.<a class="footnote-ref" id="ref23" href="#fn23">[23]</a> Everyone asks: optional? Yaakov Avinu was <span class="heb-inline">בחיר שבאבות</span>, the chosen of the Patriarchs. His likeness is engraved on the Throne of Glory.<a class="footnote-ref" id="ref24" href="#fn24">[24]</a> The prophet Yechezkel sees four faces on the Chariot, the <em class="term">Merkavah</em> (<span class="heb-inline">מרכבה</span>) &mdash; ox, eagle, lion and man &mdash; and whose is the face of man? The Zohar says it is Yaakov Avinu. He merited this beyond Avraham, who fathered Yishmael, and beyond Yitzchak, who fathered Esav; Yaakov&rsquo;s bed was whole, <span class="heb-inline">מטתו שלמה</span>, the twelve tribes of God. Yaakov was the greatest of the righteous, the ideal man; that is why his image is engraved upon the Chariot. Why, then, should the prayer he instituted be optional?</p>
+
+<p>It must be said clearly that today the evening prayer is not optional. The whole Jewish people accepted it upon itself as an obligation, as the Shulchan Aruch records, and as was explained when the study of Maariv began; there are very few practical differences in halachah that remain, and these will be discussed in their place. The question concerns its origin. The plain answer, given some weeks earlier, lies in the offerings: the only offerings burned at night were the remnants of those not completed by day, so that sometimes there were offerings at night and sometimes there were not; hence the prayer that corresponds to them is optional. Rabbi Tzadok HaKohen (<span class="heb-inline">רבי צדוק הכהן</span>) gives another answer &mdash; others say the same, but none so beautifully.<a class="footnote-ref" id="ref25" href="#fn25">[25]</a></p>
+
+<h2>XI. Fourteen Years in the House of Shem and Ever</h2>
+
+<p>Picture Yaakov Avinu. <span class="heb-inline">ויצא יעקב מבאר שבע וילך חרנה</span>: he leaves his parents. But first he turns aside, for fourteen years, to the academy of Shem and Ever.<a class="footnote-ref" id="ref26" href="#fn26">[26]</a> Shem was a son of Noach &mdash; it is from his name that the descendants of Shem are called Semites &mdash; and Ever was his great-grandson; whether or not they taught together, they lived at the same time, for in those generations men lived long. What was learned in the academy of Shem and Ever? Not Bava Kamma with Tosafos; there was no Torah yet. In the house of Avraham, Yitzchak and Yaakov, the Gemara teaches, the Patriarchs kept the whole Torah before it was given, even the rabbinic <em class="term">eruv tavshilin</em> (<span class="heb-inline">עירובי תבשילין</span>);<a class="footnote-ref" id="ref27" href="#fn27">[27]</a> they had some revelation of what the Torah would be, and one may well believe that Avraham Avinu ate matzah and blew the shofar. But Shem and Ever were <em class="term">Bnei Noach</em> (<span class="heb-inline">בני נח</span>). What did they teach? The seven commandments of the sons of Noach &mdash; and the Gemara&rsquo;s whole treatment of those is some three folios of Sanhedrin, at the folio numbered, fittingly, <span class="heb-inline">נ״ח</span>.<a class="footnote-ref" id="ref28" href="#fn28">[28]</a> Fourteen years on that? It must be that the academies of those days were not like ours, given to the technicalities of halachah; they were spiritual centers, places of meditation and contemplation of existence, places of the spirit.</p>
+
+<p>Still everyone asks: Yaakov had learned with Avraham Avinu until he was fifteen, and with Yitzchak his father. Imagine learning from Avraham and Yitzchak! What did he need from Shem and Ever? The well-known answer, which all the Acharonim give, is that Yaakov was going into exile, and the Torah of the house of Avraham and Yitzchak did not of itself provide the skills a Jew needs to survive in the world of exile. Avraham and Yitzchak had a community, a holy enclave amid the nations of their time; the Torah taught there was not a Torah one could carry into the darkness of exile. Shem and Ever were righteous and pious men who lived among the nations without such an enclave. From them Yaakov learned the Torah of exile.</p>
+
+<div class="callout"><span class="label">A word on the yeshivos</span>The lesson holds today. What is taught in yeshiva does not always give young men the skills they need. If a yeshiva knows that half or more of its students will go out into the world, into corporate America, it must teach them more than a Tosafos in Bava Kamma: it must teach Jewish children to value their identity, their faith and their Torah, so as not to be swayed by the gentile world and not to give it all up when they go out. The lecturer had friends who were among the finest young men in yeshiva and who, as soon as they went out and made some money, lost everything &mdash; not, Heaven forbid, that one should not work for a livelihood. The world is not ownerless. <em>Yiddishkeit</em> exists on Fifth Avenue too, and must be maintained and sustained there.</div>
+
+<h2>XII. The Ladder and the Four Kingdoms</h2>
+
+<p>Yaakov reaches Charan and realizes that he has passed the place where his fathers prayed, Mount Moriah, where his father was bound as an offering: how could he not have prayed there? He turns back, and the Holy One, blessed is He, shortens the way: Mount Moriah is brought to him, to Beis El, to Luz.<a class="footnote-ref" id="ref29" href="#fn29">[29]</a> He lies down and dreams of the angels ascending and descending, and there, for the first time, the evening prayer is prayed. Rashi explains the angels as those of the Land of Israel ascending and those of outside the Land descending. But the Midrash tells more.<a class="footnote-ref" id="ref30" href="#fn30">[30]</a></p>
+
+<p>Yaakov had a prophetic vision of the four exiles of Jewish history: Babylon, Persia and Media, Greece, and Edom &mdash; which is Rome, the West, the exile still being lived. He saw the guardian angel of Babylon climb seventy rungs and come down: seventy years, and the exile ends. My children will come through the exile of Babylon. He saw the angel of Media climb fifty-two rungs and come down: the years of Persia and Achashverosh. He saw the angel of Greece climb &mdash; one hundred and eighty rungs, in the Midrash, the era of Chanukah &mdash; and come down. Then he saw the angel of Edom, representing his brother Esav, the greatest persecutor, from whom came Rome and Edom and nearly all the hatred of Israel the world has known apart from Yishmael, climbing and climbing, and not coming down; and, says the Midrash, he did not know how many rungs. Yaakov fell into despair, <em class="term">yeush</em> (<span class="heb-inline">יאוש</span>). What will become of me, of my descendants? We will come through this exile and that one, but at the last?</p>
+
+<p>Then the Holy One, blessed is He, said to him: <span class="heb-inline">הנה אנכי עמך ושמרתיך בכל אשר תלך</span>, &ldquo;Behold, I am with you and will guard you wherever you go.&rdquo; He was not speaking to Yaakov alone. Every Jew is Yaakov in that vision, and to every Jew the promise is given: even in the deepest exile, in the darkest time, I am with you, and you will come through, <span class="heb-inline">והיה זרעך כעפר הארץ</span>; the Jewish people will live. Yaakov awoke and said <span class="heb-inline">מה נורא המקום הזה</span>. That is the evening prayer.</p>
+
+<h2>XIII. Three Prayers, Three Hours of the Soul</h2>
+
+<p>Maariv is the prayer of faith. The morning prayer is the prayer of awakening: joy, gratitude, hope. <span class="heb-inline">מודה אני לפניך</span>; <span class="heb-inline">חדשים לבקרים רבה אמונתך</span>. Even one who went to sleep in sorrow wakes to a new day; the birds sing, the sun has risen, there is new hope that today will be better. Mincha, the prayer of Yitzchak Avinu, is the prayer of the hour when the sun slowly sinks toward the horizon and one wishes to hold on to its last rays: Master of the world, I feel it slipping away; be with me.</p>
+
+<p>Maariv is when it is dark, when there is nothing to be seen. One is Yaakov without money and without family, not knowing whether he will see his parents again &mdash; he was granted to see Yitzchak, but not Rivkah, who died before he returned. One is Yaakov pursued by Eliphaz, going out into the wide world, to the house of Lavan, the most depraved place on earth in its time, a fraud among frauds, a poisoned environment. What will be? And Yaakov prays Maariv, because Maariv is the prayer of faith: just as there was day, so now, in the night, when there is no hope and nothing to be seen, the Holy One, blessed is He, is with me. I do not see it, I do not know it, but I have the conviction of a man of faith that He is with me.</p>
+
+<p>The evening prayer, says Rabbi Tzadok HaKohen, is the prayer of <em class="term">emunah</em>, and therefore one must aspire to acquire it; it does not come naturally. Every child in cheder understands the morning: a new day, thank God. Every adult feels Mincha: the day is slipping away. But night has been lost to us. Electricity has erased the passage from day to night. Once, night was a time of stillness; everything shut down. Now night is when one goes out on the town. The words <span class="heb-inline">גולל אור מפני חושך</span> no longer describe anything we feel; night is like day and day like night. One must imagine oneself in the country, upstate, where night is truly night and there is no light in the sky but the stars. Then one feels the night, a different mode of existence. That is what Yaakov felt.</p>
+
+<p>And Yaakov said: I will pray Maariv. But it is not simple. It is not simple to acquire faith like that. Therefore it was not made an obligation; it was not built into the mandatory part of the liturgy, because not everyone understands it. One must acquire a taste for faith. The Gemara says that whoever did not say <span class="heb-inline">אמת ואמונה</span> at night has not fulfilled his obligation, from the verse <span class="heb-inline">להגיד בבקר חסדך ואמונתך בלילות</span>, &ldquo;to tell of Your kindness in the morning and Your faithfulness in the nights.&rdquo;<a class="footnote-ref" id="ref31" href="#fn31">[31]</a> Night belongs to faith, and faith cannot be commanded. Let no one think faith is easy. The Brisker Rav is reported to have said: faith is easy when one has a million dollars in the bank; when one has nothing, there real faith begins.<a class="footnote-ref" id="ref32" href="#fn32">[32]</a> Let no one say: Shacharis is Avraham&rsquo;s, Mincha is Yitzchak&rsquo;s, and Maariv I can manage. It is not simple. It was optional, not obligatory; today the Jewish people holds it as an obligation, but it must still be acquired.</p>
+
+<h2>XIV. The Return to the Blessing</h2>
+
+<p>Now it is understood why the Rosh defended the version of Ashkenaz. Once it is seen that faith in the night is the essence of the evening prayer, the sentence <span class="heb-inline">אל חי וקיים תמיד ימלוך עלינו לעולם ועד</span> is no interruption; it is the heart of the blessing. By day He was our King; <span class="heb-inline">במעריב ערבים</span>, at nightfall, He is our King as well, and He will save us. That is why after the <em class="term">Shema</em> at night one says <span class="heb-inline">אמת ואמונה</span>, which is faith. In the morning it is <span class="heb-inline">יוצר</span>: the concrete, the seen. At night it is <span class="heb-inline">אמונה</span>. One must know how to have faith.</p>
+
+<p>May the Holy One, blessed is He, help us to pray Maariv with the proper intention, to possess the beautiful trait of faith, and to merit a week full of success, blessing and salvation. Amen.</p>
+
+<div class="divider">&middot; &middot; &middot;</div>
+
+<table class="syn">
+<tr><th>In the blessing</th><th>What the discourse finds in it</th></tr>
+<tr><td><span class="heb-inline">גולל אור מפני חושך וחושך מפני אור</span></td><td>Day mentioned at night and night by day (Berachos 11b): one Creator of both, against the dualists (Talmidei Rabbeinu Yonah; Chullin 87a)</td></tr>
+<tr><td><span class="heb-inline">מעריב ערבים בחכמה, פותח שערים בתבונה</span></td><td>The Arizal&rsquo;s reading (Shaarei Teshuvah 236:2); the siddurim keep the familiar division</td></tr>
+<tr><td><span class="heb-inline">אל חי וקיים תמיד ימלוך עלינו לעולם ועד</span></td><td>Omitted in Sefarad; Rabbeinu Yechiel: not <span class="heb-inline">מעין חתימה</span>; the Rosh: a prayer that He reign into the night, <span class="heb-inline">והיה לעת ערב יהיה אור</span></td></tr>
+<tr><td>Maariv as <span class="heb-inline">רשות</span></td><td>No offering of its own by night; the prayer of faith, which must be acquired (Rabbi Tzadok HaKohen)</td></tr>
+<tr><td><span class="heb-inline">אמת ואמונה</span></td><td><span class="heb-inline">ואמונתך בלילות</span>: the morning is concrete, the night is faith</td></tr>
+</table>
+
+<section class="mareh">
+<h2>Mareh Mekomos &nbsp;&middot;&nbsp; <span class="heb-inline">מראה מקומות</span></h2>
+<p>Each note states whether the source was verified against Sefaria, not located, or is the lecturer&rsquo;s own report.</p>
+<ol>
+<li id="fn1"><span class="short">Mishnah Berachos 1:4.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): in the morning two blessings before the <em>Shema</em> and one after; in the evening two before and two after (<span class="heb-inline">אמת ואמונה</span> and <span class="heb-inline">השכיבנו</span>).</span> <a class="backref" href="#ref1" title="Return to text">&#x21A9;</a></li>
+<li id="fn2"><span class="short">Berachos 11b.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): the Gemara opens with <span class="heb-inline">יוצר אור ובורא חושך</span> (Yeshayahu 45:7), and Rava explains <span class="heb-inline">גולל אור מפני חושך</span> at night <span class="heb-inline">כדי להזכיר מדת יום בלילה ומדת לילה ביום</span>. The machine summary had 15a; the lecturer said 11.</span> <a class="backref" href="#ref2" title="Return to text">&#x21A9;</a></li>
+<li id="fn3"><span class="short">Talmidei Rabbeinu Yonah on Berachos (on the Rif).</span> <span class="expanded">The lecturer&rsquo;s report of their explanation. <strong>Not located</strong>: the Sefaria text could not be retrieved.</span> <a class="backref" href="#ref3" title="Return to text">&#x21A9;</a></li>
+<li id="fn4"><span class="short">Chullin 87a.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): a heretic tells Rebbi, &ldquo;He who formed the mountains did not create the wind,&rdquo; citing Amos 4:13; Rebbi answers from the end of the verse, <span class="heb-inline">ה׳ אלקי צבאות שמו</span>. The lecturer named the verse in Yeshayahu as the heretics&rsquo; proof; in this passage the verse is from Amos.</span> <a class="backref" href="#ref4" title="Return to text">&#x21A9;</a></li>
+<li id="fn5"><span class="short">Shaarei Teshuvah, Orach Chayim 236:2.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">מעריב ערבים בחכמה פותח שערים בתבונה ובזה רבים שנו ומעריבים ערבים</span>, quoted from an earlier work in the name of the Arizal; the Shaarei Teshuvah could not find it in the Arizal&rsquo;s writings, notes that the <em>Pri Etz Chaim</em> gives the customary order, and leaves it <span class="heb-inline">צ״ע</span>. The lecturer&rsquo;s <span class="heb-inline">מערבבים</span> glosses the pun. The author, Rabbi Chaim Mordechai Margaliyos (d. 1818), was the brother of Rabbi Ephraim Zalman Margaliyos.</span> <a class="backref" href="#ref5" title="Return to text">&#x21A9;</a></li>
+<li id="fn6"><span class="short">Tur, Orach Chayim 236.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">ונוסח אשכנז ומבדיל בין יום ובין לילה ה׳ צבאות שמו אל חי וקיים תמיד ימלוך עלינו לעולם ועד</span>. The Tur, Rabbeinu Yaakov ben Asher, c. 1270&ndash;1340.</span> <a class="backref" href="#ref6" title="Return to text">&#x21A9;</a></li>
+<li id="fn7"><span class="short">Rabbeinu Yechiel ben HaRosh.</span> <span class="expanded">The lecturer&rsquo;s statement that he succeeded his father at the academy in Toledo. Biographical, <strong>not checked</strong>; the succession in Toledo is more often associated with his brother Rabbeinu Yehudah.</span> <a class="backref" href="#ref7" title="Return to text">&#x21A9;</a></li>
+<li id="fn8"><span class="short">Kiddushin 33b; Shulchan Aruch, Yoreh De&rsquo;ah 240:7 and Rema.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): Rabbi Yehoshua ben Levi does not rise before his son for the son&rsquo;s Torah, since he is the father; the Shulchan Aruch, <span class="heb-inline">אם האב תלמיד בנו, כל אחד עומד מפני חבירו</span>; the Rema closes <span class="heb-inline">וכן עשה מהר״ם עם אביו</span>. Those present cited Kiddushin 31a and &ldquo;the Maharam.&rdquo; The draft&rsquo;s Rambam, Hilchos Talmud Torah, was not in the discourse.</span> <a class="backref" href="#ref8" title="Return to text">&#x21A9;</a></li>
+<li id="fn9"><span class="short">Pesachim 22b; Avos 4:12.</span> <span class="expanded">The derivation <span class="heb-inline">את ה׳ אלקיך תירא לרבות תלמידי חכמים</span> is in Pesachim 22b (the participant said 53); <span class="heb-inline">ומורא רבך כמורא שמים</span>, Avos 4:12. <strong>Not checked</strong> on Sefaria in this pass; standard references.</span> <a class="backref" href="#ref9" title="Return to text">&#x21A9;</a></li>
+<li id="fn10"><span class="short">The Chida on the Rosh rising for Rabbeinu Yechiel.</span> <span class="expanded">The lecturer&rsquo;s report (&ldquo;the Chida brings a very interesting tradition&rdquo;). <strong>Not located.</strong></span> <a class="backref" href="#ref10" title="Return to text">&#x21A9;</a></li>
+<li id="fn11"><span class="short">The imprisonment of the Maharam (1286).</span> <span class="expanded">Historical. The lecturer gave the ransom as twenty thousand francs; the traditional accounts speak of a sum in marks. <strong>Not a Sefaria source.</strong></span> <a class="backref" href="#ref11" title="Return to text">&#x21A9;</a></li>
+<li id="fn12"><span class="short">Mishnah Gittin 4:6; Gittin 45a.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">אין פודין את השבויים יותר מכדי דמיהן מפני תיקון העולם</span>; the Gemara weighs whether the reason is the burden on the community or the incentive to kidnappers.</span> <a class="backref" href="#ref12" title="Return to text">&#x21A9;</a></li>
+<li id="fn13"><span class="short">Maharshal, <em>Yam Shel Shlomo</em> on Gittin.</span> <span class="expanded">The lecturer&rsquo;s report that the Maharshal disputes the account. <strong>Not located</strong>; the machine summary garbled it as &ldquo;the Maharash in Yom Tov Lipman.&rdquo;</span> <a class="backref" href="#ref13" title="Return to text">&#x21A9;</a></li>
+<li id="fn14"><span class="short">Alexander ben Shlomo Wimpfen.</span> <span class="expanded">Historical (the lecturer recalled the name as &ldquo;Wimpel&rdquo;): he redeemed the Maharam&rsquo;s body in 1307 and was buried beside him at Worms. The Maharam died in prison in 1293. <strong>Not a Sefaria source.</strong></span> <a class="backref" href="#ref14" title="Return to text">&#x21A9;</a></li>
+<li id="fn15"><span class="short">The Rindfleisch massacres, 1298.</span> <span class="expanded">Begun at R&ouml;ttingen in Franconia on 20 April 1298 (Julian), which is 7 Iyar 5058 (computed), as the lecturer said; the machine summary gave 22 Nissan. The lecturer&rsquo;s figures are 20,000&ndash;40,000 dead and 146 communities; modern estimates vary. Rabbeinu Mordechai ben Hillel was killed at Nuremberg. <strong>Not a Sefaria source.</strong></span> <a class="backref" href="#ref15" title="Return to text">&#x21A9;</a></li>
+<li id="fn16"><span class="short">Tur, Yoreh De&rsquo;ah 380.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): the Tur quotes the Rosh, <span class="heb-inline">ואני התרתי בביתי להלוות לעכו״ם שרגילין תמיד להלוות בביתי שאם לא ילוו להם ילכו לבתים אחרים</span>, in the context of a mourner&rsquo;s loss handled through others. The lecturer cited siman 380.</span> <a class="backref" href="#ref16" title="Return to text">&#x21A9;</a></li>
+<li id="fn17"><span class="short">The Rosh&rsquo;s journey to Toledo.</span> <span class="expanded">Historical. The Rosh left Germany in 1303, passing through Provence and Barcelona, and settled in Toledo by 1305; the departure is usually linked to fear of sharing the Maharam&rsquo;s fate. The lecturer connected it directly to the Rindfleisch years. <strong>Not a Sefaria source.</strong></span> <a class="backref" href="#ref17" title="Return to text">&#x21A9;</a></li>
+<li id="fn18"><span class="short">Tur, Orach Chayim 236.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">וכתב אחי ה״ר יחיאל ז״ל ויותר נכון נוסח ספרד כי אין זה מעין חתימה סמוך לחתימה</span>.</span> <a class="backref" href="#ref18" title="Return to text">&#x21A9;</a></li>
+<li id="fn19"><span class="short">Pesachim 104a.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): Shmuel, <span class="heb-inline">צריך שיאמר מעין חתימה סמוך לחתימתה</span>. The draft cited Berachos 49a, which treats related but different rules (sovereignty in a blessing; not closing with two themes).</span> <a class="backref" href="#ref19" title="Return to text">&#x21A9;</a></li>
+<li id="fn20"><span class="short">Tur, Orach Chayim 236; Zechariah 14:7, 9.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">וליישב המנהג היה אומר א״א ז״ל שאנו מתפללין ה׳ ימלוך לעולם ועד</span>, and that <span class="heb-inline">והיה לעת ערב יהיה אור</span> be fulfilled, so that it is <span class="heb-inline">קצת מעין חתימה</span>. The reading of night as exile and day as redemption is the lecturer&rsquo;s unfolding of the Rosh&rsquo;s words.</span> <a class="backref" href="#ref20" title="Return to text">&#x21A9;</a></li>
+<li id="fn21"><span class="short">Bach, Orach Chayim 236.</span> <span class="expanded">The lecturer&rsquo;s report. <strong>Not located</strong>: the Sefaria text could not be retrieved.</span> <a class="backref" href="#ref21" title="Return to text">&#x21A9;</a></li>
+<li id="fn22"><span class="short">Berachos 26b.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">יעקב תקן תפלת ערבית שנאמר ויפגע במקום</span> (Bereishis 28:11).</span> <a class="backref" href="#ref22" title="Return to text">&#x21A9;</a></li>
+<li id="fn23"><span class="short">Berachos 27b.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): Rabbi Yehoshua, the evening prayer is optional; Rabban Gamliel, obligatory; the halachah follows the view that it is optional. Its later acceptance as an obligation is recorded by the codifiers.</span> <a class="backref" href="#ref23" title="Return to text">&#x21A9;</a></li>
+<li id="fn24"><span class="short">Chullin 91b; Bereishis Rabbah 68:12; the Zohar.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): Chullin 91b, the angels gaze at the likeness of Yaakov engraved on the Throne of Glory; Bereishis Rabbah 68:12, &ldquo;whose likeness is etched on High.&rdquo; The Zohar&rsquo;s identification of the face of man in Yechezkel 1 with Yaakov is the lecturer&rsquo;s report; <strong>not located</strong>.</span> <a class="backref" href="#ref24" title="Return to text">&#x21A9;</a></li>
+<li id="fn25"><span class="short">Rabbi Tzadok HaKohen of Lublin (1823&ndash;1900).</span> <span class="expanded">The lecturer&rsquo;s attribution. <strong>Not located</strong> (<em>Pri Tzaddik</em>, Vayetzei 1, checked; not there).</span> <a class="backref" href="#ref25" title="Return to text">&#x21A9;</a></li>
+<li id="fn26"><span class="short">Megillah 17a.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): Yaakov was in the house of Ever fourteen years, hidden, before going to Lavan.</span> <a class="backref" href="#ref26" title="Return to text">&#x21A9;</a></li>
+<li id="fn27"><span class="short">Yoma 28b.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">קיים אברהם אבינו כל התורה כולה</span>, even <span class="heb-inline">עירובי תבשילין</span>. The lecturer said Eruvin 63.</span> <a class="backref" href="#ref27" title="Return to text">&#x21A9;</a></li>
+<li id="fn28"><span class="short">Sanhedrin 56a&ndash;59b.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): the discussion of the seven commandments of the sons of Noach begins at 56a. The lecturer&rsquo;s mnemonic: <span class="heb-inline">נח</span>, folio <span class="heb-inline">נ״ח</span>.</span> <a class="backref" href="#ref28" title="Return to text">&#x21A9;</a></li>
+<li id="fn29"><span class="short">Rashi, Bereishis 28:12 and 28:17; Chullin 91b.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): Rashi 28:17, Yaakov reached Charan, turned back on realizing he had passed the place where his fathers prayed, and Mount Moriah came to Beis El; Rashi 28:12, the angels of the Land ascending and those of outside descending (from Bereishis Rabbah 68:12); Chullin 91b, the land contracted for him.</span> <a class="backref" href="#ref29" title="Return to text">&#x21A9;</a></li>
+<li id="fn30"><span class="short">Vayikra Rabbah 29:2.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): the guardian angels of Babylon (70 rungs), Media (52), Greece (180), and Edom, &ldquo;and he did not know how many.&rdquo; The lecturer, from memory, gave Greece &ldquo;100, 101&rdquo;; the draft cited Bereishis Rabbah. Parallels in the Pesikta and Tanchuma not checked.</span> <a class="backref" href="#ref30" title="Return to text">&#x21A9;</a></li>
+<li id="fn31"><span class="short">Berachos 12a; Tehillim 92:3.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): whoever did not say <span class="heb-inline">אמת ויציב</span> in the morning and <span class="heb-inline">אמת ואמונה</span> at night has not fulfilled his obligation, from <span class="heb-inline">להגיד בבקר חסדך ואמונתך בלילות</span>.</span> <a class="backref" href="#ref31" title="Return to text">&#x21A9;</a></li>
+<li id="fn32"><span class="short">The Brisker Rav.</span> <span class="expanded">Oral tradition reported by the lecturer. <strong>Not located.</strong></span> <a class="backref" href="#ref32" title="Return to text">&#x21A9;</a></li>
+</ol>
+</section>
+
+<section class="mareh openq">
+<h2>Editorial Notes &nbsp;&middot;&nbsp; Open Questions</h2>
+<ol>
+<li>Where does the Chida record the tradition that the Rosh rose for Rabbeinu Yechiel (note 10)?</li>
+<li>Where does the Bach describe the Rosh&rsquo;s defense as the essence of Maariv, and where does Rabbi Tzadok HaKohen call the evening prayer the prayer of <em>emunah</em> that must be acquired (notes 21, 25)?</li>
+<li>Where in the <em>Yam Shel Shlomo</em> does the Maharshal dispute the account of the Maharam&rsquo;s refusal, and what precisely does he deny (note 13)? The lecturer said the fifth chapter, <em>HaNizakin</em>; the Mishnah on ransom is in the fourth.</li>
+<li>Which son succeeded the Rosh at the head of his academy in Toledo: Rabbeinu Yechiel, as the lecturer said, or Rabbeinu Yehudah, with whom the Toledo rabbinate is usually associated (note 7)?</li>
+<li>What is the Geonic version of <span class="heb-inline">המעריב ערבים</span> mentioned in passing (section I)?</li>
+<li>Where does the Zohar identify the face of man on the Chariot with Yaakov Avinu (note 24)?</li>
+<li>Where are the Talmidei Rabbeinu Yonah on the dualists (note 3)? The Sefaria text could not be retrieved.</li>
+<li>Does the Arizal&rsquo;s division of the opening words change their meaning, or only their cadence; and where is it in the Arizal&rsquo;s own siddur (note 5)?</li>
+</ol>
+</section>
+
+<footer>
+  Sefer Edition of Rabbi Ephrati&rsquo;s discourse on the blessing <em>HaMaariv Aravim</em>, 9 Iyar 5786 (26 April 2026). The edition follows the order of the discourse; it presents the lecturer&rsquo;s reports as reports, preserves the historical narrative of the Maharam, the Rindfleisch massacres and the Rosh in full, restores the asides of the live discussion, and marks each source as verified against Sefaria or not located.
+</footer>
+
+
+</body>
+</html>
