@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Hashkiveinu, Sukkas Shalom, and Yiru Eineinu — The Tzitzis of the Night, Reb Shlomo of Worms, and the Rashbash Between His Two Grandfathers — Sefer Edition</title>
+<style>
+  :root{
+    --blue:#1e3a8a;
+    --blue-soft:#2c5282;
+    --gold:#b8860b;
+    --gold-soft:#d4a017;
+    --ink:#1a1a1a;
+    --paper:#fdfaf3;
+    --rule:#c9a227;
+  }
+  *{box-sizing:border-box}
+  body{
+    font-family:"Georgia","Iowan Old Style","Times New Roman",serif;
+    background:var(--paper);
+    color:var(--ink);
+    max-width:820px;
+    margin:40px auto;
+    padding:0 28px 60px 28px;
+    line-height:1.7;
+    font-size:17px;
+  }
+  header.title{
+    text-align:center;
+    border-top:3px double var(--gold);
+    border-bottom:3px double var(--gold);
+    padding:22px 10px;
+    margin-bottom:36px;
+    background:linear-gradient(180deg,rgba(184,134,11,0.05),rgba(30,58,138,0.05));
+  }
+  header.title h1{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:isolate;
+    text-align:center;
+    color:var(--blue);
+    font-size:30px;
+    line-height:1.35;
+    margin:0 0 8px 0;
+    font-weight:700;
+  }
+  header.title .english-title{
+    font-family:"Georgia","Times New Roman",serif;
+    color:var(--gold);
+    font-size:15px;
+    font-style:italic;
+    margin-top:4px;
+  }
+  header.title .sub{
+    color:var(--gold);
+    font-size:14px;
+    font-style:italic;
+    letter-spacing:0.5px;
+    margin-top:6px;
+  }
+  header.title .date{
+    margin-top:10px;
+    color:var(--blue-soft);
+    font-size:13px;
+  }
+  .dedication{
+    text-align:center;
+    font-style:italic;
+    color:var(--blue-soft);
+    font-size:15px;
+    margin-bottom:34px;
+    padding:10px 0;
+    border-bottom:1px solid var(--rule);
+  }
+  h2{
+    color:var(--blue);
+    font-size:22px;
+    margin-top:40px;
+    margin-bottom:6px;
+    padding-bottom:6px;
+    border-bottom:2px solid var(--gold);
+    font-variant:small-caps;
+    letter-spacing:0.4px;
+  }
+  h3{
+    color:var(--gold);
+    font-size:18px;
+    margin-top:26px;
+    margin-bottom:4px;
+    font-style:italic;
+  }
+  .lead{
+    font-style:italic;
+    color:#444;
+    border-left:3px solid var(--gold);
+    padding:4px 14px;
+    margin:18px 0 26px 0;
+    background:rgba(184,134,11,0.04);
+  }
+  .heb{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:isolate;
+    color:var(--blue);
+  }
+  .heb-inline{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:embed;
+  }
+  em.term{font-style:italic;color:#2a2a2a;}
+  blockquote{
+    border-left:4px solid var(--blue);
+    background:rgba(30,58,138,0.04);
+    margin:18px 0;
+    padding:10px 18px;
+    color:#222;
+  }
+  blockquote .heb{font-size:19px;line-height:1.9;}
+  blockquote .trans{margin-top:8px;font-style:italic;color:#444;}
+  blockquote .source{margin-top:6px;font-size:13.5px;color:var(--gold);font-style:normal;}
+  .pullquote{
+    border:1px solid var(--gold);
+    padding:14px 18px;
+    margin:18px 0;
+    background:rgba(184,134,11,0.06);
+    border-radius:4px;
+  }
+  ul,ol{margin:8px 0 14px 22px;}
+  li{margin:4px 0;}
+  .mareh{
+    margin-top:50px;
+    border-top:3px double var(--gold);
+    padding-top:18px;
+  }
+  .mareh h2{text-align:center;border-bottom:none;margin-top:0;}
+  .mareh ol{margin:0 0 0 24px;list-style:decimal;}
+  .mareh li{margin:12px 0;padding-left:4px;}
+  .mareh li .short{font-weight:600;color:var(--blue);}
+  .mareh li .expanded{color:#2a2a2a;}
+  .mareh li .backref{color:var(--gold);text-decoration:none;margin-left:6px;font-size:0.85em;}
+  .mareh li .backref:hover{text-decoration:underline;}
+  .footnote-ref{color:var(--gold);text-decoration:none;font-size:0.85em;vertical-align:super;}
+  .footnote-ref:hover{text-decoration:underline;}
+  .divider{text-align:center;color:var(--gold);margin:30px 0;letter-spacing:8px;}
+  footer{margin-top:50px;text-align:center;color:#666;font-size:13px;font-style:italic;}
+  @media print{
+    body{max-width:none;margin:0;padding:18mm;font-size:12pt;}
+    .mareh{page-break-before:always;}
+    a.footnote-ref{color:#000;}
+  }
+
+  table.syn{width:100%;border-collapse:collapse;font-size:14px;margin:18px 0}
+  table.syn th{background:var(--blue);color:#fff;padding:7px 8px;text-align:left;font-size:12.5px}
+  table.syn td{padding:7px 8px;border-bottom:1px solid #e4dcc8;vertical-align:top}
+  .callout{background:#fbf4dd;border:1px solid var(--gold-soft);border-radius:6px;padding:12px 18px;margin:22px 0}
+  .callout .label{display:block;font-variant:small-caps;letter-spacing:.12em;color:var(--gold);font-size:.85rem;margin-bottom:6px}
+  .openq ol{margin:0 0 0 24px}
+  .dedication{text-align:center;font-style:italic;color:var(--blue-soft);font-size:15px;margin-bottom:30px;padding:10px 0;border-bottom:1px solid var(--rule)}
+  .confirm{color:#8a1c1c;font-style:normal;font-size:.88em}
+  em.term{font-style:italic}
+  blockquote .heb strong{color:var(--gold)}
+</style></head>
+<body>
+
+<header class="title">
+  <h1 dir="rtl">השכיבנו, סוכת שלום ויראו עינינו: ציצית של לילה, ר׳ שלמה מגרמייזא, והרשב״ש בין שני זקניו</h1>
+  <div class="english-title"><em>Hashkiveinu</em>, <em>Sukkas Shalom</em>, and <em>Yiru Eineinu</em> &mdash; The Tzitzis of the Night, Reb Shlomo of Worms, and the Rashbash Between His Two Grandfathers</div>
+  <div class="sub">Studies in the Weekday <em class="term">Maariv</em> (<span class="heb-inline">תפילת ערבית</span>)</div>
+  <div class="date">1 Sivan 5786 &nbsp;&middot;&nbsp; Sefer Edition</div>
+</header>
+
+<p class="dedication">The discourse was sponsored by Reb Shimshon Dovid and his rebbetzin Frish, <span class="heb-inline">לעילוי נשמת</span> his brother <span class="heb-inline">בנימין יוסף בן יעקב משה ע״ה</span>, and by Reb Yankie and his rebbetzin, <span class="heb-inline">לעילוי נשמת</span> his grandfather <span class="heb-inline">יעקב בן יוסף ע״ה</span>. It was delivered on Rosh Chodesh Sivan, 17 May 2026.</p>
+
+<p class="lead">On Friday night the closing of <em class="term">Hashkiveinu</em> no longer asks that Hashem guard His people; it speaks of a sukkah of peace spread over them, for Shabbos is itself the guardian. The discourse follows three threads from that change. If Shabbos guards, why does the Shabbos text still ask for guarding? What is the &ldquo;sukkah of peace&rdquo; that we ask for every weeknight? And what of the verses and blessing, <span class="heb-inline">ברוך ה׳ לעולם</span> and <span class="heb-inline">יראו עינינו</span>, which Jews outside the Land insert at the very seam between redemption and prayer, and which some of the greatest Rishonim would not say? The last question leads to two cousins, the Ramban and Rabbeinu Yonah, to their descendant the Rashbash in Algiers, and to the catastrophe of Spanish Jewry through which he lived.</p>
+
+<h2>I. If Shabbos Guards, Why Do We Ask?</h2>
+
+<p>On weekdays the blessing ends <span class="heb-inline">ברוך אתה ה׳ שומר עמו ישראל לעד</span>; on Shabbos it ends <span class="heb-inline">הפורס סוכת שלום עלינו ועל כל עמו ישראל ועל ירושלים</span>.<a class="footnote-ref" id="ref1" href="#fn1">[1]</a> The Rishonim explain that on Shabbos there is no need to ask for guarding (<em class="term">shemirah</em>, <span class="heb-inline">שמירה</span>), because the holy Shabbos is itself the guardian. Yet in the middle of the Shabbos blessing we still say <span class="heb-inline">כי אל שומרנו ומצילנו אתה</span>. If no guarding is needed, why ask?</p>
+
+<p>The Bach (<span class="heb-inline">ב״ח</span>), as discussed the previous week, lays the blame on the cantors: these words are not the true text, which on Shabbos asks for no guarding at all, but reached us <span class="heb-inline">מהש״צ שאינם מהוגנים</span>, from prayer-leaders who were not fit.<a class="footnote-ref" id="ref2" href="#fn2">[2]</a> Other Acharonim answer differently. If Shabbos were truly our guardian, they ask, why has the Messiah not come? The Gemara says, <span class="heb-inline">אלמלי משמרין ישראל שתי שבתות כהלכתן מיד נגאלים</span>, &ldquo;were Israel to keep two Sabbaths according to their laws, they would be redeemed at once.&rdquo;<a class="footnote-ref" id="ref3" href="#fn3">[3]</a> Shabbos guards those who guard it perfectly. Since we do not, we must still ask that it guard us.</p>
+
+<p>A participant raised the Friday-night <span class="heb-inline">מגן אבות</span>; the lecturer praised the question and deferred it to its place, after the Amidah of Friday night.</p>
+
+<h2>II. A Sukkah in Place of Tzitzis</h2>
+
+<p>Every night of the week, not only on Shabbos, we say <span class="heb-inline">ופרוש עלינו סוכת שלומך</span>, &ldquo;spread over us the sukkah of Your peace.&rdquo; What does it mean that the Holy One should spread His sukkah over us? The lecturer cited a reading he called wonderful, which he believed to be the Abudraham&rsquo;s.<a class="footnote-ref" id="ref4" href="#fn4">[4]</a> Night is not the time of tzitzis, <span class="heb-inline">לילה לאו זמן ציצית</span>: the verse <span class="heb-inline">וראיתם אותו</span> excludes a garment of the night.<a class="footnote-ref" id="ref5" href="#fn5">[5]</a> We wear tzitzis at night today, but in essence, by halachah, the night is not their time. And tzitzis are a great protection. As those who have learned the sugya in Menachos know, the very wearing of tzitzis saves a person from sin; the verse itself says so: <span class="heb-inline">וראיתם אותו וזכרתם את כל מצות ה׳ ועשיתם אתם ולא תתורו אחרי לבבכם ואחרי עיניכם</span>.<a class="footnote-ref" id="ref6" href="#fn6">[6]</a></p>
+
+<p>The lecturer turned this into advice. Summer is coming, and with it the difficulty of guarding the eyes (<em class="term">shemiras einayim</em>, <span class="heb-inline">שמירת עינים</span>). He offered what he called an easy <em class="term">segulah</em>, and said he was not joking: hold your tzitzis when you walk down Fifth Avenue, or wherever there may be difficulty. Respected, upright Jews (<span class="heb-inline">חשובע אידן, ערליכע אידן</span>) do this, because <span class="heb-inline">וראיתם וזכרתם ולא תתורו</span>.</p>
+
+<p>He alluded, reluctantly, to the story in Menachos of the man who was <span class="heb-inline">זהיר במצות ציצית</span> and who travelled far and paid much to sin, until at the decisive moment <span class="heb-inline">באו ארבע ציציותיו וטפחו לו על פניו</span>, his four tzitzis struck him across the face. He withdrew, and the woman, moved by what she had seen, later came to Rabbi Chiya to convert.<a class="footnote-ref" id="ref7" href="#fn7">[7]</a> (It was, he noted in answer to a question, a different man from Elazar ben Durdaya.)</p>
+
+<p>Tzitzis, then, are a surrounding light, an <em class="term">or makif</em> (<span class="heb-inline">אור מקיף</span>): the tallis covers the whole body. At night, when we do not have that protection, what will save us from the evil inclination? <span class="heb-inline">ופרוש עלינו סוכת שלומך</span>, a sukkah in place of the tzitzis. One who has this in mind at night gives the words a very great meaning. A participant added that one who wears tzitzis at night also has a measure of <span class="heb-inline">פריסת כנפים</span>, the spreading of wings.</p>
+
+<h2>III. Reb Shlomo of Worms</h2>
+
+<h3>A Rishon Killed in These Weeks</h3>
+
+<p>The lecturer counted it a privilege to repeat the words of a Rishon killed <span class="heb-inline">על קידוש השם</span> in these very weeks. For Hungarian Jewry, as one of the participants had remarked, the weeks of May and June are the hardest in the collective memory of the Holocaust; the lecturer&rsquo;s own great-grandfather, a distinguished rav killed in Auschwitz, has his yahrzeit on <span class="heb-inline">י״ב סיון</span>, and other families in the room keep theirs at the same season. The season was a hard one in early history too. In the spring of 1096 the crusading mobs struck the communities of the Rhine, and Rosh Chodesh Sivan saw one of the great massacres.<a class="footnote-ref" id="ref8" href="#fn8">[8]</a></p>
+
+<p>Among those killed was Reb Shlomo of Worms (<span class="heb-inline">ר׳ שלמה מגרמייזא</span>), whose death the lecturer placed, as he remembered it, on <span class="heb-inline">כ״ג אייר</span>. He was a contemporary and colleague of Rashi; the two learned together under Rabbi Yaakov bar Yakar, one of Rashi&rsquo;s teachers, whom Rashi quotes by name in the Talmud, four times by the lecturer&rsquo;s count. Reb Shlomo wrote a siddur, and he argued much with Rashi. Today Rashi is ours, and we forget that in his own day in France Rashi was a great innovator who made new enactments. Reb Shlomo was the more conservative: &ldquo;I have a tradition; I am a traditionalist; I go with the <em class="term">mesorah</em>.&rdquo; He wrote to Rashi and debated with him.</p>
+
+<p>Nor was he an ordinary man. He was chief rabbi of Worms, a mother-city in Israel and a centre of learning for Ashkenazic Jewry, and he was recognised by the government. The lecturer said that the German king, Heinrich III, gave him the official title &ldquo;bishop of the Jews&rdquo;; even the gentiles, he remarked, recognised so distinguished a rav.<a class="footnote-ref" id="ref9" href="#fn9">[9]</a></p>
+
+<h3>More Guarding on Shabbos</h3>
+
+<p>Against the accepted view, Reb Shlomo writes in his siddur that on Shabbos one needs <em>more</em> guarding, and that is why on Friday night we add not only <span class="heb-inline">ושמור צאתנו ובואנו</span> but the special words <span class="heb-inline">ופרוש עלינו סוכת רחמים וחיים ושלום</span>. His reason is a Gemara in <em>Arvei Pesachim</em>: one should not go out alone <span class="heb-inline">לא בלילי רביעיות ולא בלילי שבתות</span>, neither on the nights of Wednesday nor on the nights of Shabbos, <span class="heb-inline">מפני שאגרת בת מחלת</span> goes out then with her hosts of destroyers.<a class="footnote-ref" id="ref10" href="#fn10">[10]</a> Friday night therefore needs an added protection, and the blessing is lengthened. &ldquo;Can you imagine,&rdquo; the lecturer said, &ldquo;the reason we say this long blessing on Friday night is that there is a demon.&rdquo;</p>
+
+<p>Whether there are demons today he did not discuss. The Rambam did not believe in such things, and the Vilna Gaon famously writes of him that <span class="heb-inline">והוא נמשך אחר הפלוסופיא</span>, he was drawn after philosophy, for the Gemara is full of demons and charms.<a class="footnote-ref" id="ref11" href="#fn11">[11]</a> The lecturer added that he had recently read an essay arguing that the passage was forged by a disciple and is not the Gra&rsquo;s. Is a Jew to concern himself with such things? If he is interested, certainly; they are part of the Torah. Many pages of the Gemara speak of demons, and many things in prayer, as will be seen, are because of them. Asked why Wednesday night has no such addition, the lecturer admitted that he did not know.</p>
+
+<h2>IV. Before Us and Behind Us</h2>
+
+<p>Every night we say <span class="heb-inline">והסר שטן מלפנינו ומאחרינו</span>, &ldquo;remove the Satan from before us and from behind us.&rdquo; The holy Rebbe Reb Elimelech writes in <span class="heb-inline">נועם אלימלך</span><a class="footnote-ref" id="ref12" href="#fn12">[12]</a> what every Jew knows from experience. Before a mitzvah there is an evil inclination that says: do not do it, be lazy, it is not for you, it does not matter; it finds a heter; it has every kind of stratagem, <span class="heb-inline">כל מיני תחבולות</span>. (The word is from Mishlei, <span class="heb-inline">כי בתחבלות תעשה לך מלחמה</span>; the lecturer remarked that the Israeli intelligence service took that verse as its motto, &ldquo;at least they took a pasuk.&rdquo;)<a class="footnote-ref" id="ref13" href="#fn13">[13]</a></p>
+
+<p>And if the inclination fails, and the mitzvah is done? It does not say goodbye. It comes and says: &ldquo;Fortunate are you; you are the highest of the high; hold your nose in the air; the Holy One loves you now.&rdquo; That too is the Satan, and that is the trick. Before the mitzvah one needs a holy pride, <span class="heb-inline">גאוה דקדושה</span>: I can do it. After the mitzvah: I have done it, but I am only at the gates, at the beginning, and I have much more service of Hashem to do. <span class="heb-inline">והסר שטן מלפנינו</span>, before; <span class="heb-inline">ומאחרינו</span>, after.</p>
+
+<p>The Gemara says <span class="heb-inline">הוא שטן הוא יצר הרע הוא מלאך המות</span>, and the baraisa describes his work: <span class="heb-inline">יורד ומתעה ועולה ומרגיז</span>, he comes down and leads astray, goes up and provokes.<a class="footnote-ref" id="ref14" href="#fn14">[14]</a> He incites a man to sin, and runs at once to Heaven to accuse him. Therefore, before sleep, when the soul is about to ascend, we ask that the one who incited us through the day not be allowed to accuse us above. That, said the lecturer, is the plain meaning.</p>
+
+<h2>V. <span class="heb-inline">ברוך ה׳ לעולם</span> and <span class="heb-inline">יראו עינינו</span></h2>
+
+<p>The lecturer called this one of the most interesting, peculiar and controversial blessings in the prayer book. Jews outside the Land say, after <em class="term">Hashkiveinu</em> on weeknights, the verses <span class="heb-inline">ברוך ה׳ לעולם אמן ואמן</span> and <span class="heb-inline">יראו עינינו וישמח לבנו</span>, eighteen verses with eighteen Names of the Holy One, ending in a full blessing, <span class="heb-inline">ברוך אתה ה׳ המלך בכבודו תמיד ימלוך עלינו לעולם ועד ועל כל מעשיו</span>. &ldquo;We Americans,&rdquo; he said, &ldquo;have an extra two minutes of Maariv every night.&rdquo; Chabad does not say it; the Sefardim do not say it either; and Yeshivas Chaim Berlin, which understands itself to follow the Vilna Gaon, does not say it. (The same yeshiva, a participant noted, is known for selichos on Erev Rosh Hashanah that take twenty-five minutes rather than nearly two hours, and people come especially.)</p>
+
+<p>Why is it so controversial? First, the Sages of the Talmud did not write it. The rule is that a blessing the Sages did not institute is not said, and the exceptions are very few. It was composed either at the very beginning of the Geonim or at the end of the Savoraim, the <span class="heb-inline">רבנן סבוראי</span> who came after the <em class="term">Amoraim</em>; either way after the sealing of the Talmud, <span class="heb-inline">חתימת התלמוד</span>. Who gave them the right? The Tur records Rav Natronai Gaon that by the words of the Sages there are only two blessings before and two after, and that later authorities added the verses, the blessing and the Kaddish.<a class="footnote-ref" id="ref15" href="#fn15">[15]</a> In the Land of Israel no synagogue says it; the enactment came from Babylonia, where the Savoraim and Geonim lived, and the Land never accepted it.</p>
+
+<p>Second, it is an interruption (<em class="term">hefsek</em>, <span class="heb-inline">הפסק</span>). As the previous discourses showed, one must join redemption to prayer, and the Gemara struggles to find a reason for <em class="term">Hashkiveinu</em> itself: it is an extended redemption, <span class="heb-inline">גאולה אריכתא</span>.<a class="footnote-ref" id="ref16" href="#fn16">[16]</a> But now come eighteen verses and a blessing. &ldquo;It&rsquo;s a hefsek, it&rsquo;s a hefsek, it&rsquo;s a big problem, and that&rsquo;s why many Rishonim say not to say it.&rdquo; The prayer book in common use, the lecturer said, records only that some say it outside the Land and not within it; there is far more depth to the dispute than that.</p>
+
+<h2>VI. Two Cousins</h2>
+
+<p>There were two first cousins among the Rishonim who are our heroes, the holy Ramban and Rabbeinu Yonah. As the lecturer gave it, the Ramban&rsquo;s mother&rsquo;s brother was Rabbeinu Yonah&rsquo;s father. The Ramban was in Spain; Rabbeinu Yonah, in the lecturer&rsquo;s words, &ldquo;was in France&rdquo;: he studied there under the Tosafists before his work in Catalonia and Castile. They wrote to each other and agreed on much, but disputed much as well, above all the writings of the Rambam. In that generation the Rambam was not accepted by much of Klal Yisrael; his books were attacked and later burned, the <em>Moreh Nevuchim</em> rejected by many. The chief opponent of their spread was Rabbeinu Yonah&rsquo;s teacher, Rabbi Shlomo min HaHar of Montpellier, and Rabbeinu Yonah was against the Rambam, while the Ramban was at first somewhat against and afterwards in his favour. &ldquo;It&rsquo;s funny how the Holy One makes history,&rdquo; the lecturer said; today everyone learns Rambam. The two were also related by marriage: the Ramban&rsquo;s daughter, he believed, married Rabbeinu Yonah&rsquo;s son.</p>
+
+<h3>The Ramban: Chas VeShalom</h3>
+
+<p>The two cousins disagreed about this blessing. The Ramban says, <span class="heb-inline">חס ושלום</span>, it is not to be said: &ldquo;I do not care who wrote it. The Sages did not write it; it is in the Geonim&rsquo;s siddurim; who gave them the right?&rdquo; It is a hefsek, and it is a blessing not instituted by the Sages.<a class="footnote-ref" id="ref17" href="#fn17">[17]</a> The lecturer added that the Beis Yosef, when he counts the hundred blessings one must say each day, does not count <span class="heb-inline">יראו עינינו</span>; evidently it is not among the obligatory blessings.<a class="footnote-ref" id="ref18" href="#fn18">[18]</a> And there is a responsum of Rashi that it is forbidden, <span class="heb-inline">אסור</span>, to say <span class="heb-inline">יראו עינינו</span>, as it is forbidden to say any blessing the Sages did not author.<a class="footnote-ref" id="ref19" href="#fn19">[19]</a> &ldquo;Nobody,&rdquo; the lecturer added at once, &ldquo;should stop saying it if his minhag is to say it.&rdquo;</p>
+
+<h3>Rabbeinu Yonah: The Defender</h3>
+
+<p>Rabbeinu Yonah judged the practice favourably (<em class="term">melamed zechus</em>, <span class="heb-inline">מלמד זכות</span>) and gave reasons for it. His disciples&rsquo; commentary on the Rif asks the question plainly, <span class="heb-inline">ויש לשאול על מה סמכו העולם</span>, on what did the world rely? They answer that the verses, with <span class="heb-inline">י״ח הזכרות כנגד י״ח ברכות</span>, eighteen mentions of the Name against the eighteen blessings, were fixed when the evening prayer was still optional; though it later became obligatory, <span class="heb-inline">דכיון שמתחלה אדעתא דהכי קבעוה חובה לא מקרי הפסקה</span>, since it was fixed as an obligation with this practice already in mind, the verses are no interruption.<a class="footnote-ref" id="ref20" href="#fn20">[20]</a> Tosafos give a related answer: <span class="heb-inline">הואיל ותקינו להו רבנן ה״ל כגאולה אריכתא</span>, since the Rabbis instituted them they are part of the extended redemption; and the Mishnah Berurah rules accordingly that the verses are no hefsek.<a class="footnote-ref" id="ref21" href="#fn21">[21]</a></p>
+
+<h2>VII. <span class="heb-inline">ושמרו</span> and the Fair in Heaven</h2>
+
+<p>A participant asked how <span class="heb-inline">ושמרו בני ישראל את השבת</span>, said on Friday night before the Amidah, differs from <span class="heb-inline">יראו עינינו</span>. It does not, said the lecturer: anything between <span class="heb-inline">גאל ישראל</span> and the beginning of the Amidah is a hefsek, and the Rishonim must go &ldquo;through hoops of fire&rdquo; to justify it. Chabad does not say <span class="heb-inline">ושמרו</span>, though it is printed in its siddur.<a class="footnote-ref" id="ref22" href="#fn22">[22]</a> Some congregations in the Land of Israel do not say it, and those who follow the Gra, Chaim Berlin among them, omit it for the same reason, together with the Yom Tov verses <span class="heb-inline">וידבר משה את מעדי ה׳</span> and <span class="heb-inline">תקעו בחדש שופר</span>.</p>
+
+<p>He told a story.<a class="footnote-ref" id="ref23" href="#fn23">[23]</a> The Alter Rebbe, the author of the Tanya, and Rabbi Levi Yitzchak of Berditchev were close friends, though their worlds in Chassidus were entirely different, and they were related by marriage. The Alter Rebbe held, and wrote in his <em>Shulchan Aruch</em>, that <span class="heb-inline">ושמרו</span> may not be said, because it interrupts between redemption and prayer. The Berditchever held that it is a great thing to begin the Amidah with <span class="heb-inline">ושמרו</span>. Once they davened together on a Friday night, perhaps at the <em>sheva berachos</em> or the <em>aufruf</em> of the match between their families. The Berditchever said <span class="heb-inline">ושמרו</span>, and after davening the Alter Rebbe was upset with him: &ldquo;You know my view.&rdquo; Rabbi Levi Yitzchak answered: &ldquo;Reb Shneur Zalman, do you know what a <em>yarid</em> (<span class="heb-inline">יריד</span>) there is in Heaven when Jews say <span class="heb-inline">ושמרו בני ישראל</span> between <em>Hashkiveinu</em> and the Amidah on Friday night?&rdquo; The <em>yarid</em> was the great fair that came to the city once a month or so, the most exciting event in the life of the small towns, and &ldquo;the <em>yarid</em>&rdquo; was the word for the greatest joy. The Alter Rebbe replied: &ldquo;Do you know what a <em>yarid</em> there is in Heaven when Jews do <em>not</em> interrupt between <em>Hashkiveinu</em> and the Amidah, when they do according to the halachah? Do not give me Chassidic stories. The Almighty loves it when one keeps the Shulchan Aruch.&rdquo; The dispute continues to this day.</p>
+
+<p>The lecturer added an irony. Among the disciples of the Maggid of Mezeritch, the Alter Rebbe, who came from Lithuania, was called &ldquo;the Litvak.&rdquo; Today Lubavitchers call others &ldquo;snags,&rdquo; <span class="heb-inline">מתנגדים</span>; their first Rebbe was the Litvak.</p>
+
+<h2>VIII. The Rashbash</h2>
+
+<p>The lecturer turned to a descendant of both cousins, a joint grandchild, himself one of the great late Rishonim: Rabbeinu Shlomo ben Shimon Duran, the Rashbash (<span class="heb-inline">רשב״ש</span>). His father was the Rashbatz (<span class="heb-inline">רשב״ץ</span>), Rabbeinu Shimon ben Tzemach Duran, chief rabbi of Algeria in North Africa in the late 1300s. The son, born about 1400 and, the lecturer thought, niftar in 1467, succeeded him. The Beis Yosef quotes his responsa hundreds of times, and where the Rashbash disputes other authorities the Beis Yosef, the lecturer said, rules like him. He was, by the lecturer&rsquo;s count, of the sixth generation from the Ramban and Rabbeinu Yonah, and questions reached him from all over the world, from Ashkenaz, France and Spain.</p>
+
+<p>The Rashbash takes up <span class="heb-inline">יראו עינינו</span> publicly in his responsa, and speaks of his forebears&rsquo; great debate.<a class="footnote-ref" id="ref24" href="#fn24">[24]</a> He says first that Rashi did not say it, nor did Rashi&rsquo;s grandson the Rashbam, Rabbeinu Shmuel, the rav of Ramerupt, of whom the discourses had spoken a few weeks before. But Rabbeinu Yonah, &ldquo;my other grandfather,&rdquo; judged it favourably and gave reasons. He is caught, the lecturer observed: one grandfather said it, one did not. &ldquo;My grandfather the Ramban does not say it; my grandfather Rabbeinu Yonah says to say it.&rdquo; The Rashbash&rsquo;s own ruling is that one should not say it. This, the lecturer said, is the one ruling of the Rashbash that was not adopted, for in the Diaspora all say it; and the Rema, as will be seen, records the custom to say it.</p>
+
+<h2>IX. Spain, 1391</h2>
+
+<p>To show how great a Rishon the Rashbash was, the lecturer opened a parenthesis on the world he lived in. People think the troubles of Spanish Jewry began in 1492; on the contrary, they culminated then. The persecutions began a century earlier and grew worse and worse until Ferdinand and Isabella expelled the Jews. Until then Spain had known what history books call the Golden Age, <span class="heb-inline">תקופת תור הזהב</span>; the beginning of its end came in the 1390s.<a class="footnote-ref" id="ref25" href="#fn25">[25]</a> Though the Rashbash lived in Algeria, the lecturer explained in answer to a question, his family came from Spain and the two shores were in constant contact; he was in effect a Spanish gadol living in Algeria.</p>
+
+<p>A senior Catholic cleric, whose name the lecturer did not recall (the chronicles name the archdeacon Ferrán Martínez), decided that the greatest religious duty of his church was the conversion of the Jews. In Seville he went from synagogue to synagogue with a Sefer Torah in one hand and a cross in the other, <span class="heb-inline">להבדיל ואלף אלפי הבדלות</span>, and with the government&rsquo;s permission turned each synagogue into a church. Jewish homes and synagogues were burned; many could not bear it and became <em>anusim</em>, the beginning of the whole movement of the Marranos, a century before 1492. &ldquo;You cannot judge them,&rdquo; said the lecturer. According to the historians, some twenty-five thousand Jews converted as a result of that one man&rsquo;s campaign, and many of their descendants are among us today without knowing it. Perhaps, he said, when Mashiach comes, <span class="heb-inline">ובאו האבדים בארץ אשור והנדחים בארץ מצרים</span>, those souls too will return. (The lecturer set the antisemitism of that age beside the protest that had blocked the streets of his own neighbourhood that week; the hatred of Spain, he said, was more religious in character.)</p>
+
+<h3>The Rav of Burgos</h3>
+
+<p>The most tragic story of that era, said the lecturer, is one that people do not tell. Burgos was a great city in Spain and a great Jewish community; the <em>Yad Ramah</em>, Rabbeinu Meir HaLevi Abulafia, had been rav and rosh yeshiva there, and his commentaries are learned to this day. A later rav of Burgos was Rabbi Shlomo HaLevi, a distinguished talmid chacham who wrote books and was fluent in the outside sciences, of a wealthy family of bankers connected with the government. His synagogue and community were burned; many Jews were killed and many forced to convert; and he could not bear it. He buckled, and converted with his four children. Nor did he convert quietly: he resolved to be the man who would bring the Jews to the font. Fourteen years later, as the lecturer told it, he was Bishop of Burgos; Christians know him to this day as the Bishop Solomon of Burgos, Pablo de Santa María, close to a Pope.<a class="footnote-ref" id="ref26" href="#fn26">[26]</a></p>
+
+<h3>His Wife</h3>
+
+<p>His wife did not convert. She was a granddaughter of the Rashba. &ldquo;My husband went crazy,&rdquo; the lecturer imagined her saying; &ldquo;I am not converting.&rdquo; She remained in Burgos and recovered two of her children, her little daughter Beatrice and a son whose name the lecturer had forgotten, under a Spanish law that a child baptised young might return to Judaism on coming of age. The lecturer compared it, <span class="heb-inline">להבדיל</span>, to the law of a minor proselyte in Kesubos: <span class="heb-inline">גר קטן מטבילין אותו על דעת בית דין</span>, and <span class="heb-inline">הגדילו יכולין למחות</span>, when they grow up they may protest.<a class="footnote-ref" id="ref27" href="#fn27">[27]</a> Her name was Juana. She died before her husband, probably without a get, and the bishop buried his Jewish wife in a church. A Jewish woman, the rebbetzin of a community, lay in a church courtyard until the 1800s, &ldquo;the 1830s or so,&rdquo; when descendants who claimed her as their ancestor exhumed her and brought her to a Jewish grave. An Israeli author has written a novel about it, <span class="heb-inline">אשת הרב, אשת הבישוף</span>; much of it, the lecturer warned, is fiction, and what he told were the facts.</p>
+
+<h3>The Talmid of Lorca</h3>
+
+<p>Rabbi Shlomo HaLevi had a disciple, Yehoshua of Lorca, a city in Spain. Imagine, said the lecturer, that your rebbe becomes a Catholic; the disciple&rsquo;s world collapsed. We have the letters he wrote begging his teacher to return: &ldquo;Are you crazy? Come back; you have made a terrible mistake.&rdquo; The teacher answered that this was the true path and that the sun had set on the Jewish people, and in the end he drew the disciple, a distinguished Jew, to convert as well. The disciple, the lecturer added, lived for a time in Algeria and debated there with the Rashbatz and the Rashbash, as disputations between Judaism and Christianity were common in those days.</p>
+
+<h2>X. The Disputation of Tortosa</h2>
+
+<p>Then came the disputation people know least: Tortosa, a city in Spain, where Pope Benedict XIII (in the eyes of the Church today an antipope) gathered rabbis to dispute, from 1413 into 1414. On the Jewish side, the lecturer named Rabbi Matisyahu HaYitzhari and Rabbi Yosef Albo, the author of the <em>Sefer HaIkkarim</em> whom we learn to this day. Facing them stood Yehoshua HaLorki, the disciple of the apostate rav, himself now an apostate. The proceedings are recorded. The Jews, of course, &ldquo;lost&rdquo;; they always lost in the eyes of the gentiles, though we know that we won.<a class="footnote-ref" id="ref28" href="#fn28">[28]</a></p>
+
+<p>The lecturer said that the Rashbash was sent by his father to represent the Jews, and that he wrote an entire book, <span class="heb-inline">מלחמת מצוה</span>, which he recommended as a fascinating window on Spain before the Inquisition. The book is indeed the Rashbash&rsquo;s, a reply to the Christian polemic of that circle; the standard accounts of the Jewish delegation at Tortosa, however, do not include either Duran, and the Rashbash would then have been a boy. The same Rashbash, the lecturer concluded, is the one who discusses <span class="heb-inline">יראו עינינו</span>.</p>
+
+<h2>XI. To Stand or Not to Stand</h2>
+
+<p>The Rema records the custom to say the verses and adds that they should be said standing: <span class="heb-inline">נהגו לעמוד כשאומרים הי״ח פסוקים של ברוך ה׳ לעולם</span>, for they were instituted in place of the Amidah, and so it is fitting to stand for them as for prayer.<a class="footnote-ref" id="ref29" href="#fn29">[29]</a> Some people stand, and some siddurim still say that it is proper. The reason is plain: eighteen verses, eighteen Names, corresponding to the eighteen blessings; it is like an abridged Amidah. The Mishnah Berurah, in the lecturer&rsquo;s words, says <span class="heb-inline">חס ושלום</span>: do not stand, for one who stands is as if he has already prayed the Amidah, and why then pray a long one? The Mishnah Berurah&rsquo;s own words are that many later authorities wrote <span class="heb-inline">דיותר טוב שלא לעמוד כדי להראות שאין רוצה לצאת בזה ידי חובת תפלת י״ח</span>, that it is better not to stand, to show that one does not intend to fulfil the obligation of the Amidah with it.<a class="footnote-ref" id="ref30" href="#fn30">[30]</a></p>
+
+<h2>XII. Why It Was Instituted</h2>
+
+<h3>For the Latecomer</h3>
+
+<p>In the olden days, the lecturer said, the Sages and the Rishonim cared more about latecomers than we do. We look at a latecomer and shrug; they wanted to include him. People came to Maariv from work, some late, running in out of breath when the congregation was already in the middle. Prayer with the congregation means beginning the Amidah with the congregation, and the latecomer would not catch up. So the Geonim instituted a long blessing, <span class="heb-inline">ברוך ה׳ לעולם אמן ואמן</span>, to stall the congregation; the latecomer would not say it, but he could start the Amidah with everyone. &ldquo;I still can&rsquo;t get over this,&rdquo; the lecturer said.</p>
+
+<h3>A Decree</h3>
+
+<p>A second reason he confessed he could not explain historically, and asked his listeners for help. The Abudraham writes that there was once a decree of the gentiles not to pray the evening Amidah; so the Geonim put together an abridged version with eighteen Names and eighteen verses, and that was how Jews prayed Maariv.<a class="footnote-ref" id="ref31" href="#fn31">[31]</a></p>
+
+<h3>When Maariv Was Optional</h3>
+
+<p>A participant raised the rule that the evening prayer is optional, <span class="heb-inline">תפלת ערבית רשות</span>; today we rule that it is obligatory because we have accepted it as such, but in essence it is optional, with several halachic consequences. This, said the lecturer, is not an excuse for us, but it explains the practice. The lecturer gave it in the name of the Rosh: people came home tired and did not want to go to shul for Maariv; so that they would not lose it altogether, they said the blessings of the <em>Shema</em> and the <em>Shema</em>, then <span class="heb-inline">ברוך ה׳ לעולם</span> and Kaddish, and that was all. As it stands on the page, this is the explanation of the disciples of Rabbeinu Yonah, cited above: the verses were fixed when Maariv was optional, after which one said Kaddish and went home.<a class="footnote-ref" id="ref32" href="#fn32">[32]</a></p>
+
+<h3>Walking Home Together</h3>
+
+<p>A participant suggested a further reason, which the lecturer accepted as one the Rishonim give: in the old days the synagogues were outside the town, and the way home at night was dangerous, from harmful forces and every other danger. The latecomer would finish the Amidah after everyone else and walk home alone; so the verses were added, that all might finish together and go home together. The Tur records it: <span class="heb-inline">לפי שבימים ראשונים היו בתי כנסיות שלהם בשדות והיו יראים להתאחר שם עד זמן תפלת ערבית</span>, and they instituted these verses <span class="heb-inline">שיש בהם י״ח אזכרות כנגד י״ח ברכות</span>.<a class="footnote-ref" id="ref33" href="#fn33">[33]</a></p>
+
+<h3>The Reason Is Gone; the Enactment Remains</h3>
+
+<p>Why say it today, when we all pray the full Amidah? It is a great principle that once an enactment has entered the siddur, even if its reason is gone, <span class="heb-inline">בטל הטעם</span>, the enactment remains. &ldquo;So every night,&rdquo; the lecturer said with a smile, &ldquo;we are commemorating Jews who were too lazy to daven.&rdquo;</p>
+
+<h3>The Ramban Returns</h3>
+
+<p>Yet the Ramban still says not to say it: all these reasons are very fine, but it is still an interruption. One must say, with Rabbeinu Yonah, that it is like the extended redemption, for the verses tell of the glory of the Holy One and that He will redeem us, and the blessing ends <span class="heb-inline">המלך בכבודו תמיד ימלוך עלינו לעולם ועד</span>; it is a continuation of the redemption. &ldquo;But it is very, very hard to say this. The blessing came only at the end, after the Sages. I understand the Ramban very well for not saying it.&rdquo; That is why the Vilna Gaon adopted the Ramban&rsquo;s practice. Earlier a participant had asked why <span class="heb-inline">ושמרו</span> and <span class="heb-inline">ברוך ה׳ לעולם</span> are not moved out of the seam; the lecturer replied that one of the Rishonim suggests such a remedy, and left it for another time. The Mishnah Berurah records from the <em>Maaseh Rav</em>, the Gra&rsquo;s practice, that one who arrives late skips <span class="heb-inline">ברוך ה׳ לעולם</span> to pray with the congregation, and does not say the verses after the prayer.<a class="footnote-ref" id="ref34" href="#fn34">[34]</a></p>
+
+<h2>XIII. Asking to Be a Vessel</h2>
+
+<p>As time ran out, a participant asked one more question. Having just declared that the Holy One redeemed us from Egypt and will redeem us again, why do we turn at once to requests for protection in <em class="term">Hashkiveinu</em>? The lecturer answered as he had the week before: at night one needs added protection. We believe in the Holy One, but it is on us to ask for the protection; by asking, we make ourselves a vessel (<em class="term">kli</em>, <span class="heb-inline">כלי</span>) to receive it. With that the discourse closed, with <span class="heb-inline">רבי חנניא בן עקשיא אומר</span> and a good month.</p>
+
+<div class="divider">&middot; &middot; &middot;</div>
+
+<table class="syn">
+<tr><th>Authority</th><th>On <span class="heb-inline">ברוך ה׳ לעולם / יראו עינינו</span></th></tr>
+<tr><td>Rav Natronai Gaon (Tur 236)</td><td>Only two blessings before and two after by the Sages; the verses added later</td></tr>
+<tr><td>Rashi (responsum, per the lecturer)</td><td><span class="heb-inline">אסור</span>; did not say it; nor the Rashbam</td></tr>
+<tr><td>The Ramban (per the lecturer)</td><td>Not to be said: post-Talmudic, and a hefsek</td></tr>
+<tr><td>Rabbeinu Yonah (his disciples on the Rif)</td><td>Defends: fixed when Maariv was optional, so no hefsek</td></tr>
+<tr><td>Tosafos; Mishnah Berurah 236:6</td><td><span class="heb-inline">כגאולה אריכתא</span>; no hefsek</td></tr>
+<tr><td>The Rashbash</td><td>Not to be said</td></tr>
+<tr><td>Beis Yosef (OC 46)</td><td>Not counted among the hundred blessings</td></tr>
+<tr><td>Rema (OC 236:2)</td><td>Custom to say it, standing</td></tr>
+<tr><td>Mishnah Berurah (236:10)</td><td>Better not to stand</td></tr>
+<tr><td>The Gra; Chaim Berlin; Chabad; Sefardim; Eretz Yisrael</td><td>Not said</td></tr>
+</table>
+
+<section class="mareh">
+<h2>Mareh Mekomos &nbsp;&middot;&nbsp; <span class="heb-inline">מראה מקומות</span></h2>
+<p>Each note states whether the source was verified against Sefaria, corrected, not located, or is the lecturer&rsquo;s own report.</p>
+<ol>
+<li id="fn1"><span class="short">Shulchan Aruch, Orach Chayim 267:3.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): on Friday night <span class="heb-inline">אינו חותם שומר עמו ישראל אלא</span>, and gives the Shabbos closing in its place. The Tur 267 (verified the previous week) gives the reason, <span class="heb-inline">שבשבת אין צריכין שמירה</span>.</span> <a class="backref" href="#ref1" title="Return to text">&#x21A9;</a></li>
+<li id="fn2"><span class="short">Bach, Orach Chayim 267.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">ואין לומר כי אל שומרנו וכו׳ ושמור צאתנו ובואנו</span>; <span class="heb-inline">ולבי אומר לי כי דבר זה וכיוצא בו הגיע אלינו מהש״צ שאינם מהוגנים</span>, adopted because they sang them pleasantly without knowing the laws of prayer.</span> <a class="backref" href="#ref2" title="Return to text">&#x21A9;</a></li>
+<li id="fn3"><span class="short">Shabbos 118b.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): R' Yochanan in the name of R' Shimon bar Yochai, <span class="heb-inline">אלמלי משמרין ישראל שתי שבתות כהלכתן</span>, they would be redeemed at once. <strong>Corrected</strong> in the weekly write-up, which had <span class="heb-inline">אמר רבי יוחנן: אלמלי שמרו</span>.</span> <a class="backref" href="#ref3" title="Return to text">&#x21A9;</a></li>
+<li id="fn4"><span class="short">Abudraham, Seder Arvis, on <span class="heb-inline">ופרוש עלינו סוכת שלומך</span>.</span> <span class="expanded">The lecturer said, &ldquo;I think the Abudraham&rdquo;; <strong>not located</strong> (not on Sefaria).</span> <a class="backref" href="#ref4" title="Return to text">&#x21A9;</a></li>
+<li id="fn5"><span class="short">Menachos 43a; Shulchan Aruch, Orach Chayim 18:1.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">״וראיתם אותו״ – פרט לכסות לילה</span>; Shulchan Aruch, <span class="heb-inline">לילה לאו זמן ציצית הוא דאמעיט מוראיתם אותו</span>, with the Rambam's and the Rosh's definitions of a night garment.</span> <a class="backref" href="#ref5" title="Return to text">&#x21A9;</a></li>
+<li id="fn6"><span class="short">Bamidbar 15:39; Menachos 43b.</span> <span class="expanded"><strong>Verified</strong> (Sefaria). Menachos 43b: <span class="heb-inline">שקולה מצוה זו כנגד כל המצות כולן</span>; <span class="heb-inline">ראיה מביאה לידי זכירה, זכירה מביאה לידי עשיה</span>; R' Eliezer ben Yaakov, whoever has tefillin, tzitzis and mezuzah <span class="heb-inline">הכל בחיזוק שלא יחטא</span>.</span> <a class="backref" href="#ref6" title="Return to text">&#x21A9;</a></li>
+<li id="fn7"><span class="short">Menachos 44a.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">מעשה באדם אחד שהיה זהיר במצות ציצית</span>; <span class="heb-inline">באו ארבע ציציותיו וטפחו לו על פניו</span>; she came to R' Chiya, <span class="heb-inline">צוה עלי ויעשוני גיורת</span>, and he answered <span class="heb-inline">לכי זכי במקחך</span>. <strong>Corrected</strong>: the weekly write-up made the man a later penitent and had the woman see the blows as supernatural. The lecturer's retelling (she rebuked him; she &ldquo;became a <em>baalas teshuvah</em>&rdquo;) is his own.</span> <a class="backref" href="#ref7" title="Return to text">&#x21A9;</a></li>
+<li id="fn8"><span class="short">The Rhineland massacres of 1096.</span> <span class="expanded">The lecturer said &ldquo;1196&rdquo;; the First Crusade's massacres of Speyer, Worms and Mainz fell in Iyar and Sivan 4856 (spring 1096). Dates as commonly given; <strong>not checked</strong>.</span> <a class="backref" href="#ref8" title="Return to text">&#x21A9;</a></li>
+<li id="fn9"><span class="short">Reb Shlomo of Worms; R' Yaakov bar Yakar; &ldquo;bishop of the Jews.&rdquo;</span> <span class="expanded">The lecturer's report; <strong>not located</strong>. The identity of this Reb Shlomo (often taken as R' Shlomo b. Shimshon), his siddur and his view on Friday night are not on Sefaria. The lecturer named Heinrich III and a title heard as &ldquo;Sauban&rdquo;; the emperor during the First Crusade was Heinrich IV, and the Latin <em>episcopus Judaeorum</em> is the usual form of the title. Rashi's citations of R' Yaakov bar Yakar (&ldquo;four times&rdquo;) <strong>not checked</strong>.</span> <a class="backref" href="#ref9" title="Return to text">&#x21A9;</a></li>
+<li id="fn10"><span class="short">Pesachim 112b.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">לא בלילי רביעיות ולא בלילי שבתות מפני שאגרת בת מחלת</span> goes out with eighteen myriads of destroying angels. The lecturer said &ldquo;קי״ד&rdquo;.</span> <a class="backref" href="#ref10" title="Return to text">&#x21A9;</a></li>
+<li id="fn11"><span class="short">Biur HaGra, Yoreh De'ah 179:13.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): the Rambam wrote <span class="heb-inline">שכשפים ושמות ולחשים ושדים וקמיעות הכל הוא שקר</span>, and <span class="heb-inline">והוא נמשך אחר הפלוסופיא</span>; <span class="heb-inline">והפלסופיא הטתו ברוב לקחה</span>. The lecturer recalled &ldquo;סימן קנ״ט&rdquo;. The forgery claim is his report of a recent essay; <strong>not checked</strong>.</span> <a class="backref" href="#ref11" title="Return to text">&#x21A9;</a></li>
+<li id="fn12"><span class="short">Noam Elimelech.</span> <span class="expanded">The lecturer's attribution; passage <strong>not located</strong>.</span> <a class="backref" href="#ref12" title="Return to text">&#x21A9;</a></li>
+<li id="fn13"><span class="short">Mishlei 24:6; 11:14.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">כי בתחבלות תעשה לך מלחמה ותשועה ברב יועץ</span>; and 11:14, <span class="heb-inline">באין תחבלות יפל עם ותשועה ברב יועץ</span>. The Mossad's motto is the lecturer's remark; the agency is reported to have long used 24:6 and later 11:14; <strong>not checked</strong>.</span> <a class="backref" href="#ref13" title="Return to text">&#x21A9;</a></li>
+<li id="fn14"><span class="short">Bava Basra 16a.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): Reish Lakish, <span class="heb-inline">הוא שטן הוא יצר הרע הוא מלאך המות</span>; the baraisa, <span class="heb-inline">יורד ומתעה ועולה ומרגיז, נוטל רשות ונוטל נשמה</span>.</span> <a class="backref" href="#ref14" title="Return to text">&#x21A9;</a></li>
+<li id="fn15"><span class="short">Tur, Orach Chayim 236.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): Rav Natronai, by the words of the Sages two before and two after; the later authorities added verses, a blessing and Kaddish. The dating to the Savoraim or early Geonim is the lecturer's.</span> <a class="backref" href="#ref15" title="Return to text">&#x21A9;</a></li>
+<li id="fn16"><span class="short">Berachos 4b; 9b.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): 4b, <span class="heb-inline">כיון דתקינו רבנן השכיבנו כגאולה אריכתא דמיא</span>; 9b, R' Yosi ben Elyakim in the name of the holy community of Jerusalem, <span class="heb-inline">כל הסומך גאולה לתפלה אינו ניזוק כל היום כולו</span>. <strong>Corrected</strong>: the weekly write-up's notes had the two dapim reversed.</span> <a class="backref" href="#ref16" title="Return to text">&#x21A9;</a></li>
+<li id="fn17"><span class="short">The Ramban.</span> <span class="expanded">The lecturer's report; the Ramban's own words <strong>not located</strong>. The Tur (236, <strong>verified</strong>) records only <span class="heb-inline">ויש מן הגדולים שנהגו שלא לאמרם</span>, and the Beis Yosef there does not name the Ramban.</span> <a class="backref" href="#ref17" title="Return to text">&#x21A9;</a></li>
+<li id="fn18"><span class="short">Beis Yosef, Orach Chayim 46.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): his count reaches <span class="heb-inline">ק״ה</span>, with seven blessings of the <em>Shema</em>, morning and evening (three and four); <span class="heb-inline">המלך בכבודו</span> is not counted.</span> <a class="backref" href="#ref18" title="Return to text">&#x21A9;</a></li>
+<li id="fn19"><span class="short">Responsum of Rashi.</span> <span class="expanded">The lecturer's report; <strong>not located</strong>. <strong>Corrected</strong>: the weekly write-up had &ldquo;אבסורד&rdquo;, from the Plaud transcript's mis-hearing of <span class="heb-inline">אסור</span>.</span> <a class="backref" href="#ref19" title="Return to text">&#x21A9;</a></li>
+<li id="fn20"><span class="short">Talmidei Rabbeinu Yonah on the Rif, Berachos 2b (Rif pagination), segment 5.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">ויש לשאול על מה סמכו העולם</span>; the <span class="heb-inline">פסוקים של ברכת המלך בכבודו</span> with <span class="heb-inline">י״ח הזכרות כנגד י״ח ברכות</span>; <span class="heb-inline">דכיון שמתחלה אדעתא דהכי קבעוה חובה לא מקרי הפסקה</span>.</span> <a class="backref" href="#ref20" title="Return to text">&#x21A9;</a></li>
+<li id="fn21"><span class="short">Tosafos, Berachos 4b (ד״ה דאמר רבי יוחנן); Mishnah Berurah 236:6.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">ואנו שאומרים יראו עינינו ופסוקים אחרים אחר השכיבנו</span> &hellip; <span class="heb-inline">הואיל ותקינו להו רבנן ה״ל כגאולה אריכתא</span>; also <span class="heb-inline">ונכון להחמיר ולהזהר מלספר בינתים</span>. MB 236:6 (citing Tosafos): <span class="heb-inline">דאותן פסוקים לא מקרי הפסק כיון דתקינו לאומרם הו״ל כגאולה אריכתא</span>.</span> <a class="backref" href="#ref21" title="Return to text">&#x21A9;</a></li>
+<li id="fn22"><span class="short">Shulchan Aruch HaRav on <span class="heb-inline">ושמרו</span>.</span> <span class="expanded">The lecturer's report of the Alter Rebbe's ruling; <strong>not checked</strong> (Sefaria fetch failed). Shulchan Aruch OC 267 (verified) does not mention <span class="heb-inline">ושמרו</span>.</span> <a class="backref" href="#ref22" title="Return to text">&#x21A9;</a></li>
+<li id="fn23"><span class="short">The Alter Rebbe and the Berditchever.</span> <span class="expanded">Oral tradition as the lecturer told it; <strong>not located</strong> in print. <strong>Corrected</strong>: the weekly write-up had the Berditchever upset at the Alter Rebbe; the lecturer told it the other way, with the Alter Rebbe's reply last.</span> <a class="backref" href="#ref23" title="Return to text">&#x21A9;</a></li>
+<li id="fn24"><span class="short">Responsa of the Rashbash.</span> <span class="expanded">The lecturer's report; <strong>not located</strong> (not on Sefaria; siman not given). His descent (&ldquo;sixth generation&rdquo;) and &ldquo;the only ruling not adopted&rdquo; are the lecturer's; <strong>not checked</strong>.</span> <a class="backref" href="#ref24" title="Return to text">&#x21A9;</a></li>
+<li id="fn25"><span class="short">Spain, 1391.</span> <span class="expanded">The lecturer said &ldquo;1392&rdquo;; the riots began in Seville in the summer of 1391. Ferrán Martínez and the figure of 25,000 converts as commonly given; <strong>not checked</strong>.</span> <a class="backref" href="#ref25" title="Return to text">&#x21A9;</a></li>
+<li id="fn26"><span class="short">Shlomo HaLevi of Burgos (Pablo de Santa María, c. 1351&ndash;1435).</span> <span class="expanded">The lecturer's account. In the usual chronology he was baptised c. 1390/91, became Bishop of Cartagena (1403) and only later of Burgos (1415), and served Benedict XIII; <strong>not checked</strong>. Juana's exhumation and the novel are the lecturer's report.</span> <a class="backref" href="#ref26" title="Return to text">&#x21A9;</a></li>
+<li id="fn27"><span class="short">Kesubos 11a.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): Rav Huna, <span class="heb-inline">גר קטן מטבילין אותו על דעת בית דין</span>; Rav Yosef, <span class="heb-inline">הגדילו יכולין למחות</span>. The Spanish law is the lecturer's report; <strong>not checked</strong>.</span> <a class="backref" href="#ref27" title="Return to text">&#x21A9;</a></li>
+<li id="fn28"><span class="short">The Disputation of Tortosa, 1413&ndash;1414; <span class="heb-inline">מלחמת מצוה</span>.</span> <span class="expanded">The lecturer named HaYitzhari and Albo, and placed the Rashbash there; the usual rosters do not list either Duran. <span class="heb-inline">מלחמת מצוה</span> is the Rashbash's. <strong>Not checked</strong> against primary sources. <strong>Corrected</strong> in the weekly write-up, which had made the Rashbatz a participant and the author, and called R' Matisyahu &ldquo;the Re'em&rdquo;.</span> <a class="backref" href="#ref28" title="Return to text">&#x21A9;</a></li>
+<li id="fn29"><span class="short">Rema, Orach Chayim 236:2.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">נהגו לעמוד כשאומרים הי״ח פסוקים של ברוך ה׳ לעולם</span>, since they were instituted in place of the prayer. The seif itself: one does not interrupt between <span class="heb-inline">יראו עינינו</span> and the Amidah.</span> <a class="backref" href="#ref29" title="Return to text">&#x21A9;</a></li>
+<li id="fn30"><span class="short">Mishnah Berurah 236:10.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">והרבה אחרונים כתבו דיותר טוב שלא לעמוד כדי להראות שאין רוצה לצאת בזה ידי חובת תפלת י״ח</span>. The lecturer's <span class="heb-inline">חס ושלום</span> is his own emphasis.</span> <a class="backref" href="#ref30" title="Return to text">&#x21A9;</a></li>
+<li id="fn31"><span class="short">Abudraham, on the gezeirah.</span> <span class="expanded">The lecturer's report; <strong>not located</strong> (not on Sefaria). The lecturer said he could not identify the decree historically.</span> <a class="backref" href="#ref31" title="Return to text">&#x21A9;</a></li>
+<li id="fn32"><span class="short">The &ldquo;Rosh&rdquo;; Talmidei Rabbeinu Yonah (note 20).</span> <span class="expanded">Rosh on Berachos ch. 1 and ch. 4 checked on Sefaria: the explanation is <strong>not there</strong> (ch. 4 has only <span class="heb-inline">תפלת הערב אין לה קבע</span>, <span class="heb-inline">כמאן דאמר תפלת ערבית רשות</span>). The Beis Yosef (OC 236, <strong>verified</strong>) cites the Rosh only for not interrupting between <span class="heb-inline">יראו עינינו</span> and the Amidah. <strong>Corrected</strong>: the reasoning is that of Talmidei Rabbeinu Yonah.</span> <a class="backref" href="#ref32" title="Return to text">&#x21A9;</a></li>
+<li id="fn33"><span class="short">Tur, Orach Chayim 236; Mishnah Berurah 236:5.</span> <span class="expanded"><strong>Verified</strong> (Sefaria), with <span class="heb-inline">ונפטרין בקדיש</span> and <span class="heb-inline">מ״מ אין להפסיק בדברים אחרים</span>. <strong>Corrected</strong>: the weekly write-up attributed this reason to &ldquo;the Geonim&rdquo;.</span> <a class="backref" href="#ref33" title="Return to text">&#x21A9;</a></li>
+<li id="fn34"><span class="short">Mishnah Berurah 236:11 (Maaseh Rav).</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">וידלג ברוך ה׳ לעולם וכו׳ ויתפלל שמ״ע עם הצבור</span>; <span class="heb-inline">דאחר התפלה לא יאמר הפסוקים דברוך ה׳ לעולם</span>. The Rishon who &ldquo;suggests&rdquo; moving the passages is <strong>not identified</strong>.</span> <a class="backref" href="#ref34" title="Return to text">&#x21A9;</a></li>
+</ol>
+</section>
+
+<section class="mareh openq">
+<h2>Editorial Notes &nbsp;&middot;&nbsp; Open Questions</h2>
+<ol>
+<li>Where in the Abudraham are the reading of <span class="heb-inline">סוכת שלומך</span> in place of tzitzis and the decree against the evening Amidah (notes 4, 31)?</li>
+<li>Which Reb Shlomo of Worms wrote the siddur, where is his view that Friday night needs more protection preserved, and was the emperor Heinrich III or IV (note 9)?</li>
+<li>Where is the Ramban's objection (note 17), Rashi's responsum (note 19), and the Rashbash's responsum (note 24)? Did the Rashbash write of Rabbeinu Yonah as his forebear?</li>
+<li>Where is the Rosh's explanation, if it is not the disciples of Rabbeinu Yonah's (note 32)? Which Rishon suggests moving the passages out of the seam (note 34)?</li>
+<li>What is the lecturer's source for the Rashbash's presence at Tortosa, given his age (note 28)? Did Yehoshua HaLorki in fact debate the Durans in Algeria?</li>
+<li>Tosafos defend the verses as <span class="heb-inline">גאולה אריכתא</span>; the disciples of Rabbeinu Yonah because they were fixed when Maariv was optional. The lecturer's &ldquo;according to Rabbeinu Yonah it is like <em>geulah arichta</em>&rdquo; combines the two; are they one argument or two?</li>
+<li>The sponsor's name is given variously (&ldquo;Weingarten&rdquo;, &ldquo;Garten&rdquo;). To be confirmed.</li>
+</ol>
+</section>
+
+<footer>
+  Sefer Edition of Rabbi Ephrati&rsquo;s discourse on <em>Hashkiveinu</em>, the sukkah of peace, and <em>Yiru Eineinu</em>, Rosh Chodesh Sivan 5786. The text follows the primary bilingual transcript; it presents the lecturer&rsquo;s reports as reports, preserves the history of Reb Shlomo of Worms, of Burgos and of Tortosa in full, and marks each source as verified, corrected, or not located.
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Hazkaras Neshamos and Av HaRachamim — Remembering the Departed Between the Torah and Musaf — Sefer Edition</title>
+<style>
+  :root{
+    --blue:#1e3a8a;
+    --blue-soft:#2c5282;
+    --gold:#b8860b;
+    --gold-soft:#d4a017;
+    --ink:#1a1a1a;
+    --paper:#fdfaf3;
+    --rule:#c9a227;
+  }
+  *{box-sizing:border-box}
+  body{
+    font-family:"Georgia","Iowan Old Style","Times New Roman",serif;
+    background:var(--paper);
+    color:var(--ink);
+    max-width:820px;
+    margin:40px auto;
+    padding:0 28px 60px 28px;
+    line-height:1.7;
+    font-size:17px;
+  }
+  header.title{
+    text-align:center;
+    border-top:3px double var(--gold);
+    border-bottom:3px double var(--gold);
+    padding:22px 10px;
+    margin-bottom:36px;
+    background:linear-gradient(180deg,rgba(184,134,11,0.05),rgba(30,58,138,0.05));
+  }
+  header.title h1{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:isolate;
+    text-align:center;
+    color:var(--blue);
+    font-size:30px;
+    line-height:1.35;
+    margin:0 0 8px 0;
+    font-weight:700;
+  }
+  header.title .english-title{
+    font-family:"Georgia","Times New Roman",serif;
+    color:var(--gold);
+    font-size:15px;
+    font-style:italic;
+    margin-top:4px;
+  }
+  header.title .sub{
+    color:var(--gold);
+    font-size:14px;
+    font-style:italic;
+    letter-spacing:0.5px;
+    margin-top:6px;
+  }
+  header.title .date{
+    margin-top:10px;
+    color:var(--blue-soft);
+    font-size:13px;
+  }
+  .dedication{
+    text-align:center;
+    font-style:italic;
+    color:var(--blue-soft);
+    font-size:15px;
+    margin-bottom:34px;
+    padding:10px 0;
+    border-bottom:1px solid var(--rule);
+  }
+  h2{
+    color:var(--blue);
+    font-size:22px;
+    margin-top:40px;
+    margin-bottom:6px;
+    padding-bottom:6px;
+    border-bottom:2px solid var(--gold);
+    font-variant:small-caps;
+    letter-spacing:0.4px;
+  }
+  h3{
+    color:var(--gold);
+    font-size:18px;
+    margin-top:26px;
+    margin-bottom:4px;
+    font-style:italic;
+  }
+  .lead{
+    font-style:italic;
+    color:#444;
+    border-left:3px solid var(--gold);
+    padding:4px 14px;
+    margin:18px 0 26px 0;
+    background:rgba(184,134,11,0.04);
+  }
+  .heb{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:isolate;
+    color:var(--blue);
+  }
+  .heb-inline{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:embed;
+  }
+  em.term{font-style:italic;color:#2a2a2a;}
+  blockquote{
+    border-left:4px solid var(--blue);
+    background:rgba(30,58,138,0.04);
+    margin:18px 0;
+    padding:10px 18px;
+    color:#222;
+  }
+  blockquote .heb{font-size:19px;line-height:1.9;}
+  blockquote .trans{margin-top:8px;font-style:italic;color:#444;}
+  blockquote .source{margin-top:6px;font-size:13.5px;color:var(--gold);font-style:normal;}
+  .pullquote{
+    border:1px solid var(--gold);
+    padding:14px 18px;
+    margin:18px 0;
+    background:rgba(184,134,11,0.06);
+    border-radius:4px;
+  }
+  ul,ol{margin:8px 0 14px 22px;}
+  li{margin:4px 0;}
+  .mareh{
+    margin-top:50px;
+    border-top:3px double var(--gold);
+    padding-top:18px;
+  }
+  .mareh h2{text-align:center;border-bottom:none;margin-top:0;}
+  .mareh ol{margin:0 0 0 24px;list-style:decimal;}
+  .mareh li{margin:12px 0;padding-left:4px;}
+  .mareh li .short{font-weight:600;color:var(--blue);}
+  .mareh li .expanded{color:#2a2a2a;}
+  .mareh li .backref{color:var(--gold);text-decoration:none;margin-left:6px;font-size:0.85em;}
+  .mareh li .backref:hover{text-decoration:underline;}
+  .footnote-ref{color:var(--gold);text-decoration:none;font-size:0.85em;vertical-align:super;}
+  .footnote-ref:hover{text-decoration:underline;}
+  .divider{text-align:center;color:var(--gold);margin:30px 0;letter-spacing:8px;}
+  footer{margin-top:50px;text-align:center;color:#666;font-size:13px;font-style:italic;}
+  @media print{
+    body{max-width:none;margin:0;padding:18mm;font-size:12pt;}
+    .mareh{page-break-before:always;}
+    a.footnote-ref{color:#000;}
+  }
+
+  table.syn{width:100%;border-collapse:collapse;font-size:14px;margin:18px 0}
+  table.syn th{background:var(--blue);color:#fff;padding:7px 8px;text-align:left;font-size:12.5px}
+  table.syn td{padding:7px 8px;border-bottom:1px solid #e4dcc8;vertical-align:top}
+  .callout{background:#fbf4dd;border:1px solid var(--gold-soft);border-radius:6px;padding:12px 18px;margin:22px 0}
+  .callout .label{display:block;font-variant:small-caps;letter-spacing:.12em;color:var(--gold);font-size:.85rem;margin-bottom:6px}
+  .openq ol{margin:0 0 0 24px}
+  .dedication{text-align:center;font-style:italic;color:var(--blue-soft);font-size:15px;margin-bottom:30px;padding:10px 0;border-bottom:1px solid var(--rule)}
+  .confirm{color:#8a1c1c;font-style:normal;font-size:.88em}
+  em.term{font-style:italic}
+  blockquote .heb strong{color:var(--gold)}
+</style>
+</head>
+<body>
+
+<header class="title">
+  <h1 dir="rtl">הַזְכָּרַת נְשָׁמוֹת וְאַב הָרַחֲמִים — בֵּין קְרִיאַת הַתּוֹרָה לַמּוּסָף</h1>
+  <div class="english-title">Hazkaras Neshamos and Av HaRachamim — Remembering the Departed Between the Torah and Musaf</div>
+  <div class="sub">A Study in the Order of Prayer &mdash; The Midrash Tanchuma and the Custom of Ashkenaz, the Martyrs of 4856, the Prayer for the Kingdom, and the Unity of Ashrei, Kaddish and Musaf; with the Questions of Rabbi Yaakov of Marvège and a Pasuk Divided in Two</div>
+  <div class="date">3 Teves 5787 &nbsp;&middot;&nbsp; The Morning after Zos Chanukah &nbsp;&middot;&nbsp; Sefer Edition</div>
+</header>
+
+<p class="dedication">Dedicated by Reb Chaim and Reb Yitz Adler <span class="heb-inline">לעילוי נשמת</span> their mother, <span class="heb-inline">פייגא סימא בת ר׳ חיים</span>, whose yahrzeit falls on the third of Teves.</p>
+
+<p class="lead">Between the reading of the Torah and the prayer of Musaf (<span class="heb-inline">מוסף</span>), the siddur of Ashkenaz preserves two remembrances of the dead. The first is private: the <span class="heb-inline">אל מלא רחמים</span>, in which one who has a yahrzeit (<span class="heb-inline">יארצייט</span>), holding the Sefer Torah, pledges tzedakah (<span class="heb-inline">צדקה</span>) and asks that the soul of a parent find "fitting rest beneath the wings of the Shechinah." The second is public: <span class="heb-inline">אב הרחמים</span>, the prayer for the communities of the Rhine slaughtered in the spring of 4856 (1096). Both bring sorrow into the morning of Shabbos, the day on which sorrow is set aside. This chapter traces the first to the Machzor Vitry (<span class="heb-inline">מחזור ויטרי</span>) and the Midrash Tanchuma (<span class="heb-inline">מדרש תנחומא</span>), explains why its natural day is Shabbos, and follows its decline through the defence of the Binyan Olam (<span class="heb-inline">בנין עולם</span>) and the counsel of the Chazon Ish (<span class="heb-inline">חזון איש</span>). It sets the second against its history and against the mourning of the later weeks of Sefirah (<span class="heb-inline">ספירה</span>). It then turns to the prayer for the kingdom, to the rule that nothing may separate Ashrei (<span class="heb-inline">אשרי</span>), Kaddish (<span class="heb-inline">קדיש</span>) and Musaf, and to three customs that attend the return of the Sefer Torah.</p>
+
+<h2>Part One &middot; Remembering the Departed on Shabbos</h2>
+
+<h2>I. The Place in the Order of Prayer, and a Question on Zos Chanukah</h2>
+
+<p>This discourse was given on the third of Teves (<span class="heb-inline">טבת</span>), the morning after Zos Chanukah (<span class="heb-inline">זאת חנוכה</span>), when the course on the order of prayer resumed after the weeks of Chanukah at the point where it had paused: the interval between the reading of the Torah and Musaf, the threshold of a study of Musaf, its sources and its reasons. It was the yahrzeit of the mother of the discourse's sponsors, who had that morning said Kaddish and led the prayer for her; and the subject of the morning was fitting, for it was the remembrance of souls, <em class="term">hazkaras neshamos</em> (<span class="heb-inline">הזכרת נשמות</span>).<a class="footnote-ref" id="ref1" href="#fn1">[1]</a></p>
+
+<p>In congregations that keep the old rite of Ashkenaz (<span class="heb-inline">נוסח אשכנז</span>), whoever has a yahrzeit in the coming week, or the shliach tzibbur (<span class="heb-inline">שליח ציבור</span>) on his behalf, takes the Sefer Torah after the reading and says:</p>
+
+<blockquote>
+  <div class="heb">אל מלא רחמים שוכן במרומים, המצא מנוחה נכונה על כנפי השכינה... נשמת פלוני בן פלוני, בעבור שנדר צדקה בעד הזכרת נשמתו, בגן עדן תהא מנוחתו... ה׳ הוא נחלתו, וינוח בשלום על משכבו, ונאמר אמן.</div>
+  <div class="trans">God, full of mercy, who dwells on high: grant fitting rest beneath the wings of the Shechinah… to the soul of so-and-so, because so-and-so has pledged tzedakah for the remembrance of his soul; may his rest be in Gan Eden… The Lord is his inheritance; may he rest in peace upon his couch, and let us say Amen.</div>
+  <div class="source">The Ashkenazi siddur, after the reading of the Torah</div>
+</blockquote>
+
+<p>The words are, with small changes, those said at every levayah (<span class="heb-inline">לויה</span>). Its heart, as the author observed, is the clause "because he has pledged tzedakah."<a class="footnote-ref" id="ref2" href="#fn2">[2]</a> The difficulty is plain. There is no mourning (<span class="heb-inline">אבילות</span>) on Shabbos, no <em class="term">tza'ar</em> (<span class="heb-inline">צער</span>), no <em class="term">agmas nefesh</em> (<span class="heb-inline">עגמת נפש</span>). Why is a piece of a funeral set into every Shabbos morning?</p>
+
+<p>The question had come to the author the day before, on Zos Chanukah, from one of the sponsors: since the hazkarah is not said on a day on which Tachanun (<span class="heb-inline">תחנון</span>) would be omitted were it a weekday, may it be moved to Minchah (<span class="heb-inline">מנחה</span>)? The author answered that on Chanukah it is not said, not even at Minchah. The Rema records the custom and the days on which it is omitted, among them Shabbos Mevarchim (<span class="heb-inline">שבת מברכים</span>), and the Mishnah Berurah (<span class="heb-inline">משנה ברורה</span>) adds that on Shabbos Mevarchim the hazkarah is not said even where <span class="heb-inline">אב הרחמים</span> is.<a class="footnote-ref" id="ref3" href="#fn3">[3]</a></p>
+
+<h2>II. The Sources of the Custom</h2>
+
+<p>The earliest written witness to the custom, the author taught, is the Machzor Vitry, composed in the school of Rashi (<span class="heb-inline">רש״י</span>), which records the practice of Rashi's own congregation in France. It and the Shibbolei HaLeket (<span class="heb-inline">שבולי הלקט</span>) know the hazkarah on the Shabbos before the yahrzeit.<a class="footnote-ref" id="ref4" href="#fn4">[4]</a> But that, the author held, is not the original form. In the original form the <span class="heb-inline">אל מלא רחמים</span> was said every Shabbos for all who had died in the congregation during the past year, a practice that would greatly lengthen the reading. It is distinct from the four Yizkor (<span class="heb-inline">יזכור</span>) days of the year, on which the congregation still recalls the names of the year's dead.</p>
+
+<p>The Kaf HaChaim (<span class="heb-inline">כף החיים</span>) records a further form: after each oleh's reading the chazzan pauses to say a <span class="heb-inline">השכבה</span> for the oleh's dead, <span class="heb-inline">ועתה נוהגין לכל עולה אחר קריאתו מפסיק עליו הש״ץ לומר השכבה ומי שבירך</span>. The author presented this as an ancient custom. The Kaf HaChaim himself, however, calls it the present practice of his day, and writes that the earlier custom was <em>not</em> to pause between one oleh and the next. He also writes that a son may make the hazkarah for his father on Shabbos himself, and that it is no breach of the prohibition of supplication on Shabbos, since no new petition is composed.<a class="footnote-ref" id="ref5" href="#fn5">[5]</a></p>
+
+<h2>III. The Living Redeem the Dead</h2>
+
+<p>Two questions, then: why remember the dead at all, and why on Shabbos. Both are answered in a single Midrash. The Midrash Tanchuma in Ha'azinu (<span class="heb-inline">האזינו</span>) begins from the natural assumption that once the soul has left the body nothing more can be done: <span class="heb-inline">כִּי אֵין מַעֲשֶׂה וְחֶשְׁבּוֹן וְדַעַת וְחָכְמָה בִּשְׁאוֹל אֲשֶׁר אַתָּה הֹלֵךְ שָׁמָּה</span>, and <span class="heb-inline">לֹא הַמֵּתִים יְהַלְלוּ־יָהּ</span>.<a class="footnote-ref" id="ref6" href="#fn6">[6]</a> Seventy, eighty or a hundred and twenty years are given to a man for his labour, and when they are over he can act no more; it would seem to follow that the living, too, can do nothing for him.</p>
+
+<p>The Tanchuma rejects the conclusion. From the Toras Kohanim (<span class="heb-inline">תורת כהנים</span>) on <span class="heb-inline">כַּפֵּר לְעַמְּךָ יִשְׂרָאֵל אֲשֶׁר פָּדִיתָ</span>, which the Sifrei (<span class="heb-inline">ספרי</span>) reads "'Atone for Your people,' these are the living; 'whom You redeemed,' these are the dead," it derives <span class="heb-inline">שֶׁהַחַיִּים פּוֹדִין אֶת הַמֵּתִים</span>, that the living redeem the dead.<a class="footnote-ref" id="ref7" href="#fn7">[7]</a> Tzedakah given for a soul has a singular power. Even a soul that is in Gehinnom (<span class="heb-inline">גיהנם</span>) is drawn up from it <span class="heb-inline">כְּחֵץ מִן הַקֶּשֶׁת</span>, "like an arrow from the bow," and at once <span class="heb-inline">נַעֲשֶׂה רַךְ וְנָקִי כִּגְדִי</span>, "becomes soft and clean as a kid." The image is of every sin, every flaw and every suffering made gentle. A man who was not good in his lifetime may be brought, by the tzedakah and the prayers of his children, to a place he would never have reached by himself.<a class="footnote-ref" id="ref8" href="#fn8">[8]</a> The author applied the Midrash to the Kaddish said that morning as well. The Tanchuma itself speaks of tzedakah pledged and of the hazkarah.</p>
+
+<p>And after twelve months? The judgment of the wicked in Gehinnom lasts twelve months, <span class="heb-inline">מִשְׁפַּט רְשָׁעִים בְּגֵיהִנֹּם שְׁנֵים עָשָׂר חֹדֶשׁ</span>. Yet the remembrance continues, for the Arizal (<span class="heb-inline">האריז״ל</span>) teaches that whatever is done for a soul raises it, even when it is no longer in Gehinnom, higher and higher. That is why the dead live on in the memory of the living for all their days, why the yahrzeit is kept with such devotion, and why any mitzvah may be done <span class="heb-inline">לעילוי נשמת</span> a father or mother.<a class="footnote-ref" id="ref9" href="#fn9">[9]</a></p>
+
+<p>Daughters, too, may give tzedakah for a parent's soul. A married woman gives with her husband's consent. The Shulchan Aruch allows the gabba'ei tzedakah to accept small sums from a woman without inquiry, but nothing at all if the husband objects: <span class="heb-inline">אבל אם הבעל מוחה אפילו כל שהוא אסור לקבל מהם</span>.<a class="footnote-ref" id="ref10" href="#fn10">[10]</a></p>
+
+<h2>IV. Why Shabbos</h2>
+
+<p>The hazkarah asks <span class="heb-inline">המצא מנוחה נכונה</span>, "grant fitting rest." On which day of the week are the dead at rest? On Shabbos. <span class="heb-inline">לֹא־תְבַעֲרוּ אֵשׁ בְּכֹל מֹשְׁבֹתֵיכֶם בְּיוֹם הַשַּׁבָּת</span>: the fires of Gehinnom are not kindled on Shabbos, and even the wicked are not judged on it but are released. The Gemara has Rabbi Akiva prove to Turnus Rufus which day is Shabbos from the grave of his own father, from which no smoke rises on that day.<a class="footnote-ref" id="ref11" href="#fn11">[11]</a> On the day when the soul is at rest, there is no better moment to take up the Sefer Torah and ask that its rest be made fitting: that it not return to Gehinnom when Shabbos ends. The Tanchuma says so in so many words: <span class="heb-inline">לְכָךְ רְגִילִין לְהַזְכִּיר הַמֵּתִים בְּשַׁבָּת, שֶׁלֹּא יָשׁוּבוּ לַגֵּיהִנָּם</span>.<a class="footnote-ref" id="ref12" href="#fn12">[12]</a> The prayer, in the author's paraphrase, says to the Holy One: You have taken them out; leave them out. And by the Kaddish, the remembrance and the tzedakah pledged, the living can bring it about.</p>
+
+<div class="callout"><span class="label">The meaning of the prayer</span>
+<p>"We are asking the <span class="heb-inline">קדוש ברוך הוא</span>: You took them out of Gehinnom; leave them out."</p></div>
+
+<p>The Vilna Gaon (<span class="heb-inline">הגר״א</span>), commenting on the Rema in Siman 284, is cited for a second reason. Shabbos is the day on which the whole community is gathered in the beis knesses, and the remembrance stirs the living to act for their dead, as it is written, <span class="heb-inline">וְהַחַי יִתֵּן אֶל לִבּוֹ</span>. The custom was evidently that of Ashkenaz, of the Lithuanian communities, and of the Gaon himself. Its presence after the reading of the Torah in every siddur of Ashkenaz is itself proof of how widely it was kept.<a class="footnote-ref" id="ref13" href="#fn13">[13]</a></p>
+
+<h2>V. The Decline of the Custom, and Its Defence</h2>
+
+<p>Why, then, has it almost disappeared? Most congregations today do not say the <span class="heb-inline">אל מלא רחמים</span> on Shabbos morning, and where it is said at Minchah some are visibly uneasy. In the Chassidic congregations the author had known, it was not said at all. The reason, he suggested, is that it brings sorrow. A son who hears his mother's name recalled feels grief, and sorrow is not to be felt on Shabbos. To one present who objected that he felt not sorrow but satisfaction at his parent's elevation, he answered that whatever the intent, the effect of such remembrance is sorrow. So he would judge favourably those who omit it. Klal Yisrael (<span class="heb-inline">כלל ישראל</span>), a sensitive people, will not admit even a little grief into Shabbos, and so the custom fell away over two centuries, though it stands in every siddur and in the Shulchan Aruch.<a class="footnote-ref" id="ref14" href="#fn14">[14]</a></p>
+
+<p>It had a defender. Rabbi Yitzchak Isaac Chaver (<span class="heb-inline">ר׳ יצחק אייזיק חבר</span>), of the school of the Vilna Gaon, contended for it in his responsa Binyan Olam "like a warrior." In all Ashkenaz, in the days of the Rishonim (<span class="heb-inline">ראשונים</span>), it was said every week and by some at every aliyah (<span class="heb-inline">עלייה</span>). The Rema brings it in the Shulchan Aruch; the Tanchuma, the Toras Kohanim and the Sifrei stand behind it. How can such a custom be forgotten? The remembrance, he wrote, should bring not sorrow but joy, for one who knows that by the tzedakah and the mention of a mother's name with the Sefer Torah her soul is raised should rejoice, and therefore it is fitting for Shabbos. He lost the battle.<a class="footnote-ref" id="ref15" href="#fn15">[15]</a></p>
+
+<div class="callout"><span class="label">The Binyan Olam</span>
+<p>The remembrance should bring simchah: knowing that the tzedakah and the mention of the name with the Sefer Torah raise the soul, one should rejoice, and therefore it belongs on Shabbos.</p></div>
+
+<p>To those who wished to keep the custom, the Chazon Ish is reported to have said: it is no longer the common practice; say it at Minchah.<a class="footnote-ref" id="ref16" href="#fn16">[16]</a> So many do to this day, especially when the morning does not allow it, as on Shabbos Mevarchim or any Shabbos on which Tachanun would be omitted. Why Minchah should differ, the author left as a question. He offered a direction: at Shabbos Minchah <span class="heb-inline">צדקתך</span> is said, as a <em class="term">tziduk ha'din</em> (<span class="heb-inline">צידוק הדין</span>) for Moshe Rabbeinu (<span class="heb-inline">משה רבינו</span>), who was taken at that hour, so that the prayer already bears a note of grief. The Mishnah Berurah gives this reason, together with another: that <span class="heb-inline">צדקתך</span> justifies the judgment of the wicked who return to Gehinnom as Shabbos ends, the very return that the hazkarah asks to prevent.<a class="footnote-ref" id="ref17" href="#fn17">[17]</a> On Zos Chanukah, when even <span class="heb-inline">צדקתך</span> is not said, the hazkarah is not said at Minchah either.</p>
+
+<p>One may also say the <span class="heb-inline">אל מלא רחמים</span> privately, <span class="heb-inline">ביחידות</span>: with the gabbai's (<span class="heb-inline">גבאי</span>) permission, holding the Sefer Torah, or at the grave without a minyan (<span class="heb-inline">מנין</span>). Contemporary poskim (<span class="heb-inline">פוסקים</span>) are cited for the view that it is not a <span class="heb-inline">דבר שבקדושה</span> and requires no congregation.<a class="footnote-ref" id="ref18" href="#fn18">[18]</a> And one present added a word that the author endorsed without reserve: to talk while another says an <span class="heb-inline">אל מלא רחמים</span> is the most insensitive of things, and to talk while others pray in the beis knesses is insensitive in any case.</p>
+
+<p>Two further questions raised that morning were set aside for the study of Shabbos Minchah. One was why the ba'al tefillah (<span class="heb-inline">בעל תפלה</span>) at Minchah puts on his tallis only after Ashrei. The other, connected by its asker to yahrzeits, was why one should lead Maariv on Motza'ei Shabbos.<a class="footnote-ref" id="ref19" href="#fn19">[19]</a></p>
+
+<h2>Part Two &middot; Av HaRachamim</h2>
+
+<h2>VI. The Gezeiros of 4856</h2>
+
+<p>Almost every congregation in the world says <span class="heb-inline">אב הרחמים</span> almost every Shabbos, except on days when Tachanun is omitted. The Rema records it beside the hazkarah, with its omission at a wedding or a circumcision.<a class="footnote-ref" id="ref20" href="#fn20">[20]</a> It too brings sorrow, if one knows what one is saying. It is not a memorial of 1648 (<span class="heb-inline">ת״ח ות״ט</span>) but of the spring of 1096: Jewish history that entered the siddur, recent by the measure of a people's memory.</p>
+
+<p>In November 1095 Pope Urban II addressed the Council of Clermont, an assembly of clergy, and called on the faithful to take the cross, go to the East and take Jerusalem (<span class="heb-inline">ירושלים</span>) from the Muslims, whom they called unbelievers. Several differing accounts of the speech survive.<a class="footnote-ref" id="ref21" href="#fn21">[21]</a> Bands of crusaders asked why they should not begin with the unbelievers at home, the Jews of the Rhineland. Peter the Hermit, a preacher of the Crusade, is named in every history; the massacres in the cities of the Rhine are attributed chiefly to the band of Count Emicho. They went from community to community with a single choice: baptism, or death by the sword.<a class="footnote-ref" id="ref22" href="#fn22">[22]</a></p>
+
+<p>The communities of Shum (<span class="heb-inline">שו״ם</span>), Shpira (<span class="heb-inline">שפירא</span>), Vermaiza (<span class="heb-inline">ורמייזא</span>) and Magentza (<span class="heb-inline">מגנצא</span>), that is, Speyer, Worms and Mainz, were destroyed in turn. Speyer was attacked on 8 Iyar; Worms on 23 Iyar and again on Rosh Chodesh Sivan; Mainz on 3 Sivan. The dates are preserved in the kinos (<span class="heb-inline">קינות</span>) of Tishah B'Av (<span class="heb-inline">תשעה באב</span>).<a class="footnote-ref" id="ref23" href="#fn23">[23]</a> Men, women and children were killed, and mothers slew their own children rather than let them be taken for baptism. Whether that was permitted is a question of halachah, discussed elsewhere; that it happened is history. Ashkenazi Jewry was all but destroyed, and its later multitudes descend from a very few survivors. The author recalled the historian Yehuda Geberer's very small numbers, and his own reading, which yields a few more.<a class="footnote-ref" id="ref24" href="#fn24">[24]</a> All of Ashkenaz descends from communities that gave their lives <span class="heb-inline">על קידוש השם</span>. And as always, the people rebuilt from the ashes, until the destruction of the last century, and woke again: <span class="heb-inline">התעוררי התעוררי, כי בא אורך קומי אורי</span>.<a class="footnote-ref" id="ref25" href="#fn25">[25]</a></p>
+
+<div class="callout"><span class="label">The descendants of Shum</span>
+<p>All of Yahadus Ashkenaz (<span class="heb-inline">יהדות אשכנז</span>) descends from communities that were <em class="term">moser nefesh</em> (<span class="heb-inline">מוסר נפש</span>) <span class="heb-inline">על קידוש השם</span>.</p></div>
+
+<h2>VII. The Prayer and Its Recitation</h2>
+
+<p>When the prayer entered the siddur is disputed. Its author is unknown. Some poskim relate that a year after the massacres it was found on the <span class="heb-inline">שולחן הקריאה</span> in Worms, and no one knew who had placed it there. A later legend, which the author reported with reserve and which one need not believe, attributed it to Avraham Avinu (<span class="heb-inline">אברהם אבינו</span>), because the letters of <span class="heb-inline">אברהם</span> are in its opening words. What matters is that Ashkenaz took it up and says it still: <span class="heb-inline">ויקום לעינינו נקמת דם עבדיו השפוך</span>, after <span class="heb-inline">יִוָּדַע בַּגּוֹיִם לְעֵינֵינוּ נִקְמַת דַּם עֲבָדֶיךָ הַשָּׁפוּךְ</span>.<a class="footnote-ref" id="ref26" href="#fn26">[26]</a> One who pictures the scene of parents slaying their children rather than give them to the cross could weep while saying it. That is forbidden on Shabbos, but the prayer should at least be said with meaning.</p>
+
+<p>If the hazkarah was abandoned for the sorrow it brings, why was <span class="heb-inline">אב הרחמים</span> kept? The author had no certain answer. He suggested that the event was too great to forget, and the mesiras nefesh behind it too fundamental to our existence. On weekdays a community prays in scattered minyanim; on Shabbos morning it stands together, and together it remembers those to whom it owes its being. That is why one should stop and attend, and not converse, when it is said.</p>
+
+<div class="callout"><span class="label">Why it is said together</span>
+<p>"The reason why we are here today is because of the mesiras nefesh of our ancestors."</p></div>
+
+<p>The link between <span class="heb-inline">אב הרחמים</span> and the season of the massacres is explicit in the Rema. In some places <span class="heb-inline">אב הרחמים</span> is omitted on Shabbos Mevarchim, <span class="heb-inline">מלבד בימי הספירה</span>, except during the days of Sefirah. The Magen Avraham (<span class="heb-inline">מגן אברהם</span>) explains: <span class="heb-inline">משום שהיו הגזירות באותו זמן</span>.<a class="footnote-ref" id="ref27" href="#fn27">[27]</a> The author attributed to the Taz (<span class="heb-inline">ט״ז</span>) the view that the prayer was originally said only in the weeks between Pesach (<span class="heb-inline">פסח</span>) and Shavuos (<span class="heb-inline">שבועות</span>), when the massacres took place. The source found for the Sefirah connection is this Rema with the Magen Avraham; the Taz's own words concern the mourning of Sefirah (Chapter VIII). Some German communities, he reported, keep a narrower custom still, saying it on only a few Shabbosos of the year.</p>
+
+<h2>VIII. The Later Weeks of Sefirah</h2>
+
+<p>Common practice ends the mourning of Sefirah for those who keep its first half at Lag BaOmer (<span class="heb-inline">ל״ג בעומר</span>), after which weddings and music are permitted. The Shulchan Aruch gives the death of the disciples of Rabbi Akiva (<span class="heb-inline">רבי עקיבא</span>) as the reason for the mourning until Lag BaOmer, and the Rema writes that from then on all is permitted. The Taz explains why some nevertheless keep a measure of mourning later: <span class="heb-inline">נוהגים קצת אבילות מחמת גזרת תתנ״ו שהיתה באשכנז בין פסח לעצרת</span>, a mourning recorded in the piyyutim of those Shabbosos and expressed chiefly in refraining from weddings.<a class="footnote-ref" id="ref28" href="#fn28">[28]</a> The later weeks of Sefirah, in this custom, belong not to the Talmudic history of the Omer but to the history of Ashkenaz, the same history that <span class="heb-inline">אב הרחמים</span> recalls.</p>
+
+<p>A parallel from our own century: Hungarian Jewry keeps its yahrzeits around Shavuos, for in those weeks of 1944 the deportations to Auschwitz took place, and many families, not knowing the day, keep the season. Communal and family mourning attach to the season of the event.<a class="footnote-ref" id="ref29" href="#fn29">[29]</a> For this reason, the author concluded, a congregation whose custom is to say <span class="heb-inline">אב הרחמים</span> every week should give it the attention it deserves.</p>
+
+<h2>Part Three &middot; The Prayer for the Kingdom</h2>
+
+<h2>IX. <span class="heb-inline">הנותן תשועה למלכים</span></h2>
+
+<p>The Mishnah teaches: <span class="heb-inline">הֱוֵי מִתְפַּלֵּל בִּשְׁלוֹמָהּ שֶׁל מַלְכוּת, שֶׁאִלְמָלֵא מוֹרָאָהּ, אִישׁ אֶת רֵעֵהוּ חַיִּים בְּלָעוֹ</span>. Without the order the government keeps, men would swallow one another alive. Hence the prayer that stood in the siddur after the reading of the Torah, <span class="heb-inline">הנותן תשועה למלכים</span>, opening with Tehillim 144:10 and Yeshayahu 43:16. It is still said with the names of the President and Vice President in some congregations, and omitted in most.<a class="footnote-ref" id="ref30" href="#fn30">[30]</a> After the eleventh of September 2001 the Satmar congregation on Rodney Street in Williamsburg said it for some weeks, in a season when every observant home flew a flag, and then ceased.<a class="footnote-ref" id="ref31" href="#fn31">[31]</a></p>
+
+<p>In Eretz Yisrael (<span class="heb-inline">ארץ ישראל</span>) the question is a different one. The elder Toldos Aharon Rebbe of Yerushalayim asked the Satmar Rav whether, if the halachah is to pray for the kingdom, he must pray for the State. The Satmar Rav forbade it in the strongest terms, in a responsum in his Divrei Yoel (<span class="heb-inline">דברי יואל</span>).<a class="footnote-ref" id="ref32" href="#fn32">[32]</a> The author, who comes from that school, accepted that those who do not recognise the State do not say it. But why, he asked, is it not said in America? At Breuer's in Washington Heights, one present reported, it is said, but since the Clinton years without the President's name.<a class="footnote-ref" id="ref33" href="#fn33">[33]</a></p>
+
+<p>No posek addresses the question directly. The Maharam Schick (<span class="heb-inline">מהר״ם שיק</span>), the great disciple of the Chasam Sofer (<span class="heb-inline">חתם סופר</span>), writes that in his own day, when the government did not trouble the Jews, the prayer was less necessary, and that one may fulfil its intent with the words <span class="heb-inline">הנותן תשועה למלכים</span> when they come in Tehillim 144. Against this, the biography of Rabbi Yisrael Salanter (<span class="heb-inline">ר׳ ישראל סלנטר</span>), father of the Mussar movement, relates that in any shul that omitted it he went to the siddur and said it alone, naming the local ruler, for he held it a matter of great importance to pray for the peace of the Jews.<a class="footnote-ref" id="ref34" href="#fn34">[34]</a></p>
+
+<h2>Part Four &middot; The Unity of Ashrei, Kaddish and Musaf</h2>
+
+<h2>X. No Interruption Before Musaf</h2>
+
+<p>In many congregations a <span class="heb-inline">מי שברך</span> is said, and the rav speaks, after Ashrei and before Musaf. In the author's congregation the <span class="heb-inline">מי שברך</span> is for the soldiers of Tzahal (<span class="heb-inline">צה״ל</span>). Whether one should say it is a question of hashkafah, on which each should follow his own rav; the author did not enter it, though he granted that there is reason to pray for every Jew and to show gratitude. His question was one of hilchos tefillah (<span class="heb-inline">הלכות תפילה</span>), and it fell on his own weekly derashah as much as on anything: Ashrei belongs to Musaf, and the Kaddish after it introduces Musaf, so that nothing may be interposed between Ashrei, Kaddish and Musaf. The order must be Ashrei, Kaddish, Musaf.</p>
+
+<p>The author cited the Shulchan Aruch in Siman 284 and the Rema, from the Rishonim, for this rule, and a dispute between the Rambam (<span class="heb-inline">רמב״ם</span>) and the Ra'avad (<span class="heb-inline">ראב״ד</span>) on whether the Kaddish after the reading belongs to the Torah or to Musaf. Neither the rule nor the dispute appears in the text of that siman as printed. The Magen Avraham there, however, applies the principle in a case very like the author's: on the Regalim, the <span class="heb-inline">מי שבירך</span> for the chevra kaddisha is to be said before Ashrei, <span class="heb-inline">שלא להפסיק בין קדיש לאשרי</span>.<a class="footnote-ref" id="ref35" href="#fn35">[35]</a> The pesukim said while the Torah is returned, <span class="heb-inline">יהללו</span> and the psalm (<span class="heb-inline">מזמור לדוד</span> on Shabbos, <span class="heb-inline">לדוד מזמור</span> on weekdays), are not an interruption, the Magen Avraham is cited as saying, for they continue the pesukim of Ashrei. Anything else is: a bris (<span class="heb-inline">ברית</span>), for instance, is not performed at that point on the days when circumcisions are done in shul.<a class="footnote-ref" id="ref36" href="#fn36">[36]</a></p>
+
+<p>In Europe, the author noted, the derashah was given before the reading of the Torah, as he remembered from his childhood in Bnei Brak in the shul of Rav Nosson Gestetner, and as is done, to his knowledge, in Boro Park. Rav Elyashiv (<span class="heb-inline">רב אלישיב</span>) is reported to have been troubled by the later practice. He acknowledged that the old custom was to speak before the reading, and allowed the derashah before Musaf only where there is no other time for the congregation to hear its rav, on the principle <span class="heb-inline">עֵת לַעֲשׂוֹת לַה׳ הֵפֵרוּ תּוֹרָתֶךָ</span>. By the same reasoning the <span class="heb-inline">מי שברך</span>, for soldiers or for a simchah, belongs before.<a class="footnote-ref" id="ref37" href="#fn37">[37]</a> Practical considerations cut the other way. After Shacharis half the congregation has gone, and during the reading many are still finishing their prayers. In one congregation the one who did hagbah stood holding the Sefer Torah throughout the derashah, as though to avoid putting it down in the middle. In Ger, the author recalled, there is a pause of an hour's learning after Shacharis, before the reading, which shows that a pause can be placed where the order allows it.<a class="footnote-ref" id="ref38" href="#fn38">[38]</a> The question was left for the congregation to decide.</p>
+
+<div class="callout"><span class="label">The rule</span>
+<p>Ashrei, Kaddish, Musaf: "you're not allowed to be mafsik." The author left the practical conclusion, for his own derashah and for the shul's <span class="heb-inline">מי שברך</span>, for the congregation to decide.</p></div>
+
+<h2>Part Five &middot; The Return of the Sefer Torah</h2>
+
+<h2>XI. Ashrei Said Aloud, and the Questions of Rabbi Yaakov of Marvège</h2>
+
+<p>The Rishonim record a custom that before returning the Sefer Torah, after <span class="heb-inline">אב הרחמים</span>, the shliach tzibbur says the first pasuk of Ashrei, <span class="heb-inline">אשרי יושבי ביתך עוד יהללוך סלה</span>, aloud.<a class="footnote-ref" id="ref39" href="#fn39">[39]</a> The reason is given in the She'eilos u'Teshuvos min HaShamayim (<span class="heb-inline">שאלות ותשובות מן השמים</span>). Its author is often confused with Rabbeinu Tam (<span class="heb-inline">רבינו תם</span>), whose name was also Rabbi Yaakov, but he was a different Rabbi Yaakov: Rabbi Yaakov of Marvège, of the circle of the Ba'alei Tosafos (<span class="heb-inline">בעלי התוספות</span>). He would put questions to Heaven at night and find the answers in the morning. His book is cited throughout the Acharonim (<span class="heb-inline">אחרונים</span>) and stands in the library of every talmid chacham. It is no Chassidic tale but a Rishon's own record.</p>
+
+<p>He asked when Mashiach (<span class="heb-inline">משיח</span>) would come, and the answer was a pasuk: <span class="heb-inline">מִישָׁאֵל וְאֶלְצָפָן וְסִתְרִי</span>, the sons of Uziel in Shemos 6:22, read as <span class="heb-inline">מי שאל — א־ל צפן — וסתרי</span>: "Who asked? God has hidden it, and it is a secret."<a class="footnote-ref" id="ref40" href="#fn40">[40]</a> He asked how Heaven rules on the order of the parshiyos in tefillin, and was answered that the Holy One places the "havayos" in the middle, as Rashi holds, while all the heavenly household say them in order, as Rabbeinu Tam holds. So the angels rule with Rabbeinu Tam, and the Holy One with Rashi.<a class="footnote-ref" id="ref41" href="#fn41">[41]</a> That the Torah is "not in heaven," <span class="heb-inline">לֹא בַשָּׁמַיִם הִיא</span>, is the obvious objection to such a book. Rav Reuven Margulies, who published it, addressed it in a long introduction.<a class="footnote-ref" id="ref42" href="#fn42">[42]</a></p>
+
+<p>Why is <span class="heb-inline">אשרי יושבי ביתך</span> said aloud? Because, the bas kol (<span class="heb-inline">בת קול</span>) answered, its words are the initials of the order of Shabbos, as the author read them:</p>
+
+<blockquote>
+  <div class="heb">אשרי — אחר ששת ראשונים ימים; יושבי — יום שביעי בחר כה; ביתך — ברכת כוס תמלא יין כוס; עוד — עופות ובשר דגים; יהללוך — יעלסו בסעודות לבוש לבנים וחלוף כסותך; סלה — סליק לה עסיקת הבדלה.</div>
+  <div class="trans">After the six first days, He chose the seventh; the berachah over a full cup of wine; fowl, meat and fish; they rejoice at the meals, dressed in white, with garments changed; and it closes with Havdalah.</div>
+  <div class="source">As read in the discourse from Min HaShamayim (wording unverified)</div>
+</blockquote>
+
+<p>The words of the prayer carry layers of meaning beneath their plain sense, and one who says them should keep that in mind.<a class="footnote-ref" id="ref43" href="#fn43">[43]</a></p>
+
+<h2>XII. <span class="heb-inline">יהללו</span>: A Pasuk Divided in Two</h2>
+
+<p>The shliach tzibbur then says <span class="heb-inline">יְהַלְלוּ אֶת־שֵׁם ה׳ כִּי־נִשְׂגָּב שְׁמוֹ לְבַדּוֹ</span>, and the congregation answers <span class="heb-inline">הוֹדוֹ עַל־אֶרֶץ וְשָׁמָיִם</span> and continues <span class="heb-inline">וַיָּרֶם קֶרֶן לְעַמּוֹ</span>. But the first two clauses are a single pasuk.<a class="footnote-ref" id="ref44" href="#fn44">[44]</a> The Gemara rules <span class="heb-inline">כֹּל פְּסוּקָא דְּלָא פַּסְקֵיהּ מֹשֶׁה אֲנַן לָא פָּסְקִינַן לֵיהּ</span>: a pasuk that Moshe did not divide, we do not divide.<a class="footnote-ref" id="ref45" href="#fn45">[45]</a> One present objected that the words speak of Moshe's pesukim, and Tehillim is not Torah. The author answered that the poskim apply the principle to every pasuk. How, then, may every congregation divide this one?</p>
+
+<p>The Machzor Vitry is cited, in the name of the Rokeach (<span class="heb-inline">רוקח</span>), for parallels. In Kedushah (<span class="heb-inline">קדושה</span>), <span class="heb-inline">וְקָרָא זֶה אֶל־זֶה וְאָמַר</span> is answered by <span class="heb-inline">קָדוֹשׁ קָדוֹשׁ קָדוֹשׁ</span>, though this is an imperfect example, since all say both. And at a bris in early times the shliach tzibbur said <span class="heb-inline">הוֹדוּ לַה׳ כִּי־טוֹב</span> and all answered <span class="heb-inline">כִּי לְעוֹלָם חַסְדּוֹ</span>.<a class="footnote-ref" id="ref46" href="#fn46">[46]</a> The principle is that where the words are an exchange, one calling and another answering, as the angels call one to another, a pasuk may be divided between the speakers. The Magen Avraham nevertheless opposes the division of <span class="heb-inline">יהללו</span>, and the Mishnah Berurah cites him. On that view the shliach tzibbur should complete the pasuk and the congregation begin with <span class="heb-inline">וירם קרן לעמו</span>. The common custom has not followed it.<a class="footnote-ref" id="ref47" href="#fn47">[47]</a> A further anomaly was raised from the floor: <span class="heb-inline">וזאת התורה אשר שם משה לפני בני ישראל, על פי ה׳ ביד משה</span>, a whole pasuk joined to the end of another.<a class="footnote-ref" id="ref48" href="#fn48">[48]</a></p>
+
+<h2>XIII. <span class="heb-inline">זקנים עם נערים</span></h2>
+
+<p>In earlier times, one of the Rishonim records, another pasuk was said before <span class="heb-inline">יהללו</span>: <span class="heb-inline">בַּחוּרִים וְגַם־בְּתוּלוֹת זְקֵנִים עִם־נְעָרִים</span>. Its connection to the return of the Torah, he explains, is that in a well-ordered congregation the aliyos are given to old and young alike.<a class="footnote-ref" id="ref49" href="#fn49">[49]</a> In a large congregation with several yahrzeits every week, the aliyos owed to those with a halachic claim leave the young members, who carry their full share of the congregation's costs, with an aliyah perhaps once a year. The gabbai is not to blame; his task is hard. But <span class="heb-inline">זקנים עם נערים</span> means that every member should be called in turn, within the priorities the halachah sets. Why the pasuk is no longer said, the author answered with a smile: because it mentions <span class="heb-inline">בתולות</span>, and a yeshivish congregation will not.</p>
+
+<div class="callout"><span class="label">For the gabbai</span>
+<p><span class="heb-inline">זקנים עם נערים</span> means that everyone in the shul should get aliyos: there should be a rotation.</p></div>
+
+<h2>Summary of the Chapter</h2>
+<table class="syn">
+<tr><th>Prayer</th><th>Source</th><th>Why on Shabbos</th><th>Present practice</th></tr>
+<tr><td><span class="heb-inline">אל מלא רחמים</span> (hazkarah)</td><td>Machzor Vitry; Tanchuma Ha'azinu 1; Rema OC 284:7</td><td><span class="heb-inline">שלא ישובו לגיהנם</span> (Tanchuma); the congregation is gathered (Gra, as cited)</td><td>Largely abandoned in the morning; at Minchah (Chazon Ish); not on days without Tachanun; may be said <span class="heb-inline">ביחידות</span></td></tr>
+<tr><td><span class="heb-inline">אב הרחמים</span></td><td>Rema OC 284:7; Magen Avraham 284:8</td><td>The community is together; the debt to the martyrs</td><td>Said most Shabbosos; omitted on Mevarchim except, in some places, in Sefirah</td></tr>
+<tr><td><span class="heb-inline">הנותן תשועה למלכים</span></td><td>Avos 3:2</td><td>—</td><td>Mostly omitted; Maharam Schick: intent through Tehillim 144:10</td></tr>
+<tr><td>Ashrei–Kaddish–Musaf</td><td>Magen Avraham 284:7 (as found)</td><td>—</td><td>No interruption ideally; derashah before the reading (Rav Elyashiv, as reported)</td></tr>
+</table>
+
+<h3>Where the chapter comes to rest</h3>
+<p>The two remembrances of the dead between the Torah and Musaf share one root and one difficulty. Their root is the Tanchuma's teaching that the living redeem the dead, and that on Shabbos, when the dead are at rest, they are to be remembered so that they not return. Their difficulty is the sorrow they bring to Shabbos. The private remembrance gave way to that difficulty, against the protest of the Binyan Olam, and survives at Minchah and in the hearts of those who say it alone. The public remembrance did not give way, because the debt it records is the community's own existence. The rest of the hour before Musaf follows from the same seder: nothing should be set between Ashrei and Musaf, the Sefer Torah is returned with pesukim that the congregation and its shliach answer to one another, and, in the words of the pasuk the Rishonim once said there, the honours of the Torah belong <span class="heb-inline">זקנים עם נערים</span>.</p>
+
+<section class="mareh">
+<h2><span class="heb">מראה מקומות</span> &nbsp;&middot;&nbsp; Mareh Mekomos</h2>
+<p style="text-align:center;font-style:italic;color:#555;font-size:14px;margin-bottom:18px;">Each note gives the source first, then the report or elaboration. Where a statement rests on the discourse as delivered or on a personal report, the note says so; where a point is the editor's, it is marked as such.</p>
+<ol>
+<li id="fn1"><span class="short">The date; the dedication.</span><span class="expanded"> Sunday, 3 Teves 5787 (13 December 2026); Shabbos 2 Teves was Zos Chanukah. <strong>Not checked:</strong> the spelling of the family name (Adler/<span class="heb-inline">אלדר</span>) and of the mother's name.</span><a class="backref" href="#ref1" title="Return to text">&#x21A9;</a></li>
+<li id="fn2"><span class="short">The text of <span class="heb-inline">אל מלא רחמים</span>.</span><span class="expanded"> The Ashkenazi text after the reading of the Torah, as read in the discourse; not checked against a particular printed siddur.</span><a class="backref" href="#ref2" title="Return to text">&#x21A9;</a></li>
+<li id="fn3"><span class="short">Rema OC 284:7; Magen Avraham 284:7; Mishnah Berurah 284:16–17.</span><span class="expanded"> Rema: <span class="heb-inline">ונהגו להזכיר אחר קריאת התורה נשמות המתים</span>. Mishnah Berurah 284:17: on Shabbos Mevarchim <span class="heb-inline">אין מזכירין בו נשמות ואפילו במקום שאומרים אב הרחמים כגון בימי הספירה</span>. Magen Avraham 284:7: on Mevarchim, only for one buried that week. The general rule, "no hazkarah when Tachanun is omitted," and its application to Minchah on Zos Chanukah, are the discourse's; the general wording was not found in these places.</span><a class="backref" href="#ref3" title="Return to text">&#x21A9;</a></li>
+<li id="fn4"><span class="short">Machzor Vitry; Shibbolei HaLeket.</span><span class="expanded"> Rabbi Simchah of Vitry (d. c. 1105), a disciple of Rashi. <strong>Not located:</strong> the passages in the Machzor Vitry and the Shibbolei HaLeket (no siman given; the latter title heard indistinctly).</span><a class="backref" href="#ref4" title="Return to text">&#x21A9;</a></li>
+<li id="fn5"><span class="short">Kaf HaChaim OC 284:36–39.</span><span class="expanded"> 284:38, <span class="heb-inline">ועתה נוהגין לכל עולה אחר קריאתו מפסיק עליו הש״ץ לומר השכבה ומי שבירך</span>, with the note that the earlier custom was not to mention names <span class="heb-inline">בין גברא לגברא</span>; 284:36, <span class="heb-inline">וגם הבן בעצמו יכול להזכיר נשמת אביו בשבת</span>; 284:39, <span class="heb-inline">ואין בזה משום איסור תחנה בשבת</span>. The discourse's "ancient custom" is corrected here: the Kaf HaChaim calls it the present custom.</span><a class="backref" href="#ref5" title="Return to text">&#x21A9;</a></li>
+<li id="fn6"><span class="short">Koheles 9:10; Tehillim 115:17.</span><span class="expanded"> The discourse began the pasuk from memory as "<span class="heb-inline">כי אין חכמה ואין בינה</span>"; the text is given here as it stands.</span><a class="backref" href="#ref6" title="Return to text">&#x21A9;</a></li>
+<li id="fn7"><span class="short">Sifrei Devarim 210; the Toras Kohanim as cited in the Tanchuma.</span><span class="expanded"> <span class="heb-inline">כפר לעמך — אלו החיים; אשר פדית — אלו המתים, מגיד שהמתים צריכים כפרה</span>.</span><a class="backref" href="#ref7" title="Return to text">&#x21A9;</a></li>
+<li id="fn8"><span class="short">Midrash Tanchuma, Ha'azinu 1.</span><span class="expanded"> <span class="heb-inline">מוציאין ומעלין אותן כחץ מן הקשת</span>; <span class="heb-inline">מיד נעשה רך ונקי כגדי</span>. The discourse said "soft like a lamb"; the Midrash's word is <span class="heb-inline">גדי</span>, a kid. The Tanchuma speaks of tzedakah and hazkarah; the Kaddish of a son is from the story of Rabbi Akiva (Kallah Rabbasi, cited by the Or Zarua; <strong>not checked</strong>).</span><a class="backref" href="#ref8" title="Return to text">&#x21A9;</a></li>
+<li id="fn9"><span class="short">Mishnah Eduyos 2:10; the Arizal.</span><span class="expanded"> <span class="heb-inline">משפט רשעים בגיהנם שנים עשר חדש</span>. The Arizal's teaching is cited without location (usually Sha'ar HaKavanos, inyan Kaddish; <strong>not checked</strong>).</span><a class="backref" href="#ref9" title="Return to text">&#x21A9;</a></li>
+<li id="fn10"><span class="short">Shulchan Aruch YD 248:4.</span><span class="expanded"> Small gifts are accepted <span class="heb-inline">בסתמא</span>; <span class="heb-inline">אבל אם הבעל מוחה אפילו כל שהוא אסור לקבל מהם</span>. The location is the editor's.</span><a class="backref" href="#ref10" title="Return to text">&#x21A9;</a></li>
+<li id="fn11"><span class="short">Shemos 35:3; Sanhedrin 65b.</span><span class="expanded"> <span class="heb-inline">נהר סבטיון יוכיח, בעל אוב יוכיח, קברו של אביו יוכיח</span> … <span class="heb-inline">שאין מעלה עשן בשבת</span>.</span><a class="backref" href="#ref11" title="Return to text">&#x21A9;</a></li>
+<li id="fn12"><span class="short">Midrash Tanchuma, Ha'azinu 1.</span><span class="expanded"> <span class="heb-inline">לכך רגילין להזכיר המתים בשבת, שלא ישובו לגיהנם</span>; and <span class="heb-inline">להזכיר את המתים ביום הכפורים ולפסוק עליהם צדקה</span>.</span><a class="backref" href="#ref12" title="Return to text">&#x21A9;</a></li>
+<li id="fn13"><span class="short">Biur HaGra, OC 284; Koheles 7:2.</span><span class="expanded"> <strong>Not checked:</strong> the Biur HaGra could not be retrieved; the Gaon's reason is given as the discourse reported it.</span><a class="backref" href="#ref13" title="Return to text">&#x21A9;</a></li>
+<li id="fn14"><span class="short">Local observations.</span><span class="expanded"> The discourse's references to its own congregation, to K'hal Chassidim in Miami, and to a neighbouring shul that says the hazkarah at Minchah, are given as reported.</span><a class="backref" href="#ref14" title="Return to text">&#x21A9;</a></li>
+<li id="fn15"><span class="short">Rabbi Yitzchak Isaac Chaver, Shu"t Binyan Olam.</span><span class="expanded"> c. 1789–1852/3, a disciple of Rabbi Menachem Mendel of Shklov and Rabbi Chaim of Volozhin, so of the Gaon's school rather than his personal disciple. <strong>Not located:</strong> the siman.</span><a class="backref" href="#ref15" title="Return to text">&#x21A9;</a></li>
+<li id="fn16"><span class="short">The Chazon Ish.</span><span class="expanded"> An oral instruction, as reported; no written source.</span><a class="backref" href="#ref16" title="Return to text">&#x21A9;</a></li>
+<li id="fn17"><span class="short">Mishnah Berurah 292:6; Shulchan Aruch OC 292:2.</span><span class="expanded"> <span class="heb-inline">דמתו בו יוסף משה ודוד</span>, hence <span class="heb-inline">צדוק הדין</span>; and a second reason, the wicked who return to Gehinnom after Shabbos. On a day without Tachanun <span class="heb-inline">צדקתך</span> is not said.</span><a class="backref" href="#ref17" title="Return to text">&#x21A9;</a></li>
+<li id="fn18"><span class="short">The hazkarah <span class="heb-inline">ביחידות</span>.</span><span class="expanded"> "Contemporary poskim," unnamed. Compare Kaf HaChaim 284:36.</span><a class="backref" href="#ref18" title="Return to text">&#x21A9;</a></li>
+<li id="fn19"><span class="short">Questions deferred.</span><span class="expanded"> The ba'al tefillah's tallis at Shabbos Minchah; leading Maariv on Motza'ei Shabbos. Both are reserved for the study of Shabbos Minchah.</span><a class="backref" href="#ref19" title="Return to text">&#x21A9;</a></li>
+<li id="fn20"><span class="short">Rema OC 284:7.</span><span class="expanded"> <span class="heb-inline">גם נוהגים לומר אב הרחמים</span>; <span class="heb-inline">וכן כשיש חתונה או מילה</span>.</span><a class="backref" href="#ref20" title="Return to text">&#x21A9;</a></li>
+<li id="fn21"><span class="short">The Council of Clermont.</span><span class="expanded"> November 1095 (the discourse placed it in 1096). The surviving accounts of the sermon include those of Fulcher of Chartres, Robert the Monk, Baldric of Dol and Guibert of Nogent (editor).</span><a class="backref" href="#ref21" title="Return to text">&#x21A9;</a></li>
+<li id="fn22"><span class="short">Peter the Hermit and Count Emicho.</span><span class="expanded"> The discourse named Peter the Hermit. The Hebrew chronicles (Shlomo bar Shimshon; the Mainz Anonymous) and Latin sources lay the Rhineland massacres chiefly at Emicho's door (editor; <strong>not independently checked here</strong>).</span><a class="backref" href="#ref22" title="Return to text">&#x21A9;</a></li>
+<li id="fn23"><span class="short">The dates of 4856; the kinos.</span><span class="expanded"> Speyer, 8 Iyar; Worms, 23 Iyar and 1 Sivan; Mainz, 3 Sivan (editor, from the chronicles). The discourse gave <span class="heb-inline">כ״ג אייר</span> for Speyer; it is the date of Worms. The kinah recalled as <span class="heb-inline">עיני עיני יורדה מים</span> (Eichah 1:16) is probably <span class="heb-inline">מי יתן ראשי מים</span> of Rabbi Kalonymus ben Yehudah (<strong>not checked</strong>).</span><a class="backref" href="#ref23" title="Return to text">&#x21A9;</a></li>
+<li id="fn24"><span class="short">The survivors.</span><span class="expanded"> The discourse cited Yehuda Geberer and its own reading for a very small number of surviving families ("fifteen," or "a little more"); no written source.</span><a class="backref" href="#ref24" title="Return to text">&#x21A9;</a></li>
+<li id="fn25"><span class="short">Lecha Dodi.</span><span class="expanded"> <span class="heb-inline">התעוררי התעוררי, כי בא אורך קומי אורי</span> (after Yeshayahu 51:17, 60:1), recalled from the discourse on Friday night.</span><a class="backref" href="#ref25" title="Return to text">&#x21A9;</a></li>
+<li id="fn26"><span class="short">The origin of <span class="heb-inline">אב הרחמים</span>; Tehillim 79:10.</span><span class="expanded"> The Worms account and the Avraham legend are reported from unnamed "poskim" and "sefarim"; <strong>not checked</strong>.</span><a class="backref" href="#ref26" title="Return to text">&#x21A9;</a></li>
+<li id="fn27"><span class="short">Rema OC 284:7; Magen Avraham 284:8; Mishnah Berurah 284:18.</span><span class="expanded"> <span class="heb-inline">ויש מקומות שאין אומרים אותו כשמברכין החדש מלבד בימי הספירה</span>; <span class="heb-inline">בימי הספירה, משום שהיו הגזירות באותו זמן</span>. The Taz on Siman 284 says nothing about <span class="heb-inline">אב הרחמים</span>. The German custom of a few Shabbosos (the discourse: Shabbos Chazon and the Shabbos before Shavuos) is reported from memory.</span><a class="backref" href="#ref27" title="Return to text">&#x21A9;</a></li>
+<li id="fn28"><span class="short">Shulchan Aruch and Rema OC 493:1; Taz 493:2.</span><span class="expanded"> <span class="heb-inline">מיהו מל״ג בעומר ואילך הכל שרי</span> (Rema); <span class="heb-inline">נוהגים קצת אבילות מחמת גזרת תתנ״ו שהיתה באשכנז בין פסח לעצרת</span>; <span class="heb-inline">שמחמת גזירה זו לא החמירו אלא בשמחה יתירה של נישואין</span> (Taz).</span><a class="backref" href="#ref28" title="Return to text">&#x21A9;</a></li>
+<li id="fn29"><span class="short">Hungary, 1944.</span><span class="expanded"> The deportations began in mid-May 1944 (late Iyar 5704) and continued into July; Shavuos 5704 fell at the end of May (editor).</span><a class="backref" href="#ref29" title="Return to text">&#x21A9;</a></li>
+<li id="fn30"><span class="short">Avos 3:2; Tehillim 144:10; Yeshayahu 43:16.</span><span class="expanded"> The discourse recalled the second pasuk as "<span class="heb-inline">הנותן נתיבה במים</span>"; it is <span class="heb-inline">הנותן בים דרך ובמים עזים נתיבה</span>. On the wording <span class="heb-inline">ויפיל שונאיו</span>, see Magen Avraham 284:7.</span><a class="backref" href="#ref30" title="Return to text">&#x21A9;</a></li>
+<li id="fn31"><span class="short">Williamsburg, 2001.</span><span class="expanded"> As recalled in the discourse.</span><a class="backref" href="#ref31" title="Return to text">&#x21A9;</a></li>
+<li id="fn32"><span class="short">Shu"t Divrei Yoel.</span><span class="expanded"> The questioner, by the discourse's description, is Rabbi Avraham Yitzchak Kohn (1914–1996), father of the Rebbes of Toldos Avraham Yitzchak and Toldos Aharon (editor's identification). <strong>Not located:</strong> the siman.</span><a class="backref" href="#ref32" title="Return to text">&#x21A9;</a></li>
+<li id="fn33"><span class="short">K'hal Adath Jeshurun.</span><span class="expanded"> As reported by one present.</span><a class="backref" href="#ref33" title="Return to text">&#x21A9;</a></li>
+<li id="fn34"><span class="short">Shu"t Maharam Schick; the biography of Rabbi Yisrael Salanter.</span><span class="expanded"> Rabbi Moshe Schick (1807–1879); Rabbi Yisrael Salanter (1809/10–1883). <strong>Not located:</strong> the teshuvah and the biography.</span><a class="backref" href="#ref34" title="Return to text">&#x21A9;</a></li>
+<li id="fn35"><span class="short">Shulchan Aruch OC 284; Magen Avraham 284:7.</span><span class="expanded"> <span class="heb-inline">ברגלים שנוהגין לומר מי שבירך לקברנים יאמרו קודם אשרי שלא להפסיק בין קדיש לאשרי</span>. Siman 284 itself treats the haftarah. <strong>Not located:</strong> the Rambam–Ra'avad dispute on the Kaddish, and an explicit Rema. (At the second citation the Sofer transcript has "the Rema," the Plaud transcript "the Rambam.")</span><a class="backref" href="#ref35" title="Return to text">&#x21A9;</a></li>
+<li id="fn36"><span class="short">The Magen Avraham on the pesukim; the bris.</span><span class="expanded"> <strong>Not located</strong> (Magen Avraham 149 and 284 checked). Compare Mishnah Berurah 149:8 on <span class="heb-inline">מזמור לדוד</span>. The ruling on the bris is reported without a source.</span><a class="backref" href="#ref36" title="Return to text">&#x21A9;</a></li>
+<li id="fn37"><span class="short">Rav Nosson Gestetner; Rav Elyashiv; Tehillim 119:126.</span><span class="expanded"> Rav Nosson Gestetner (1932–2010), author of Lehoros Nosson. Rav Elyashiv's ruling is reported; <strong>no written source</strong>.</span><a class="backref" href="#ref37" title="Return to text">&#x21A9;</a></li>
+<li id="fn38"><span class="short">Ger.</span><span class="expanded"> As reported ("I think till today").</span><a class="backref" href="#ref38" title="Return to text">&#x21A9;</a></li>
+<li id="fn39"><span class="short">The first pasuk aloud.</span><span class="expanded"> "Brought in the Rishonim"; no Rishon named.</span><a class="backref" href="#ref39" title="Return to text">&#x21A9;</a></li>
+<li id="fn40"><span class="short">Shemos 6:22; Min HaShamayim.</span><span class="expanded"> <span class="heb-inline">ובני עזיאל מישאל ואלצפן וסתרי</span>. Rabbi Yaakov of Marvège (Marvejols, Languedoc; late 12th–early 13th c.). <strong>Not located:</strong> the siman with the question about Mashiach.</span><a class="backref" href="#ref40" title="Return to text">&#x21A9;</a></li>
+<li id="fn41"><span class="short">Min HaShamayim, Siman 3.</span><span class="expanded"> <span class="heb-inline">הקב״ה אומר הויות באמצע, וכל פמליא של מעלה אומרים הויות כסדרן</span>; <span class="heb-inline">וזה כבודו בהיות פרשת מלכות תחילה</span>. The text concerns the order of the parshiyos; the names Rashi and Rabbeinu Tam are the standard identification.</span><a class="backref" href="#ref41" title="Return to text">&#x21A9;</a></li>
+<li id="fn42"><span class="short">Bava Metzia 59b; Rav Reuven Margulies.</span><span class="expanded"> <span class="heb-inline">לא בשמים היא</span>; <span class="heb-inline">אין אנו משגיחין בבת קול</span>. Rav Reuven Margulies (1889–1971); the discourse gives the introduction's length as thirty-one pages (<strong>not checked</strong>).</span><a class="backref" href="#ref42" title="Return to text">&#x21A9;</a></li>
+<li id="fn43"><span class="short">The acrostic.</span><span class="expanded"> As read in the discourse; <strong>not located</strong> in the printed Min HaShamayim.</span><a class="backref" href="#ref43" title="Return to text">&#x21A9;</a></li>
+<li id="fn44"><span class="short">Tehillim 148:12–14.</span><span class="expanded"> <span class="heb-inline">יהללו את שם ה׳ כי נשגב שמו לבדו הודו על ארץ ושמים. וירם קרן לעמו</span>…</span><a class="backref" href="#ref44" title="Return to text">&#x21A9;</a></li>
+<li id="fn45"><span class="short">Megillah 22a.</span><span class="expanded"> Rav's principle; also Berachos 12b and Ta'anis 27b (parallels not re-checked).</span><a class="backref" href="#ref45" title="Return to text">&#x21A9;</a></li>
+<li id="fn46"><span class="short">Machzor Vitry, citing the Rokeach; Yeshayahu 6:3; Tehillim 118:1.</span><span class="expanded"> <strong>Not located.</strong> The chronology is difficult: Rabbi Simchah of Vitry died c. 1105, the Rokeach lived c. 1165–1230. The citation must come from later additions to the Machzor Vitry or from another work.</span><a class="backref" href="#ref46" title="Return to text">&#x21A9;</a></li>
+<li id="fn47"><span class="short">The Magen Avraham against dividing <span class="heb-inline">יהללו</span>.</span><span class="expanded"> As reported, with the Mishnah Berurah citing him. <strong>Not located.</strong></span><a class="backref" href="#ref47" title="Return to text">&#x21A9;</a></li>
+<li id="fn48"><span class="short">Devarim 4:44; Bamidbar 9:23.</span><span class="expanded"> A whole pasuk joined to the closing words of another.</span><a class="backref" href="#ref48" title="Return to text">&#x21A9;</a></li>
+<li id="fn49"><span class="short">Tehillim 148:12.</span><span class="expanded"> The Rishon who records the custom and its reason was not named. <strong>Not located.</strong></span><a class="backref" href="#ref49" title="Return to text">&#x21A9;</a></li>
+</ol>
+</section>
+
+<section class="mareh openq">
+<h2>Editorial Notes &nbsp;&middot;&nbsp; Open Questions</h2>
+<ol>
+<li>The Kaf HaChaim calls the hazkarah after each oleh the new custom, and the old custom one of not interrupting. What is the source for the "original" custom of remembering all the year's dead every Shabbos (Chapter II, notes 4–5)?</li>
+<li>If the hazkarah was abandoned because of the sorrow it brings, what does Minchah change? Is it that <span class="heb-inline">צדקתך</span> already carries a <span class="heb-inline">צידוק הדין</span>, and on the Mishnah Berurah's second reason marks the very return to Gehinnom the hazkarah seeks to prevent (note 17)? On the Kaf HaChaim's framing, the issue is supplication on Shabbos rather than sorrow (note 5). On that framing, does Minchah help at all?</li>
+<li>Where does the Biur HaGra on Siman 284 give "the congregation is gathered" as the reason for Shabbos (note 13)?</li>
+<li>Where do the Rambam and the Ra'avad dispute whether the Kaddish after the reading belongs to the Torah or to Musaf? And if it belongs to the Torah, may a <span class="heb-inline">מי שברך</span> be said between Ashrei and that Kaddish (note 35)?</li>
+<li>Where does the Magen Avraham oppose the division of <span class="heb-inline">יהללו</span>, and how does he answer the Rokeach's "exchange" (notes 46–47)?</li>
+<li>Which siman of Min HaShamayim gives the acrostic of <span class="heb-inline">אשרי יושבי ביתך</span>, and which the answer about Mashiach (notes 40, 43)?</li>
+<li>To be confirmed: the family's names (note 1); the Binyan Olam's siman (note 15); the Divrei Yoel's siman (note 32); the Maharam Schick's teshuvah (note 34); Rav Elyashiv's ruling (note 37).</li>
+</ol>
+</section>
+
+<footer>
+  Sefer Edition of Rabbi Ephrati's discourse on the remembrance of the dead between the reading of the Torah and Musaf, given on 3 Teves 5787, the morning after Zos Chanukah. It gives the sources in their own words where the discourse paraphrased them (Midrash Tanchuma, Ha'azinu 1; Sifrei Devarim 210; Rema, Magen Avraham, Mishnah Berurah and Kaf HaChaim, Orach Chaim 284; Taz, Orach Chaim 493:2; Mishnah Berurah 292:6; Avos 3:2; Megillah 22a; Teshuvos Min HaShamayim 3). It marks the editor's observations as such and records as open questions what could not be confirmed. It opens the study of the transition from the reading of the Torah to Musaf.
+</footer>
+
+</body>
+</html>

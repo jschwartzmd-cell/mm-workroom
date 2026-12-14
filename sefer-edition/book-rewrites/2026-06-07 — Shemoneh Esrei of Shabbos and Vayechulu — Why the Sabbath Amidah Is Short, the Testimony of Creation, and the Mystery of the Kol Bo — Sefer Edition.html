@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Shemoneh Esrei of Shabbos and Vayechulu — Why the Sabbath Amidah Is Short, the Testimony of Creation, and the Mystery of the Kol Bo — Sefer Edition</title>
+<style>
+  :root{
+    --blue:#1e3a8a;
+    --blue-soft:#2c5282;
+    --gold:#b8860b;
+    --gold-soft:#d4a017;
+    --ink:#1a1a1a;
+    --paper:#fdfaf3;
+    --rule:#c9a227;
+  }
+  *{box-sizing:border-box}
+  body{
+    font-family:"Georgia","Iowan Old Style","Times New Roman",serif;
+    background:var(--paper);
+    color:var(--ink);
+    max-width:820px;
+    margin:40px auto;
+    padding:0 28px 60px 28px;
+    line-height:1.7;
+    font-size:17px;
+  }
+  header.title{
+    text-align:center;
+    border-top:3px double var(--gold);
+    border-bottom:3px double var(--gold);
+    padding:22px 10px;
+    margin-bottom:36px;
+    background:linear-gradient(180deg,rgba(184,134,11,0.05),rgba(30,58,138,0.05));
+  }
+  header.title h1{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:isolate;
+    text-align:center;
+    color:var(--blue);
+    font-size:30px;
+    line-height:1.35;
+    margin:0 0 8px 0;
+    font-weight:700;
+  }
+  header.title .english-title{
+    font-family:"Georgia","Times New Roman",serif;
+    color:var(--gold);
+    font-size:15px;
+    font-style:italic;
+    margin-top:4px;
+  }
+  header.title .sub{
+    color:var(--gold);
+    font-size:14px;
+    font-style:italic;
+    letter-spacing:0.5px;
+    margin-top:6px;
+  }
+  header.title .date{
+    margin-top:10px;
+    color:var(--blue-soft);
+    font-size:13px;
+  }
+  .dedication{
+    text-align:center;
+    font-style:italic;
+    color:var(--blue-soft);
+    font-size:15px;
+    margin-bottom:34px;
+    padding:10px 0;
+    border-bottom:1px solid var(--rule);
+  }
+  h2{
+    color:var(--blue);
+    font-size:22px;
+    margin-top:40px;
+    margin-bottom:6px;
+    padding-bottom:6px;
+    border-bottom:2px solid var(--gold);
+    font-variant:small-caps;
+    letter-spacing:0.4px;
+  }
+  h3{
+    color:var(--gold);
+    font-size:18px;
+    margin-top:26px;
+    margin-bottom:4px;
+    font-style:italic;
+  }
+  .lead{
+    font-style:italic;
+    color:#444;
+    border-left:3px solid var(--gold);
+    padding:4px 14px;
+    margin:18px 0 26px 0;
+    background:rgba(184,134,11,0.04);
+  }
+  .heb{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:isolate;
+    color:var(--blue);
+  }
+  .heb-inline{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:embed;
+  }
+  em.term{font-style:italic;color:#2a2a2a;}
+  blockquote{
+    border-left:4px solid var(--blue);
+    background:rgba(30,58,138,0.04);
+    margin:18px 0;
+    padding:10px 18px;
+    color:#222;
+  }
+  blockquote .heb{font-size:19px;line-height:1.9;}
+  blockquote .trans{margin-top:8px;font-style:italic;color:#444;}
+  blockquote .source{margin-top:6px;font-size:13.5px;color:var(--gold);font-style:normal;}
+  .pullquote{
+    border:1px solid var(--gold);
+    padding:14px 18px;
+    margin:18px 0;
+    background:rgba(184,134,11,0.06);
+    border-radius:4px;
+  }
+  ul,ol{margin:8px 0 14px 22px;}
+  li{margin:4px 0;}
+  .mareh{
+    margin-top:50px;
+    border-top:3px double var(--gold);
+    padding-top:18px;
+  }
+  .mareh h2{text-align:center;border-bottom:none;margin-top:0;}
+  .mareh ol{margin:0 0 0 24px;list-style:decimal;}
+  .mareh li{margin:12px 0;padding-left:4px;}
+  .mareh li .short{font-weight:600;color:var(--blue);}
+  .mareh li .expanded{color:#2a2a2a;}
+  .mareh li .backref{color:var(--gold);text-decoration:none;margin-left:6px;font-size:0.85em;}
+  .mareh li .backref:hover{text-decoration:underline;}
+  .footnote-ref{color:var(--gold);text-decoration:none;font-size:0.85em;vertical-align:super;}
+  .footnote-ref:hover{text-decoration:underline;}
+  .divider{text-align:center;color:var(--gold);margin:30px 0;letter-spacing:8px;}
+  footer{margin-top:50px;text-align:center;color:#666;font-size:13px;font-style:italic;}
+  @media print{
+    body{max-width:none;margin:0;padding:18mm;font-size:12pt;}
+    .mareh{page-break-before:always;}
+    a.footnote-ref{color:#000;}
+  }
+
+  table.syn{width:100%;border-collapse:collapse;font-size:14px;margin:18px 0}
+  table.syn th{background:var(--blue);color:#fff;padding:7px 8px;text-align:left;font-size:12.5px}
+  table.syn td{padding:7px 8px;border-bottom:1px solid #e4dcc8;vertical-align:top}
+  .callout{background:#fbf4dd;border:1px solid var(--gold-soft);border-radius:6px;padding:12px 18px;margin:22px 0}
+  .callout .label{display:block;font-variant:small-caps;letter-spacing:.12em;color:var(--gold);font-size:.85rem;margin-bottom:6px}
+  .openq ol{margin:0 0 0 24px}
+  .dedication{text-align:center;font-style:italic;color:var(--blue-soft);font-size:15px;margin-bottom:30px;padding:10px 0;border-bottom:1px solid var(--rule)}
+  .confirm{color:#8a1c1c;font-style:normal;font-size:.88em}
+  em.term{font-style:italic}
+  blockquote .heb strong{color:var(--gold)}
+</style></head>
+<body>
+
+<header class="title">
+  <h1 dir="rtl">שמונה עשרה של שבת וויכולו: קיצור תפילת שבת, עדות מעשה בראשית, ומחבר ספר כלבו</h1>
+  <div class="english-title"><em>Shemoneh Esrei</em> of Shabbos and <em>Vayechulu</em> &mdash; Why the Sabbath Amidah Is Short, the Testimony of Creation, and the Mystery of the <em>Kol Bo</em></div>
+  <div class="sub">Studies in the Friday-Night Prayer (<span class="heb-inline">תפילת ליל שבת</span>)</div>
+  <div class="date">22 Sivan 5786 &nbsp;&middot;&nbsp; Sefer Edition</div>
+</header>
+
+<p class="dedication">The discourse and the breakfast that followed were sponsored by Reb Chezky Bedian and Reb Larry and their wives, <span class="heb-inline">לעילוי נשמת חנה בת אליהו אריה עזרא</span>, on her twenty-fifth yahrzeit. It was delivered on 7 June 2026 in shortened form, the lecturer having to leave for a breakfast of the local rabbanim at the home of Rabbi Usher Stern in support of <span class="heb-inline">רפואה ותקווה</span>, which helps those with mental illness in Eretz Yisrael. It opened with words of welcome for Rabbi Shapiro, a descendant of R&rsquo; Chaim of Volozhin and head of the Volozhiner Kollel in Eretz Yisrael.</p>
+
+<p class="lead">On weekdays the Amidah has eighteen blessings, later nineteen; on the Sabbath it has seven. The discourse asks why, when on the Sabbath a Jew has no work to hurry to; whether a man may nevertheless ask in his heart for a sick friend; and, turning to the Friday-night Amidah, why the passage <span class="heb-inline">ויכולו</span> is said three times within the hour. Its answer is that <span class="heb-inline">ויכולו</span> is testimony: a Jew who has known all week that the Holy One created the world declares it, and the angels who lay their hands on his head certify that he has first become fit to testify. The source of that reading, the <em>Kol Bo</em>, leads to a closing question about who wrote the book.</p>
+
+<h2>I. Seven Blessings in Place of Eighteen</h2>
+
+<p>The Sages of the Midrash Tanchuma ask the question plainly.<a class="footnote-ref" id="ref1" href="#fn1">[1]</a> During the week a man has work, and the Amidah is long; on the Sabbath, where is he rushing? Let him say all eighteen blessings. Why did the Sages shorten the prayer of the one day when there is time for it?</p>
+
+<h3>The Honour of the Sabbath</h3>
+
+<p>The simple answer is the Gemara&rsquo;s. In Berachos the Gemara says that by right one should pray eighteen blessings on the Sabbath, <span class="heb-inline">ורבנן הוא דלא אטרחוהו משום כבוד שבת</span>: the Sages did not burden him, out of honour for the Sabbath.<a class="footnote-ref" id="ref2" href="#fn2">[2]</a> The lecturer noted the asymmetry. The rest of the Sabbath prayers are longer than the weekday&rsquo;s; only the Amidah, the essential part of prayer, is shortened.</p>
+
+<h3>No Room for Distress</h3>
+
+<p>A second reason goes deeper. Asking for one&rsquo;s personal needs on the Sabbath is, in the lecturer&rsquo;s phrase, a small desecration of the day. A Jew who says <span class="heb-inline">רפאנו ה׳ ונרפא</span> thinks of the sick person for whom he has prayed all week; that very week, the lecturer said, the community had prayed for a woman whose funeral was that morning. The thought brings sadness, and the Sabbath has no place for sadness, nor for worry over livelihood or over the sick. The Midrash Tanchuma says this in so many words: one who had a sick relative at home would remember him in the blessing of healing and be distressed, and the Sabbath was given <span class="heb-inline">לקדושה לענג ולמנוחה ולא לצער</span>, for holiness, delight and rest, and not for distress.<a class="footnote-ref" id="ref3" href="#fn3">[3]</a> The lecturer gave the reason in the name of the Jerusalem Talmud, which states the rule beneath it: <span class="heb-inline">אסור לתבוע צרכיו בשבת</span>, it is forbidden to demand one&rsquo;s needs on the Sabbath.<a class="footnote-ref" id="ref4" href="#fn4">[4]</a> On the Sabbath, as the Sages say, a man should regard all his work as done, <span class="heb-inline">כאילו מלאכתך עשויה</span>; the burdens of the week do not exist.</p>
+
+<h3>A New Face</h3>
+
+<p>Why, the lecturer asked, are the Seven Blessings of a bride and groom said on the Sabbath without the &ldquo;new face&rdquo; (<span class="heb-inline">פנים חדשות</span>) that a weekday feast requires? Because the Sabbath is itself a new face. A Jew on the Sabbath is a different person, with a new soul; his mind has no place for what he lacks. The middle blessings of the weekday Amidah are all requests to fill a lack&mdash;understanding, healing, livelihood; even those that are collective, such as the rebuilding of Jerusalem and the redemption, speak of what is missing. On the Sabbath we lack nothing. And so the Sabbath Amidah keeps the first three blessings, of praise, and the last three, of thanksgiving, and in place of the thirteen requests says a single blessing of the holiness of the day.</p>
+
+<h2>II. Seven Voices and Seven Names</h2>
+
+<p>Why seven? The lecturer brought two teachings of the Sages, which he had forgotten where to find; both stand together in the Jerusalem Talmud.<a class="footnote-ref" id="ref5" href="#fn5">[5]</a> R&rsquo; Yitzchak relates the seven blessings of the Sabbath to the seven &ldquo;voices&rdquo; in <span class="heb-inline">הבו לה׳ בני אלים</span>, the psalm said at the reception of the Sabbath: <span class="heb-inline">קול ה׳ על המים</span>, <span class="heb-inline">קול ה׳ בכח</span>, <span class="heb-inline">קול ה׳ בהדר</span>, seven times in all.<a class="footnote-ref" id="ref6" href="#fn6">[6]</a> R&rsquo; Yudan relates them to the seven mentions of the Divine Name in <span class="heb-inline">מזמור שיר ליום השבת</span>.<a class="footnote-ref" id="ref7" href="#fn7">[7]</a> As the psalm of the Sabbath names Him seven times, so the Amidah of the Sabbath names Him in seven blessings.</p>
+
+<h2>III. A Request in Thought</h2>
+
+<p>A participant, Rav Abish, asked a question the lecturer had discussed that same week. We are not angels; a man with a real need wants to ask. If he may not ask aloud, may he ask in thought? <span class="heb-inline">השם יודע מחשבות אדם</span>; Hashem knows a man&rsquo;s thoughts.</p>
+
+<h3>The Chasam Sofer</h3>
+
+<p>The lecturer had a Chasam Sofer in support, which he had said over a few days before at a telephone gathering of prayer for the same woman, and about which many had asked him since.<a class="footnote-ref" id="ref8" href="#fn8">[8]</a> One who visits the sick on the Sabbath does not wish him a complete recovery in the usual words; the Sages taught that he says <span class="heb-inline">שבת היא מלזעוק ורפואה קרובה לבוא</span>, &ldquo;it is the Sabbath, when one does not cry out, and healing is near to come.&rdquo;<a class="footnote-ref" id="ref9" href="#fn9">[9]</a> What, asked the Chasam Sofer, is the meaning of &ldquo;near&rdquo;? On a weekday one who prays for a sick person waits for <span class="heb-inline">רפאנו</span>, the eighth blessing, and adds his prayer there. On the Sabbath there is no <span class="heb-inline">רפאנו</span>. But in the second blessing of the Amidah are the words <span class="heb-inline">סומך נופלים ורופא חולים</span>. There he may not interrupt with speech in the middle of a blessing; but he may think: You are the Healer of the sick; heal so-and-so. The Sabbath is not for crying out&mdash;but the healing is nearer, for the request comes already in the second blessing. According to the Chasam Sofer, then, a man may think of the sick person at <span class="heb-inline">רופא חולים</span>.</p>
+
+<div class="callout"><span class="label">The Belzer Rav&rsquo;s allusion</span>
+The world repeats in the name of the Belzer Rav a hint in the verse <span class="heb-inline">משה ידבר והאלקים יעננו בקול</span>:<a class="footnote-ref" id="ref10" href="#fn10">[10]</a> <span class="heb-inline">משה</span> is formed from the initials of <span class="heb-inline">שבת היא מלזעוק</span>, and in the lecturer&rsquo;s reading <span class="heb-inline">קול</span> stands for <span class="heb-inline">רפואה קרובה לבוא</span>. The Chasam Sofer, the lecturer said, gives the <em>peshat</em> beneath the hint.</div>
+
+<p>Yet the lecturer left it <span class="heb-inline">צריך עיון</span>. How does the Chasam Sofer fit with what the Sages say about not thinking of weekday needs on the Sabbath? Participants answered from the Sabbath songs, <span class="heb-inline">חפציך אסורים &hellip; הרהור מותר</span>, and from the Shulchan Aruch: thought is permitted. The Gemara indeed reads <span class="heb-inline">ודבר דבר</span> in Yeshayahu as <span class="heb-inline">שלא יהא דבורך של שבת כדבורך של חול</span>, and concludes <span class="heb-inline">דבור אסור הרהור מותר</span>.<a class="footnote-ref" id="ref11" href="#fn11">[11]</a> But the reason of the Midrash concerns the mind, not only the mouth; the question was left to be explored.</p>
+
+<h2>IV. Mi Shebeirach and Birkas HaMazon</h2>
+
+<p>The same tension arises with the prayer for the sick (<span class="heb-inline">מי שבירך לחולים</span>) after the reading of the Torah, where the names of the sick are recited on the Sabbath itself. Some weeks before, a woman from the women&rsquo;s section had come to the lecturer. Talking in shul was one matter, she said; what hurt her most was talking during the <span class="heb-inline">מי שבירך</span>. She came to shul once a week, carried a whole list of sick men and women, and that was the moment she wished to think of them together with the whole congregation. The lecturer asked the gabbai, Yossi Lichtenstein, to announce before each <span class="heb-inline">מי שבירך</span> that the congregation be silent, and, he reported, it was working.</p>
+
+<p>And every Sabbath in the Grace after Meals one says <span class="heb-inline">רענו זוננו פרנסנו וכלכלנו</span>. May a Jew struggling for his livelihood think of it then? The Rishonim discuss it; the lecturer deferred it to the discourse on <span class="heb-inline">ברכת המזון</span>.</p>
+
+<h2>V. A Digression: How One Walks on the Sabbath</h2>
+
+<p>The verse in Yeshayahu raised a question of practice. On <span class="heb-inline">וכבדתו מעשות דרכיך ממצוא חפצך ודבר דבר</span> the Gemara teaches <span class="heb-inline">שלא יהא מלבושך של שבת כמלבושך של חול</span>, <span class="heb-inline">שלא יהא הילוכך של שבת כהילוכך של חול</span>, <span class="heb-inline">חפציך אסורין חפצי שמים מותרין</span>, and the rule of speech already quoted.<a class="footnote-ref" id="ref12" href="#fn12">[12]</a> The Gemara speaks of the long weekday stride; the lecturer applied the principle to the mode of transport. During the week one goes by car, bus, train, bicycle or scooter; on the Sabbath one should not go as one goes during the week. It is <span class="heb-inline">מדברי קבלה</span>, a verse of the Prophets.</p>
+
+<h3>The Scooter</h3>
+
+<p>People had asked him about a practice that had become popular in Lawrence: riding a kick-scooter, not motorized, to shul on the Sabbath. Lawrence, he observed, is not Miami, with ninety-five degrees and humidity; and rabbanim in Miami he had spoken to said that they did not allow it in their shuls. His own view: &ldquo;I think it&rsquo;s forbidden; I have to speak to other rabbanim.&rdquo; He deliberately did not rest it on <span class="heb-inline">עובדין דחול</span>, weekday activity, a term so vague that almost anything can be put into it&mdash;some would forbid children to play ball in the yard. A participant argued that a scooter used only on the Sabbath is no weekday mode of travel at all. The lecturer recalled that Rabbi Kales used to answer such arguments with one word: &ldquo;Cute.&rdquo; He knew of no credible decisor who said it. He had heard from a decisor of a <em>Be&rsquo;er Halachah</em> that permits it for one who would otherwise not get to shul at all, living far, in heat, with no other shul; he had not seen it himself, and allowed only that &ldquo;perhaps one could judge so.&rdquo;<a class="footnote-ref" id="ref13" href="#fn13">[13]</a> For children under eight or nine he thought it was fine. Bicycles are another matter, for a bicycle may need repair on the way, and he would not enter into them.</p>
+
+<h3>A Gondola in Venice</h3>
+
+<p>He recalled having told of one of the great Rishonim who lived in Venice&mdash;he thought the <em>Or Zarua</em>, but said he might be mistaken and would have to look it up.<a class="footnote-ref" id="ref14" href="#fn14">[14]</a> In Venice one travels by gondola. The gentile poles, the gentile stops, a man jumps on for three blocks and gets off. The Rishon used to ride a gondola on the Sabbath and, when challenged, said: &ldquo;I am not doing anything.&rdquo; A participant mentioned the <em>Noda BiYehuda</em> on riding a train; the lecturer welcomed the remark, though the <em>Noda BiYehuda</em> died before there were railways.<a class="footnote-ref" id="ref15" href="#fn15">[15]</a> The discussion, the lecturer conceded, was not within the scope of the discourse: &ldquo;It&rsquo;s still forbidden. Let&rsquo;s go.&rdquo;</p>
+
+<h2>VI. <span class="heb-inline">ויכולו</span> Three Times</h2>
+
+<p>After the three opening blessings of the Friday-night Amidah one says <span class="heb-inline">אתה קדשת את יום השביעי לשמך, תכלית מעשה שמים וארץ &hellip; וכן כתוב בתורתך</span>, and then the verses of <span class="heb-inline">ויכולו</span>.<a class="footnote-ref" id="ref16" href="#fn16">[16]</a> These verses are said three times on Friday night: in the silent Amidah, again all together after it, and at Kiddush at home&mdash;usually within half an hour. Why say <span class="heb-inline">ויכולו</span> at all, and why three times?</p>
+
+<h3>Partners in Creation</h3>
+
+<p>The Gemara in Shabbos, which the lecturer called &ldquo;a wondrous Gemara,&rdquo; says that one who prays on Sabbath eve and says <span class="heb-inline">ויכולו</span>, <span class="heb-inline">מעלה עליו הכתוב כאילו נעשה שותף להקב״ה במעשה בראשית</span>.<a class="footnote-ref" id="ref17" href="#fn17">[17]</a> It is a rare praise in the words of the Sages: to become a partner of the Holy One, all one need do is say <span class="heb-inline">ויכולו</span>. What does it mean?</p>
+
+<p>A participant, R&rsquo; Yisrael Dov, had asked about the verse <span class="heb-inline">לעשות את השבת לדרתם ברית עולם</span>: how does one &ldquo;make&rdquo; the Sabbath?<a class="footnote-ref" id="ref18" href="#fn18">[18]</a> The lecturer answered with the <em>Ben Yehoyada</em> of the Ben Ish Chai.<a class="footnote-ref" id="ref19" href="#fn19">[19]</a> The Holy One made a creation called the Sabbath, a day of rest, holiness and blessing. We also make the Sabbath. There is a law of adding to the Sabbath (<span class="heb-inline">תוספת שבת</span>): a Jew must take some moments of Friday and make them holy. Not only those who begin the Sabbath early; whoever comes to shul a little before the time adds from the weekday to the Sabbath. Those moments are ours. So we make the Sabbath together with the Holy One, and are His partners.</p>
+
+<h3>Three Times</h3>
+
+<p>Why three? Rabbeinu Yerucham, among the Rishonim, says that a thing said three times is a <span class="heb-inline">חזקה</span>, an established matter; it strengthens our faith that the Holy One created the world and rested on the seventh day.<a class="footnote-ref" id="ref20" href="#fn20">[20]</a></p>
+
+<p>But the second recital, said a participant, R&rsquo; Nadav, has a stranger reason, which the lecturer found hard to fathom. Why say <span class="heb-inline">ויכולו</span> again right after the Amidah? One understands saying it in the Amidah, to become a partner at the very moment of the Sabbath; one understands saying it at Kiddush, so that wife and children have a part. The plain reason is that the whole congregation should testify together, <span class="heb-inline">ברב עם הדרת מלך</span>. But the Tur gives another. When a festival falls on the Sabbath, the Amidah is the festival&rsquo;s, with mention of the Sabbath added, and <span class="heb-inline">ויכולו</span> is not said in it; so it is said by all after the prayer, to make up for it: <span class="heb-inline">וחוזרים ואומרים ויכולו בציבור משום י״ט שחל להיות בשבת</span>.<a class="footnote-ref" id="ref21" href="#fn21">[21]</a> Because of a case that comes once a year or once in two, <span class="heb-inline">ויכולו</span> is repeated every Sabbath. The <em>Kol Bo</em> gives the same reason; the lecturer later remarked that it was the <em>Kol Bo</em> he had in mind.<a class="footnote-ref" id="ref22" href="#fn22">[22]</a></p>
+
+<h2>VII. Testimony</h2>
+
+<p><span class="heb-inline">ויכולו</span> is regarded as testimony (<span class="heb-inline">הגדת עדות</span>), as though one were testifying in a court. Therefore it is said standing, as witnesses stand: <span class="heb-inline">ועמדו שני האנשים אשר להם הריב</span>, which the Sages expound of the witnesses.<a class="footnote-ref" id="ref23" href="#fn23">[23]</a> And it is said together, for testimony requires two: <span class="heb-inline">על פי שני עדים &hellip; יקום דבר</span>. One who missed it after the prayer looks for someone with whom to say it; the Mishnah Berurah writes that it is good to say it together in the congregation, <span class="heb-inline">דעדה שלמה בעינן להעיד להקב״ה ועכ״פ יהיה בשנים</span>.<a class="footnote-ref" id="ref24" href="#fn24">[24]</a></p>
+
+<p>The Chazon Ish, the lecturer reported, did not accept this.<a class="footnote-ref" id="ref25" href="#fn25">[25]</a> Is it really testimony as in a court? In a court no two witnesses testify at once. The Mishnah in Sanhedrin describes how all are sent out, the elder witness is kept and examined, and only then is the second brought in.<a class="footnote-ref" id="ref26" href="#fn26">[26]</a> What then is the sense of saying <span class="heb-inline">ויכולו</span> together? But Klal Yisrael did not adopt the Chazon Ish&rsquo;s practice; it followed the Mishnah Berurah.</p>
+
+<h2>VIII. The Angels&rsquo; Hands</h2>
+
+<p>Every Jew, the Sages hold, walks always with two angels, one at his right and one at his left; we do not see them. The Gemara in Shabbos says that when a Jew says <span class="heb-inline">ויכולו</span> on Friday night, the two ministering angels who accompany him lay their hands on his head and say to him <span class="heb-inline">וסר עונך וחטאתך תכפר</span>, &ldquo;your iniquity is removed and your sin forgiven,&rdquo; a verse of Yeshayahu.<a class="footnote-ref" id="ref27" href="#fn27">[27]</a> Every Friday night, the lecturer said, one should try to imagine it.</p>
+
+<h3>The Sin of Silence</h3>
+
+<p>Which iniquity? The Rishonim explain, and in particular the <em>Kol Bo</em>, that it is the sin of withholding testimony.<a class="footnote-ref" id="ref28" href="#fn28">[28]</a> One who knows testimony and does not tell it bears sin: <span class="heb-inline">אם לוא יגיד ונשא עונו</span>.<a class="footnote-ref" id="ref29" href="#fn29">[29]</a> The lecturer pointed to the sign in the New York subway, &ldquo;If you see something, say something&rdquo;; that is the law of testimony. All week a Jew knows that the Holy One created the world and does not say it; on Friday night he declares it with faith, and the angels free him of the sin of silence.</p>
+
+<h3>Why the Head</h3>
+
+<p>Why do the angels lay their hands on the head? It is like a father blessing his children on Friday night, <span class="heb-inline">ישימך אלקים כאפרים וכמנשה</span>, his hands on their heads, a sign of love. But there is more. If <span class="heb-inline">ויכולו</span> is testimony, a wicked man cannot give it, for a <span class="heb-inline">רשע</span> is disqualified as a witness. Who is a man to stand before everyone and testify that the Holy One created the world? Before testifying he must have a thought of repentance (<span class="heb-inline">הרהור תשובה</span>). So explains the <em>Ben Yehoyada</em>: the Sages required repentance at that moment, and the hands on the head show that the head has thought it.<a class="footnote-ref" id="ref30" href="#fn30">[30]</a></p>
+
+<p>The lecturer turned to his guests. Had any of them served as a witness at a wedding? Then they should have thought of repentance first. He himself, asked to be a witness, prefers to read the <em>kesubah</em>: anyone can read a <em>kesubah</em>, but testimony requires repentance. He had once found, in a work reprinted from a Genizah find, a custom of the Rishonim&rsquo;s times to give the witnesses at a wedding lashes beforehand, to rouse them to repentance.<a class="footnote-ref" id="ref31" href="#fn31">[31]</a> &ldquo;We don&rsquo;t do that,&rdquo; he added; it would be quite a scene under the chuppah.</p>
+
+<p>Repentance, then, is done in the head; it is enough to think it. The Gemara in Kiddushin teaches that if a man says to a woman, &ldquo;Be betrothed to me on condition that I am righteous,&rdquo; she is betrothed even if he is wholly wicked, <span class="heb-inline">שמא הרהר תשובה בדעתו</span>, perhaps he thought repentance in his heart.<a class="footnote-ref" id="ref32" href="#fn32">[32]</a> In one moment a man may become a penitent. So the angels come on Friday night: think repentance, that you may testify; and once he has testified, they lay their hands on the head that thought it: <span class="heb-inline">וסר עונך וחטאתך תכפר</span>.</p>
+
+<h2>IX. The <em>Kol Bo</em> and Its Author</h2>
+
+<p>The <em>Kol Bo</em>&mdash;the lecturer returned to it in the last minutes&mdash;is a book of the Rishonim on the order of prayer and the blessings, quoted by later Rishonim and many times by the Beis Yosef.<a class="footnote-ref" id="ref33" href="#fn33">[33]</a> Its name means &ldquo;everything is in it,&rdquo; as general stores in Eretz Yisrael are called; a bold name for an author to give his book. Nobody knows who wrote it, and the Rishonim differ; it matters, for one must know who an author was to weigh his ruling.</p>
+
+<p>One of the Acharonim, a rav in Turkey in the 1600s, wrote that he had heard that the <em>Kol Bo</em> was written by a woman&mdash;which would make it the only such work. Then he wrote: &ldquo;I heard this opinion; I went through the book; impossible. This is the wisdom of a man, not of a woman.&rdquo;<a class="footnote-ref" id="ref34" href="#fn34">[34]</a> The lecturer, &ldquo;<span class="heb-inline">חס ושלום</span>,&rdquo; wished to argue a little, for there have been learned women. The Maharshal writes in a responsum that his great-grandmother used to give a lecture to young men in a yeshivah from behind a curtain; he even says that she wore tefillin, a matter the lecturer would not enter.<a class="footnote-ref" id="ref35" href="#fn35">[35]</a> The <em>Chavos Yair</em> writes in his introduction that his grandmother used to teach men.<a class="footnote-ref" id="ref36" href="#fn36">[36]</a> And the Chida writes that he once visited the <em>Pnei Yehoshua</em> in Frankfurt and sat at his Sabbath table; the <em>Pnei Yehoshua</em> said a word of Torah, the rebbetzin argued with him, and he said, &ldquo;The rebbetzin is right.&rdquo; Between ourselves, the lecturer said, it may have been for the sake of peace in the home; but the Chida writes that he was astonished.<a class="footnote-ref" id="ref37" href="#fn37">[37]</a> If the <em>Kol Bo</em> was written by a rebbetzin, so be it; but most of the Acharonim say it cannot be.</p>
+
+<p>And it is the <em>Kol Bo</em>, the lecturer concluded, that says the angels&rsquo; words are spoken because the Jew has not withheld his testimony: he has declared it, and now he may begin his Sabbath. He apologized for the short discourse and promised to continue the following week.</p>
+
+<div class="divider">&middot; &middot; &middot;</div>
+
+<table class="syn">
+<tr><th>Question</th><th>Answer given in the discourse</th></tr>
+<tr><td>Why seven blessings on the Sabbath?</td><td><span class="heb-inline">כבוד שבת</span> (Berachos 21a); no distress on the Sabbath (Tanchuma; Yerushalmi)</td></tr>
+<tr><td>Why the number seven?</td><td>Seven <span class="heb-inline">קול</span> in Tehillim 29; seven Names in Tehillim 92 (Yerushalmi Berachos 4:3)</td></tr>
+<tr><td>May one ask in thought?</td><td>Chasam Sofer: at <span class="heb-inline">רופא חולים</span>; left <span class="heb-inline">צריך עיון</span></td></tr>
+<tr><td>Why is <span class="heb-inline">ויכולו</span> said?</td><td>Partnership in creation through <span class="heb-inline">תוספת שבת</span> (Ben Yehoyada)</td></tr>
+<tr><td>Why three times?</td><td><span class="heb-inline">חזקה</span> (Rabbeinu Yerucham); the second because of Yom Tov on Shabbos (Tur, Kol Bo)</td></tr>
+<tr><td>Why standing and together?</td><td>It is testimony (Tur, Mishnah Berurah); the Chazon Ish&rsquo;s objection</td></tr>
+<tr><td>Which sin do the angels forgive?</td><td>Withholding testimony, <span class="heb-inline">אם לוא יגיד</span> (Kol Bo)</td></tr>
+<tr><td>Why on the head?</td><td>A witness must first think repentance (Ben Yehoyada; Kiddushin 49b)</td></tr>
+</table>
+
+<section class="mareh">
+<h2>Mareh Mekomos &nbsp;&middot;&nbsp; <span class="heb-inline">מראה מקומות</span></h2>
+<p>Each note states whether the source was verified against Sefaria, corrected, not located, or is the lecturer&rsquo;s own report.</p>
+<ol>
+<li id="fn1"><span class="short">Midrash Tanchuma, Vayera 1.</span> <span class="expanded"><strong>Verified</strong> (Sefaria); see note 3. The lecturer opened the question with &ldquo;the Sages in the Midrash Tanchuma&rdquo;; the weekly write-up omitted it.</span> <a class="backref" href="#ref1" title="Return to text">&#x21A9;</a></li>
+<li id="fn2"><span class="short">Berachos 21a.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">ורבנן הוא דלא אטרחוהו משום כבוד שבת</span>, in the discussion of one who erred in the Sabbath prayer. The lecturer said &ldquo;כ״ט, כ״א I think&rdquo;; 21a is correct.</span> <a class="backref" href="#ref2" title="Return to text">&#x21A9;</a></li>
+<li id="fn3"><span class="short">Midrash Tanchuma, Vayera 1.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): the sick relative remembered at the blessing of healing; <span class="heb-inline">לקדושה לענג ולמנוחה ולא לצער</span>; the first three and last three, with rest in the middle. <strong>Corrected</strong> (source): the lecturer gave this reason in the name of the Yerushalmi; the weekly write-up left the reference open.</span> <a class="backref" href="#ref3" title="Return to text">&#x21A9;</a></li>
+<li id="fn4"><span class="short">Yerushalmi Shabbos 15:3.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">תני. אסור לתבוע צרכיו בשבת</span>; R&rsquo; Shimon bar Yochai to his mother, <span class="heb-inline">אימא, שובתא היא</span>. Compare Shabbos 12b (verified), R&rsquo; Chanina: <span class="heb-inline">בקושי התירו לנחם אבלים ולבקר חולים בשבת</span>. The phrase &ldquo;no place for sadness on the Sabbath&rdquo; is the lecturer&rsquo;s, not a quotation.</span> <a class="backref" href="#ref4" title="Return to text">&#x21A9;</a></li>
+<li id="fn5"><span class="short">Yerushalmi Berachos 4:3.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">כנגד שבעה קולות שכתוב בהבו לה׳ בני אלים</span> (R&rsquo; Yitzchak); <span class="heb-inline">כנגד שבעה אזכרות שכתוב במזמור שיר ליום השבת</span> (R&rsquo; Yudan Antoriyya). <strong>Corrected</strong>: the weekly write-up gave Tehillim alone, and the seven Names as &ldquo;a parallel chazal&rdquo;; the lecturer said &ldquo;I forgot where.&rdquo;</span> <a class="backref" href="#ref5" title="Return to text">&#x21A9;</a></li>
+<li id="fn6"><span class="short">Tehillim 29:3&ndash;9.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): seven occurrences of <span class="heb-inline">קול ה׳</span> (vv. 3, 4 &times;2, 5, 7, 8, 9).</span> <a class="backref" href="#ref6" title="Return to text">&#x21A9;</a></li>
+<li id="fn7"><span class="short">Tehillim 92.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): the Name occurs in vv. 2, 5, 6, 9, 10, 14, 16, seven times.</span> <a class="backref" href="#ref7" title="Return to text">&#x21A9;</a></li>
+<li id="fn8"><span class="short">Chasam Sofer, on <span class="heb-inline">שבת היא מלזעוק</span>.</span> <span class="expanded">The lecturer&rsquo;s report. <strong>Not located</strong>: no work or siman was given, and the comment was not found on Sefaria.</span> <a class="backref" href="#ref8" title="Return to text">&#x21A9;</a></li>
+<li id="fn9"><span class="short">Shabbos 12a.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">תנו רבנן, הנכנס לבקר את החולה אומר: שבת היא מלזעוק, ורפואה קרובה לבא</span>, in the context of visiting the sick on the Sabbath (R&rsquo; Meir: <span class="heb-inline">יכולה היא שתרחם</span>). <strong>Corrected</strong>: the weekly write-up called it &ldquo;the customary line.&rdquo;</span> <a class="backref" href="#ref9" title="Return to text">&#x21A9;</a></li>
+<li id="fn10"><span class="short">Shemos 19:19.</span> <span class="expanded"><strong>Verified</strong> (Sefaria). The allusion is the lecturer&rsquo;s report in the name of the Belzer Rav; its letter-play on <span class="heb-inline">קול</span> is as he gave it. <strong>Corrected</strong> (presentation): the weekly write-up had &ldquo;משה = שבת היא מלזעוק והאלוקים יעננו בקול.&rdquo;</span> <a class="backref" href="#ref10" title="Return to text">&#x21A9;</a></li>
+<li id="fn11"><span class="short">Yeshayahu 58:13; Shabbos 113b.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">שלא יהא דבורך של שבת כדבורך של חול &mdash; דבור אסור, הרהור מותר</span>. The song is <span class="heb-inline">מה ידידות</span>. In the recording <span class="heb-inline">הרהור מותר</span> was raised by participants and accepted by the lecturer.</span> <a class="backref" href="#ref11" title="Return to text">&#x21A9;</a></li>
+<li id="fn12"><span class="short">Shabbos 113a&ndash;b.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): the four clauses as quoted; on 113b, <span class="heb-inline">פסיעה גסה נוטלת אחד מחמש מאות ממאור עיניו של אדם</span>. <strong>Corrected</strong>: the weekly write-up&rsquo;s &ldquo;שלא יהא חפצך בשבת כחפצך בחול&rdquo; is not the Gemara&rsquo;s wording.</span> <a class="backref" href="#ref12" title="Return to text">&#x21A9;</a></li>
+<li id="fn13"><span class="short"><em>Be&rsquo;er Halachah</em> (as reported).</span> <span class="expanded">Reported second-hand; the lecturer had not seen it inside. <strong>Not located</strong>; no siman given. The term may refer to the <em>Bi&rsquo;ur Halachah</em> of the Mishnah Berurah. The weekly write-up&rsquo;s scope (&ldquo;צורך מצוה &hellip; requires local הוראה&rdquo;) came from the machine summary and has been removed.</span> <a class="backref" href="#ref13" title="Return to text">&#x21A9;</a></li>
+<li id="fn14"><span class="short">The Rishon in Venice.</span> <span class="expanded">The lecturer&rsquo;s recollection, with his own doubt about the <em>Or Zarua</em> (R&rsquo; Yitzchak of Vienna, 13th century, who is not associated with Venice). <strong>Not located</strong>.</span> <a class="backref" href="#ref14" title="Return to text">&#x21A9;</a></li>
+<li id="fn15"><span class="short"><em>Noda BiYehuda</em>.</span> <span class="expanded">A participant&rsquo;s remark. R&rsquo; Yechezkel Landau died in 1793, before the railway; the attribution is doubtful. <strong>Not located</strong>.</span> <a class="backref" href="#ref15" title="Return to text">&#x21A9;</a></li>
+<li id="fn16"><span class="short">Bereishis 2:1&ndash;3.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">ויכלו השמים והארץ וכל צבאם</span> &hellip; <span class="heb-inline">ויברך אלהים את יום השביעי ויקדש אתו</span>.</span> <a class="backref" href="#ref16" title="Return to text">&#x21A9;</a></li>
+<li id="fn17"><span class="short">Shabbos 119b.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): Rav Hamnuna, <span class="heb-inline">כל המתפלל בערב שבת ואומר ויכולו, מעלה עליו הכתוב כאילו נעשה שותף להקב״ה במעשה בראשית</span>. The lecturer said &ldquo;קי״ז I think.&rdquo;</span> <a class="backref" href="#ref17" title="Return to text">&#x21A9;</a></li>
+<li id="fn18"><span class="short">Shemos 31:16.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">ושמרו בני ישראל את השבת לעשות את השבת לדרתם ברית עולם</span>. <strong>Corrected</strong>: the weekly write-up made the last word of Bereishis 2:3 the anchor of the <em>Ben Yehoyada</em>&rsquo;s reading.</span> <a class="backref" href="#ref18" title="Return to text">&#x21A9;</a></li>
+<li id="fn19"><span class="short"><em>Ben Yehoyada</em> on Shabbos 119b (segment 1).</span> <span class="expanded"><strong>Verified</strong> (Sefaria): one who accepts the Sabbath before sunset <span class="heb-inline">עושה שבת חדש</span> from weekday time and so becomes a partner; he reads <span class="heb-inline">לעשות את השבת</span> this way. R&rsquo; Yosef Chaim of Baghdad (d. 1909). <strong>Corrected</strong>: the weekly write-up named only the Ben Ish Chai.</span> <a class="backref" href="#ref19" title="Return to text">&#x21A9;</a></li>
+<li id="fn20"><span class="short">Rabbeinu Yerucham.</span> <span class="expanded">The lecturer&rsquo;s report. <strong>Not located</strong> (his works are not on Sefaria). The <em>Kol Bo</em> (siman 35) remarks instead that <span class="heb-inline">אשר</span> appears three times in <span class="heb-inline">ויכולו</span>.</span> <a class="backref" href="#ref20" title="Return to text">&#x21A9;</a></li>
+<li id="fn21"><span class="short">Tur, Orach Chayim 268.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">וחוזרים ואומרים ויכולו בציבור משום י״ט שחל להיות בשבת</span>; also so that those who do not know it may hear it.</span> <a class="backref" href="#ref21" title="Return to text">&#x21A9;</a></li>
+<li id="fn22"><span class="short"><em>Kol Bo</em>, siman 35.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">וכל זה בשביל יום טוב שחל להיות בשבת</span>. The lecturer: &ldquo;I didn&rsquo;t realize I said the Tur.&rdquo; Both give the reason.</span> <a class="backref" href="#ref22" title="Return to text">&#x21A9;</a></li>
+<li id="fn23"><span class="short">Devarim 19:17, 19:15; Tur, Orach Chayim 268.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): the Tur, <span class="heb-inline">וכתיב ועמדו ב׳ האנשים ודרשינן (שבועות ל) אלו העדים</span>, so it is said standing and together; <span class="heb-inline">על פי שני עדים</span> (19:15). <strong>Corrected</strong>: the weekly write-up had &ldquo;על פי שנים עדים יקום דבר,&rdquo; conflating Devarim 17:6.</span> <a class="backref" href="#ref23" title="Return to text">&#x21A9;</a></li>
+<li id="fn24"><span class="short">Mishnah Berurah 268:19.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): on standing, <span class="heb-inline">לפי שבזה אנו מעידים להקב״ה במעשה בראשית</span>; on saying it together, as quoted; and, citing the <em>Matteh Moshe</em>, one who forgot it in shul says it standing at Kiddush.</span> <a class="backref" href="#ref24" title="Return to text">&#x21A9;</a></li>
+<li id="fn25"><span class="short">Chazon Ish.</span> <span class="expanded">The lecturer&rsquo;s report. <strong>Not located</strong>.</span> <a class="backref" href="#ref25" title="Return to text">&#x21A9;</a></li>
+<li id="fn26"><span class="short">Mishnah Sanhedrin 3:6.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">ומשיירין את הגדול שבהן</span> &hellip; <span class="heb-inline">ואחר כך מכניסין את השני ובודקים אותו</span>. <strong>Corrected</strong>: the weekly write-up cited Sanhedrin 3a and 30b.</span> <a class="backref" href="#ref26" title="Return to text">&#x21A9;</a></li>
+<li id="fn27"><span class="short">Shabbos 119b; Yeshayahu 6:7.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): Rav Chisda in the name of Mar Ukva, <span class="heb-inline">שני מלאכי השרת המלוין לו לאדם מניחין ידיהן על ראשו ואומרים לו וסר עונך וחטאתך תכפר</span>; the verse is Yeshayahu 6:7.</span> <a class="backref" href="#ref27" title="Return to text">&#x21A9;</a></li>
+<li id="fn28"><span class="short"><em>Kol Bo</em>, siman 35.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): the Midrash of the angels&rsquo; hands, and <span class="heb-inline">שעל שבועת העדות כתי׳ אם לא יגיד ונשא עונו</span>; the congregation stands, <span class="heb-inline">לפי שזה הוא עדו׳ אל ה׳ ית׳</span>.</span> <a class="backref" href="#ref28" title="Return to text">&#x21A9;</a></li>
+<li id="fn29"><span class="short">Vayikra 5:1.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">והוא עד או ראה או ידע אם לוא יגיד ונשא עונו</span>.</span> <a class="backref" href="#ref29" title="Return to text">&#x21A9;</a></li>
+<li id="fn30"><span class="short"><em>Ben Yehoyada</em> on Shabbos 119b (segment 2).</span> <span class="expanded"><strong>Verified</strong> (Sefaria): the sayer of <span class="heb-inline">ויכולו</span> is a witness, a wicked man is disqualified, and so the Sages required repentance at that moment; he gives a second, kabbalistic explanation as well. <strong>Corrected</strong> (attribution): the weekly write-up credited the question of the head to the <em>Kol Bo</em>; in the recording the lecturer did not name his source.</span> <a class="backref" href="#ref30" title="Return to text">&#x21A9;</a></li>
+<li id="fn31"><span class="short">Lashes for the witnesses at a wedding.</span> <span class="expanded">The lecturer&rsquo;s report of a work printed from the Genizah. <strong>Not located</strong>.</span> <a class="backref" href="#ref31" title="Return to text">&#x21A9;</a></li>
+<li id="fn32"><span class="short">Kiddushin 49b.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">על מנת שאני צדיק &mdash; אפילו רשע גמור &mdash; מקודשת, שמא הרהר תשובה בדעתו</span>. <strong>Corrected</strong>: the weekly write-up had &ldquo;על מנת שאני צדיק גמור.&rdquo;</span> <a class="backref" href="#ref32" title="Return to text">&#x21A9;</a></li>
+<li id="fn33"><span class="short"><em>Kol Bo</em>.</span> <span class="expanded">An anonymous work of the Rishonim; its relation to the <em>Orchos Chaim</em> of R&rsquo; Aharon HaKohen of Lunel is a matter of scholarly discussion, not raised in the discourse.</span> <a class="backref" href="#ref33" title="Return to text">&#x21A9;</a></li>
+<li id="fn34"><span class="short">The rav in Turkey.</span> <span class="expanded">Not named by the lecturer. <strong>Not located</strong>.</span> <a class="backref" href="#ref34" title="Return to text">&#x21A9;</a></li>
+<li id="fn35"><span class="short">Responsa of the Maharshal.</span> <span class="expanded">No siman given. Sefaria&rsquo;s text of siman 29 (the genealogical responsum usually cited for this) was checked and does not contain the passage in its online form. <strong>Not located</strong>. The tefillin detail is the lecturer&rsquo;s report.</span> <a class="backref" href="#ref35" title="Return to text">&#x21A9;</a></li>
+<li id="fn36"><span class="short"><em>Chavos Yair</em>, introduction.</span> <span class="expanded">R&rsquo; Yair Chaim Bacharach (1639&ndash;1702). The usual account names his grandmother as Chava, after whom the book is named. <strong>Not located</strong> in Sefaria&rsquo;s text. <strong>Corrected</strong>: the weekly write-up&rsquo;s &ldquo;Bella, daughter of R&rsquo; Avraham of Lemberg&rdquo; has no source.</span> <a class="backref" href="#ref36" title="Return to text">&#x21A9;</a></li>
+<li id="fn37"><span class="short">The Chida and the <em>Pnei Yehoshua</em>.</span> <span class="expanded">The lecturer&rsquo;s report; he did not name the work. <strong>Not located</strong>. R&rsquo; Yaakov Yehoshua Falk (1680&ndash;1756).</span> <a class="backref" href="#ref37" title="Return to text">&#x21A9;</a></li>
+</ol>
+</section>
+
+<section class="mareh openq">
+<h2>Editorial Notes &nbsp;&middot;&nbsp; Open Questions</h2>
+<ol>
+<li>Where is the Chasam Sofer on <span class="heb-inline">שבת היא מלזעוק</span> and <span class="heb-inline">רופא חולים</span> (note 8)? How does it accord with the Tanchuma&rsquo;s reason, which concerns the mind and not only speech? The lecturer left it <span class="heb-inline">צריך עיון</span>.</li>
+<li>Which <em>Be&rsquo;er Halachah</em> permits riding to shul for one who could not otherwise go (note 13)?</li>
+<li>Who was the Rishon who rode a gondola in Venice (note 14)?</li>
+<li>Where are Rabbeinu Yerucham&rsquo;s <span class="heb-inline">חזקה</span> and the Chazon Ish&rsquo;s objection (notes 20, 25)? Since the Tur itself requires standing and saying it together, is the objection to the Tur? And does the Mishnah Berurah&rsquo;s <span class="heb-inline">עדה שלמה</span>, a congregation&rsquo;s declaration rather than two witnesses in court, answer it?</li>
+<li>In Kiddushin a possible thought of repentance suffices for a doubtful betrothal; does a doubtful repentance suffice for valid testimony?</li>
+<li>What is the Genizah work on lashes for the wedding witnesses (note 31)? Who is the rav in Turkey, and where are the reports of the Maharshal, the <em>Chavos Yair</em> and the Chida (notes 34&ndash;37)?</li>
+<li>How do the Rishonim explain <span class="heb-inline">רענו זוננו פרנסנו</span> in the Sabbath Grace after Meals? Deferred by the lecturer.</li>
+<li>The weekly write-up placed the breakfast with &ldquo;the Miami rabbanim&rdquo;; the recording says &ldquo;the rabbanim in town&rdquo; and contrasts Lawrence with Miami. Where the discourse was given is to be confirmed.</li>
+</ol>
+</section>
+
+<footer>
+  Sefer Edition of Rabbi Ephrati&rsquo;s discourse on the Sabbath Amidah and <em>Vayechulu</em>, 22 Sivan 5786. The text follows the Plaud transcript (the only transcript for this date), with the Plaud summary as a secondary check; it presents the lecturer&rsquo;s reports as reports, keeps his hedges on the scooter question, and marks each source as verified, corrected, or not located.
+</footer>
+
+</body>
+</html>
