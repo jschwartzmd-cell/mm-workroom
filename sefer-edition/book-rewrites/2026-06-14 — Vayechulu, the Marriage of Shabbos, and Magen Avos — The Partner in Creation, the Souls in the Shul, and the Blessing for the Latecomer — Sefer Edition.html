@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Vayechulu, the Marriage of Shabbos, and Magen Avos — The Partner in Creation, the Souls in the Shul, and the Blessing for the Latecomer — Sefer Edition</title>
+<style>
+  :root{
+    --blue:#1e3a8a;
+    --blue-soft:#2c5282;
+    --gold:#b8860b;
+    --gold-soft:#d4a017;
+    --ink:#1a1a1a;
+    --paper:#fdfaf3;
+    --rule:#c9a227;
+  }
+  *{box-sizing:border-box}
+  body{
+    font-family:"Georgia","Iowan Old Style","Times New Roman",serif;
+    background:var(--paper);
+    color:var(--ink);
+    max-width:820px;
+    margin:40px auto;
+    padding:0 28px 60px 28px;
+    line-height:1.7;
+    font-size:17px;
+  }
+  header.title{
+    text-align:center;
+    border-top:3px double var(--gold);
+    border-bottom:3px double var(--gold);
+    padding:22px 10px;
+    margin-bottom:36px;
+    background:linear-gradient(180deg,rgba(184,134,11,0.05),rgba(30,58,138,0.05));
+  }
+  header.title h1{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:isolate;
+    text-align:center;
+    color:var(--blue);
+    font-size:30px;
+    line-height:1.35;
+    margin:0 0 8px 0;
+    font-weight:700;
+  }
+  header.title .english-title{
+    font-family:"Georgia","Times New Roman",serif;
+    color:var(--gold);
+    font-size:15px;
+    font-style:italic;
+    margin-top:4px;
+  }
+  header.title .sub{
+    color:var(--gold);
+    font-size:14px;
+    font-style:italic;
+    letter-spacing:0.5px;
+    margin-top:6px;
+  }
+  header.title .date{
+    margin-top:10px;
+    color:var(--blue-soft);
+    font-size:13px;
+  }
+  .dedication{
+    text-align:center;
+    font-style:italic;
+    color:var(--blue-soft);
+    font-size:15px;
+    margin-bottom:34px;
+    padding:10px 0;
+    border-bottom:1px solid var(--rule);
+  }
+  h2{
+    color:var(--blue);
+    font-size:22px;
+    margin-top:40px;
+    margin-bottom:6px;
+    padding-bottom:6px;
+    border-bottom:2px solid var(--gold);
+    font-variant:small-caps;
+    letter-spacing:0.4px;
+  }
+  h3{
+    color:var(--gold);
+    font-size:18px;
+    margin-top:26px;
+    margin-bottom:4px;
+    font-style:italic;
+  }
+  .lead{
+    font-style:italic;
+    color:#444;
+    border-left:3px solid var(--gold);
+    padding:4px 14px;
+    margin:18px 0 26px 0;
+    background:rgba(184,134,11,0.04);
+  }
+  .heb{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:isolate;
+    color:var(--blue);
+  }
+  .heb-inline{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:embed;
+  }
+  em.term{font-style:italic;color:#2a2a2a;}
+  blockquote{
+    border-left:4px solid var(--blue);
+    background:rgba(30,58,138,0.04);
+    margin:18px 0;
+    padding:10px 18px;
+    color:#222;
+  }
+  blockquote .heb{font-size:19px;line-height:1.9;}
+  blockquote .trans{margin-top:8px;font-style:italic;color:#444;}
+  blockquote .source{margin-top:6px;font-size:13.5px;color:var(--gold);font-style:normal;}
+  .pullquote{
+    border:1px solid var(--gold);
+    padding:14px 18px;
+    margin:18px 0;
+    background:rgba(184,134,11,0.06);
+    border-radius:4px;
+  }
+  ul,ol{margin:8px 0 14px 22px;}
+  li{margin:4px 0;}
+  .mareh{
+    margin-top:50px;
+    border-top:3px double var(--gold);
+    padding-top:18px;
+  }
+  .mareh h2{text-align:center;border-bottom:none;margin-top:0;}
+  .mareh ol{margin:0 0 0 24px;list-style:decimal;}
+  .mareh li{margin:12px 0;padding-left:4px;}
+  .mareh li .short{font-weight:600;color:var(--blue);}
+  .mareh li .expanded{color:#2a2a2a;}
+  .mareh li .backref{color:var(--gold);text-decoration:none;margin-left:6px;font-size:0.85em;}
+  .mareh li .backref:hover{text-decoration:underline;}
+  .footnote-ref{color:var(--gold);text-decoration:none;font-size:0.85em;vertical-align:super;}
+  .footnote-ref:hover{text-decoration:underline;}
+  .divider{text-align:center;color:var(--gold);margin:30px 0;letter-spacing:8px;}
+  footer{margin-top:50px;text-align:center;color:#666;font-size:13px;font-style:italic;}
+  @media print{
+    body{max-width:none;margin:0;padding:18mm;font-size:12pt;}
+    .mareh{page-break-before:always;}
+    a.footnote-ref{color:#000;}
+  }
+
+  table.syn{width:100%;border-collapse:collapse;font-size:14px;margin:18px 0}
+  table.syn th{background:var(--blue);color:#fff;padding:7px 8px;text-align:left;font-size:12.5px}
+  table.syn td{padding:7px 8px;border-bottom:1px solid #e4dcc8;vertical-align:top}
+  .callout{background:#fbf4dd;border:1px solid var(--gold-soft);border-radius:6px;padding:12px 18px;margin:22px 0}
+  .callout .label{display:block;font-variant:small-caps;letter-spacing:.12em;color:var(--gold);font-size:.85rem;margin-bottom:6px}
+  .openq ol{margin:0 0 0 24px}
+  .dedication{text-align:center;font-style:italic;color:var(--blue-soft);font-size:15px;margin-bottom:30px;padding:10px 0;border-bottom:1px solid var(--rule)}
+  .confirm{color:#8a1c1c;font-style:normal;font-size:.88em}
+  em.term{font-style:italic}
+  blockquote .heb strong{color:var(--gold)}
+</style></head>
+<body>
+
+<header class="title">
+  <h1 dir="rtl">ויכולו, נישואי השבת, ומגן אבות: השותף במעשה בראשית, הנשמות בבית הכנסת, וברכת המאחרים</h1>
+  <div class="english-title"><em>Vayechulu</em>, the Marriage of Shabbos, and <em>Magen Avos</em> &mdash; The Partner in Creation, the Souls in the Shul, and the Blessing for the Latecomer</div>
+  <div class="sub">Studies in the Friday-Night Prayer (<span class="heb-inline">תפילת ליל שבת</span>)</div>
+  <div class="date">29 Sivan 5786 &nbsp;&middot;&nbsp; Sefer Edition</div>
+</header>
+
+<p class="dedication">Delivered on Sunday morning, 14 June 2026, as the continuation of the discourse of the previous week on the Sabbath Amidah and <span class="heb-inline">ויכולו</span>.</p>
+
+<p class="lead">The Friday-night prayer holds two pieces that have no weekday counterpart: the verses of <span class="heb-inline">ויכולו</span>, with which a Jew testifies that the Holy One created the world and rested, and the blessing <span class="heb-inline">מגן אבות</span>, which the prayer leader recites after the silent Amidah. The first, the Sages teach, makes the one who says it a partner in creation; the second was instituted, the Gemara says, because of danger. This discourse completes the study of the Sabbath Amidah &mdash; the Rishonim&rsquo;s shorter text, the question of joy on the Sabbath, the four different Sabbath prayers &mdash; and then asks what the danger was. The answer it reaches, through Rashi&rsquo;s own student, is that the Friday-night shul is not empty when the living go home.</p>
+
+<h2>I. What Is Written in Your Torah</h2>
+
+<p>Before the Friday-night Amidah turns to <span class="heb-inline">ויכולו</span> it says: <span class="heb-inline">אַתָּה קִדַּשְׁתָּ אֶת יוֹם הַשְּׁבִיעִי לִשְׁמֶךָ, תַּכְלִית מַעֲשֵׂה שָׁמַיִם וָאָרֶץ, וּבֵרַכְתּוֹ מִכָּל הַיָּמִים וְקִדַּשְׁתּוֹ מִכָּל הַזְּמַנִּים, וְכֵן כָּתוּב בְּתוֹרָתֶךָ</span>. The words <span class="heb-inline">וכן כתוב בתורתך</span>, &ldquo;and so it is written in Your Torah,&rdquo; introduce a proof-text. What is the proof? That the Holy One blessed the Sabbath and sanctified it &mdash; He gave a double portion of manna on the sixth day for its sake. The verse that says this is the last of the three: <span class="heb-inline">וַיְבָרֶךְ אֱלֹקִים אֶת יוֹם הַשְּׁבִיעִי וַיְקַדֵּשׁ אֹתוֹ</span>.</p>
+
+<p>For this reason some of the early authorities had no <span class="heb-inline">ויכולו</span> in the Amidah at all. The Tur records it: <span class="heb-inline">ויש סידורים שאין כתוב בהם ויכולו</span>, but only <span class="heb-inline">וברכתו מכל הימים וקדשתו מכל הזמנים וכן כתוב בתורתך ויברך אלהים את יום השביעי ויקדש אותו</span>.<a class="footnote-ref" id="ref1" href="#fn1">[1]</a> The essential thing, on this view, is the verse that matches the blessing. The Tur himself rules <span class="heb-inline">ויותר נכון לאומרו</span>, that it is more correct to say <span class="heb-inline">ויכולו</span>, since the Gemara declares that whoever says it becomes a partner in creation; and so all Israel does. &ldquo;We do not hold that way,&rdquo; the lecturer said; &ldquo;we say the whole thing.&rdquo; The shorter text survives as a window onto how the passage was once understood: as the Torah&rsquo;s confirmation of the words just spoken.</p>
+
+<h2>II. Joy on the Sabbath</h2>
+
+<p>Those who pray according to <span class="heb-inline">נוסח ספרד</span> say <span class="heb-inline">יִשְׂמְחוּ בְמַלְכוּתְךָ שׁוֹמְרֵי שַׁבָּת וְקוֹרְאֵי עֹנֶג</span> on Friday night, in the morning, and at Musaf, but not at Minchah. Those who pray according to <span class="heb-inline">נוסח אשכנז</span> say it only at Musaf. The difference turns on a question of law: is there an obligation of <span class="heb-inline">שמחה</span>, joy, on the Sabbath?</p>
+
+<h3>Joy and Delight</h3>
+
+<p>On a festival there is. The Rambam sets out how it is fulfilled: children are given <span class="heb-inline">קליות ואגוזים ומגדנות</span>, roasted grain, nuts and sweets; women are bought <span class="heb-inline">בגדים ותכשיטין נאים</span>, fine clothes and jewelry; men <span class="heb-inline">אוכלין בשר ושותין יין</span>, eat meat and drink wine.<a class="footnote-ref" id="ref2" href="#fn2">[2]</a> The lecturer, recalling the special festival sweets of his childhood, added with a smile that a husband who has not been buying jewelry each festival will be spoken to. The Sabbath is different. Its obligation is <span class="heb-inline">עונג</span>, delight, and delight is not joy; how the two differ is a study for another day, but that they differ is established. &ldquo;Nusach Ashkenaz,&rdquo; the lecturer said, though he himself prays Nusach Sefard, &ldquo;is probably correct.&rdquo; Where there is no obligation of joy, <span class="heb-inline">ישמחו</span> does not belong.</p>
+
+<h3>Why Musaf</h3>
+
+<p>Why, then, does even Nusach Ashkenaz say it at Musaf? Not because the prayer is nearly over. In Parashas Beha&rsquo;aloscha the Torah says: <span class="heb-inline">וּבְיוֹם שִׂמְחַתְכֶם וּבְמוֹעֲדֵיכֶם וּבְרָאשֵׁי חָדְשֵׁיכֶם וּתְקַעְתֶּם בַּחֲצֹצְרֹת עַל עֹלֹתֵיכֶם</span>.<a class="footnote-ref" id="ref3" href="#fn3">[3]</a> The offering of a sacrifice is itself an occasion of joy. The Musaf prayer stands in place of the additional offering; its joy comes not from the day but from the offering, and so at Musaf even one who denies a Sabbath joy says <span class="heb-inline">ישמחו</span>. One listener objected that by that logic it should be said at every Musaf, even on a fast day; the lecturer answered that the joy of the offering is real, separate from the day&rsquo;s own character, and would be studied further with the festivals.</p>
+
+<h3>The Sifrei</h3>
+
+<p>Nusach Sefard has its own source. On the same verse the Sifrei says: <span class="heb-inline">וביום שמחתכם &mdash; אלו שבתות</span>, &ldquo;&lsquo;on the day of your joy&rsquo; &mdash; these are the Sabbaths.&rdquo;<a class="footnote-ref" id="ref4" href="#fn4">[4]</a> There is, then, a joy of the Sabbath, and <span class="heb-inline">ישמחו</span> is at home in every Sabbath prayer. Another listener proposed that the joy is over the kingship of Heaven, which is revealed on the Sabbath &mdash; <span class="heb-inline">ישמחו במלכותך</span> &mdash; or a joy of the future; the lecturer heard him out and returned to the plain question.</p>
+
+<h3>Not at Minchah</h3>
+
+<p>Even Nusach Sefard omits it at Minchah. According to most opinions, the time of Minchah on the Sabbath afternoon is the hour in which Moshe Rabbeinu passed away. It is not an hour for joy, and in its place the congregation says <span class="heb-inline">צִדְקָתְךָ צֶדֶק</span>, a justification of the divine decree. This, the lecturer said, would be treated at length when the Sabbath Minchah is reached.</p>
+
+<h2>III. Four Prayers, Four Openings</h2>
+
+<p>On a festival, the evening, morning and afternoon Amidah are identical; only Musaf differs, because of its offering. On the Sabbath each prayer has its own opening: Friday night <span class="heb-inline">אַתָּה קִדַּשְׁתָּ</span>, the morning <span class="heb-inline">יִשְׂמַח מֹשֶׁה</span>, the afternoon <span class="heb-inline">אַתָּה אֶחָד וְשִׁמְךָ אֶחָד</span>, and Musaf <span class="heb-inline">תִּכַּנְתָּ שַׁבָּת</span>. Why?</p>
+
+<p>The question was raised by one of the listeners, Reb Ezriel Dovid, before the lecturer reached it, and it is the Tur&rsquo;s.<a class="footnote-ref" id="ref5" href="#fn5">[5]</a> The Tur&rsquo;s own answer is that the three prayers correspond to three Sabbaths: <span class="heb-inline">אתה קדשת</span> to the Sabbath of Creation, <span class="heb-inline">ישמח משה</span> to the Sabbath of the giving of the Torah, and <span class="heb-inline">אתה אחד</span> to the Sabbath of the World to Come.</p>
+
+<h3>The Sabbath&rsquo;s Partner</h3>
+
+<p>The lecturer gave a second reading, rooted in a well-known Midrash. When the days of the week were created they were paired: Sunday with Monday, Tuesday with Wednesday, Thursday with Friday. The Sabbath alone was left without a partner, <span class="heb-inline">שבתא לית לה בן זוג</span>, and the Holy One answered, <span class="heb-inline">כנסת ישראל היא בן זוגך</span>, &ldquo;the Congregation of Israel is your partner.&rdquo;<a class="footnote-ref" id="ref6" href="#fn6">[6]</a> Each Sabbath, then, Israel is wed anew to the Sabbath, and the three prayers trace the stages of a wedding.</p>
+
+<p>Friday night is <span class="heb-inline">אַתָּה קִדַּשְׁתָּ</span>, &ldquo;You sanctified&rdquo; &mdash; the word of <span class="heb-inline">קידושין</span>, betrothal, with which every marriage begins. The morning is <span class="heb-inline">יִשְׂמַח מֹשֶׁה בְּמַתְּנַת חֶלְקוֹ</span>: after the betrothal comes the wedding, the dancing, the joy of bride and groom. The afternoon is <span class="heb-inline">אַתָּה אֶחָד וְשִׁמְךָ אֶחָד</span>, &ldquo;You are One and Your Name is One&rdquo; &mdash; the language of <span class="heb-inline">ייחוד</span>, the seclusion of the couple after the canopy, as the day draws to its close. The source of this reading in the Rishonim has not been located; the Midrash beneath it has.</p>
+
+<h3>Bo, Bah, Bam</h3>
+
+<p>Another listener noticed a further detail. The concluding words of the middle blessing change from prayer to prayer: <span class="heb-inline">וְיָנוּחוּ בוֹ</span>, <span class="heb-inline">וְיָנוּחוּ בָהּ</span>, <span class="heb-inline">וְיָנוּחוּ בָם</span>. The lecturer cited the early authorities who read this, too, through the wedding: on Friday night the bride is still in her father-in-law&rsquo;s house, &ldquo;in him&rdquo;; in the morning she rejoices with the groom, &ldquo;in her&rdquo;; in the afternoon the two are together, &ldquo;in them.&rdquo; &ldquo;I do not understand it,&rdquo; he said candidly. &ldquo;I looked at many sources. But I know the early authorities say it.&rdquo;</p>
+
+<p>He then brought, in the name of the Eliyah Rabbah, a reckoning he called &ldquo;a remarkable thing&rdquo;: the numerical value of the three endings together is fifty-seven &mdash; <span class="heb-inline">בו</span> eight, <span class="heb-inline">בה</span> seven, <span class="heb-inline">בם</span> forty-two. A weekday Amidah has nineteen blessings; three prayers a day make fifty-seven. These are exactly the blessings that are not said on the Sabbath, and the three small words restore them. &ldquo;It is lovely,&rdquo; he said; &ldquo;I do not really understand its significance.&rdquo;<a class="footnote-ref" id="ref7" href="#fn7">[7]</a> The order of the endings varies among the rites: the Eliyah Rabbah himself records the custom as <span class="heb-inline">בה</span> at night and <span class="heb-inline">בו</span> by day. The sum, of course, is the same either way.</p>
+
+<h2>IV. The Partner in Creation</h2>
+
+<p>The Gemara teaches in the name of Rav Hamnuna: <span class="heb-inline">כל המתפלל בערב שבת ואומר ויכולו, מעלה עליו הכתוב כאילו נעשה שותף להקב״ה במעשה בראשית</span>.<a class="footnote-ref" id="ref8" href="#fn8">[8]</a> The previous discourse explained this through the Ben Yehoyada and the Or HaChaim. The Maharsha adds another reason. One who says <span class="heb-inline">ויכולו</span> <span class="heb-inline">הרי הוא מעיד על מעשה בראשית</span>, testifies to the work of creation; without that testimony the work <span class="heb-inline">לא יוודע</span>, would not be known; and since the world was made by speech, the one who testifies to it by speech shares in it.<a class="footnote-ref" id="ref9" href="#fn9">[9]</a> The lecturer drew the conclusion: were it not for Israel declaring in the synagogue each Friday night that the Holy One created the world from nothing and rested, the world would not know it. This is the whole purpose of the Sabbath, to strengthen that faith, and the moment of <span class="heb-inline">ויכולו</span> is an hour of extraordinary favour.</p>
+
+<h3>Reb Shloimke of Zhvill</h3>
+
+<p>How great that power is was shown, the lecturer said, by Reb Shloimke of Zhvill, one of the great Rebbes of his age, whose grandson, Reb Shloime Hutler, prays in the lecturer&rsquo;s own congregation.<a class="footnote-ref" id="ref10" href="#fn10">[10]</a> In 1942 the German army under Rommel, <span class="heb-inline">ימח שמו וזכרו</span>, was advancing through North Africa, and the whole Jewish settlement in the Land of Israel expected to be destroyed as the communities of Europe were being destroyed. Rommel reached El Alamein in western Egypt, some sixty-five miles from Alexandria; &ldquo;they were ninety miles away,&rdquo; the lecturer said. His own grandmother, who grew up there, would tell how frightened they were: they all carried cyanide pills. Many went to pray at the graves of the righteous, at the grave of the Or HaChaim.</p>
+
+<p>One Friday night, after the prayers, people came running to Reb Shloimke with the news: the Germans were about to break through; it would happen over the weekend. &ldquo;Now you tell me?&rdquo; he answered. &ldquo;You should have told me before the prayer. At <span class="heb-inline">ויכולו</span> I could have had it in mind.&rdquo; At <span class="heb-inline">ויכולו</span> every simple Jew becomes a partner of the Holy One, and a partner can draw on the partnership; a righteous man of his stature, he meant, could with one <span class="heb-inline">ויכולו</span> have annulled the decree. They pressed him to do something now. He had not yet made Kiddush. He went back to the mikveh &mdash; &ldquo;I never heard,&rdquo; said the lecturer, &ldquo;of someone going to the mikveh between the prayer and Kiddush on a Friday night&rdquo; &mdash; immersed, came home, said Kiddush and <span class="heb-inline">ויכולו</span>, and turned to his chassidim: &ldquo;Rommel is not coming. It is all right.&rdquo; <span class="heb-inline">וכך הוה</span>, and so it was.</p>
+
+<h3>Three Hours</h3>
+
+<p>After the war, the lecturer related, people tried to fix where the miracle had happened, and remembered it as El Alamein, &ldquo;<span class="heb-inline">שלש שעות</span>, three hours from Tel Aviv&rdquo; &mdash; a memory looser than the map, for Tel Aviv lay several hundred miles away across Sinai. With it he brought a tradition in the name of the Vilna Gaon: that the words <span class="heb-inline">שלש שעות</span> in the Hoshanos are a plea to be saved from &ldquo;three hours&rdquo; that are not hours but moments. The Gaon, on this tradition, foresaw two centuries ago that the war of Gog and Magog would be one in which a civilization could be destroyed in three minutes.<a class="footnote-ref" id="ref11" href="#fn11">[11]</a> The world is not as it appears; there are righteous men who turn back armies with <span class="heb-inline">ויכולו</span> on a Friday night.</p>
+
+<div class="divider">&middot; &middot; &middot;</div>
+
+<h2>V. The Blessing for the Latecomer</h2>
+
+<p>Before turning to <span class="heb-inline">מגן אבות</span> the lecturer made a confession. He was raised in a chassidic home where his father told chassidic tales every Friday night, and part of him belongs to that majestic world; later he learned in Brisk, where students were trained to believe no story without a source, <span class="heb-inline">איש מפי איש עד מפי עד</span>. Between the two he drew a line. A chassidic tale each may weigh for himself. But a story recorded by the Rishonim he believes: &ldquo;If I believe the Ramban when he tells me halachah, if I believe Rashi, I believe him also in stories. You cannot split the two.&rdquo;</p>
+
+<h3>A Repetition Where There Is None</h3>
+
+<p>After the silent Amidah on Friday night the prayer leader says <span class="heb-inline">אלקי אברהם אלקי יצחק ואלקי יעקב</span>, and all respond <span class="heb-inline">מָגֵן אָבוֹת בִּדְבָרוֹ</span>. The Sages call it <span class="heb-inline">ברכה מעין שבע</span>, &ldquo;a blessing in the form of the seven.&rdquo; On weeknights there is no repetition of the Amidah at Maariv. A repetition exists to fulfil the obligation of those who cannot pray, and Maariv is essentially <span class="heb-inline">רשות</span>, optional; even though Israel has accepted it as an obligation, for an optional prayer there is no one to discharge.<a class="footnote-ref" id="ref12" href="#fn12">[12]</a> Yet on Friday night, suddenly, there is a small repetition: <span class="heb-inline">מגן אבות</span> answers to the blessing of the Patriarchs; <span class="heb-inline">מחיה מתים</span> to the second blessing; <span class="heb-inline">המלך הקדוש</span> to the third; <span class="heb-inline">המניח לעמו ביום שבת קדשו</span> to the middle blessing; <span class="heb-inline">נודה לשמו</span> to thanksgiving; <span class="heb-inline">אדון השלום</span> to peace. The Rambam, indeed, describes it simply as the leader repeating the prayer.</p>
+
+<h3>The Danger</h3>
+
+<p>Why only on Friday night? The Gemara says: <span class="heb-inline">ורבנן הוא דתקינו משום סכנה</span>, the Sages instituted it because of danger.<a class="footnote-ref" id="ref13" href="#fn13">[13]</a> Rashi explains. The synagogues stood outside the settled town. On weeknights people finished their work and prayed Maariv at home; on Friday night they came to shul, and some came late and were still praying when the rest went home. One left alone in the synagogue would be in danger, and so the Sages lengthened the public prayer to keep the congregation until he finished. The danger, says Rashi in one word, was <span class="heb-inline">מזיקין</span>. &ldquo;Next time you leave shul on Friday night,&rdquo; said the lecturer, &ldquo;walk with someone.&rdquo;</p>
+
+<p>Rashi&rsquo;s words also answer a question one listener asked half in jest. The Gemara says the danger walked on Wednesday nights as well; why is there no <span class="heb-inline">מגן אבות</span> on Wednesday? It is no jest. In those days people did not come to shul for Maariv on weeknights; there was no one to wait for. (The lecturer was quick to add that this is no excuse today: the Shulchan Aruch records that Israel has accepted Maariv as an obligation, and today the shul is down the block.)</p>
+
+<h3>Sung Together</h3>
+
+<p>Since the whole purpose was to lengthen the prayer, the Rishonim say <span class="heb-inline">מגן אבות</span> should not be rushed. The lecturer recalled the shul of Rabbi Scheinerman on 24th and P in Flatbush, where each man used to mumble it on his own, until one Friday night the rabbi clapped his hands: &ldquo;Rabbosai, the Kol Bo says <span class="heb-inline">בקול רם ובנעימה</span>&rdquo; &mdash; aloud, and sweetly &mdash; &ldquo;so we will say it together.&rdquo; In his present congregation, he said, he was delighted to find that everyone sings it together. Others follow the custom of the Vilna Gaon that only the prayer leader says it.<a class="footnote-ref" id="ref14" href="#fn14">[14]</a></p>
+
+<h2>VI. What Were the Mazikin?</h2>
+
+<p>Rashi&rsquo;s single word opens one of the great divides among the Rishonim. The lecturer was careful not to call it rationalism against superstition; when he hesitated over the word, a listener, Yehuda, offered &ldquo;super-rational,&rdquo; and he took it gladly. &ldquo;We are not a superstitious people. If it is true, we believe it; if not, it is nonsense.&rdquo; All the Rishonim are <span class="heb-inline">אלו ואלו דברי אלקים חיים</span>.</p>
+
+<h3>The Rambam</h3>
+
+<p>The Rambam, a philosopher, did not accept demons as real agents. In his code he says only that the latecomer left alone would come to danger;<a class="footnote-ref" id="ref15" href="#fn15">[15]</a> on his view the danger is the ordinary danger of a dark road outside the town, with no lamps and no one about, where a man walking alone might be robbed or hurt.</p>
+
+<h3>Agrath bas Machlath</h3>
+
+<p>Others took Rashi&rsquo;s word literally, and with good reason, for the Gemara itself speaks of it. In Pesachim the Sages teach that one should not go out alone at night <span class="heb-inline">בלילי רביעיות ובלילי שבתות</span>, because <span class="heb-inline">אגרת בת מחלת</span> goes out, she and eighteen myriads &mdash; a hundred and eighty thousand &mdash; destroying angels, <span class="heb-inline">וכל חד וחד יש לו רשות לחבל בפני עצמו</span>, each with licence to harm on its own.<a class="footnote-ref" id="ref16" href="#fn16">[16]</a> &ldquo;It is a Gemara,&rdquo; the lecturer insisted; &ldquo;it is our Gemara.&rdquo;</p>
+
+<p>But the same passage continues. Rabbi Chanina ben Dosa confined her to those two nights; and Abaye decreed against her <span class="heb-inline">דלא תעברי ביישוב לעולם</span>, that she never again pass through a settled place. After Abaye, the lecturer said, a man may take a walk with his wife after the Friday-night meal and fear nothing. Why, then, is <span class="heb-inline">מגן אבות</span> still said? The Rishonim &mdash; the lecturer named the Ritba, the Raavyah and the Ran, and later the Rosh &mdash; answer: <span class="heb-inline">מנהג אבותינו בידינו</span>, the custom of our fathers is in our hands; the danger passed, the enactment remained.<a class="footnote-ref" id="ref17" href="#fn17">[17]</a></p>
+
+<p>The answer leaves a question. Abaye&rsquo;s decree concerned the settled place; Rashi&rsquo;s synagogues stood outside it. If so, the decree never reached the danger for which <span class="heb-inline">מגן אבות</span> was made. A deeper answer was needed, and it came from Rashi&rsquo;s own house.</p>
+
+<h2>VII. The Souls in the Shul</h2>
+
+<h3>Rabbeinu Simcha of Vitry</h3>
+
+<p>Rabbeinu Simcha of Vitry, a small town in northern France near Troyes, where Rashi lived, was Rashi&rsquo;s student and his kinsman by marriage: his son married a granddaughter of Rashi, the sister of Rabbeinu Tam, the Rashbam and the Rivam. His <em>Machzor Vitry</em> preserves the customs and prayers of the school of Rashi and is cited constantly by the Beis Yosef in Orach Chaim.<a class="footnote-ref" id="ref18" href="#fn18">[18]</a> There, the lecturer reported, Rabbeinu Simcha writes what he heard from Rashi himself about these <span class="heb-inline">מזיקין</span>.</p>
+
+<h3>What Rashi Meant</h3>
+
+<p>The dead, Rashi told him, seek a share in the Sabbath. On the Sabbath they have rest: Gehinnom does not burn. <span class="heb-inline">לֹא תְבַעֲרוּ אֵשׁ בְּכֹל מֹשְׁבֹתֵיכֶם בְּיוֹם הַשַּׁבָּת</span> &mdash; even there no fire is lit;<a class="footnote-ref" id="ref19" href="#fn19">[19]</a> for this reason, as the discourse had noted before, <span class="heb-inline">והוא רחום</span> is not said on Friday night. Within the first twelve months after a person&rsquo;s passing, the soul returns to this world, and on Friday night it goes to the shul. Every shul is full of souls on Friday night. Therefore one must not be left there alone after the prayer; and therefore the Sages added a blessing, so that the latecomer would leave with the congregation. On this reading <span class="heb-inline">מגן אבות</span> was never about Agrath bas Machlath, and Abaye&rsquo;s decree did not touch it.</p>
+
+<p>The Machzor Vitry writes that the souls can do harm. The lecturer added, once in the Machzor Vitry&rsquo;s name and once in the name of later authorities, that the souls of the righteous harm no one; the danger is from the souls of the wicked. For centuries in Europe, he said, Jews were afraid even to walk past a shul on a Friday night. He himself, he admitted, is often the last to leave on Friday night, and his son stays even later.</p>
+
+<h2>VIII. Testimonies from the Rishonim</h2>
+
+<h3>Sefer Chassidim</h3>
+
+<p>Is there any other source among the Rishonim? The lecturer found two, through a recent book by Dan Derovitz, a learned Gerer chassid in the Land of Israel who gathers such accounts from the whole literature. The first is in the <em>Sefer Chassidim</em> of Rabbeinu Yehudah HaChassid, written some eight hundred years ago.<a class="footnote-ref" id="ref20" href="#fn20">[20]</a> A man stayed in the synagogue at night to learn, and fell asleep over his books; the sexton, not seeing him, locked the door. At midnight he woke and saw the synagogue full of men wrapped in tallisos. He knew them: this one had died two months before, this one a year before. Among them he saw two men of the town who were still alive. He fled in terror; within the week those two men died. The lecturer was careful to note that the text does not say Friday night: &ldquo;he learned on an ordinary night.&rdquo; The story attests to the dead in the synagogue at night, not to the Sabbath in particular.</p>
+
+<h3>The Or Zarua</h3>
+
+<p>The second is in the <em>Or Zarua</em> of Rabbi Yitzchak of Vienna, a Rishon whose rulings Jews follow daily without knowing it, &ldquo;every word of which,&rdquo; said the lecturer, &ldquo;is like Moshe from Sinai.&rdquo;<a class="footnote-ref" id="ref21" href="#fn21">[21]</a> He writes it with name and place: he heard it from one Bunim of Worms. (The lecturer was charmed to find the name Bunim in Ashkenaz seven hundred years before Reb Simcha Bunim.) Bunim was of the <span class="heb-inline">חברא קדישא</span>, an old man whose work was burying the dead. Once he rose very early to say Tehillim in the synagogue while it was still dark, and found a man sitting there and learning, wearing a crown of leaves, plainly <span class="heb-inline">שלא מעלמא הדין</span>, not of this world. Though he had handled the dead all his life, he was seized with fear. Then he saw the face: it was a man he had buried a few weeks before.</p>
+
+<p>&ldquo;Did I not just bury you?&rdquo; he asked. Yes. &ldquo;How is it in the World to Come?&rdquo; Very good. &ldquo;What merit did you have? You were a simple man.&rdquo; &ldquo;Every morning I said the morning blessings aloud in the synagogue, and the congregation answered and fulfilled their obligation through me. In that merit I came to Gan Eden, and they honour me there.&rdquo; He was not an exceptional Jew, the lecturer observed; but to bring others to bless is a great thing. To prove who he was, the dead man showed him that the right sleeve of his shrouds had torn a little at the burial; Bunim remembered. And the crown? &ldquo;This world reeks,&rdquo; the dead man answered, &ldquo;to a soul that comes from the World of Truth: it is all material things and sins. The only way I can bear to come down is with this crown of spices from Gan Eden.&rdquo; So Yitzchak said of Yaakov, <span class="heb-inline">רְאֵה רֵיחַ בְּנִי כְּרֵיחַ שָׂדֶה אֲשֶׁר בֵּרְכוֹ ה׳</span>, and Rashi explains: <span class="heb-inline">שנכנסה עמו ריח גן עדן</span>.<a class="footnote-ref" id="ref22" href="#fn22">[22]</a></p>
+
+<p>The Machzor Vitry spoke of Friday night, the night of rest; the Or Zarua shows that a soul may come at other times as well, when it has something to set right in this world.</p>
+
+<h3>In Belz</h3>
+
+<p>Here, the lecturer said, &ldquo;I will be a little chassidic; you need not believe this part.&rdquo; In Belz it was well known that the sexton, coming each morning to open the shul, would knock on the door first, so that the dead might leave before the living came in.</p>
+
+<h2>IX. Later Accounts</h2>
+
+<h3>The New Gabbai</h3>
+
+<p>&ldquo;Now I will tell a story that pulls the rug from under this whole discussion.&rdquo; In Pshischa a distinguished Jew, son and grandson of Rebbes, passed the synagogue at night and heard his name called: <span class="heb-inline">יעמוד ר׳ ירחמיאל בן &hellip;</span> It was well known that the dead pray and read the Torah in the synagogue at night, and that a living man called up by them is being called to join them. White with fear, he ran to the Rebbe, Reb Bunim of Pshischa, a clear-headed man with no patience for nonsense, who burst out laughing: &ldquo;You fool &mdash; there is a new gabbai in town, and he is practising the names.&rdquo; &ldquo;That is one story,&rdquo; said the lecturer. It shows that not every voice in a shul at night is a visitation; it does not show that none is.</p>
+
+<h3>Moshe Mes</h3>
+
+<p>The Maharshal, the great authority of Lublin, had a disciple who wrote the <em>Matteh Moshe</em>, cited constantly by the Mishnah Berurah. His name, curiously, was Moshe Mes &mdash; &ldquo;Moshe the dead.&rdquo;<a class="footnote-ref" id="ref23" href="#fn23">[23]</a> There are different explanations. One, recorded by historians, tells that he once passed a synagogue on a Friday night and heard his name called. Being a holy man, he was not afraid; he went in, found the synagogue full of souls in tallisos reading the Torah, was called up, read from Acharei Mos &mdash; the portion of forbidden relations that is read at Minchah on Yom Kippur &mdash; recited the closing blessing, and walked out. From then on he was called Moshe Mes, the one who received an aliyah from the dead.</p>
+
+<h3>Belz and Siedlce</h3>
+
+<p>The lecturer had with him accounts printed in newspapers, from Siedlce and Przytyk, from Belz, Krakow and Warsaw, of people who heard their names called from a shul at night &mdash; &ldquo;and I do not believe every one of them.&rdquo; In some, the man went to his rav. The Belzer Rebbe told one: take off your glasses, close your eyes, go to the bimah, make the blessing, receive the aliyah, walk out, and do not look at them, for if you look you will be harmed. The man did so; he was very ill for some weeks, but he lived. A woodcutter of Siedlce, called up the same way, ran to his rav, whose name the lecturer did not recall: &ldquo;Woe if I go and woe if I don&rsquo;t.&rdquo; The rav told him to walk to the bimah backwards, so as not to see the souls, to stand with his back to the Torah &mdash; ordinarily not permitted &mdash; to recite the blessings, and to walk out backwards. He did, and came out unharmed; the next day, chopping wood, he cut off his finger. &ldquo;They got you a little,&rdquo; the rav told him, &ldquo;but thank God, you survived.&rdquo;</p>
+
+<h2>X. A Custom of Centuries</h2>
+
+<p>The Bnei Yissaschar, in his <em>Agra de-Pirka</em>, set down a famous principle.<a class="footnote-ref" id="ref24" href="#fn24">[24]</a> When Jews have held a custom for hundreds of years and its source is unknown, one must not mock it. A custom of centuries is holy; it has a reason even if one does not see it, and one keeps it even without understanding. As his example he gave this very belief: people say the souls come to shul on Friday night and call the living to the Torah, and some call it nonsense. &ldquo;It is true,&rdquo; he wrote, &ldquo;though there is no source; and one who does not believe it is an apikores.&rdquo; Perhaps, the lecturer suggested, the Bnei Yissaschar had not seen the Machzor Vitry, which was printed only much later; but surely he knew the Or Zarua. In any case, the source exists.</p>
+
+<p>The lecturer added a word on another visit from above. The Zohar in Parashas Pinchas teaches that at every wedding the grandparents come down to be present; this is why the hour of the canopy is so holy.<a class="footnote-ref" id="ref25" href="#fn25">[25]</a> How long do they stay? One of the righteous said: if the celebration is Jewish, refined and modest, they stay; if not, they flee. Those souls, he noted, harm no one.</p>
+
+<h2>XI. The Law of a Home Minyan</h2>
+
+<p>All this bears on a practical law. The Shulchan Aruch rules: <span class="heb-inline">אין אומרים ברכה מעין שבע בבית חתנים ואבלים, דליכא טעמא דמאחרין לבא</span> &mdash; it is not said in the house of a bridegroom or of mourners, where the reason of the latecomer does not apply.<a class="footnote-ref" id="ref26" href="#fn26">[26]</a> The Mishnah Berurah extends this to any minyan in a private home, but a place where a minyan meets on fixed days and keeps a Torah scroll is like an established synagogue, and there it is said. Where the custom is to say it even in a home, the Magen Avraham writes in the name of the Radbaz that one should not protest, though the Pri Megadim fears a blessing in vain. The lecturer added that the kabbalists hold it should be said in any case.</p>
+
+<p>The reason is plain: whether the danger was the dark road, Agrath bas Machlath, or the souls of the dead, it attached to the synagogue standing outside the town. A minyan in a home is inside the settlement; neither the demons nor the dead come there. A shul that meets every Friday night is an established synagogue, and there <span class="heb-inline">מגן אבות</span> is said.</p>
+
+<p>The lecturer closed by returning to his opening confession. He is neither gullible nor cynical. Today, he said, people are too cynical to fear anything. But the Rishonim have spoken, and this world is <span class="heb-inline">עולם השקר</span>, a world of falsehood that hides more than it shows. Every Friday night, when the congregation lingers to sing <span class="heb-inline">מגן אבות</span> together, it keeps a custom that rests on the testimony of Rashi himself.</p>
+
+<section class="mareh">
+<h2>Mareh Mekomos &nbsp;&middot;&nbsp; <span class="heb-inline">מראה מקומות</span></h2>
+<ol>
+<li id="fn1"><span class="short">Tur, Orach Chaim 268.</span> <span class="expanded"><span class="heb-inline">ויש סידורים שאין כתוב בהם ויכולו אלא כתוב וברכתו מכל הימים וקדשתו מכל הזמנים וכן כתוב בתורתך ויברך אלהים את יום השביעי ויקדש אותו ויותר נכון לאומרו</span>. <strong>Verified</strong>. <strong>Corrected</strong>: the weekly write-up described the Rishonim as skipping only <span class="heb-inline">יום הששי</span> and cited the &ldquo;Chen Chasam Sofer&rdquo; from the machine summary; the lecturer named no source and said &ldquo;the main thing is to say <span class="heb-inline">ויברך</span>.&rdquo;</span> <a class="backref" href="#ref1" title="Return to text">&#x21A9;</a></li>
+<li id="fn2"><span class="short">Rambam, Hilchos Shevisas Yom Tov 6:18.</span> <span class="expanded"><strong>Verified</strong>: <span class="heb-inline">קליות ואגוזים ומגדנות</span>; <span class="heb-inline">בגדים ותכשיטין נאים</span>; <span class="heb-inline">אוכלין בשר ושותין יין</span>.</span> <a class="backref" href="#ref2" title="Return to text">&#x21A9;</a></li>
+<li id="fn3"><span class="short">Bamidbar 10:10.</span> <span class="expanded"><strong>Verified</strong>.</span> <a class="backref" href="#ref3" title="Return to text">&#x21A9;</a></li>
+<li id="fn4"><span class="short">Sifrei Bamidbar 77.</span> <span class="expanded"><strong>Verified</strong>: <span class="heb-inline">וביום שמחתכם (ובמועדיכם) אלו שבתות</span>. The Eliyah Rabbah (OC 268:19) cites it in the discussion of the Sabbath endings.</span> <a class="backref" href="#ref4" title="Return to text">&#x21A9;</a></li>
+<li id="fn5"><span class="short">Tur, Orach Chaim 292.</span> <span class="expanded"><strong>Verified</strong>: <span class="heb-inline">מפני שאלו ג׳ תפלות תקנום כנגד ג׳ שבתות</span> &mdash; Creation, Matan Torah, the future. <strong>Corrected</strong>: the lecturer (following the questioner) said 293, which concerns Motza&rsquo;ei Shabbos. The marriage reading is not in Tur 292, 293, 268, or the Beis Yosef on 292: <strong>source not located</strong>.</span> <a class="backref" href="#ref5" title="Return to text">&#x21A9;</a></li>
+<li id="fn6"><span class="short">Bereishis Rabbah 11:8.</span> <span class="expanded"><strong>Verified</strong>: <span class="heb-inline">שבתא לית לה בן זוג</span>; <span class="heb-inline">כנסת ישראל היא בן זוגך</span>.</span> <a class="backref" href="#ref6" title="Return to text">&#x21A9;</a></li>
+<li id="fn7"><span class="short">Eliyah Rabbah, Orach Chaim 268:19.</span> <span class="expanded">R&rsquo; Eliyahu Shapira of Prague (1660&ndash;1712). <strong>Verified</strong> for the custom <span class="heb-inline">בליל שבת וינוחו בה וביום וינוחו בו ובמנחה וינוחו בם</span> and his note that great authorities preferred <span class="heb-inline">וינוחו בו</span>. The gematria of fifty-seven, given by the lecturer in his name, was <strong>not located</strong> (simanim 268 and 271 checked; the weekly write-up&rsquo;s &ldquo;271&rdquo; is Kiddush).</span> <a class="backref" href="#ref7" title="Return to text">&#x21A9;</a></li>
+<li id="fn8"><span class="short">Shabbos 119b.</span> <span class="expanded"><strong>Verified</strong>.</span> <a class="backref" href="#ref8" title="Return to text">&#x21A9;</a></li>
+<li id="fn9"><span class="short">Maharsha, Chiddushei Aggados, Shabbos 119b.</span> <span class="expanded">R&rsquo; Shmuel Eidels (1555&ndash;1631). <strong>Verified</strong>: <span class="heb-inline">הרי הוא מעיד על מעשה בראשית</span>; <span class="heb-inline">לא יוודע</span>. The application to Israel&rsquo;s weekly testimony is the lecturer&rsquo;s.</span> <a class="backref" href="#ref9" title="Return to text">&#x21A9;</a></li>
+<li id="fn10"><span class="short">Reb Shloimke of Zhvill and Rommel.</span> <span class="expanded">R&rsquo; Shlomo Goldman of Zvhil, who settled in Jerusalem and died in 1945; biographical dates vary in the sources. The story was told without a written source; <strong>not located</strong>. The historical setting (El Alamein, summer 1942) is the editor&rsquo;s. The weekly write-up&rsquo;s &ldquo;ninety miles from Tel Aviv&rdquo; and &ldquo;the Miami kehillah&rdquo; are <strong>corrected</strong>.</span> <a class="backref" href="#ref10" title="Return to text">&#x21A9;</a></li>
+<li id="fn11"><span class="short">The Vilna Gaon on <span class="heb-inline">שלש שעות</span>.</span> <span class="expanded">Reported tradition; no source named. Which Hoshana phrase is meant is unclear. <strong>Not located</strong>.</span> <a class="backref" href="#ref11" title="Return to text">&#x21A9;</a></li>
+<li id="fn12"><span class="short">Berachos 27b.</span> <span class="expanded"><strong>Verified</strong>: <span class="heb-inline">תפלת ערבית רבן גמליאל אומר חובה רבי יהושע אומר רשות</span>. <strong>Corrected</strong>: the weekly write-up reversed cause and effect.</span> <a class="backref" href="#ref12" title="Return to text">&#x21A9;</a></li>
+<li id="fn13"><span class="short">Shabbos 24b and Rashi there; Tur, Orach Chaim 268.</span> <span class="expanded"><strong>Verified</strong>. Rashi: <span class="heb-inline">מזיקין שלא היו בתי כנסיות שלהן בישוב</span>; <span class="heb-inline">וכל שאר לילי החול … מתפללין ערבית בביתן ולא היו באין בבית הכנסת</span>; <span class="heb-inline">לכך האריכו תפלת הצבור</span>. Tur: <span class="heb-inline">בשביל בני אדם שמאחרין לבא</span>.</span> <a class="backref" href="#ref13" title="Return to text">&#x21A9;</a></li>
+<li id="fn14"><span class="short">Kol Bo; the Vilna Gaon&rsquo;s custom; Mishnah Berurah 268:22, 28.</span> <span class="expanded">Kol Bo and the Gaon&rsquo;s custom as reported by the lecturer, <strong>not located</strong>. Mishnah Berurah <strong>verified</strong>: the leader says it aloud from <span class="heb-inline">מגן אבות</span> once the congregation has finished; ideally the congregation says it word for word with him.</span> <a class="backref" href="#ref14" title="Return to text">&#x21A9;</a></li>
+<li id="fn15"><span class="short">Rambam, Hilchos Tefillah 9:11.</span> <span class="expanded"><strong>Verified</strong>: the leader repeats the prayer so the latecomer not be left alone and come to danger; no mention of robbers or mazikin. The robbers are the lecturer&rsquo;s gloss.</span> <a class="backref" href="#ref15" title="Return to text">&#x21A9;</a></li>
+<li id="fn16"><span class="short">Pesachim 112b&ndash;113a.</span> <span class="expanded"><strong>Verified</strong>, including Abaye&rsquo;s <span class="heb-inline">דלא תעברי ביישוב לעולם</span>. <strong>Corrected</strong>: &ldquo;<span class="heb-inline">אביי בא ובטל לה</span>&rdquo; in the weekly write-up is not the Gemara&rsquo;s wording.</span> <a class="backref" href="#ref16" title="Return to text">&#x21A9;</a></li>
+<li id="fn17"><span class="short">Ritba, Raavyah, Ran, Rosh.</span> <span class="expanded">The Raavyah (Avi HaEzri) as quoted by the Tur, OC 268, <strong>verified</strong>: <span class="heb-inline">שלא נתקנה אלא משום סכנת מזיקין שבתי כנסיות שלהם היו בשדות</span>. The others&rsquo; <span class="heb-inline">מנהג אבותינו בידינו</span>: <strong>not located</strong>.</span> <a class="backref" href="#ref17" title="Return to text">&#x21A9;</a></li>
+<li id="fn18"><span class="short">Machzor Vitry.</span> <span class="expanded">Rabbeinu Simcha of Vitry (d. c. 1105). The passage in Rashi&rsquo;s name was <strong>not located</strong> (the Sefaria fetch failed); the account follows the lecturer.</span> <a class="backref" href="#ref18" title="Return to text">&#x21A9;</a></li>
+<li id="fn19"><span class="short">Shemos 35:3; Sanhedrin 65b.</span> <span class="expanded"><strong>Verified</strong>. Sanhedrin: <span class="heb-inline">קברו של אביו יוכיח, שאין מעלה עשן בשבת</span>.</span> <a class="backref" href="#ref19" title="Return to text">&#x21A9;</a></li>
+<li id="fn20"><span class="short">Sefer Chassidim.</span> <span class="expanded">R&rsquo; Yehudah HaChassid (c. 1150&ndash;1217). No siman given; <strong>not located</strong>. Brought by the lecturer through Dan Derovitz&rsquo;s collection.</span> <a class="backref" href="#ref20" title="Return to text">&#x21A9;</a></li>
+<li id="fn21"><span class="short">Or Zarua.</span> <span class="expanded">R&rsquo; Yitzchak ben Moshe of Vienna (c. 1180&ndash;c. 1250). No siman given; <strong>not located</strong>.</span> <a class="backref" href="#ref21" title="Return to text">&#x21A9;</a></li>
+<li id="fn22"><span class="short">Bereishis 27:27 and Rashi.</span> <span class="expanded"><strong>Verified</strong>. The lecturer read the story in a work he called <em>Doresh HaReshumos</em>; the weekly write-up&rsquo;s &ldquo;the Midrash (Doresh HaReshumos)&rdquo; is <strong>corrected</strong>.</span> <a class="backref" href="#ref22" title="Return to text">&#x21A9;</a></li>
+<li id="fn23"><span class="short">R&rsquo; Moshe ben Avraham Mat, <em>Matteh Moshe</em>.</span> <span class="expanded">Of Przemyśl (c. 1551&ndash;1606), disciple of the Maharshal (d. 1573). The family name is usually written <span class="heb-inline">מט</span>; the aliyah story is one of several explanations of &ldquo;Mes&rdquo; and is the lecturer&rsquo;s report. <strong>Not located</strong>.</span> <a class="backref" href="#ref23" title="Return to text">&#x21A9;</a></li>
+<li id="fn24"><span class="short">Bnei Yissaschar, <em>Agra de-Pirka</em>.</span> <span class="expanded">R&rsquo; Tzvi Elimelech of Dinov (1783&ndash;1841). No siman given; <strong>not located</strong>. That the Machzor Vitry was first printed only in the nineteenth century is the editor&rsquo;s note on the lecturer&rsquo;s &ldquo;perhaps it was not printed in his day.&rdquo;</span> <a class="backref" href="#ref24" title="Return to text">&#x21A9;</a></li>
+<li id="fn25"><span class="short">Zohar, Parashas Pinchas.</span> <span class="expanded">No location given; <strong>not located</strong>.</span> <a class="backref" href="#ref25" title="Return to text">&#x21A9;</a></li>
+<li id="fn26"><span class="short">Shulchan Aruch, Orach Chaim 268:10; Mishnah Berurah 268:24&ndash;25.</span> <span class="expanded"><strong>Verified</strong>. <strong>Corrected</strong>: the weekly write-up&rsquo;s &ldquo;only in a בית כנסת קבוע&rdquo; and its attribution of the kabbalists to the Mishnah Berurah.</span> <a class="backref" href="#ref26" title="Return to text">&#x21A9;</a></li>
+</ol>
+</section>
+
+<section class="mareh openq">
+<h2>Editorial Notes &nbsp;&middot;&nbsp; Open Questions</h2>
+<ol>
+<li>Where is the reading of the three Sabbath prayers as betrothal, wedding and seclusion (note 5)? The Tur in 292 gives the three Sabbaths.</li>
+<li>Where does the Eliyah Rabbah give the gematria of fifty-seven, and with which order of <span class="heb-inline">בו</span> and <span class="heb-inline">בה</span> (note 7)? A listener objected during the discourse, and the lecturer said &ldquo;you&rsquo;re right&rdquo;; what was conceded is unclear.</li>
+<li>If Abaye barred Agrath only from the settled place and the synagogues stood outside it, why did the Rishonim need <span class="heb-inline">מנהג אבותינו בידינו</span> (notes 16&ndash;17)?</li>
+<li>Where is the Machzor Vitry&rsquo;s report from Rashi, and does he himself distinguish the souls of the righteous from those of the wicked (note 18)?</li>
+<li>Which Hoshana contains <span class="heb-inline">שלש שעות</span>, and where is the Vilna Gaon&rsquo;s reading (note 11)? Is &ldquo;Al-Alamein&rdquo; a play on a Hoshana phrase?</li>
+<li>The simanim of the Sefer Chassidim, Or Zarua, Agra de-Pirka and Zohar accounts (notes 20&ndash;25).</li>
+<li>At the very end of the recording the lecturer, asked whether a soul is not holy, referred to &ldquo;Tof-Pei-Zayin in Shulchan Aruch, Hilchos Sukkah&rdquo;; the reference is unclear. He also said once &ldquo;the Beis Yosef says you are an apikores,&rdquo; evidently meaning the Bnei Yissaschar.</li>
+</ol>
+</section>
+
+<footer>
+  Sefer Edition of Rabbi Ephrati&rsquo;s discourse on <em>Vayechulu</em> and <em>Magen Avos</em>, 29 Sivan 5786. The text follows the Plaud transcript (AUDIO-2026-06-14-tanscript.txt), with the WhatsApp transcript and the Plaud summary as secondary checks; it presents the lecturer&rsquo;s reports as reports, keeps his own hedges on the stories, and marks each source as verified, corrected, or not located.
+</footer>
+
+</body>
+</html>

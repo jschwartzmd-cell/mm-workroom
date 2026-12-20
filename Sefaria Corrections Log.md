@@ -1617,3 +1617,173 @@ Modified: final MM/2025-11-10 — תחנון, נפילת אפים, and the Origi
 - **Total:** 53 footnotes — 15 VERIFIED / 9 CORRECTED (7 Sefaria-based: fn7, 9, 11, 31, 32, 34, 39; 2 historical: fn24, 27) / 29 UNCERTAIN. Modified: final MM EN + HE HTML/DOCX (2026-12-13), Sefer Edition 2026-12-13.
 
 ---
+
+## 2026-12-20 — מוסף and the בשמים ראש — Asara B'Teves, a Tefillah That Is Only a Korban, and the Forgery Reb Akiva Eiger Quoted
+
+- **fn1 (calendar)** — **VERIFIED** (arithmetic): 20 Dec 2026 = 10 Teves 5787 (Asara B'Teves, Sunday). "Rabbi Kellish" (Plaud "Kalish") **UNCERTAIN**.
+- **fn2 (Bereishis 49:15; וייט = י׳ טבת)** — **VERIFIED**: "וַיֵּט שִׁכְמוֹ לִסְבֹּל". Remez source (unnamed "sefarim hakedoshim") **UNCERTAIN**.
+- **fn3 (Chasam Sofer, Toras Moshe)** — **UNCERTAIN**: not located.
+- **fn4 (Abudraham: Asara B'Teves not postponed from Shabbos)** — **VERIFIED** via Beis Yosef OC 550: "שאם היה חל בשבת לא היו יכולין לדחותו ליום אחר מפני שנאמר בו בעצם היום הזה"; BY adds "ולא ידעתי מנין לו זה". Tur OC 550 "ואם חלו בשבת נדחין עד אחר שבת" VERIFIED.
+- **fn5 (Rebbi on Tishah B'Av nidcheh)** — **VERIFIED**: Megillah 5b "הוֹאִיל וְנִדְחָה — יִדָּחֶה, וְלֹא הוֹדוּ חֲכָמִים".
+- **fn6 (the siege pasuk)** — **CORRECTED**: the Rav's "Sefer Yirmiyahu … סמך" is Yechezkel 24:2 ("סָמַךְ מֶלֶךְ־בָּבֶל … בְּעֶצֶם הַיּוֹם הַזֶּה"); Melachim II 25:1 and Yirmiyahu 52:4 (date) VERIFIED. Body bracket added.
+- **fn7 (Yaaros Devash)** — **UNCERTAIN**: not located.
+- **fn8 (Chasam Sofer: heavenly court on Asara B'Teves)** — **UNCERTAIN**: not located. Year slip "תשפ״ג" (for תשפ״ז) noted.
+- **fn9 (Berachos אגרא series)** — **CORRECTED**: Berachos 6b, not "5b"; all seven sayings VERIFIED (אגרא דבי טמיא שתיקותא; אגרא דתעניתא צדקתא; אגרא דבי הלולי מילי). Rashi on מילי UNCERTAIN (not opened).
+- **fn10 (Maharsha)** — **VERIFIED**: Chiddushei Aggados Berachos 6b "כדי שלא יהא נהנה מתעניתו בממונו שיעור מה שלא אכל ושתה היום לכך יתן … לצדקה". Sofer "Maharshal" variants are mishearings.
+- **fn11 (Zupnik mikveh)** — **UNCERTAIN**: oral.
+- **fn12 (Beitzah 16a)** — **VERIFIED**: "כׇּל מְזוֹנוֹתָיו שֶׁל אָדָם קְצוּבִים לוֹ מֵרֹאשׁ הַשָּׁנָה וְעַד יוֹם הַכִּפּוּרִים"; exclusions include children's Torah study (not mentioned by the Rav).
+- **fn13 (parshiyos & שנאת חנם)** — **UNCERTAIN**: homiletic; Yoma 9b offered as background, not fetched.
+- **fn14 (listener: Asarah Harugei Malchus / Rabbeinu Bachya)** — **UNCERTAIN**.
+- **fn15 (Ashrei–Musaf question)** — cross-reference to 2026-12-13; no citation.
+- **fn16 (Bamidbar 28–29; אברים ופדרים)** — **UNCERTAIN**: not specifically fetched.
+- **fn17 (Berachos 26b)** — **VERIFIED**: "תְּפִלּוֹת אָבוֹת תִּקְּנוּם" / "תְּפִלּוֹת כְּנֶגֶד תְּמִידִין תִּקְּנוּם"; "וְאַסְמְכִינְהוּ רַבָּנַן אַקָּרְבָּנוֹת"; Musaf discussion.
+- **fn18 (Berachos 26a)** — **VERIFIED**: "טָעָה וְלֹא הִתְפַּלֵּל עַרְבִית — מִתְפַּלֵּל בְּשַׁחֲרִית שְׁתַּיִם"; "עָבַר יוֹמוֹ בָּטַל קׇרְבָּנוֹ"; "צְלוֹתָא רַחֲמֵי הִיא".
+- **fn19 (Tosafos: no tashlumin for Musaf)** — **VERIFIED**: Tosafos Berachos 26a s.v. איבעיא להו טעה ולא התפלל תפלת מנחה, "לא בעי אם טעה ולא התפלל תפלת מוסף … ובזה ודאי עבר זמנו בטל קרבנו".
+- **fn20 (SA OC 108:6)** — **VERIFIED**: "עבר כל היום ולא התפלל מוסף אין לה תשלומין".
+- **fn21 (Rabbi Akiva Eiger)** — **CORRECTED**: the gloss on Orach Chayim is at OC 106:1 (Sefaria), not "תקנ״ו": women exempt from Musaf citing Besamim Rosh ("ואשה לא היתה שוקלת"), adds that women nonetheless daven Musaf; Tzelach Berachos 20 cited. The under-20 shliach tzibbur and Levi'im are NOT in that gloss. Teshuvos RAE siman 9 **UNCERTAIN** (fetch failed). Besamim Rosh siman cited in the gloss read inconsistently (89 / 289). Body bracket added.
+- **fn22 (Satmar beard)** — **UNCERTAIN**: local; SA OC 53:6 comparison not fetched.
+- **fn23–25 (Chacham Tzvi family; Hart Lyon's career; Mendelssohn's Biur)** — **UNCERTAIN** (historical, not Sefaria): editor's dates/standard accounts not verified; Hart Lyon's intermediate posts (Halberstadt, Mannheim) and reason for leaving London differ from the Rav's account.
+- **fn26 (Chagigah 15b, ספרי מינין)** — **VERIFIED**.
+- **fn27 (תוכו אכל; Avos 4:20; Rambam TT 4:1; Malachi 2:7)** — **VERIFIED**: all four.
+- **fn28 (podcast)** — editorial decision: podcaster's name omitted. "Rabbi Trump" (both transcripts) **UNCERTAIN**.
+- **fn29 ("Jew at home")** — **CORRECTED** (historical, not Sefaria): the line is Y. L. Gordon's (הקיצה עמי, 1860s), not Mendelssohn's. Body bracket added.
+- **fn30 (Shaul Berlin's haskamah)** — **UNCERTAIN**.
+- **fn31 (בשמים ראש; gematria)** — **CORRECTED**: Shemos 30:23 opens the shemen hamishchah (30:25 "שֶׁמֶן מִשְׁחַת־קֹדֶשׁ"), not the ketores spices. Gematria 392 VERIFIED. Body bracket added.
+- **fn32 (provenance)** — **UNCERTAIN**: Sofer "some unknown Isaac … time of the Beis Yosef" vs Plaud "the Besht"; standard attribution to R' Yitzchak di Molina not verified.
+- **fn33 (kitniyos)** — **UNCERTAIN**: Besamim Rosh siman not on Sefaria.
+- **fn34 (yehareg ve'al ya'avor)** — **VERIFIED**: Rambam Yesodei HaTorah 5:2.
+- **fn35 (Rabbeinu Tam / yayin nesech; Kasa d'Harsena)** — **UNCERTAIN**.
+- **fn36 (Tehillim 119:162)** — **VERIFIED**: "שָׂשׂ אָנֹכִי עַל־אִמְרָתֶךָ כְּמוֹצֵא שָׁלָל רָב".
+- **fn37 (Avnei Nezer)** — **UNCERTAIN**.
+- **fn38 (Minchas Elazar)** — **UNCERTAIN**.
+- **fn39 (Chasam Sofer כזבי הרא״ש)** — **UNCERTAIN**.
+- **fn40 (Shaul Berlin's end)** — **UNCERTAIN** (historical).
+- **fn41 (son; R' Meir Weil)** — **UNCERTAIN** + chronology flag ("grandfather of the Mahari Weil" impossible as heard).
+- **fn42 (Mishnah Shekalim 1:1; Shemos 30:14)** — **VERIFIED**.
+- **fn43 (Hoshea 14:3)** — **VERIFIED**.
+- **fn44 (Berachos 20b דרחמי נינהו; RAE OC 106:1)** — **VERIFIED**.
+- **fn45 (Sukkah 53a; Arakhin 11b)** — **VERIFIED**: "מִשָּׁם לְקׇרְבַּן מוּסַף, מִשָּׁם לִתְפִלַּת הַמּוּסָפִין"; "שֶׁאַתָּה מִן הַמְשׁוֹרְרִים וְלֹא מִן הַמְשׁוֹעֲרִים".
+- **fn46 (Binyan Shlomo)** — **UNCERTAIN**: not on Sefaria.
+- **fn47 (SA OC 1:5; MA 1:8; Zevachim)** — **VERIFIED** SA 1:5 and MA 1:8 ("נשאלתי למה כ' הטור והב"י … לומר עולה כו' חטאת"); **CORRECTED**: the Rav's "Zevachim daf 4" → Zevachim 7b (פרקליט/דורון) and Mishnah Zevachim 10:2 "דַם חַטָּאת קוֹדֵם לְדַם עוֹלָה".
+- **fn48 (Pesachim 59b)** — **VERIFIED**: "מְלַמֵּד שֶׁהַכֹּהֲנִים אוֹכְלִים וּבְעָלִים מִתְכַּפְּרִין".
+- **fn49 (ותערב לפניך עתירתנו)** — **UNCERTAIN**: liturgy not checked.
+- **fn50 (Rav Gustman / Rav Chaim Ozer)** — **UNCERTAIN**: oral.
+- **fn51 (Makkos 3:16)** — **VERIFIED**.
+- **Search API** returned "Unsupported HTTP method" (not used further); Teshuvos RAE fetch failed.
+- **Shiur Review corrections applied to EN+HE (transcript-confirmed, 8):** Satmar exchange reattributed (the Rav asked); "some unknown Isaac" restored (Sofer); "you're the Mishnah Berurah here" (Plaud); body brackets for Yechezkel 24:2, RAE OC 106:1, Y. L. Gordon, Shemos 30:23 (anointing oil); clause limiting the Sukkah 53a proof.
+- **Total:** 51 footnotes — 20 VERIFIED / 6 CORRECTED (5 Sefaria-based: fn6, 9, 21, 31, 47; 1 historical: fn29) / 24 UNCERTAIN / 1 cross-reference. Modified: final MM EN + HE HTML/DOCX (2026-12-20), Sefer Edition 2026-12-20.
+
+---
+
+## 2026-06-14 — ויכולו, the Marriage of שבת, and מגן אבות
+
+- **fn1 ("many Rishonim" begin ויכולו without יום הששי; "Chen Chasam Sofer")** — **CORRECTED** (body ×3 + note): the Rav said the Rishonim "don't have the first part of ויכולו … the main thing is to say ויברך". Tur OC 268 **VERIFIED**: "ויש סידורים שאין כתוב בהם ויכולו אלא כתוב וברכתו … וכן כתוב בתורתך ויברך אלהים את יום השביעי ויקדש אותו ויותר נכון לאומרו" (that is, more correct to say ויכולו). The יום הששי framing and "חן חתם סופר" came from the summary and are removed.
+- **fn2 (Eliyah Rabbah "רע״א", gematria בו/בה/בם = 57)** — **CORRECTED** (location) → Eliyah Rabbah OC 268:19 **VERIFIED** for the custom "בליל שבת וינוחו בה וביום וינוחו בו ובמנחה וינוחו בם" and for great authorities preferring "וינוחו בו". This is the reverse of the Rav's night בו / morning בה order (noted). The gematria itself (8+7+42=57) is **UNCERTAIN**: not found in ER 268 or 271 on Sefaria (271 is Kiddush). Flag left.
+- **fn3 (Rambam Hil. Yom Tov "פרק ו'", "exact siman")** — **VERIFIED**, location made precise → Shevisas Yom Tov 6:18: "קליות ואגוזים ומגדנות", "בגדים ותכשיטין נאים", "אוכלין בשר ושותין יין".
+- **fn4 (Bamidbar 10:10)** — **VERIFIED**.
+- **fn5 (Sifrei Bamidbar 77, "verify")** — **VERIFIED**: "וביום שמחתכם (ובמועדיכם) אלו שבתות". The Eliyah Rabbah 268:19 cites it in the same context (added).
+- **fn6 (Tur OC "רצ״ג" — three tefillos as marriage)** — **CORRECTED** (heading, lead, body ×3, note): Tur OC 292 **VERIFIED** for the question, and the Tur's answer is "מפני שאלו ג׳ תפלות תקנום כנגד ג׳ שבתות" (Creation / Matan Torah / the future). 293 is Motza'ei Shabbos. The קידושין/חתונה/ייחוד reading was not found in Tur 292, 293, 268 or Beis Yosef 292, so it is **UNCERTAIN** as to source; it is now presented as the shiur's reading (raised by Reb Ezriel Dovid). Flag added.
+- **fn7 (Bereishis Rabbah 11:8, "verify the exact pisik")** — **VERIFIED**: "שבתא לית לה בן זוג … כנסת ישראל היא בן זוגך".
+- **fn8 (Shabbos 119b)** — **VERIFIED** (Rav Hamnuna, "כאילו נעשה שותף להקב״ה במעשה בראשית").
+- **fn9 (Maharsha on 119b)** — **VERIFIED** in substance (Chidushei Aggados): "הרי הוא מעיד על מעשה בראשית"; without the testimony it "לא יוודע". The note was tightened; "the world would not know its Creator" is marked as the Rav's application.
+- **fn10 (Reb Shloimke of Zhvill / Rommel)** — **UNCERTAIN** (oral mesorah, not a Sefaria matter). "Miami kehillah" removed (not in the recording).
+- **fn11 (the Gra, שלוש שעות in Hoshanos = nuclear war)** — **UNCERTAIN**: no source named, and the Hoshana phrase is unidentified. The body now says "in the tradition reported in the Gra's name". Flag left.
+- **fn12 (Maariv רשות, no chazaras hashatz)** — **CORRECTED** (body + note): the draft had the cause backwards. Berachos 27b **VERIFIED** ("רבי יהושע אומר רשות"). Rambam Tefillah 9:11 **VERIFIED** and added: the Friday-night addition is framed there as the sh"tz repeating the tefillah so the latecomer is not left alone in danger.
+- **fn13 (Shabbos 24b — latecomers, shuls outside town)** — **CORRECTED** (body + note): the Gemara says only "ורבנן הוא דתקינו משום סכנה" (**VERIFIED**); the narrative is Rashi's. Rashi ד״ה משום סכנה **VERIFIED**: "מזיקין שלא היו בתי כנסיות שלהן בישוב"; on weeknights "מתפללין ערבית בביתן"; "לכך האריכו תפלת הצבור". This is the Rav's answer to the Wednesday-night question, restored in the body. Tur 268 "בשביל בני אדם שמאחרין לבא" **VERIFIED**.
+- **fn14 (Rambam — ליסטים, גנבים, רוצחים)** — **CORRECTED** (body + note): Rambam Tefillah 9:11 says only "danger" (no robbers or mazikin). The robbers are the Rav's gloss. The Rambam's general position on שדים was not checked.
+- **fn15 (Pesachim 112b, Agrath; "אביי בא ובטל לה")** — **VERIFIED** ("ושמונה עשרה רבוא של מלאכי חבלה … יש לו רשות לחבל בפני עצמו"; "לילי רביעיות ולילי שבתות"; R' Chanina ben Dosa). **CORRECTED** (heading, body, note): the quoted "אביי בא ובטל לה" is not the Gemara. Abaye decreed "דלא תעברי ביישוב לעולם" (112b–113a, stragglers explained). The note now points out that the decree covers the yishuv while the shuls stood outside it.
+- **fn16 (Ritba, Ran, Rosh — מנהג אבותינו בידינו)** — **CORRECTED** (body + note): the Rav's list was "Ritba, Ravyon [= Raavyah], Ran" and later "Ritba, Ran, Rosh". The Raavyah/Avi HaEzri, as quoted in Tur 268, is **VERIFIED**: "שלא נתקנה אלא משום סכנת מזיקין שבתי כנסיות שלהם היו בשדות". The Ritba/Ran/Rosh passages are **UNCERTAIN** (not located). Flag added.
+- **fn17 (Machzor Vitry in Rashi's name)** — **UNCERTAIN** (the Sefaria fetch of Machzor Vitry failed with a client error; no siman). Body IX.C: the tzaddikim/reshaim distinction is hedged (the Rav gave it once in the MV's name and once in the name of "other achronim").
+- **fn18 (Shemos 35:3; Gehinnom on Shabbos)** — **VERIFIED**. Sanhedrin 65b "קברו של אביו יוכיח שאין מעלה עשן בשבת" **VERIFIED** and added.
+- **fn19 (Sefer Chassidim, man asleep in shul)** — **UNCERTAIN** (no siman). The Rav's caveat ("it doesn't say Friday night") is restored in the Sefer Edition.
+- **fn20 (Or Zarua, Bunim of Worms; "the מדרש דורש הרשומות")** — Or Zarua passage **UNCERTAIN** (no siman). **CORRECTED** (body + note): Bereishis 27:27 **VERIFIED**, and the Gan Eden scent is Rashi there, **VERIFIED** ("מלמד שנכנסה עמו ריח גן עדן"). "Doresh HaReshumos" appears to be the book the Rav read the story in. Typo ראֵה → רְאֵה (×2).
+- **fn21 (Moshe "Mes", Matteh Moshe)** — **UNCERTAIN** (biographical). The family name מט is noted in the reviews and Sefer Edition.
+- **fn22 (Bnei Yissaschar, Agra d'Pirka)** — **UNCERTAIN** (not located).
+- **fn23 (Zohar Pinchas, grandparents at the chuppah)** — **UNCERTAIN** (not located).
+- **fn24 (SA OC 268 "only in a בית כנסת קבוע"; MB "מקובלים")** — **CORRECTED** (body ×2 + note): SA 268:10 **VERIFIED**: "אין אומרים ברכה מעין שבע בבית חתנים ואבלים דליכא טעמא דמאחרין לבא שיהיו ניזוקין". MB 268:24 **VERIFIED** (home minyan; a fixed minyan with a ס״ת counts as a בהכ״נ קבוע). MB 268:25 **VERIFIED** ("ובמקום שנוהגין לאמרה אין למחות בידם", MA/Radbaz; the Pri Megadim: ספק ברכה לבטלה). The מקובלים are the Rav's, not the MB's. MB 268:20–23, 27–28 also checked (aloud, with the chazzan) for the Sefer Edition.
+- **Search API** not used; all checks by text fetch.
+- **Other (non-Sefaria) corrections in HTML (transcript-confirmed):** Hebrew date כ״ח → כ״ט סיון (header + colophon; computed from 7 June = 22 Sivan). Lead "ninety miles outside Tel Aviv" → "with Rommel at El Alamein". V.A: El Alamein is about 65 miles west of Alexandria; the Rav's "ninety miles away" is quoted, and Tel Aviv is several hundred miles further. V.C: "Al Alamein, three hours away" → El Alamein, with "three hours" framed as the remembered tradition. Gra framed as a reported tradition. VII: Rashi on weekday Maariv at home answers Pinny's Wednesday-night question (restored). Colophon notes the Sefaria check. Not changed in final MM but carried into the reviews and Sefer Edition: the Rav's "Nusach Ashkenaz is probably correct"; Reb Berel's suggestion; the fast-day/Musaf challenge; singing Magen Avos (Kol Bo בקול רם בנעימה, Rabbi Scheinerman's shul, Harborview, the Vilna Gaon's minhag); Sefer Chassidim "not Friday night"; "I don't believe every single one" (XIII); the Siedlce woodcutter; the closing "Beis Yosef says you're an apikores" slip (= Bnei Yissaschar); the unclear final "Tof-Pei-Zayin … Hilchos Sukkah".
+- **Total:** 43 text replacements in the final-MM English HTML: 26 in the header, lead, body and colophon (I ×3, IV ×3, V ×3, VI, VII ×2, VIII.A, VIII.C ×3, IX.C, XV ×2, X.B ×2, dates ×2, lead ×2, colophon); 17 in the notes (fn1, 2, 3, 5, 6, 7, 9, 12, 13, 14, 15, 16, 18 and 24 rewritten; fn10 and fn20 edited). 11 CORRECTED: Rishonim's ויכולו → Tur 268; ER 271 → 268 and order; Rambam YT 6 → 6:18; Tur 293 → 292 and the three-Shabbosos answer; reshus logic; Gemara vs Rashi on 24b; Rambam's "robbers"; Abaye wording; Raavyah for Rosh; Doresh HaReshumos → Rashi Bereishis 27:27; SA 268:10 / MB 268:24–25. 20 VERIFIED: Tur OC 268, 292; Bereishis Rabbah 11:8; Shabbos 119b; Maharsha 119b; Shabbos 24b; Rashi 24b; Pesachim 112b–113a; Berachos 27b; Rambam Yom Tov 6:18; Rambam Tefillah 9:11; Bamidbar 10:10; Sifrei Bamidbar 77; Shemos 35:3; Sanhedrin 65b; Bereishis 27:27; Rashi Bereishis 27:27; SA OC 268:10; MB 268:20–28; Eliyah Rabbah 268:19. About 12 UNCERTAIN / not located: the ER gematria; the marriage reading's source; Machzor Vitry; Sefer Chassidim; Or Zarua; Ritba/Ran/Rosh; the Gra; Zhvill; Moshe Mes; Bnei Yissaschar; Zohar; Kol Bo / the Gra's Magen Avos minhag. Sources: final MM has two variants. The canonical file is `2026-06-14 — ויכולו, the Marriage of שבת, and מגן אבות.html`, the one final MM/index.html links to; it was edited in place. `… — altered.html` (an earlier editorial pass that had already fixed the Rommel geography and moved the Tur to רצ״ב) was used as reference only and not changed. The "- Copy" duplicates were ignored. Transcript: AUDIO-2026-06-14-tanscript.txt (Plaud, cleanest and fullest) is primary. WhatsApp Audio 2026-06-14 at 4.46.18 PM-transcript.txt (timestamped, noisier) is a cross-check, and its -Summary.txt is secondary (source of "Chen Chasam Sofer", "Siman 271/292" and "some Acharonim"). The -Summary.png was not used, and there is no bilingual transcript or Sofer.ai docx. Hebrew date 29 Sivan 5786 is computed. Modified: final MM/2026-06-14 — ויכולו, the Marriage of שבת, and מגן אבות.html (original backed up at ~/tmpbuild/bak_2026-06-14.html). The altered variant, the "- Copy" files and the styled docx in final MM were not changed.
+
+---
+
+## 2026-06-21 — מגן אבות, the Smile in the Aron, and Vihi Noam
+
+- **fn1 (Shabbos 24b, משום סכנה)** — **VERIFIED** ("It was the Sages who instituted repetition of the prayer due to concern for potential danger"). Tur OC 268 **VERIFIED**: "משום סכנת מזיקין" (early shuls in the fields) and the latecomer reason. Garbled "Rashi's לתחומ" in the note repaired.
+- **fn2 (Rashi 24b, מפני המזיקין)** — **UNCERTAIN** (Rashi text not served by Sefaria); substance confirmed by the Tur.
+- **fn3 (Machzor Vitry, "siman פ״ו")** — **UNCERTAIN** (Sefaria fetch failed). Pesachim 112b **VERIFIED** for Agras bas Machlas, "לילי שבתות ולילי רביעיות", and Abaye's "גוזרני עליכי שלא תעבורי ביישוב לעולם".
+- **fn4 (Chida, Shem HaGedolim — the chain to the איגרת of R' Yehuda ben HaRosh)** — **UNCERTAIN** (not on Sefaria; entry not located; flag left).
+- **fn5 (Ma'agal Tov; the quarantine)** — **UNCERTAIN** (not on Sefaria). Flag added: port and quarantine are the Rav's account ("I don't remember which city"; Naples a participant's guess); "Livorno" and "recorded in Ma'agal Tov" were editorial.
+- **fn6 (R' Chaim Vital)** — not a citation; dates standard.
+- **fn7 (Rema OC 610:4, give the candle to the gabbai)** — **CORRECTED** (body + note): the Rema **VERIFIED** only for the minhag ("ונוהגים שכל איש גדול או קטן עושין לו נר"; relight after Yom Kippur). The not-knowing-your-candle instruction is MB 610:14 **VERIFIED** ("ראוי לכל אדם ליתן נרו לשמש ולא ישגיח עליו כלל") and Kitzur SA 131:7 **VERIFIED** ("ויתן את הנר לשמש"). The Rav said "the poskim". The Kitzur on Sefaria does not mention danger from many candles — the Rav's attribution, **UNCERTAIN**. Mishlei 20:27 **VERIFIED**.
+- **fn8 (Kesubos 103a, Rebbi returns to make Kiddush)** — **VERIFIED** for the return: "כל בי שמשי הוה אתי לביתיה"; the neighbour, "שתיקו, דרבי יתיב"; "שוב לא אתא, שלא להוציא לעז על צדיקים הראשונים". The Gemara does not mention Kiddush (the Rav's telling) — noted in body and note.
+- **fn9 (Tosafos on Kesubos 103, "discusses the mechanism")** — **UNCERTAIN**: Tosafos on 103a–b on Sefaria do not discuss the return (nearest: 103b ד״ה אותו היום, kehunah at Rebbi's death). Body changed to the Rav's "look at Tosafos over there"; flag added.
+- **fn10 (Chaim Hamburger, שלושה עולמות)** — **UNCERTAIN** (not on Sefaria). Note's "born approximately 1840" (editorial) removed; flag notes the Rav's own figures (born "150 years ago"; at 80 "1910 maybe, 1915") disagree.
+- **fn11 (Yerushalmi Berachos 4:1, Kiddush reason)** — Berachos 4:1 **VERIFIED** only for arvis "רבן גמליאל אומר חובה, רבי יהושע אומר רשות"; the Kiddush-coverage reason **UNCERTAIN** (not there; the Rav said "ירושלמי מסכת שבת"; Tur and Beis Yosef 268 cite no Yerushalmi). Body hedged; flag added.
+- **fn12 (SA OC 268:2, no speaking)** — **CORRECTED** (body + note) → SA 268:12 **VERIFIED**: "אין לדבר בשעה שאומרים ויכלו ולא בשעה שאומר ש״ץ ברכה מעין שבע" (268:2 is one who began the weekday tefillah by mistake); body's misquotation "שהש״ץ אומר ויכולו" fixed.
+- **fn13 (MB 268 s.k. 6)** — **CORRECTED** → MB 268:26 **VERIFIED**: "אין לדבר וכו' - בטור בשם ס״ח מעשה בחסיד אחד שראה לחסיד אחר במותו [פי' בחלום] ופניו מוריקות"; Tur OC 268 **VERIFIED** ("מפני שהייתי מדבר בויכולו"). MB 268:19 **VERIFIED** ("דאין עדות ליחיד") — used in the Sefer Edition for John's עדות idea.
+- **fn14 (Sefer Chasidim "סימן תשע״ו")** — **UNCERTAIN**: siman unsupported (not given by the Rav, Tur or MB) and removed; flag added.
+- **fn15 (Rivash "סימן של״ו")** — **CORRECTED** (location withdrawn): 336 is a loan responsum; the Rav's "ל״ו" (36) is on the haftarah — neither is it. Beis Yosef 268 cites Rivash "סימן ל״ז ומ׳"; Rivash 40 **VERIFIED** (refers to an earlier "תשובת ברכה מעין שבע"; "ויש מהן מאחרין"). The "מפני שהיו אוכלין סעודת יום טוב" passage **UNCERTAIN**. SA 268:11 **VERIFIED** ("אף בשבת שאחר י״ט אומרים ברכה מעין שבע"), added.
+- **fn16 (Rema OC 268:10, yachid)** — **CORRECTED** → Rema 268:8 **VERIFIED**: "ואין היחיד אומר אותה … מיהו אם היחיד רוצה להחמיר על עצמו יכול לאומרה בלא פתיחה ובלא חתימה" (268:10 = no ברכה מעין שבע in houses of chassanim and aveilim, **VERIFIED**).
+- **fn17 (Tehillim 23)** — **VERIFIED** (23:4 "גם כי אלך בגיא צלמות לא אירא רע").
+- **fn18 (Shemos 35:3)** — **VERIFIED**. Zohar reading **UNCERTAIN**.
+- **fn19 (Sanhedrin 65b)** — **VERIFIED** (Sabbatyon; necromancer; the father's grave "does not emit smoke on Shabbat"). **CORRECTED** (body + note): "Turnusrufus tested it. The smoke was as Rabbi Akiva said" is not in the Gemara — removed.
+- **fn20 (Zohar, מחלל שבת בפרהסיא)** — **UNCERTAIN** (not located; the draft's "לא ינוחו ולא ישקטו" is not the Rav's — his words are garbled in both transcripts).
+- **fn21 (Tur OC 295)** — **VERIFIED**: "צועק הממונה על הרוחות חזרו לגיהנם שכבר השלימו ישראל את סדריהם"; ויהי נועם / קדושה דסידרא prolonged waiting for the "כנסיה אחרונה". Quote added; "כתינוק הבורח מבית הספר" re-attributed from "the Medrash" to a participant.
+- **fn22 (Yesod VeShoresh HaAvodah)** — **UNCERTAIN** (not located). Body now gives the Rav's "it's a סתירה" between the Tur's last shul and the Yesod VeShoresh's "it depends on you", and the omitted "we'll keep רבינו תם for you".
+- **fn23 (Reb Shmelke maaseh)** — **UNCERTAIN** (Chassidic tradition). Added Pesachim 50a **VERIFIED**: Rav Yosef b. R' Yehoshua ben Levi, "חלש ואיתנגיד … מאי חזית … עולם הפוך ראיתי, עליונים למטה ותחתונים למעלה" (the Rav's "Rav Yosef, I think" is right).
+- **fn24 (Chofetz Chaim, "ליקוטי הלכות")** — **UNCERTAIN**: the Rav named no work; "ליקוטי הלכות" (editorial) removed. "SA OC ר״מ ב'" → **CORRECTED** to the Rav's "רמ״ב" (242); 242:1 checked — Ezra's Thursday laundering "מפני כבוד השבת", nothing on Thursday-night preparation — **UNCERTAIN**.
+- **Search API** returned "Unsupported HTTP method"; all checks by text fetch.
+- **Other (non-Sefaria) corrections in HTML (transcript-confirmed):** Hebrew date ה׳ → ו׳ תמוז (header + colophon); dedication "Reb Chaim Yishayel … his father-in-law Shlachter" → "Reb Chaim Yeshaya … his father-in-law (שווער)" ("Shlachter" = mis-hearing of shver) and XII "Reb Chaim Yishay" → Yeshaya; the friend's address "Reb Shloime" removed and a note added that the Rav first said "שמעון כהן" then "Reb Shlomo Kohen" (to be checked in the איגרת); Worms marked as the Rav's "I think", "a year earlier" removed from the Worms visit and the Rav's "makes no difference if it's true or not" added; XV rewritten — the Rav left לפניו נעבוד ביראה ופחד unanswered ("I'll have to look it up"), John's עדות was offered on the silence; "the Pshelelever Rebbe" (×5) → "a Rebbe in Boro Park" (recordings: "פאפא" / "p'lele"; not the Amshinover); "the Miami kehillah" (×2) → "the group" (nothing in the recording places the shiur in Miami); colophon notes the Sefaria check. Not changed in final MM but carried to the reviews and Sefer Edition: "two independent ראשונים, from two different families and two different countries" (overstatement), "post-Rishonim Sefardic mesorah" (R' Yehuda ben HaRosh is a Rishon), "structural" overuse, and the colophon's "PDF notes (Rabbi Ephrati's own handout)" (no handout found for this date).
+- **Total:** 49 text replacements in the final-MM English HTML (about 22 body; notes 1, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 19, 21, 22, 23, 24 rewritten or flagged; header date; colophon ×2). 8 CORRECTED (Rema 610:4 → MB 610:14 / Kitzur 131:7; SA 268:2 → 268:12 with quotation; MB s.k. 6 → 26; Rema 268:10 → 268:8; Rivash 336 withdrawn; Sefer Chasidim 776 withdrawn; Sanhedrin 65b "tested it" removed; SA "ר״מ ב'" → 242). 22 VERIFIED (Shabbos 24b; Tur OC 268; Pesachim 112b; Mishlei 20:27; Rema 610:4 (minhag); MB 610:14; Kitzur SA 131:7; Kesubos 103a; Yerushalmi Berachos 4:1 (arvis רשות); SA 268:8, 10, 11, 12; MB 268:19, 26; Rivash 40; Tehillim 23:4; Shemos 35:3; Sanhedrin 65b; Tur OC 295; Pesachim 50a). About 19 UNCERTAIN/not located (Rashi 24b text, Machzor Vitry, Shem HaGedolim, Ma'agal Tov/quarantine, Tosafos Kesubos 103, Shlosha Olamos, the Yerushalmi Kiddush reason, Sefer Chasidim siman, the Rivash Yom Tov passage, Zohar ×3, Yesod VeShoresh HaAvodah, Chofetz Chaim, SA 242 Thursday night, Kitzur on danger, Reb Shmelke maaseh). Transcript: the bilingual "WhatsApp Audio 2026-06-21 at 11.47.04 AM.txt" is primary; the Plaud "-transcript.txt" and "-Summary.txt" secondary (the summary is the source of "שמעון הכהן" throughout, "ירושלמי ברכות פ״ד ה״א" and "ריב״ש של״ו"; the Plaud's "p'lele of a rebbe" likely the source of "Pshelelever"); no Sofer.ai docx. Hebrew date 6 Tammuz 5786 is computed. Modified: final MM/2026-06-21 — מגן אבות, the Smile in the Aron, and Vihi Noam.html (original backed up at ~/tmpbuild/bak_2026-06-21.html). Hebrew twin (none found) / styled docx in final MM not changed.
+
+---
+
+## 2026-06-28 — וִיהִי נֹעַם, the Malach Duma, and the Three Goyrem Ra L'atzmo
+
+- **fn1 (Zohar, Tanchuma, Rabbah, Mechilta, Tanna d'Vei Eliyahu — Gehinom at rest on Shabbos)** — **UNCERTAIN** (the Rav named the works, not the passages; the draft's guesses at Zohar Vayakhel / Tanchuma Ki Sisa not checked). Flag left in place.
+- **fn3 (Tur OC 295, Duma and the last shul)** — **VERIFIED / CORRECTED** (wording, body + note): "לפי שהוא זמן חזרת רשעים לגיהנם ששבתו בשבת"; "כי ממתינין להם שיסיימו כנסיה אחרונה של ישראל תפלתם"; "הממונה על הרוחות" calls "חזרו לגיהנם שכבר השלימו ישראל את סדריהם". The draft's "ממתין עד כנסיה אחרונה" is the Rav's paraphrase. In the Tur the reshaim are the ones waited for, and the Tur never names Duma. Also verified: "לפי שהוא מזמור של ברכה שבו בירך משה לישראל" (the reason for ויהי נועם) and "ונוהגין באשכנז כשא״א ויהי נועם כגון שחל י״ט באמצע השבוע אז אין אומרים ג״כ סדר קדושה". Tur OC 293 checked and does not contain the passage.
+- **fn4 (Tehillim 115:17)** — **VERIFIED**.
+- **fn5 (Rashi Berachos 17a, Duma)** — **CORRECTED** (body + note) → Rashi Berachos 18b, ד״ה דלמא דומה — **VERIFIED** ("מלאך שהוא ממונה על המתים קדים ומכריז להו עכשיו יבא פלוני"). Rashi on 17a has no mention of Duma. The Rav said "daf yud-zayin".
+- **fn6 (Yesod V'shoresh HaAvodah)** — **UNCERTAIN** (no chapter given; not checked).
+- **fn7 (Tur's yahrtzeit "ד׳ תמוז ה׳ק׳")** — **UNCERTAIN**. The unsourced date was removed (body + note). The Rav: "Was it today? Did I just make that up?" and then "within three days of the yahrtzeit". Year now "c. 1340".
+- **fn8 (Zohar, Hakdamah — three גורמים רעה לעצמם)** — **UNCERTAIN** (not located; the search API was unavailable).
+- **fn9 (Pesachim 111b, hanging bread)** — **VERIFIED**: "If a food is hanging in one's house, it causes poverty"; "we said this only about hanging bread" (not meat or fish); also "Bread crumbs in the house cause poverty". The Rav said "daf קי״א".
+- **fn10 (Ohr L'Tzion, the gannenet's hooks)** — **UNCERTAIN** (no siman; the Rav reported it hesitantly).
+- **fn11 (Arizal on ככל היוצא מפיו יעשה; Bamidbar 30:3)** — Bamidbar 30:3 **VERIFIED**. Arizal **UNCERTAIN**.
+- **fn12 (Bava Kamma 93a, אל תהי קללת הדיוט קלה בעיניך)** — **VERIFIED**.
+- **fn13–15 (Chortkov / Zalman HaShoseik; Rav Zilberstein; "the Rizhyner")** — Maasiyos **UNCERTAIN** (no published source). **CORRECTED** (body VIII heading and paragraph, fn14, fn15, arc paragraph): the Rizhyner tikkun comes from the Sofer PDF's mis-hearing "What did the Rizhyner tell this kid". The Plaud transcript has "Rebbe Zitzchik Zilberstein". The tikkun is Rav Zilberstein's own, and "Rizhyner judging a Chortkover tikkun" cannot be right anyway (the Rizhyner was the father and grandfather of the Chortkover Rebbes). "Salman HaShosek" changed to זלמן השותק.
+- **fn16 (Rashi Shemos 39:43)** — **VERIFIED** ("יהי רצון שתשרה שכינה במעשה ידיכם", ויהי נועם, one of the eleven mizmorim of תפלה למשה). Rashi Vayikra 9:23 also **VERIFIED** (the closing verse of תפלה למשה). Added to the body and note, because the Rav cited "the Rashi in Parshas Shemini".
+- **fn17 ("the Gemara": Moshe continued into יושב בסתר at the Mishkan)** — **CORRECTED** (body + note) → Bamidbar Rabbah 12:3 — **VERIFIED**: Psalm 91 is Moshe's. R' Yochanan: when the Mishkan was erected and the Shechinah rested below, the mazikin ceased from the world. Reish Lakish on כלות/שכלו. The Midrash does not say outright that Moshe recited it that day.
+- **fn18 (Shevuos 15b, שיר של פגעים)** — **VERIFIED** (Psalm 91; "some say … song of plagues", from 91:10). The Rav said "daf ט״ו".
+- **fn19 (Sotah 49b)** — **CORRECTED** (h2, body, lead, note, arc) → Sotah 49a — **VERIFIED**: Rava, "each and every day is more cursed than the previous one". The world endures "by the sanctification … after 'And a redeemer shall come'" and by יהא שמיה רבא after study. The Rav said "מ״ט עמוד ב".
+- **fn20 (Mishnah Berurah quoting the Abudraham, אין גאולה בלילה)** — MB 295:2 **VERIFIED** ("שמתחילין מואתה קדוש ואין אומרים ובא לציון גואל לפי שאין גאולה בלילה"). The Abudraham attribution is **UNCERTAIN** (it is not in the s"k as checked, and the Abudraham is not on Sefaria).
+- **fn21 (Rema OC 295, ויתן לך)** — **VERIFIED**: when ויהי נועם is omitted (Yom Tov in the week) the סדר קדושה is omitted "but we do say ויתן לך" (Kol Bo).
+- **fn22 (Berditchever, גאט פון אברהם)** — not a Sefaria item. **CORRECTED** (transcript): the mother who said it was a participant's, not the Rav's.
+- **fn23 (R' Avraham Adadi, שו״ת ויקרא אברהם)** — **UNCERTAIN** (not on Sefaria).
+- **fn24 (Ben Ish Chai)** — **UNCERTAIN** (no work named).
+- **fn25 (Ya'avetz; Mishnah Berurah on Erev Pesach)** — MB 295:3 **VERIFIED** for Purim and for Yom Tov on Friday ("אפילו חל ביום וי״ו", "דבעינן שכל השבוע יהיה ראוי למלאכה"; added to the body). The s"k does not mention Erev Pesach or the Ya'avetz, so their location is **UNCERTAIN**.
+- **XVIII (MB on standing for ויהי נועם)** — MB 295:1 **VERIFIED** ("ופסוק ויהי נועם צריך לאומרו מעומד"). **CORRECTED** (body): the "explicit" parallel to ופרוש / בואי כלה / מזמור שיר is the Rav's own comparison, not the MB's.
+- **fn26 (a Rishon: יושב = awaiting)** — **UNCERTAIN** (not named).
+- **fn27 (Machzor Vitry, besamim; "Gemara in ביצה ל״ב")** — **CORRECTED** (note + body) → Beitzah 16a — **VERIFIED** (Reish Lakish, נשמה יתירה, שבת וינפש). Machzor Vitry passage **UNCERTAIN**. Transcript corrections: the kashya is the Rav's own, not Rav Dan's. The Machzor Vitry is "we're going to talk about when we discuss Havdalah", not "two weeks ago" / "last week".
+- **fn28 (Baal Shem Tov, the Bach / Sassover)** — **UNCERTAIN** (chassidish mesorah). **CORRECTED** (body + note): a participant told the window-and-bris story, with the Sassover. The Rav's own version is "the Baal Shem Tov said that the Bach…". The draft had merged them into a vision of the Bach. A chronology note was added (Bach d. 1640; Besht 1698–1760; Sassover d. 1807).
+- **Search API** returned "Unsupported HTTP method"; all checks by text fetch.
+- **Other (non-Sefaria) corrections in HTML (transcript-confirmed):**
+  - Hebrew date י״ב → י״ג תמוז (header, V, fn7, colophon; computed: Rosh Chodesh Tammuz 5786 = 16 June).
+  - V's yahrtzeit paragraph rewritten to the Rav's hedge.
+  - III: the Amshinover was the Rav's own aside ("makes Havdalah on Tuesday"), not Rav Dan's question. The converse question is Rav Dan's (not Rav Yossi's), and it is answered per the Yesod V'shoresh. The Chofetz Chaim reference was kept.
+  - II: the Hawaii passage was given the Rav's hedge.
+  - XVII.D: Yom Tov on Friday added.
+  - Colophon: the PDF is a Sofer.ai machine transcript ("Generated by Sofer.Ai", 20 pp.), not "Rabbi Ephrati's own handout". A line on the Sefaria check was added.
+- **Total:** about 51 text replacements in the final-MM English HTML:
+  - body: header, II ×2, III ×2, V ×2, VIII ×2, X ×2, XIII ×2, XVI, XVII.D, XVIII ×2, XXI ×4, XXII ×2, lead, arc ×2;
+  - notes: 3, 5, 7, 15 rewritten; 14, 17, 27 edited; flags appended to 16, 17, 19, 20, 21, 25, 27, 28;
+  - colophon ×2.
+
+  6 CORRECTED: Sotah 49b→49a; Rashi Berachos 17a→18b; Tur OC 295 wording/Duma; "the Gemara"→Bamidbar Rabbah 12:3; Beitzah 32→16a; MB 295:1 parallel. 15 VERIFIED: Tehillim 115:17; Bamidbar 30:3; Pesachim 111b; Bava Kamma 93a; Rashi Shemos 39:43; Rashi Vayikra 9:23; Shevuos 15b; Sotah 49a; Tur OC 295; SA/Rema OC 295:1; MB 295:1, 2, 3–4; Beitzah 16a; Bamidbar Rabbah 12:3. About 16 UNCERTAIN/not located: Zohar/Midrashim of fn1; Yesod V'shoresh; Tur's yahrtzeit; Zohar Hakdamah; Ohr L'Tzion; Arizal; Chortkov maaseh; Zilberstein book; Abudraham; MB Erev Pesach and Ya'avetz; Vayikra Avraham; Ben Ish Chai; Geonim; Rishon on יושב; Machzor Vitry; Besht/Bach/Sassover.
+
+  Transcripts: "WhatsAppAudio 2026-06-28 Tefilah Chabura - Motzoi Shabbos, Vehi Noam-transcript.txt" (Plaud, timestamped) is primary. "WhatsAppAudio 2026-06-28  tefilah_chabura___motzoi_shabbos__vehi_noam.pdf" is a second machine transcript of the same recording ("Generated by Sofer.Ai", 20 pp., Hebrew/Yiddish in Hebrew script), text extracted with pdftotext; it is better for names and dafim but is the source of the "Rizhyner" mis-hearing. "…-Summary.txt" is secondary. Hebrew date 13 Tammuz 5786 is computed.
+
+  Modified: final MM/2026-06-28 — וִיהִי נֹעַם, the Malach Duma, and the Three Goyrem Ra L'atzmo.html (original backed up at ~/tmpbuild/bak_2026-06-28.html). The styled docx in final MM was not changed and is now stale.
+
+---

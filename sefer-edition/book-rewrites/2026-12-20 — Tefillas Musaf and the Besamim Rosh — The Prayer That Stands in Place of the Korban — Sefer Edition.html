@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Tefillas Musaf and the Besamim Rosh — The Prayer That Stands in Place of the Korban — Sefer Edition</title>
+<style>
+  :root{
+    --blue:#1e3a8a;
+    --blue-soft:#2c5282;
+    --gold:#b8860b;
+    --gold-soft:#d4a017;
+    --ink:#1a1a1a;
+    --paper:#fdfaf3;
+    --rule:#c9a227;
+  }
+  *{box-sizing:border-box}
+  body{
+    font-family:"Georgia","Iowan Old Style","Times New Roman",serif;
+    background:var(--paper);
+    color:var(--ink);
+    max-width:820px;
+    margin:40px auto;
+    padding:0 28px 60px 28px;
+    line-height:1.7;
+    font-size:17px;
+  }
+  header.title{
+    text-align:center;
+    border-top:3px double var(--gold);
+    border-bottom:3px double var(--gold);
+    padding:22px 10px;
+    margin-bottom:36px;
+    background:linear-gradient(180deg,rgba(184,134,11,0.05),rgba(30,58,138,0.05));
+  }
+  header.title h1{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:isolate;
+    text-align:center;
+    color:var(--blue);
+    font-size:30px;
+    line-height:1.35;
+    margin:0 0 8px 0;
+    font-weight:700;
+  }
+  header.title .english-title{
+    font-family:"Georgia","Times New Roman",serif;
+    color:var(--gold);
+    font-size:15px;
+    font-style:italic;
+    margin-top:4px;
+  }
+  header.title .sub{
+    color:var(--gold);
+    font-size:14px;
+    font-style:italic;
+    letter-spacing:0.5px;
+    margin-top:6px;
+  }
+  header.title .date{
+    margin-top:10px;
+    color:var(--blue-soft);
+    font-size:13px;
+  }
+  .dedication{
+    text-align:center;
+    font-style:italic;
+    color:var(--blue-soft);
+    font-size:15px;
+    margin-bottom:34px;
+    padding:10px 0;
+    border-bottom:1px solid var(--rule);
+  }
+  h2{
+    color:var(--blue);
+    font-size:22px;
+    margin-top:40px;
+    margin-bottom:6px;
+    padding-bottom:6px;
+    border-bottom:2px solid var(--gold);
+    font-variant:small-caps;
+    letter-spacing:0.4px;
+  }
+  h3{
+    color:var(--gold);
+    font-size:18px;
+    margin-top:26px;
+    margin-bottom:4px;
+    font-style:italic;
+  }
+  .lead{
+    font-style:italic;
+    color:#444;
+    border-left:3px solid var(--gold);
+    padding:4px 14px;
+    margin:18px 0 26px 0;
+    background:rgba(184,134,11,0.04);
+  }
+  .heb{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:isolate;
+    color:var(--blue);
+  }
+  .heb-inline{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:embed;
+  }
+  em.term{font-style:italic;color:#2a2a2a;}
+  blockquote{
+    border-left:4px solid var(--blue);
+    background:rgba(30,58,138,0.04);
+    margin:18px 0;
+    padding:10px 18px;
+    color:#222;
+  }
+  blockquote .heb{font-size:19px;line-height:1.9;}
+  blockquote .trans{margin-top:8px;font-style:italic;color:#444;}
+  blockquote .source{margin-top:6px;font-size:13.5px;color:var(--gold);font-style:normal;}
+  .pullquote{
+    border:1px solid var(--gold);
+    padding:14px 18px;
+    margin:18px 0;
+    background:rgba(184,134,11,0.06);
+    border-radius:4px;
+  }
+  ul,ol{margin:8px 0 14px 22px;}
+  li{margin:4px 0;}
+  .mareh{
+    margin-top:50px;
+    border-top:3px double var(--gold);
+    padding-top:18px;
+  }
+  .mareh h2{text-align:center;border-bottom:none;margin-top:0;}
+  .mareh ol{margin:0 0 0 24px;list-style:decimal;}
+  .mareh li{margin:12px 0;padding-left:4px;}
+  .mareh li .short{font-weight:600;color:var(--blue);}
+  .mareh li .expanded{color:#2a2a2a;}
+  .mareh li .backref{color:var(--gold);text-decoration:none;margin-left:6px;font-size:0.85em;}
+  .mareh li .backref:hover{text-decoration:underline;}
+  .footnote-ref{color:var(--gold);text-decoration:none;font-size:0.85em;vertical-align:super;}
+  .footnote-ref:hover{text-decoration:underline;}
+  .divider{text-align:center;color:var(--gold);margin:30px 0;letter-spacing:8px;}
+  footer{margin-top:50px;text-align:center;color:#666;font-size:13px;font-style:italic;}
+  @media print{
+    body{max-width:none;margin:0;padding:18mm;font-size:12pt;}
+    .mareh{page-break-before:always;}
+    a.footnote-ref{color:#000;}
+  }
+
+  table.syn{width:100%;border-collapse:collapse;font-size:14px;margin:18px 0}
+  table.syn th{background:var(--blue);color:#fff;padding:7px 8px;text-align:left;font-size:12.5px}
+  table.syn td{padding:7px 8px;border-bottom:1px solid #e4dcc8;vertical-align:top}
+  .callout{background:#fbf4dd;border:1px solid var(--gold-soft);border-radius:6px;padding:12px 18px;margin:22px 0}
+  .callout .label{display:block;font-variant:small-caps;letter-spacing:.12em;color:var(--gold);font-size:.85rem;margin-bottom:6px}
+  .openq ol{margin:0 0 0 24px}
+  .dedication{text-align:center;font-style:italic;color:var(--blue-soft);font-size:15px;margin-bottom:30px;padding:10px 0;border-bottom:1px solid var(--rule)}
+  .confirm{color:#8a1c1c;font-style:normal;font-size:.88em}
+  em.term{font-style:italic}
+  blockquote .heb strong{color:var(--gold)}
+</style>
+</head>
+<body>
+
+<header class="title">
+  <h1 dir="rtl">תְּפִלַּת מוּסָף וּשְׁאֵלוֹת וּתְשׁוּבוֹת בְּשָׂמִים רֹאשׁ — הַתְּפִלָּה הָעוֹמֶדֶת בִּמְקוֹם הַקָּרְבָּן</h1>
+  <div class="english-title">Tefillas Musaf and the Besamim Rosh — The Prayer That Stands in Place of the Korban</div>
+  <div class="sub">A Study in the Order of Prayer &mdash; The Tenth of Teves and the Reward of the Fast; Musaf as a Prayer Wholly of Korban; the Ruling Attributed to the Rosh on Who May Lead It, the Forgery from Which It Came, and the Answer of the Binyan Shlomo</div>
+  <div class="date">10 Teves 5787 &nbsp;&middot;&nbsp; Asara B'Teves &nbsp;&middot;&nbsp; Sefer Edition</div>
+</header>
+
+<p class="lead">Of all the prayers of the Jewish day, Musaf (<span class="heb-inline">מוסף</span>) is the one most fully bound to the Beis HaMikdash. Shacharis, Minchah and Ma'ariv were established by the Avos and only later tied to the korbanos. Musaf has no patriarch; it exists because there was once an additional korban (<span class="heb-inline">קרבן מוסף</span>) on Shabbos, Rosh Chodesh and the festivals. From this Tosafos (<span class="heb-inline">תוספות</span>) derive that a missed Musaf cannot be made up. From it, too, came a stranger ruling: that one who had no share in the communal korban (a youth under twenty, a woman, a Kohen or Levi) cannot represent the congregation in Musaf. Rabbi Akiva Eiger (<span class="heb-inline">רבי עקיבא איגר</span>) recorded that ruling, and its source was a book which the Gedolim of its generation declared a forgery. This chapter follows the ruling to its source and to its refutation, and it opens with the tenth of Teves, the day on which it was taught.</p>
+
+<h2>Part One &middot; The Tenth of Teves</h2>
+
+<h2>I. Yissachar's Shoulder and the Fast That Does Not Yield</h2>
+<p>The tenth of Teves always falls near Parshas Vayechi. In Yaakov's blessing of Yissachar it is said, <span class="heb-inline">וַיֵּט שִׁכְמוֹ לִסְבֹּל</span>: he bent his shoulder to bear the yoke of Torah and mitzvos.<a href="#fn1" id="ref1" class="footnote-ref">[1]</a> The sefarim hakedoshim (<span class="heb-inline">ספרים הקדושים</span>) read <span class="heb-inline">ויט</span> as <span class="heb-inline">י׳ טבת</span>: on the tenth of Teves a Jew bends his shoulder to the yoke of teshuvah (<span class="heb-inline">תשובה</span>).</p>
+<p>The fast stands apart from the other minor fasts. Rabbi David Abudraham (<span class="heb-inline">אבודרהם</span>) wrote that were it ever to fall on Shabbos, it could not be postponed, because Scripture says of it <span class="heb-inline">בעצם היום הזה</span>, "on this very day." The Beis Yosef, recording this, remarks that he does not know the Abudraham's source.<a href="#fn2" id="ref2" class="footnote-ref">[2]</a> Tishah B'Av carries no such phrase. When it falls on Shabbos it is postponed to Sunday, and Rebbi (<span class="heb-inline">רבינו הקדוש</span>) would have gone further and dropped that year's fast altogether, since it had already been displaced; but the Chachamim did not agree.<a href="#fn3" id="ref3" class="footnote-ref">[3]</a> Under the fixed calendar the tenth of Teves never falls on Shabbos, though it may fall on a Friday.</p>
+<blockquote>
+  <div class="heb">בֶּן־אָדָם כְּתׇב־לְךָ אֶת־שֵׁם הַיּוֹם אֶת־עֶצֶם הַיּוֹם הַזֶּה סָמַךְ מֶלֶךְ־בָּבֶל אֶל־יְרוּשָׁלַ͏ִם בְּעֶצֶם הַיּוֹם הַזֶּה</div>
+  <div class="trans">"Son of man, write down the name of the day, this very day: the king of Babylon has laid siege to Jerusalem on this very day."</div>
+  <div class="source">Yechezkel 24:2; the date is given in Melachim II 25:1 and Yirmiyahu 52:4</div>
+</blockquote>
+<p>Why is this fast so severe? The Yaaros Devash (<span class="heb-inline">יערות דבש</span>) explains that it was the beginning of all the troubles. On that day Nevuchadnetzar (<span class="heb-inline">נבוכדנצר</span>) laid siege to Yerushalayim, and the beginning of a punishment is the gravest part of it, for it opened the road to Shivah Asar B'Tammuz and Tishah B'Av.<a href="#fn4" id="ref4" class="footnote-ref">[4]</a> The Chasam Sofer (<span class="heb-inline">חתם סופר</span>) teaches further that each year on the tenth of Teves a heavenly court (<span class="heb-inline">בית דין של מעלה</span>) sits and decides whether the Beis HaMikdash will be rebuilt in the coming year or the exile will continue. Rosh Hashanah judges individuals; the judgment of the nation's redemption is made on this day.<a href="#fn5" id="ref5" class="footnote-ref">[5]</a></p>
+
+<h2>II. The Reward of the Fast Is Tzedakah</h2>
+<p>The Gemara in Berachos records a series of sayings on the "reward" (<span class="heb-inline">אגרא</span>) of various acts. The reward of a wedding is in words that gladden the couple; the reward of the house of mourning is in silence, for the comforter's task is to be present and to listen, not to burden the mourner with talk. Among them is <span class="heb-inline">אַגְרָא דְתַעֲנִיתָא — צִדְקְתָא</span>: the reward of a fast is tzedakah.<a href="#fn6" id="ref6" class="footnote-ref">[6]</a> The Maharsha (<span class="heb-inline">מהרש״א</span>) explains:</p>
+<blockquote>
+  <div class="heb">ועוד יש טעם אחר כדי שלא יהא נהנה מתעניתו בממונו שיעור מה שלא אכל ושתה היום לכך יתן שיעור הממון זה שנהנה לצדקה</div>
+  <div class="trans">"There is yet another reason: so that he should not profit financially from his fast by the amount he did not eat and drink that day. Therefore he should give that sum, by which he benefited, to tzedakah."</div>
+  <div class="source">Maharsha, Chiddushei Aggados, Berachos 6b</div>
+</blockquote>
+<p>From this follows a practice for every public fast: to reckon what the day's food and drink would have cost, whether coffee, breakfast, lunch or the family's meals, and to give that sum away, so that one gains nothing from the fast. The practice is the Maharsha's own explanation, and later poskim are not known to record it.</p>
+<p>A different reckoning governs Shabbos and Yom Tov. A person's sustenance is fixed for him from Rosh Hashanah to Yom Kippur, except for the expenses of Shabbos and Yom Tov and of his children's Torah study: whoever spends more on these is given more.<a href="#fn7" id="ref7" class="footnote-ref">[7]</a> The complaint of the man who sighs on erev Yom Tov that "every hour another hundred is spent" therefore misunderstands the accounts of Heaven: such expenses stand outside the year's allotment.</p>
+
+<h2>III. Baseless Hatred and Its Repair</h2>
+<p>Tzedakah and prayer alone will not bring the redemption. What delays it is <span class="heb-inline">שנאת חנם</span>. The tenth of Teves is always read among the parshiyos of Mikeitz, Vayigash and Vayechi, in which the sons of Yaakov are reconciled and forgive one another; the season itself is a tikkun (<span class="heb-inline">תיקון</span>) for the hatred that destroyed the Mikdash.<a href="#fn8" id="ref8" class="footnote-ref">[8]</a> Repair begins at home, with oneself, one's family, neighbours, cousins and brothers, and at a time when the nation in Eretz Yisrael is torn, the obligation is pressing. Nor does it help to plead that one's hatred is not baseless, since every hater has his reasons. As long as the hatred stands, the redemption waits.</p>
+
+<div class="divider">&#10086; &#10086; &#10086;</div>
+
+<h2>Part Two &middot; The Prayer of Musaf</h2>
+
+<h2>IV. Avos and Korbanos</h2>
+<p>Musaf corresponds to the additional korban of Shabbos, Rosh Chodesh, Yom Tov and Chol HaMoed. Each day two temidim (<span class="heb-inline">תמידים</span>) were offered, in the morning and toward evening. On these days a further korban was added, and in place of it, since there are no korbanos today, Musaf is prayed. Every prayer corresponds to a korban: Shacharis to the morning tamid, Minchah to the afternoon tamid, and Ma'ariv to the burning of the limbs and fats through the night. Yet Musaf's bond with its korban is of another order.</p>
+<p>The Gemara asks whether the prayers were instituted by the Avos, Avraham establishing Shacharis, Yitzchak Minchah and Yaakov Ma'ariv, or instituted to correspond to the korbanos. It concludes that the Avos instituted them and the Sages anchored them to the korbanos (<span class="heb-inline">וְאַסְמְכִינְהוּ רַבָּנַן אַקָּרְבָּנוֹת</span>); and it asks, on the first view, who then instituted Musaf.<a href="#fn9" id="ref9" class="footnote-ref">[9]</a> Every Shemoneh Esreh (<span class="heb-inline">שמונה עשרה</span>) thus carries both elements, the prayer of the Avos and the korban. Musaf carries only one.</p>
+
+<h2>V. A Prayer That Is Wholly Korban: No Tashlumin</h2>
+<p>One who misses a prayer may make it up in the next: two Minchahs for a missed Shacharis, two Ma'arivs for a missed Minchah, two Shacharises for a missed Ma'ariv. The Gemara asks whether this should be so, since prayer stands for a korban and <span class="heb-inline">עָבַר יוֹמוֹ בָּטַל קׇרְבָּנוֹ</span>, and it answers that prayer is a plea for mercy, which may be made at any time (<span class="heb-inline">צְלוֹתָא רַחֲמֵי הִיא</span>).<a href="#fn10" id="ref10" class="footnote-ref">[10]</a> Musaf, however, is not a plea for mercy. Tosafos write:</p>
+<blockquote>
+  <div class="heb">לא בעי אם טעה ולא התפלל תפלת מוסף … ובזה ודאי עבר זמנו בטל קרבנו</div>
+  <div class="trans">"There is no question if one erred and did not pray Musaf … for in this case certainly, its time has passed and its korban is void."</div>
+  <div class="source">Tosafos, Berachos 26a, s.v. איבעיא להו טעה ולא התפלל תפלת מנחה</div>
+</blockquote>
+<p>The seven berachos of Musaf were instituted only because of <span class="heb-inline">וּנְשַׁלְּמָה פָרִים שְׂפָתֵינוּ</span>, "let our lips render the bulls,"<a href="#fn11" id="ref11" class="footnote-ref">[11]</a> and with the passing of the korban's time the prayer that stands in its place passes too. Shacharis, though it also corresponds to a korban, contains supplications (<span class="heb-inline">תחנונים</span>): <span class="heb-inline">סלח לנו</span>, <span class="heb-inline">חונן הדעת</span> and all the requests of the weekday. Musaf contains nothing but the korban. So the Shulchan Aruch rules: <span class="heb-inline">עבר כל היום ולא התפלל מוסף אין לה תשלומין</span>.<a href="#fn12" id="ref12" class="footnote-ref">[12]</a></p>
+
+<div class="divider">&#10086; &#10086; &#10086;</div>
+
+<h2>Part Three &middot; The Ruling of the Besamim Rosh</h2>
+
+<h2>VI. Who May Represent the Congregation</h2>
+<p>A second consequence was drawn from the same principle. In his responsa (siman 9) and in his glosses on Orach Chayim, Rabbi Akiva Eiger is reported to cite a ruling that a youth under twenty should not be sent before the amud for Musaf.<a href="#fn13" id="ref13" class="footnote-ref">[13]</a> The reasoning is simple. The Mishnah teaches <span class="heb-inline">בְּאֶחָד בַּאֲדָר מַשְׁמִיעִין עַל הַשְּׁקָלִים</span>. The half-shekel bought the korbanos of the congregation (<span class="heb-inline">קרבנות ציבור</span>), the musafim among them, and the Torah sets the age of giving at <span class="heb-inline">מִבֶּן עֶשְׂרִים שָׁנָה וָמָעְלָה</span>.<a href="#fn14" id="ref14" class="footnote-ref">[14]</a> One who is under twenty had no share in the korban Musaf. Since Musaf is wholly korban, he may pray it for himself, but he cannot discharge the congregation's obligation (<span class="heb-inline">להוציא את הציבור ידי חובתם</span>).</p>
+<p>The same reasoning reaches further. A woman gave no half-shekel. Shacharis, Minchah and Ma'ariv bind women because they are pleas for mercy, <span class="heb-inline">דְּרַחֲמֵי נִינְהוּ</span>,<a href="#fn15" id="ref15" class="footnote-ref">[15]</a> and women too need mercy. But Musaf is korban alone. The gloss of Rabbi Akiva Eiger that is accessible today says so explicitly, in the name of the Besamim Rosh:</p>
+<blockquote>
+  <div class="heb">נשים פטורות מתפלת מוספים דאינה באה אלא לזכר חיוב קרבנות … ואשה לא היתה שוקלת</div>
+  <div class="trans">"Women are exempt from the Musaf prayer, for it comes only in remembrance of the obligation of korbanos … and a woman did not give the shekel."</div>
+  <div class="source">Rabbi Akiva Eiger on Shulchan Aruch, Orach Chayim 106:1, citing Teshuvos Besamim Rosh</div>
+</blockquote>
+<p>The same gloss adds that women nevertheless customarily pray Musaf, taking all the mitzvos upon themselves, and it cites the Tzelach for a different ground of exemption: that Musaf is bound to a fixed time.<a href="#fn16" id="ref16" class="footnote-ref">[16]</a> By the same logic, Kohanim and Levi'im (<span class="heb-inline">כהנים ולוים</span>), who did not give the half-shekel but offered the korbanos, should be unable to serve as shliach tzibbur (<span class="heb-inline">שליח ציבור</span>) for Musaf. Against this extension there is evidence. Rabbi Yehoshua ben Chananya describes his days during Simchas Beis HaShoeivah, going <span class="heb-inline">מִשָּׁם לְקׇרְבַּן מוּסַף, מִשָּׁם לִתְפִלַּת הַמּוּסָפִין</span>; and he was a Levi, of the singers.<a href="#fn17" id="ref17" class="footnote-ref">[17]</a> The proof establishes that a Levi prayed Musaf; whether he led it is a further step.</p>
+<p>A ruling of this kind was unknown in Klal Yisrael, and it runs against daily practice, for in every yeshivah the shliach tzibbur for Musaf is a bachur. Its source explains why it is controversial: the She'eilos u'Teshuvos Besamim Rosh (<span class="heb-inline">שאלות ותשובות בשמים ראש</span>).</p>
+
+<h2>VII. The Book and Its Author</h2>
+<p>In the eighteenth century the controversies of the Torah world were the talk of every Jewish home; every rav, every kehillah and every ba'al habayis took part. One of the leading rabbanim of that century was Rabbi Tzvi Hirsch Levin (<span class="heb-inline">ר׳ צבי הירש לעווין</span>), called Rabbi Tzvi Hirsch Berlin. He was a grandson of the Chacham Tzvi (<span class="heb-inline">חכם צבי</span>) through a daughter, of the same family as the Chacham Tzvi's son Rabbi Yaakov Emden (<span class="heb-inline">יעב״ץ</span>), famous for his battles, among them his campaign against Rabbi Yonasan Eybeschutz.<a href="#fn18" id="ref18" class="footnote-ref">[18]</a> Rabbi Tzvi Hirsch served as rabbi in London and, after other posts, as chief rabbi of Berlin.<a href="#fn19" id="ref19" class="footnote-ref">[19]</a></p>
+<p>Berlin in his day was the centre of the Haskalah (<span class="heb-inline">השכלה</span>). Moses Mendelssohn (<span class="heb-inline">משה מענדעלסאהן</span>) published his German translation of the Torah with its Biur (<span class="heb-inline">ביאור</span>), which the Gedolim opposed and placed under ban. On one side stood the maskilim, urging Jews to take on the culture of their neighbours in the hope of ending hatred; on the other stood the rabbinic community, faithful to halachah and tradition.<a href="#fn20" id="ref20" class="footnote-ref">[20]</a></p>
+<p>Rabbi Tzvi Hirsch's son, Rabbi Shaul Berlin (<span class="heb-inline">ר׳ שאול ברלין</span>), grew up in the rav's house, learned, and was an ilui (<span class="heb-inline">עילוי</span>). He also came under the influence of the maskilim. Outwardly he remained a rabbinic scholar, dressed and conducting himself as one, but he read their books and absorbed their outlook. His first public step, as tradition records it, was an approbation of Mendelssohn's Biur, and from that moment the Gedolim suspected him.<a href="#fn21" id="ref21" class="footnote-ref">[21]</a></p>
+<p>In the last years of that century he published the Besamim Rosh. The name comes from a pasuk in Ki Sisa, <span class="heb-inline">וְאַתָּה קַח־לְךָ בְּשָׂמִים רֹאשׁ</span>, which opens the recipe for the anointing oil.<a href="#fn22" id="ref22" class="footnote-ref">[22]</a> In his introduction he claimed to have found a manuscript lost for centuries, containing 392 responsa of the Rosh (<span class="heb-inline">רא״ש</span>), Rabbeinu Asher, one of the greatest of the Rishonim, whose responsa and whose Piskei HaRosh (<span class="heb-inline">פסקי הרא״ש</span>) printed in every Gemara underlie much of practice. 392 is the gematria of <span class="heb-inline">בשמים</span>, and <span class="heb-inline">ראש</span> is the Rosh. He said the collection had come down through an otherwise unknown Yitzchak, a contemporary of the Beis Yosef.<a href="#fn23" id="ref23" class="footnote-ref">[23]</a></p>
+<p>The contents soon raised alarm. One responsum declared kitniyos (<span class="heb-inline">קטניות</span>) permitted on Pesach, and called the custom Karaite in origin, though the Ashkenazi poskim give many reasons for it.<a href="#fn24" id="ref24" class="footnote-ref">[24]</a> Others permitted travel on Shabbos by horse-drawn wagon where the traveller does no melachah, and shaving on Chol HaMoed. Others weakened the rule of <span class="heb-inline">יֵהָרֵג וְאַל יַעֲבֹר</span> for idolatry, forbidden relations and bloodshed, for which Jews in every generation gave their lives.<a href="#fn25" id="ref25" class="footnote-ref">[25]</a> Another claimed that Rabbeinu Tam (<span class="heb-inline">רבינו תם</span>) sought to convene a court to permit gentile wine, since gentiles no longer pour libations. Among the responsa were also some of genuine lomdus, and the author added his own commentary, Kasa d'Harsena (<span class="heb-inline">כסא דהרסנא</span>).<a href="#fn26" id="ref26" class="footnote-ref">[26]</a> To forge 392 letters in the style of the Rosh, and to set within them the leniencies one wishes, requires brilliance. History knows other gifted scholars drawn to such forgeries by a desire for a name, and several works now judged spurious are still studied.</p>
+
+<h2>VIII. On Learning Torah from the Unworthy</h2>
+<p>Rabbi Shaul Berlin's concealed library recalls what the Gemara says of Acher, Elisha ben Avuyah (<span class="heb-inline">אלישע בן אבויה</span>): that when he rose from the beis midrash, <span class="heb-inline">סִפְרֵי מִינִין נוֹשְׁרִין מֵחֵיקוֹ</span>. Chazal quote him only once, in Avos. Yet Rabbi Meir learned from him, and the Gemara justifies it:<a href="#fn27" id="ref27" class="footnote-ref">[27]</a></p>
+<blockquote>
+  <div class="heb">רַבִּי מֵאִיר רִמּוֹן מָצָא, תּוֹכוֹ אָכַל, קְלִיפָּתוֹ זָרַק</div>
+  <div class="trans">"Rabbi Meir found a pomegranate: he ate its inside and threw away its peel."</div>
+  <div class="source">Chagigah 15b</div>
+</blockquote>
+<p>Those who lack Rabbi Meir's strength may not do the same. The Rambam rules that Torah is to be sought only from a teacher who resembles an angel of Hashem, <span class="heb-inline">אִם הָרַב דּוֹמֶה לְמַלְאַךְ ה׳ צְבָאוֹת תּוֹרָה יְבַקְּשׁוּ מִפִּיהוּ</span>, after the pasuk <span class="heb-inline">כִּי־שִׂפְתֵי כֹהֵן יִשְׁמְרוּ־דַעַת</span>. Even a great scholar who does not walk a good path is not to be learned from.<a href="#fn28" id="ref28" class="footnote-ref">[28]</a></p>
+<p>The rule has a present-day application. Torah, and above all the hidden Torah, is now widely heard through recorded talks. Some are given by chachamim and teachers of mussar and are of great worth; others come from speakers whose lives are not bound to Torah and mitzvos, however engaging and however popular. When Rabbi Ephrati was asked about one such teacher of practical Kabbalah, widely heard in his own community, he listened and ruled that his teaching is not to be heard: grace and sophistication do not make Torah kosher, and its fruits will be regretted in the next generation.<a href="#fn29" id="ref29" class="footnote-ref">[29]</a> There is no lack of trustworthy teachers. The parents who pay dearly for their children's education in yiras shamayim should not let into their home, which is a small Mikdash, what undoes it. Those who teach should say so plainly, and explain why to anyone who asks.</p>
+
+<h2>IX. The Verdict of the Gedolim and the End of Rabbi Shaul Berlin</h2>
+<p>The Gedolim judged the Besamim Rosh a forgery. The Avnei Nezer (<span class="heb-inline">אבני נזר</span>) is cited as ruling that it should be burned even on Yom Kippur that falls on Shabbos.<a href="#fn30" id="ref30" class="footnote-ref">[30]</a> The Minchas Elazar (<span class="heb-inline">מנחת אלעזר</span>) of Munkatch called it the worst thing ever to befall Yiddishkeit, and forbade even discussing it in learning, though one knows it to be forged.<a href="#fn31" id="ref31" class="footnote-ref">[31]</a> The Chasam Sofer, when he refers to it in his responsa, calls it <span class="heb-inline">כזבי הרא״ש</span>, "the lies of the Rosh," in place of <span class="heb-inline">כתבי</span>.<a href="#fn32" id="ref32" class="footnote-ref">[32]</a></p>
+<p>Rabbi Shaul Berlin's end was bitter. He was excommunicated, and his father, who sought to defend him, was told that he must not intervene on behalf of his son. Forced to leave Berlin, he went to London, where he had a brother. His wife divorced him and his family left him, and after about a year, depressed, poor and alone, he died there. A son of his is said to have converted, to have published his father's writings with a preface claiming that many more existed, and, by an unconfirmed report, to have repented at the end of his life before a Rabbi Meir Weil.<a href="#fn33" id="ref33" class="footnote-ref">[33]</a></p>
+
+<div class="divider">&#10086; &#10086; &#10086;</div>
+
+<h2>Part Four &middot; The Answer of the Binyan Shlomo</h2>
+
+<h2>X. Reciting Is Not Offering</h2>
+<p>The Acharonim asked first how a ruling from the Besamim Rosh could be cited at all, since it is not the Rosh. In practice it is not followed. The Binyan Shlomo (<span class="heb-inline">בנין שלמה</span>), by Rabbi Shlomo HaKohen of Vilna, answers it on its merits.<a href="#fn34" id="ref34" class="footnote-ref">[34]</a> It cannot be, he argues, that Kohanim, Levi'im, women and all under twenty are barred from leading Musaf, for the premise is false: the recital of the korbanos is not their offering. An essential part of the korban is the Kohanim's eating of it, <span class="heb-inline">הַכֹּהֲנִים אוֹכְלִים וּבְעָלִים מִתְכַּפְּרִין</span>.<a href="#fn35" id="ref35" class="footnote-ref">[35]</a> When the passages are recited, no Kohen eats, and the atonement of the owner that depends on that eating does not occur. Prayer is <span class="heb-inline">וּנְשַׁלְּמָה פָרִים שְׂפָתֵינוּ</span>, "as if," and not the korban itself.</p>
+
+<h2>XI. Olah Before Chatas, and the Seder HaAvodah</h2>
+<p>The Tur and Shulchan Aruch list the passages of the korbanos to be said each morning: the olah, then the minchah, shelamim, chatas and asham. The Magen Avraham (<span class="heb-inline">מגן אברהם</span>) asks why the olah is said before the chatas, when in the Mikdash the chatas precedes the olah, <span class="heb-inline">דַם חַטָּאת קוֹדֵם לְדַם עוֹלָה</span>, as the advocate is admitted before the gift.<a href="#fn36" id="ref36" class="footnote-ref">[36]</a> The Binyan Shlomo answers from his principle. The olah is wholly for Hashem, and nothing of it is eaten. The order of recital deliberately departs from the order of the service, to show that the recital is not a reenactment.</p>
+<p>He finds the same idea in the prayer said before Birkas Kohanim on Yom Tov: <span class="heb-inline">ותערב לפניך עתירתנו כעולה וכקרבן</span>. Our prayer is likened first to an olah, which is not eaten, and only then to a korban. It continues <span class="heb-inline">השב שכינתך לציון עירך וסדר העבודה לירושלים</span>: not merely "the avodah" but "the <em>order</em> of the avodah." The recital follows its own order, and the true order, chatas then olah, is asked to return to Yerushalayim.<a href="#fn37" id="ref37" class="footnote-ref">[37]</a></p>
+<p>Hence the conclusion. One who gave nothing toward the half-shekel may still lead Musaf, for Musaf is not literally the korban. This does not contradict Tosafos: Musaf remains tied to the korban's time, and has no tashlumin, without becoming the korban itself, so that only those who had a share in it may pray it.</p>
+
+<div class="callout">
+  <span class="label">The Two Positions</span>
+  <p><strong>Besamim Rosh (cited by Rabbi Akiva Eiger):</strong> Musaf is wholly korban; the communal korban came from the half-shekel of men from twenty upward; one who gave nothing (a youth under twenty, a woman, by extension Kohanim and Levi'im) cannot represent the congregation in Musaf, though he may pray it for himself.</p>
+  <p><strong>Binyan Shlomo:</strong> recital is not offering. No Kohen eats, so there is no atonement through eating, and the olah-before-chatas order of recital shows that it is not a reenactment. The exclusion therefore falls away.</p>
+</div>
+
+<h2>XII. The Practice: Rav Chaim Ozer's Bachurim</h2>
+<p>Rav Gustman (<span class="heb-inline">רב גוסטמאן</span>), of Vilna, recalled that Rav Chaim Ozer (<span class="heb-inline">רב חיים עוזר</span>), when a ba'al tefillah was needed and no mourner had a claim to the amud, would urge bachurim to take it, so that they would learn the nusach, say the words correctly, and one day teach their children. The practice deserves to be revived. But he did not urge them to lead Musaf of Shabbos, for in this he was stringent, following the ruling Rabbi Akiva Eiger cited.<a href="#fn38" id="ref38" class="footnote-ref">[38]</a> No stringency of this kind is known in common practice today. The idea behind it nevertheless remains: Musaf, more than any other prayer, stands in place of the korban, and everything in it, down to the pesukim of the day's offering, speaks of the korban.</p>
+
+<h2>Summary of the Chapter</h2>
+<table class="syn">
+<tr><th>Topic</th><th>Source</th><th>Conclusion</th></tr>
+<tr><td>Asara B'Teves on Shabbos</td><td>Abudraham in Beis Yosef OC 550; Yechezkel 24:2</td><td>Would not be postponed (<span class="heb-inline">בעצם היום הזה</span>); does not occur under the fixed calendar.</td></tr>
+<tr><td>The reward of the fast</td><td>Berachos 6b; Maharsha</td><td>Give the cost of the day's food to tzedakah.</td></tr>
+<tr><td>Musaf and the Avos</td><td>Berachos 26b</td><td>Musaf corresponds to the korban alone.</td></tr>
+<tr><td>Tashlumin</td><td>Berachos 26a; Tosafos; SA OC 108:6</td><td>None for Musaf: <span class="heb-inline">עבר זמנו בטל קרבנו</span>.</td></tr>
+<tr><td>Under twenty, women, Levi'im</td><td>Besamim Rosh via RAE (OC 106:1; Teshuvos 9)</td><td>Excluded from representing the congregation in Musaf.</td></tr>
+<tr><td>Refutation</td><td>Binyan Shlomo; Pesachim 59b; MA 1:8</td><td>Recital is not offering; practice is to allow all.</td></tr>
+<tr><td>Practice</td><td>Rav Chaim Ozer (via Rav Gustman)</td><td>Bachurim at the amud, but not Musaf of Shabbos; no such stringency known today.</td></tr>
+</table>
+
+<section class="mareh">
+<h2>Mareh Mekomos</h2>
+<ol>
+<li id="fn1"><span class="short">Bereishis 49:15.</span><span class="expanded"> <span class="heb-inline">וַיַּרְא מְנֻחָה כִּי טוֹב … וַיֵּט שִׁכְמוֹ לִסְבֹּל</span>. The remez <span class="heb-inline">ויט</span> = <span class="heb-inline">י׳ טבת</span> is cited from unnamed "sefarim hakedoshim." <strong>Source of the remez not located.</strong></span><a class="backref" href="#ref1" title="Return to text">&#x21A9;</a></li>
+<li id="fn2"><span class="short">Beis Yosef, Orach Chayim 550, citing the Abudraham.</span><span class="expanded"> <span class="heb-inline">שאם היה חל בשבת לא היו יכולין לדחותו ליום אחר מפני שנאמר בו בעצם היום הזה</span>; the Beis Yosef: <span class="heb-inline">ולא ידעתי מנין לו זה</span>. The Tur's general rule: fasts that fall on Shabbos <span class="heb-inline">נדחין עד אחר שבת</span>.</span><a class="backref" href="#ref2" title="Return to text">&#x21A9;</a></li>
+<li id="fn3"><span class="short">Megillah 5b.</span><span class="expanded"> <span class="heb-inline">הוֹאִיל וְנִדְחָה — יִדָּחֶה, וְלֹא הוֹדוּ חֲכָמִים</span>.</span><a class="backref" href="#ref3" title="Return to text">&#x21A9;</a></li>
+<li id="fn4"><span class="short">Yaaros Devash.</span><span class="expanded"> As cited; no derush given. <strong>Not located.</strong> The pasuk with <span class="heb-inline">סמך</span> and <span class="heb-inline">בעצם היום הזה</span> is Yechezkel 24:2 (the discourse cited Yirmiyahu); the date is in Melachim II 25:1 and Yirmiyahu 52:4.</span><a class="backref" href="#ref4" title="Return to text">&#x21A9;</a></li>
+<li id="fn5"><span class="short">Chasam Sofer (Toras Moshe / derashos).</span><span class="expanded"> As cited; no location given. <strong>Not located.</strong></span><a class="backref" href="#ref5" title="Return to text">&#x21A9;</a></li>
+<li id="fn6"><span class="short">Berachos 6b.</span><span class="expanded"> <span class="heb-inline">אַגְרָא דְבֵי טַמְיָא — שְׁתִיקוּתָא</span> (Rav Pappa); <span class="heb-inline">אַגְרָא דְתַעֲנִיתָא — צִדְקְתָא</span> (Mar Zutra); <span class="heb-inline">אַגְרָא דְבֵי הִלּוּלֵי — מִילֵּי</span> (Rav Ashi). The discourse said "5b."</span><a class="backref" href="#ref6" title="Return to text">&#x21A9;</a></li>
+<li id="fn7"><span class="short">Beitzah 16a.</span><span class="expanded"> <span class="heb-inline">כׇּל מְזוֹנוֹתָיו שֶׁל אָדָם קְצוּבִים לוֹ מֵרֹאשׁ הַשָּׁנָה וְעַד יוֹם הַכִּפּוּרִים</span>, except the expenses of Shabbos, Yom Tov and the children's Torah study.</span><a class="backref" href="#ref7" title="Return to text">&#x21A9;</a></li>
+<li id="fn8"><span class="short">The season of the reconciliation of the brothers.</span><span class="expanded"> No single source was named. For the destruction of the second Beis HaMikdash through <span class="heb-inline">שנאת חנם</span>, compare Yoma 9b (editor's reference, not checked).</span><a class="backref" href="#ref8" title="Return to text">&#x21A9;</a></li>
+<li id="fn9"><span class="short">Berachos 26b.</span><span class="expanded"> <span class="heb-inline">תְּפִלּוֹת אָבוֹת תִּקְּנוּם</span> (R' Yose b'R' Chanina); <span class="heb-inline">תְּפִלּוֹת כְּנֶגֶד תְּמִידִין תִּקְּנוּם</span> (R' Yehoshua ben Levi); <span class="heb-inline">וְאַסְמְכִינְהוּ רַבָּנַן אַקָּרְבָּנוֹת</span>.</span><a class="backref" href="#ref9" title="Return to text">&#x21A9;</a></li>
+<li id="fn10"><span class="short">Berachos 26a.</span><span class="expanded"> <span class="heb-inline">טָעָה וְלֹא הִתְפַּלֵּל עַרְבִית — מִתְפַּלֵּל בְּשַׁחֲרִית שְׁתַּיִם</span>; <span class="heb-inline">כֵּיוָן דִּצְלוֹתָא רַחֲמֵי הִיא, כׇּל אֵימַת דְּבָעֵי מְצַלֵּי וְאָזֵיל</span>.</span><a class="backref" href="#ref10" title="Return to text">&#x21A9;</a></li>
+<li id="fn11"><span class="short">Hoshea 14:3.</span><span class="expanded"> <span class="heb-inline">קְחוּ עִמָּכֶם דְּבָרִים וְשׁוּבוּ אֶל־ה׳ … וּנְשַׁלְּמָה פָרִים שְׂפָתֵינוּ</span>.</span><a class="backref" href="#ref11" title="Return to text">&#x21A9;</a></li>
+<li id="fn12"><span class="short">Shulchan Aruch, Orach Chayim 108:6.</span><span class="expanded"> <span class="heb-inline">עבר כל היום ולא התפלל מוסף אין לה תשלומין</span>.</span><a class="backref" href="#ref12" title="Return to text">&#x21A9;</a></li>
+<li id="fn13"><span class="short">Rabbi Akiva Eiger, Teshuvos siman 9; glosses on Orach Chayim.</span><span class="expanded"> The discourse gave the gloss as on siman <span class="heb-inline">תקנ״ו</span>; the gloss located is on OC 106:1, and it addresses women only. <strong>Teshuvos siman 9, the source given for the under-twenty rule, was not opened.</strong></span><a class="backref" href="#ref13" title="Return to text">&#x21A9;</a></li>
+<li id="fn14"><span class="short">Mishnah Shekalim 1:1; Shemos 30:14.</span><span class="expanded"> <span class="heb-inline">כֹּל הָעֹבֵר עַל־הַפְּקֻדִים מִבֶּן עֶשְׂרִים שָׁנָה וָמָעְלָה יִתֵּן תְּרוּמַת ה׳</span>.</span><a class="backref" href="#ref14" title="Return to text">&#x21A9;</a></li>
+<li id="fn15"><span class="short">Berachos 20b.</span><span class="expanded"> <span class="heb-inline">וְחַיָּיבִין בִּתְפִלָּה. דְּרַחֲמֵי נִינְהוּ</span>.</span><a class="backref" href="#ref15" title="Return to text">&#x21A9;</a></li>
+<li id="fn16"><span class="short">Rabbi Akiva Eiger on OC 106:1; Tzelach, Berachos 20.</span><span class="expanded"> The Besamim Rosh siman cited in the gloss could not be read reliably (89 or 289).</span><a class="backref" href="#ref16" title="Return to text">&#x21A9;</a></li>
+<li id="fn17"><span class="short">Sukkah 53a; Arakhin 11b.</span><span class="expanded"> <span class="heb-inline">מִשָּׁם לְקׇרְבַּן מוּסַף, מִשָּׁם לִתְפִלַּת הַמּוּסָפִין</span>; <span class="heb-inline">שֶׁאַתָּה מִן הַמְשׁוֹרְרִים וְלֹא מִן הַמְשׁוֹעֲרִים</span>.</span><a class="backref" href="#ref17" title="Return to text">&#x21A9;</a></li>
+<li id="fn18"><span class="short">The family of the Chacham Tzvi.</span><span class="expanded"> The Chacham Tzvi (d. 1718); Rabbi Yaakov Emden (1697–1776); Rabbi Tzvi Hirsch Levin (1721–1800). <strong>Historical; dates not verified.</strong></span><a class="backref" href="#ref18" title="Return to text">&#x21A9;</a></li>
+<li id="fn19"><span class="short">Rabbi Tzvi Hirsch Levin's career.</span><span class="expanded"> The discourse said he served as chief rabbi in Britain, "recognized by the monarchy," and left because of the maskilim. Standard histories have him at the Great Synagogue of London (c. 1756–1763), then at Halberstadt and Mannheim, and in Berlin from c. 1772, and attribute his departure from London to the low state of Torah life there. <strong>Not verified.</strong></span><a class="backref" href="#ref19" title="Return to text">&#x21A9;</a></li>
+<li id="fn20"><span class="short">Mendelssohn's Biur (1780–1783).</span><span class="expanded"> The discourse attributed to Mendelssohn the motto "be a Jew at home and a gentile outside." The line <span class="heb-inline">הֱיֵה אָדָם בְּצֵאתֶךָ וִיהוּדִי בְּאָהֳלֶךָ</span> is Y. L. Gordon's (<span class="heb-inline">הָקִיצָה עַמִּי</span>, 1860s), and it is therefore not set in the text as Mendelssohn's words.</span><a class="backref" href="#ref20" title="Return to text">&#x21A9;</a></li>
+<li id="fn21"><span class="short">Rabbi Shaul Berlin's approbation of the Biur.</span><span class="expanded"> As reported. <strong>Not verified.</strong></span><a class="backref" href="#ref21" title="Return to text">&#x21A9;</a></li>
+<li id="fn22"><span class="short">Shemos 30:23–25.</span><span class="expanded"> <span class="heb-inline">וְאַתָּה קַח־לְךָ בְּשָׂמִים רֹאשׁ מׇר־דְּרוֹר</span> … <span class="heb-inline">שֶׁמֶן מִשְׁחַת־קֹדֶשׁ</span>. The discourse described the besamim as among the spices of the ketores; the pasuk is the anointing oil. Gematria: 2+300+40+10+40 = 392.</span><a class="backref" href="#ref22" title="Return to text">&#x21A9;</a></li>
+<li id="fn23"><span class="short">The claimed provenance.</span><span class="expanded"> The Sofer transcript has "some unknown Isaac … who lived in the time of the Beis Yosef"; the Plaud transcript has "the Besht." The standard account names R' Yitzchak di Molina (16th century). Printed Berlin, 1793. <strong>Not verified.</strong></span><a class="backref" href="#ref23" title="Return to text">&#x21A9;</a></li>
+<li id="fn24"><span class="short">Kitniyos.</span><span class="expanded"> The Besamim Rosh siman was not located; the discourse refers to an earlier shiur on the reasons for the custom.</span><a class="backref" href="#ref24" title="Return to text">&#x21A9;</a></li>
+<li id="fn25"><span class="short">Rambam, Hilchos Yesodei HaTorah 5:2.</span><span class="expanded"> <span class="heb-inline">שָׁלֹשׁ עֲבֵרוֹת אֵלּוּ … יֵהָרֵג וְאַל יַעֲבֹר</span>.</span><a class="backref" href="#ref25" title="Return to text">&#x21A9;</a></li>
+<li id="fn26"><span class="short">Rabbeinu Tam and gentile wine; Kasa d'Harsena.</span><span class="expanded"> As reported. <strong>Not located.</strong></span><a class="backref" href="#ref26" title="Return to text">&#x21A9;</a></li>
+<li id="fn27"><span class="short">Chagigah 15b; Avos 4:20.</span><span class="expanded"> <span class="heb-inline">הַרְבֵּה סִפְרֵי מִינִין נוֹשְׁרִין מֵחֵיקוֹ</span>; Avos 4:20, <span class="heb-inline">אֱלִישָׁע בֶּן אֲבוּיָה אוֹמֵר, הַלּוֹמֵד יֶלֶד</span>.</span><a class="backref" href="#ref27" title="Return to text">&#x21A9;</a></li>
+<li id="fn28"><span class="short">Rambam, Hilchos Talmud Torah 4:1; Malachi 2:7; Chagigah 15b.</span><span class="expanded"> <span class="heb-inline">כִּי־שִׂפְתֵי כֹהֵן יִשְׁמְרוּ־דַעַת וְתוֹרָה יְבַקְשׁוּ מִפִּיהוּ כִּי מַלְאַךְ ה׳־צְבָאוֹת הוּא</span>.</span><a class="backref" href="#ref28" title="Return to text">&#x21A9;</a></li>
+<li id="fn29"><span class="short">The recorded teacher.</span><span class="expanded"> The discourse named him; this edition does not. The discourse recommended in his place Rabbi Charlie Harary and Rabbi Joey Haber, among many others.</span><a class="backref" href="#ref29" title="Return to text">&#x21A9;</a></li>
+<li id="fn30"><span class="short">Avnei Nezer.</span><span class="expanded"> As cited. <strong>Not located.</strong></span><a class="backref" href="#ref30" title="Return to text">&#x21A9;</a></li>
+<li id="fn31"><span class="short">Minchas Elazar.</span><span class="expanded"> As cited; one of those present at the discourse was a grandson of the Minchas Elazar. <strong>Not located.</strong></span><a class="backref" href="#ref31" title="Return to text">&#x21A9;</a></li>
+<li id="fn32"><span class="short">Chasam Sofer, Responsa.</span><span class="expanded"> As cited. <strong>Not located.</strong></span><a class="backref" href="#ref32" title="Return to text">&#x21A9;</a></li>
+<li id="fn33"><span class="short">The last years of Rabbi Shaul Berlin; his son.</span><span class="expanded"> Standard accounts date his death to London, 1794; the brother in London is presumably Rabbi Shlomo Hirschel. The discourse described the R' Meir Weil to whom the son is said to have repented as "the grandfather of the Mahari Weil," which is chronologically impossible (the Mahari Weil lived in the 15th century). <strong>Not verified.</strong></span><a class="backref" href="#ref33" title="Return to text">&#x21A9;</a></li>
+<li id="fn34"><span class="short">Binyan Shlomo.</span><span class="expanded"> Rabbi Shlomo HaKohen of Vilna (1828–1905). <strong>Siman not given or located.</strong></span><a class="backref" href="#ref34" title="Return to text">&#x21A9;</a></li>
+<li id="fn35"><span class="short">Pesachim 59b.</span><span class="expanded"> <span class="heb-inline">מְלַמֵּד שֶׁהַכֹּהֲנִים אוֹכְלִים וּבְעָלִים מִתְכַּפְּרִין</span>.</span><a class="backref" href="#ref35" title="Return to text">&#x21A9;</a></li>
+<li id="fn36"><span class="short">Shulchan Aruch OC 1:5; Magen Avraham 1:8; Mishnah Zevachim 10:2; Zevachim 7b.</span><span class="expanded"> <span class="heb-inline">ופרשת עולה ומנחה ושלמים וחטאת ואשם</span>; MA: <span class="heb-inline">נשאלתי למה כ׳ הטור והב״י … לומר עולה כו׳ חטאת</span>; <span class="heb-inline">דַם חַטָּאת קוֹדֵם לְדַם עוֹלָה, מִפְּנֵי שֶׁהוּא מְרַצֶּה</span>; the parable of the <span class="heb-inline">פְּרַקְלִיט</span> and the <span class="heb-inline">דּוֹרוֹן</span>. The discourse said "Zevachim 4." The Magen Avraham's own answer differs: the olah atones for positive mitzvos, so it may be said first, but one who knows he owes a chatas says chatas first.</span><a class="backref" href="#ref36" title="Return to text">&#x21A9;</a></li>
+<li id="fn37"><span class="short"><span class="heb-inline">ותערב לפניך עתירתנו</span>.</span><span class="expanded"> The prayer before Birkas Kohanim in Musaf of Yom Tov. <strong>Text not checked against a siddur.</strong></span><a class="backref" href="#ref37" title="Return to text">&#x21A9;</a></li>
+<li id="fn38"><span class="short">Rav Gustman's testimony.</span><span class="expanded"> Rav Yisrael Zev Gustman (1908–1991), on Rav Chaim Ozer Grodzensky. Oral mesorah.</span><a class="backref" href="#ref38" title="Return to text">&#x21A9;</a></li>
+</ol>
+</section>
+
+<section class="mareh openq">
+<h2>Editorial Notes &nbsp;&middot;&nbsp; Open Questions</h2>
+<ol>
+<li>Does Rabbi Akiva Eiger in Teshuvos siman 9 rule that a youth under twenty should not lead Musaf, or does he only record the Besamim Rosh? Did he know of the charge of forgery (notes 13, 16)?</li>
+<li>If the recital of Musaf is not literally the korban (Binyan Shlomo), what is the ground of Tosafos's denial of tashlumin? Perhaps the time of the prayer follows the time of the korban, while the question of who may represent the congregation depends on an actual share in it. The chapter suggests this but does not prove it.</li>
+<li>A youth under twenty who did give a half-shekel: is he qualified even on the Besamim Rosh's reasoning (compare the Rambam, Hilchos Shekalim 1, on shekalim accepted from minors; not checked)?</li>
+<li>Are women obligated in Musaf according to the Mishnah Berurah (106), and what does the custom of women praying Musaf rest on?</li>
+<li>Sukkah 53a shows that a Levi prayed Musaf; is there a source that a Levi led it (note 17)?</li>
+<li>To be located: the Chasam Sofer on the heavenly court of the tenth of Teves (note 5) and on <span class="heb-inline">כזבי הרא״ש</span> (note 32); the Yaaros Devash (note 4); the Avnei Nezer (note 30); the Minchas Elazar (note 31); the Binyan Shlomo's siman (note 34).</li>
+<li>To be confirmed: the history of Rabbi Tzvi Hirsch Levin and Rabbi Shaul Berlin (notes 18–23, 33).</li>
+</ol>
+</section>
+
+<footer>
+  Sefer Edition of Rabbi Ephrati's discourse on Tefillas Musaf, given on the tenth of Teves 5787. It gives the sources in their own words where the discourse paraphrased them (Berachos 6b, 20b, 26a–b with Tosafos and the Maharsha; Beitzah 16a; Shulchan Aruch, Orach Chayim 1:5 and 108:6, with the Magen Avraham and Rabbi Akiva Eiger; Mishnah Shekalim 1:1; Sukkah 53a; Arakhin 11b; Chagigah 15b; Pesachim 59b; Rambam, Talmud Torah 4:1 and Yesodei HaTorah 5:2). It marks the editor's observations as such and records as open questions what could not be confirmed. It continues the study of the prayer of Musaf.
+</footer>
+
+</body>
+</html>
