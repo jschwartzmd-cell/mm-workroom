@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Krias Shema al HaMitah — Protection, Obligation, and Reshus, and the Opening of HaMapil — Sefer Edition</title>
+<style>
+  :root{
+    --blue:#1e3a8a;
+    --blue-soft:#2c5282;
+    --gold:#b8860b;
+    --gold-soft:#d4a017;
+    --ink:#1a1a1a;
+    --paper:#fdfaf3;
+    --rule:#c9a227;
+  }
+  *{box-sizing:border-box}
+  body{
+    font-family:"Georgia","Iowan Old Style","Times New Roman",serif;
+    background:var(--paper);
+    color:var(--ink);
+    max-width:820px;
+    margin:40px auto;
+    padding:0 28px 60px 28px;
+    line-height:1.7;
+    font-size:17px;
+  }
+  header.title{
+    text-align:center;
+    border-top:3px double var(--gold);
+    border-bottom:3px double var(--gold);
+    padding:22px 10px;
+    margin-bottom:36px;
+    background:linear-gradient(180deg,rgba(184,134,11,0.05),rgba(30,58,138,0.05));
+  }
+  header.title h1{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:isolate;
+    text-align:center;
+    color:var(--blue);
+    font-size:30px;
+    line-height:1.35;
+    margin:0 0 8px 0;
+    font-weight:700;
+  }
+  header.title .english-title{
+    font-family:"Georgia","Times New Roman",serif;
+    color:var(--gold);
+    font-size:15px;
+    font-style:italic;
+    margin-top:4px;
+  }
+  header.title .sub{
+    color:var(--gold);
+    font-size:14px;
+    font-style:italic;
+    letter-spacing:0.5px;
+    margin-top:6px;
+  }
+  header.title .date{
+    margin-top:10px;
+    color:var(--blue-soft);
+    font-size:13px;
+  }
+  .dedication{
+    text-align:center;
+    font-style:italic;
+    color:var(--blue-soft);
+    font-size:15px;
+    margin-bottom:34px;
+    padding:10px 0;
+    border-bottom:1px solid var(--rule);
+  }
+  h2{
+    color:var(--blue);
+    font-size:22px;
+    margin-top:40px;
+    margin-bottom:6px;
+    padding-bottom:6px;
+    border-bottom:2px solid var(--gold);
+    font-variant:small-caps;
+    letter-spacing:0.4px;
+  }
+  h3{
+    color:var(--gold);
+    font-size:18px;
+    margin-top:26px;
+    margin-bottom:4px;
+    font-style:italic;
+  }
+  .lead{
+    font-style:italic;
+    color:#444;
+    border-left:3px solid var(--gold);
+    padding:4px 14px;
+    margin:18px 0 26px 0;
+    background:rgba(184,134,11,0.04);
+  }
+  .heb{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:isolate;
+    color:var(--blue);
+  }
+  .heb-inline{
+    font-family:"SBL Hebrew","Noto Serif Hebrew","David","Frank Ruehl CLM","Times New Roman",serif;
+    direction:rtl;
+    unicode-bidi:embed;
+  }
+  em.term{font-style:italic;color:#2a2a2a;}
+  blockquote{
+    border-left:4px solid var(--blue);
+    background:rgba(30,58,138,0.04);
+    margin:18px 0;
+    padding:10px 18px;
+    color:#222;
+  }
+  blockquote .heb{font-size:19px;line-height:1.9;}
+  blockquote .trans{margin-top:8px;font-style:italic;color:#444;}
+  blockquote .source{margin-top:6px;font-size:13.5px;color:var(--gold);font-style:normal;}
+  .pullquote{
+    border:1px solid var(--gold);
+    padding:14px 18px;
+    margin:18px 0;
+    background:rgba(184,134,11,0.06);
+    border-radius:4px;
+  }
+  ul,ol{margin:8px 0 14px 22px;}
+  li{margin:4px 0;}
+  .mareh{
+    margin-top:50px;
+    border-top:3px double var(--gold);
+    padding-top:18px;
+  }
+  .mareh h2{text-align:center;border-bottom:none;margin-top:0;}
+  .mareh ol{margin:0 0 0 24px;list-style:decimal;}
+  .mareh li{margin:12px 0;padding-left:4px;}
+  .mareh li .short{font-weight:600;color:var(--blue);}
+  .mareh li .expanded{color:#2a2a2a;}
+  .mareh li .backref{color:var(--gold);text-decoration:none;margin-left:6px;font-size:0.85em;}
+  .mareh li .backref:hover{text-decoration:underline;}
+  .footnote-ref{color:var(--gold);text-decoration:none;font-size:0.85em;vertical-align:super;}
+  .footnote-ref:hover{text-decoration:underline;}
+  .divider{text-align:center;color:var(--gold);margin:30px 0;letter-spacing:8px;}
+  footer{margin-top:50px;text-align:center;color:#666;font-size:13px;font-style:italic;}
+  @media print{
+    body{max-width:none;margin:0;padding:18mm;font-size:12pt;}
+    .mareh{page-break-before:always;}
+    a.footnote-ref{color:#000;}
+  }
+
+  table.syn{width:100%;border-collapse:collapse;font-size:14px;margin:18px 0}
+  table.syn th{background:var(--blue);color:#fff;padding:7px 8px;text-align:left;font-size:12.5px}
+  table.syn td{padding:7px 8px;border-bottom:1px solid #e4dcc8;vertical-align:top}
+  .callout{background:#fbf4dd;border:1px solid var(--gold-soft);border-radius:6px;padding:12px 18px;margin:22px 0}
+  .callout .label{display:block;font-variant:small-caps;letter-spacing:.12em;color:var(--gold);font-size:.85rem;margin-bottom:6px}
+  .openq ol{margin:0 0 0 24px}
+  .dedication{text-align:center;font-style:italic;color:var(--blue-soft);font-size:15px;margin-bottom:30px;padding:10px 0;border-bottom:1px solid var(--rule)}
+  .confirm{color:#8a1c1c;font-style:normal;font-size:.88em}
+  em.term{font-style:italic}
+  blockquote .heb strong{color:var(--gold)}
+</style></head>
+
+<body>
+
+<header class="title">
+  <h1 dir="rtl">קריאת שמע על המיטה: שמירה, חובה ורשות, ופתיחת סוגיית המפיל</h1>
+  <div class="english-title"><em>Krias Shema al HaMitah</em> &mdash; Protection, Obligation, and Reshus, and the Opening of <em>HaMapil</em></div>
+  <div class="sub">Studies in the Prayers of the Night (<span class="heb-inline">תפילות הלילה</span>&lrm;)</div>
+  <div class="date">27 Tammuz 5786 &nbsp;&middot;&nbsp; Sefer Edition</div>
+</header>
+
+<p class="dedication">The discourse and the breakfast that preceded it were sponsored by Reb Baruch and his wife, <span class="heb-inline">לעילוי נשמת</span>&lrm; members of their family and for the <span class="heb-inline">רפואה שלמה</span>&lrm; of those in need. It was delivered on Sunday morning, 12 July 2026, during the Three Weeks.</p>
+
+<p class="lead">A Jew who has already said <span class="heb-inline">קריאת שמע</span>&lrm; in the evening prayer says it again on his bed. The Gemara gives this second reading a verse and a reason: it keeps the <span class="heb-inline">מזיקין</span>&lrm;, the harmful forces of the night, away. This chapter asks what kind of act it is. If it is protection, that explains why it has no blessing and why women say it too. If, as the Rambam wrote, it is a <span class="heb-inline">רשות</span>&lrm;, a voluntary act, the absence of a blessing has another explanation. And for those who prayed early, while it was still day, it may be the fulfilment of the Torah’s own command. The chapter then turns to how and how much one says, and opens the subject of the blessing <span class="heb-inline">המפיל</span>&lrm;, which was continued the following week.</p>
+
+<h2>I. Before the Morning of the Sabbath</h2>
+
+<p>The series had completed the weekday prayers and the evening prayer of the Sabbath, and the next subject in order was the Sabbath morning. The lecturer set it aside for a week. For two and a half years, he remarked, these discourses had gone through the prayers one by one, and someone had proposed making a sefer of them. But one part of the day had not been spoken of: the last words a Jew says before he sleeps.</p>
+
+<p>He put it bluntly. There are people who hold a telephone until they fall asleep. That, he said, is to go to sleep like an animal; “a Yid goes to sleep with <span class="heb-inline">קריאת שמע על המיטה</span>&lrm;.” He did not wish to accuse. These were the Three Weeks, a time for finding merit in others. He wished to show what the practice is, and why it matters.</p>
+
+<h2>II. The Gemara and Its Verse</h2>
+
+<p>The source is in Berachos.<a class="footnote-ref" id="ref1" href="#fn1">[1]</a></p>
+
+<blockquote><div class="heb">אמר רבי יהושע בן לוי: אף על פי שקרא אדם קריאת שמע בבית הכנסת — מצוה לקרותו על מטתו</div><div class="trans">Rabbi Yehoshua ben Levi said: Even though a person has recited the Shema in the synagogue, it is a mitzvah to recite it on his bed.</div><div class="source">Berachos 4b</div></blockquote>
+
+<p>Rabbi Yosei supplies the verse: <span class="heb-inline">רגזו ואל תחטאו, אמרו בלבבכם על משכבכם ודמו סלה</span>&lrm;, “Tremble and do not sin; say it in your hearts upon your beds, and be still, Selah.”<a class="footnote-ref" id="ref2" href="#fn2">[2]</a> The lecturer read it in order. First <span class="heb-inline">אמרו</span>&lrm;, say; and what is said is the Shema, whose own words speak of <span class="heb-inline">ובשכבך</span>&lrm;, “when you lie down.” Only then <span class="heb-inline">ודמו</span>&lrm;, be silent: let the body be stilled, and let the soul go up. Sleep comes after the acceptance of the yoke of Heaven, not before it.</p>
+
+<p>The verse, he noted later, is an <span class="heb-inline">אסמכתא</span>&lrm;, a support for what the Sages ordained, and not a command of the Torah. The Gemara adds that a Torah scholar does not need this reading, and Abaye answers that even he should say one verse of mercy: <span class="heb-inline">בידך אפקיד רוחי פדית אותי ה׳ אל אמת</span>&lrm;.<a class="footnote-ref" id="ref3" href="#fn3">[3]</a></p>
+
+<h2>III. The Harmful Forces of the Night</h2>
+
+<p>What does the reading accomplish? Rabbi Yitzchak says two things. <span class="heb-inline">כל הקורא קריאת שמע על מטתו, מזיקין בדילין הימנו</span>&lrm;: harmful forces keep away from him. And he is <span class="heb-inline">כאילו אוחז חרב של שתי פיות בידו</span>&lrm;, as if he held a two-edged sword in his hand.<a class="footnote-ref" id="ref4" href="#fn4">[4]</a> From this point the discourse gathered six readings of what the <span class="heb-inline">מזיקין</span>&lrm; are and what the Shema does to them.</p>
+
+<h3>The Beis Yisrael: the man who lies down</h3>
+
+<p>The Rebbe of Gur, the <span class="heb-inline">בית ישראל</span>&lrm;, taught that man differs from the animal in his posture.<a class="footnote-ref" id="ref5" href="#fn5">[5]</a> A man stands upright, his head toward Heaven. An animal goes on four legs and looks at the ground. When a man lies down he is, for those hours, closer to the animal, and the evil inclination, the husks (<span class="heb-inline">קליפות</span>&lrm;) and the harmful forces have easier access to his heart and mind. At that moment he needs the Shema.</p>
+
+<h3>The Meiri: false ideas</h3>
+
+<p>The Meiri explains the word differently.<a class="footnote-ref" id="ref6" href="#fn6">[6]</a> <span class="heb-inline">וביאורו אצלי, המזיקים הידועים, והם הדעות הכוזבים</span>&lrm;: the harmful forces are false ideas. The Sages required the reading in a person’s hours of leisure, <span class="heb-inline">ליחד את השם, שלא יטעה באמונות השניות</span>&lrm;, so that he should declare the unity of God and not stray into false beliefs.</p>
+
+<p>The lecturer carried the thought further. By day a man is busy with his livelihood, his learning and his family. At night he lies down, it is quiet, and he cannot fall asleep; the mind begins to wander. Thoughts can be the worst <span class="heb-inline">מזיקין</span>&lrm; of all. For one who suffers from depression, he added, that quiet hour may be the hardest of the day. The Sages gave a person something to hold at exactly that time: to speak of the kingship of Heaven and to begin the night with something good. In our own day, he observed with a smile, the danger has changed. People no longer lie awake thinking, because they have a telephone, and “AI is better; you don’t have to think.” Distraction is not the same as peace.</p>
+
+<h3>The Ben Ish Chai: turning harm into holiness</h3>
+
+<p>The kabbalists see more in it. In the name of the <span class="heb-inline">בן איש חי</span>&lrm; the lecturer taught that a person’s sins during the day create harmful angels, and that by the bedtime Shema he does not merely drive them off: he puts them to death, and then revives them and directs them to the side of holiness, <span class="heb-inline">צד הקדושה</span>&lrm;.<a class="footnote-ref" id="ref7" href="#fn7">[7]</a></p>
+
+<h3>The Vilna Gaon: tomorrow, and the World to Come</h3>
+
+<p>Two sayings were brought in the name of the Vilna Gaon.<a class="footnote-ref" id="ref8" href="#fn8">[8]</a> The first is that one who wishes to succeed the next day, in his livelihood and in all his affairs, should be careful with the bedtime Shema; it may be, the lecturer said, the most important thing a person says all day. The second explains the two edges of the sword: one cuts down the harmful forces of this world, and the other those of the World to Come. “If until now you were lax about it, today is the day to accept upon yourself never to go to sleep without it.”</p>
+
+<h3>The Rokeach: the crowd about the bed</h3>
+
+<p>The <span class="heb-inline">רוקח</span>&lrm;, R’ Elazar of Worms, brings words of a Midrash: if the eye could see, we would see the <span class="heb-inline">מזיקין</span>&lrm; crowding about a person as he lies in bed, wishing to destroy him and to accuse the soul as it goes up.<a class="footnote-ref" id="ref9" href="#fn9">[9]</a> When he says the Shema they stop, and flee. The lecturer added his own appeal: “I am begging you, start tonight.”</p>
+
+<h3>Rashi: he does not lie down until he has devoured</h3>
+
+<p>The sixth reading is on a verse of Bilaam, <span class="heb-inline">הן עם כלביא יקום וכארי יתנשא, לא ישכב עד יאכל טרף</span>&lrm;, “Behold, a people that rises like a lioness and lifts itself like a lion; it does not lie down until it devours its prey.”<a class="footnote-ref" id="ref10" href="#fn10">[10]</a> The verse was on everyone’s lips, because an Israeli operation against Iran had been named from it, and in the week of the discourse the fighting had begun again. “We need a lot of <span class="heb-inline">רחמי שמים</span>&lrm;,” the lecturer said. But Rashi, from the Midrash, sees in it something else:</p>
+
+<blockquote><div class="heb">לא ישכב בלילה על מטתו עד שהוא אוכל ומחבל כל מזיק הבא לטרפו. כיצד? קורא את שמע על מטתו ומפקיד רוחו ביד המקום</div><div class="trans">He does not lie down at night on his bed until he consumes and destroys every harmful thing that comes to prey on him. How? He recites the Shema on his bed and entrusts his spirit to the hand of God.</div><div class="source">Rashi, Bamidbar 23:24</div></blockquote>
+
+<p>And if an army comes against them, Rashi continues, the Holy One guards them and fights their wars. The victory over the enemies of the night and the victory over an enemy in the field are in one verse, and the Shema stands at its centre.</p>
+
+<h2>IV. The Soul Given into His Hand</h2>
+
+<p>There is a further reason to say the Shema at this hour. Every night the soul leaves the body; <span class="heb-inline">בידך אפקיד רוחי</span>&lrm;, “into Your hand I entrust my spirit.” Sleep, the Gemara says, is <span class="heb-inline">אחד מששים למיתה</span>&lrm;, one sixtieth of death.<a class="footnote-ref" id="ref11" href="#fn11">[11]</a> Before a person dies he should accept the yoke of Heaven. Some merit to say the Shema themselves; some have family and friends who say it at their bedside; and some leave the world without it. “We can’t judge,” the lecturer said. “Everybody had the way that <span class="heb-inline">הקדוש ברוך הוא</span>&lrm; wanted them to leave this world.” But it is what a Jew hopes for.</p>
+
+<p>The great example is Rabbi Akiva, at the end of Berachos. When they combed his flesh with combs of iron he accepted the yoke of Heaven. All my days, he told his students, I was troubled by the words <span class="heb-inline">בכל נפשך</span>&lrm;, “with all your soul”: <span class="heb-inline">מתי יבא לידי ואקיימנו</span>&lrm;, when will it come to my hand, that I may fulfil it? He drew out the word <span class="heb-inline">אחד</span>&lrm; until his soul left him.<a class="footnote-ref" id="ref12" href="#fn12">[12]</a> That is the furthest reach of the matter. But since, according to the holy Zohar, the soul is about to leave each night, each night has a small share in it, and a person should not let his soul go without the Shema.<a class="footnote-ref" id="ref13" href="#fn13">[13]</a></p>
+
+<h2>V. One Who Prayed While It Was Still Day</h2>
+
+<p>A listener, Reb Yitz, asked whether for some people the bedtime Shema is more than protection. The question is that of the first Tosafos in the Talmud. It was the custom in Ashkenaz, as it is in many communities today in the summer, to say the evening prayer early, from <span class="heb-inline">פלג המנחה</span>&lrm;, while the sun is still in the sky. But the Torah says <span class="heb-inline">ובשכבך</span>&lrm;, and the evening Shema belongs to the night. How do they fulfil their obligation?</p>
+
+<p><strong>Rashi</strong> answers that they do not fulfil it with that reading. <span class="heb-inline">הקורא קודם לכן לא יצא ידי חובתו</span>&lrm;: one who recites it before its time has not discharged his duty. It is said early in the synagogue only so as to stand in prayer out of words of Torah, and one fulfils the obligation with the reading on his bed.<a class="footnote-ref" id="ref14" href="#fn14">[14]</a></p>
+
+<p><strong>Rabbeinu Tam</strong>, Rashi’s grandson, holds the reverse: <span class="heb-inline">קריאת שמע של בית הכנסת עיקר</span>&lrm;, the reading in the synagogue is the principal one. Tosafos explains that the practice relies on Rabbi Yehudah, for whom the time of the evening prayer begins at <span class="heb-inline">פלג המנחה</span>&lrm;. The reading on the bed is then <span class="heb-inline">אינה אלא בשביל המזיקין</span>&lrm;, only on account of the harmful forces.<a class="footnote-ref" id="ref15" href="#fn15">[15]</a></p>
+
+<table class="syn">
+<tr><th></th><th>Rashi</th><th>Rabbeinu Tam and Tosafos</th></tr>
+<tr><td>The early reading in the synagogue</td><td>Not the fulfilment of the evening Shema</td><td>The principal reading</td></tr>
+<tr><td>The reading on the bed</td><td>Fulfils the Torah’s command, for one who prayed early</td><td>Protection only</td></tr>
+<tr><td>How much</td><td>The first paragraph suffices (Rashi)</td><td>The first paragraph</td></tr>
+</table>
+
+<p>The lecturer drew the consequence that one who relies on his bedtime reading for the obligation itself should say all three paragraphs. This is what the Mishnah Berurah asks of one who prayed while it was day: to say <span class="heb-inline">כל הפרשיות</span>&lrm; after nightfall, with the intention of fulfilling both the Shema and the remembrance of the Exodus.<a class="footnote-ref" id="ref16" href="#fn16">[16]</a></p>
+
+<h2>VI. Why There Is No Blessing</h2>
+
+<p>The Shema is a commandment, and yet no one says over it <span class="heb-inline">אשר קדשנו במצותיו וצונו לקרוא את שמע</span>&lrm;. In the morning and evening the early authorities explain that the blessings which surround the Shema, though their subject is light and love and redemption, stand also in the place of a blessing over the commandment. In the name of the Meiri the lecturer reported a striking view: that one who through some mishap missed those blessings, and must now say the Shema alone, says <span class="heb-inline">לקרוא את שמע</span>&lrm;. “Nobody agrees with him.”<a class="footnote-ref" id="ref17" href="#fn17">[17]</a> But at bedtime there are no such blessings to begin with. Why is there none of its own?</p>
+
+<h3>Tosafos: a safeguard has no blessing</h3>
+
+<p>Tosafos in Chullin asks why one blesses over washing before bread and not over the <span class="heb-inline">מים אחרונים</span>&lrm;, the washing at the end of the meal.<a class="footnote-ref" id="ref18" href="#fn18">[18]</a> The latter was ordained because of <span class="heb-inline">מלח סדומית</span>&lrm;, a harsh salt that could blind one who touched his eyes; and over an act whose purpose is to avoid danger, no blessing is said. In the name of Rabbeinu Yehudah, Tosafos applies this to our subject: <span class="heb-inline">שאין לברך על קריאת שמע שלפני מטתו</span>&lrm;. The danger is not to the body but to the spirit. The rule is the same.</p>
+
+<p>A listener objected that a railing around a roof, a <span class="heb-inline">מעקה</span>&lrm;, is also built to prevent danger, and it has a blessing. The answer given was that the railing is a commandment of the Torah itself, while these are ordinances whose whole reason is the danger.<a class="footnote-ref" id="ref19" href="#fn19">[19]</a></p>
+
+<h3>The Rambam: it is a reshus</h3>
+
+<p>The Rambam was asked the same question in a responsum, and he answered in another way: the bedtime Shema is <span class="heb-inline">רשות</span>&lrm; and not an obligation, and where there is no command one cannot say <span class="heb-inline">וצונו</span>&lrm;.<a class="footnote-ref" id="ref20" href="#fn20">[20]</a></p>
+
+<p>The lecturer distinguished this from other acts that a person may avoid. No one is obligated to own a four-cornered garment; but one who puts it on is commanded to have <span class="heb-inline">ציצית</span>&lrm; on it, and he blesses. Jews wear such a garment in order to bring the commandment upon themselves. The bedtime Shema, for the Rambam, never becomes an obligation, even while one is saying it. The evening prayer, too, was once a <span class="heb-inline">רשות</span>&lrm;, but Israel accepted it as a duty.</p>
+
+<div class="callout"><span class="label">The Rambam’s day</span>
+Why did the Rambam write fewer responsa than others of his age? He explains it himself in a letter: he had no time.<a class="footnote-ref" id="ref21" href="#fn21">[21]</a> He was physician to the royal court. Early in the day he rode on his donkey from his home to the palace, and he attended the sultan and his ministers. He came home at night worn out &mdash; <em>oisgemutchet, oisgematert</em>, in the lecturer’s Yiddish &mdash; and found lines of people, Jews and gentiles, waiting at his door. He asked them only to let him eat something first, and then he treated them. “You think the Rambam is our Rebbe only because he was a great <span class="heb-inline">תלמיד חכם</span>&lrm; and wrote the <span class="heb-inline">יד החזקה</span>&lrm;? He gave his <span class="heb-inline">נשמה</span>&lrm; for Jews. He never lived a moment for himself.”</div>
+
+<h3>Why the Rambam needed another reason</h3>
+
+<p>One of the listeners, Yossi, pressed the point. The Rambam himself rules that <span class="heb-inline">מים אחרונים</span>&lrm; have no blessing, <span class="heb-inline">שאינם אלא מפני הסכנה</span>&lrm;, because they are only on account of danger.<a class="footnote-ref" id="ref22" href="#fn22">[22]</a> He had Tosafos’s answer in his hands. Why did he not give it?</p>
+
+<p>Some wish to infer, the lecturer said, that for the Rambam the <span class="heb-inline">מזיקין</span>&lrm; are not the reason. The Rambam did not accept the common belief in demons, and the matter is a well-known dispute. The purpose of the bedtime Shema would then be that a person should fall asleep <span class="heb-inline">מתוך דברי תורה</span>&lrm;, out of words of Torah. One might think that this is only for the righteous and for great scholars, but it is for everyone. Such an act is precious, and it is not a safeguard against anything; and so its lack of a blessing needed its own explanation. The suggestion fits the Rambam’s code, where the reading of the first paragraph appears beside the blessing of <span class="heb-inline">המפיל</span>&lrm; with no mention of harmful forces.<a class="footnote-ref" id="ref23" href="#fn23">[23]</a></p>
+
+<h2>VII. Women</h2>
+
+<p>Reb Bernie asked whether women say it. If the bedtime Shema were a form of the evening Shema, it would be a positive commandment bound to time, and women would be exempt. But if the reason is the <span class="heb-inline">מזיקין</span>&lrm;, women need protection no less than men. The lecturer cited the Mishnah Berurah as ruling that women should say it every night, and the <span class="heb-inline">כף החיים</span>&lrm; writes so explicitly.<a class="footnote-ref" id="ref24" href="#fn24">[24]</a> They need not say all of it. The first paragraph and several of the verses of protection suffice, “and your whole household is pure, your home is a Yiddish home, your sleep is a Yiddish sleep.”</p>
+
+<h2>VIII. How It Is Said</h2>
+
+<p>The Gemara’s words are <span class="heb-inline">על מטתו</span>&lrm;, “on his bed.” Most of the early authorities take them as they stand: one may say it lying in bed, on his side, though not on his back; to lie on one’s back is itself forbidden.<a class="footnote-ref" id="ref25" href="#fn25">[25]</a> The lecturer spoke of his own practice frankly. In his yeshivah days it was said from the siddur, every word; today, as a father of four who goes to bed at two in the morning, he does not always get up again to say it.</p>
+
+<p>The Meiri disagrees. <span class="heb-inline">ולא על המטה ממש, אלא סמוך לשכיבתו</span>&lrm;: not on the bed itself, but close to his lying down, as <span class="heb-inline">ועליו מטה מנשה</span>&lrm; means “next to him.”<a class="footnote-ref" id="ref26" href="#fn26">[26]</a> He objects to those who say it <span class="heb-inline">דרך הדיוטות ובגלוי הראש</span>&lrm;, in the manner of the unlearned, with the head uncovered. The lecturer drew the picture for our time: a man already in pajamas, his yarmulke off, with no awe and no acceptance of the yoke of Heaven. The practice does not follow the Meiri; but his demand that the words be said with awe stands.</p>
+
+<p>The words must be spoken and not only thought.<a class="footnote-ref" id="ref27" href="#fn27">[27]</a> And after them, the best course is to do nothing but try to fall asleep.</p>
+
+<h2>IX. How Much Is Said</h2>
+
+<p>The Gemara at the end of Berachos has a person say from <span class="heb-inline">שמע ישראל</span>&lrm; to <span class="heb-inline">והיה אם שמוע</span>&lrm;, that is, the first paragraph, and so rules the Shulchan Aruch.<a class="footnote-ref" id="ref28" href="#fn28">[28]</a> For protection this is enough, and many careful Jews do no more. The Mishnah Berurah recommends the whole Shema, which has two hundred and forty-eight words and guards the two hundred and forty-eight limbs.<a class="footnote-ref" id="ref29" href="#fn29">[29]</a> In fact the three paragraphs have three words fewer. In the synagogue the number is completed when the leader repeats <span class="heb-inline">ה׳ אלהיכם אמת</span>&lrm;; one who says it alone adds <span class="heb-inline">אל מלך נאמן</span>&lrm;. The lecturer held that this phrase had its first home in the bedtime Shema, and that its place in the morning prayer came later.</p>
+
+<p>His counsel was modest. If the whole Shema is too hard, let a person accept from tonight to say <span class="heb-inline">שמע</span>&lrm; and <span class="heb-inline">ואהבת</span>&lrm;, and add some of the verses printed in the siddur.</p>
+
+<p>And if he has said it and still cannot sleep? “This Rema, no one knows.” <span class="heb-inline">ואם קרא קריאת שמע ולא יוכל לישן מיד, אז חוזר וקורא כמה פעמים</span>&lrm;: he says it again, and again, until sleep comes.<a class="footnote-ref" id="ref30" href="#fn30">[30]</a> “Don’t count sheep; count <span class="heb-inline">קריאת שמע</span>&lrm;.” One may also think in learning.</p>
+
+<h2>X. HaMapil: The Question Opened</h2>
+
+<p>In the last minutes the lecturer turned to <span class="heb-inline">המפיל חבלי שינה על עיני</span>&lrm;, the blessing which the Gemara attaches to the bedtime Shema.<a class="footnote-ref" id="ref31" href="#fn31">[31]</a> People are divided in practice. Some say it in full; some say it without the Name and Kingship (<span class="heb-inline">שם ומלכות</span>&lrm;); some do not say it at all. He himself had learned from his father to say it with the Name, and later, when he looked into the matter, he stopped.</p>
+
+<h3>After midnight</h3>
+
+<p>The kabbalists hold that one who goes to sleep after <span class="heb-inline">חצות</span>&lrm; does not say <span class="heb-inline">המפיל</span>&lrm;. The lecturer reported this from the <span class="heb-inline">בן איש חי</span>&lrm; and the <span class="heb-inline">כף החיים</span>&lrm;, and recalled that the latter had changed his own practice after finding that the authorities make no such distinction. The text of the <span class="heb-inline">כף החיים</span>&lrm; reads otherwise: he upholds the kabbalistic custom, and the change of practice he records is that of another author, on another question.<a class="footnote-ref" id="ref32" href="#fn32">[32]</a></p>
+
+<h3>The fear of a blessing in vain</h3>
+
+<p>The deeper difficulty is that sleep is not in a person’s hands. He says the blessing, and then he lies awake; or he must get up; or someone speaks to him. The blessing has been separated from the sleep on which it was said. Even the Rema’s advice to repeat the Shema raises the question whether that, too, is an interruption between <span class="heb-inline">המפיל</span>&lrm; and sleep. Some people put their heads on the pillow and are gone in a second, and the lecturer said that he envied them. Most are not so. The Mishnah Berurah warns one who has said <span class="heb-inline">המפיל</span>&lrm; not to interrupt before he sleeps.<a class="footnote-ref" id="ref33" href="#fn33">[33]</a></p>
+
+<p>Tosafos raises the same concern in another place. We bless <span class="heb-inline">לישב בסוכה</span>&lrm; before eating in the sukkah. Why not before sleeping there, which is no less a part of the commandment? One of his answers is:<a class="footnote-ref" id="ref34" href="#fn34">[34]</a></p>
+
+<blockquote><div class="heb">משום שמא לא יישן והוי ברכה לבטלה, שהרי אין בידו לישן כל שעה שירצה</div><div class="trans">Because perhaps he will not sleep, and it will be a blessing in vain; for it is not in his power to sleep whenever he wishes.</div><div class="source">Tosafos, Berachos 11b</div></blockquote>
+
+<p>What Tosafos says of the sukkah may be said of <span class="heb-inline">המפיל</span>&lrm;. There is thus a basis in the early authorities for one who hesitates to say it.</p>
+
+<h3>For the present</h3>
+
+<p>The lecturer’s guidance, until the subject should be resumed, was this. One who is confident that he will fall asleep, and certainly one who takes something to help him sleep, has no reason to refrain, and should say it with <span class="heb-inline">שם ומלכות</span>&lrm;, at least before midnight. One who expects that he will have to interrupt has cause for concern. “We just wet our feet; there is much more to say about <span class="heb-inline">המפיל</span>&lrm;.”</p>
+
+<div class="divider">&#10086;</div>
+
+<p>A person cannot command his sleep, and he cannot guard himself while he sleeps. What he can choose is the last thing he says. “Three minutes before you fall asleep, put the phone down and say <span class="heb-inline">קריאת שמע</span>&lrm;.” Whether it is protection, obligation or a free act of love, it is the moment at which a Jew gives his soul into the hand of the One who gave it, and the right way to give it is with the acceptance of His kingship.</p>
+
+<section class="mareh">
+<h2>Sources and Notes &nbsp;&middot;&nbsp; <span class="heb-inline">מראה מקומות</span>&lrm;</h2>
+<ol>
+<li id="fn1"><span class="short">Berachos 4b.</span> <span class="expanded"><strong>Verified</strong> (Sefaria). <strong>Corrected</strong>: the weekly write-up gave 5a; the lecturer said “daf dalid, amud beis.”</span> <a class="backref" href="#ref1" title="Return to text">&#x21A9;</a></li>
+<li id="fn2"><span class="short">Tehillim 4:5; Berachos 4b.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): the verse is brought by Rabbi Yosei. The reading of <span class="heb-inline">ודמו</span>&lrm; as the stilling of the body and the ascent of the soul is the lecturer’s.</span> <a class="backref" href="#ref2" title="Return to text">&#x21A9;</a></li>
+<li id="fn3"><span class="short">Berachos 5a; Tehillim 31:6.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">אם תלמיד חכם הוא אין צריך</span>&lrm;, and Abaye’s reply. The weekly write-up omitted the exemption of the scholar.</span> <a class="backref" href="#ref3" title="Return to text">&#x21A9;</a></li>
+<li id="fn4"><span class="short">Berachos 5a.</span> <span class="expanded"><strong>Verified</strong> (Sefaria). Both sayings are Rabbi Yitzchak’s, the first from <span class="heb-inline">ובני רשף יגביהו עוף</span>&lrm; (Iyov 5:7), the second from <span class="heb-inline">וחרב פיפיות בידם</span>&lrm; (Tehillim 149:6).</span> <a class="backref" href="#ref4" title="Return to text">&#x21A9;</a></li>
+<li id="fn5"><span class="short">R’ Yisrael Alter of Gur (1895&ndash;1977), <span class="heb-inline">בית ישראל</span>&lrm;.</span> <span class="expanded">The lecturer’s report; no place given. <strong>Not located</strong>. He was the fourth Rebbe of Gur; the weekly write-up had “third.”</span> <a class="backref" href="#ref5" title="Return to text">&#x21A9;</a></li>
+<li id="fn6"><span class="short">Meiri, Beis HaBechirah, Berachos 4b.</span> <span class="expanded"><strong>Verified</strong> (Sefaria). The Meiri speaks of false beliefs. The application to wandering and dark thoughts is the lecturer’s; the weekly write-up ascribed it to the Meiri’s own language.</span> <a class="backref" href="#ref6" title="Return to text">&#x21A9;</a></li>
+<li id="fn7"><span class="short">The Ben Ish Chai, R’ Yosef Chaim of Baghdad.</span> <span class="expanded">The lecturer’s report; <strong>not located</strong> in the Ben Ish Chai. A related intention, to put to death the bodies of the <span class="heb-inline">מזיקין</span>&lrm; made by one’s sins, is in Kaf HaChaim 239:4 (seen in an online text).</span> <a class="backref" href="#ref7" title="Return to text">&#x21A9;</a></li>
+<li id="fn8"><span class="short">The Vilna Gaon (1720&ndash;1797).</span> <span class="expanded">The lecturer’s report of both sayings; no work named. <strong>Not located</strong>.</span> <a class="backref" href="#ref8" title="Return to text">&#x21A9;</a></li>
+<li id="fn9"><span class="short">R’ Elazar of Worms, <span class="heb-inline">רוקח</span>&lrm;.</span> <span class="expanded">The lecturer’s report; the place was <strong>not located</strong>. Compare Berachos 6a (verified): the <span class="heb-inline">מזיקין</span>&lrm; stand about us <span class="heb-inline">כי כסלא לאוגיא</span>&lrm;, like the ridge around a furrow, and could the eye see them no creature could endure it. The weekly write-up gave the lecturer’s appeal, “start tonight,” to the Rokeach.</span> <a class="backref" href="#ref9" title="Return to text">&#x21A9;</a></li>
+<li id="fn10"><span class="short">Bamidbar 23:24, and Rashi there.</span> <span class="expanded"><strong>Verified</strong> (Sefaria). Rashi names the bedtime Shema explicitly; the weekly write-up presented this as an application. The operation named from the verse (“Rising Lion,” <span class="heb-inline">עם כלביא</span>&lrm;) took place in June 2025; the weekly write-up assigned the name to the fighting of July 2026.</span> <a class="backref" href="#ref10" title="Return to text">&#x21A9;</a></li>
+<li id="fn11"><span class="short">Berachos 57b.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">שינה אחד מששים למיתה</span>&lrm;.</span> <a class="backref" href="#ref11" title="Return to text">&#x21A9;</a></li>
+<li id="fn12"><span class="short">Berachos 61b.</span> <span class="expanded"><strong>Verified</strong> (Sefaria). The quotation of Rabbi Akiva’s words follows the common text.</span> <a class="backref" href="#ref12" title="Return to text">&#x21A9;</a></li>
+<li id="fn13"><span class="short">The holy Zohar.</span> <span class="expanded">The lecturer’s report; no passage given. <strong>Not located</strong>.</span> <a class="backref" href="#ref13" title="Return to text">&#x21A9;</a></li>
+<li id="fn14"><span class="short">Rashi, Berachos 2a.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">ובקריאת פרשה ראשונה שאדם קורא על מטתו יצא</span>&lrm;. The weekly write-up said that on Rashi’s view all three paragraphs are required; Rashi himself is satisfied with the first.</span> <a class="backref" href="#ref14" title="Return to text">&#x21A9;</a></li>
+<li id="fn15"><span class="short">Tosafos, Berachos 2a, s.v. <span class="heb-inline">מאימתי</span>&lrm;.</span> <span class="expanded"><strong>Verified</strong> (Sefaria). Tosafos concludes that one does not bless on the bedtime Shema and need read only the first paragraph. <strong>Corrected</strong>: Rabbeinu Tam (1100&ndash;1171) was Rashi’s grandson, not his great-grandson.</span> <a class="backref" href="#ref15" title="Return to text">&#x21A9;</a></li>
+<li id="fn16"><span class="short">Mishnah Berurah 239:1.</span> <span class="expanded"><strong>Verified</strong> (Sefaria).</span> <a class="backref" href="#ref16" title="Return to text">&#x21A9;</a></li>
+<li id="fn17"><span class="short">Meiri, Berachos 2a.</span> <span class="expanded">On that page (Sefaria) the Meiri reports that <span class="heb-inline">קצת גאונים</span>&lrm; required the blessing <span class="heb-inline">לקרוא את שמע</span>&lrm; on the bedtime Shema, and rejects it: <span class="heb-inline">בטלה דעתם אצל רוב המפרשים</span>&lrm;. The case the lecturer described was <strong>not located</strong>.</span> <a class="backref" href="#ref17" title="Return to text">&#x21A9;</a></li>
+<li id="fn18"><span class="short">Tosafos, Chullin 105a, s.v. <span class="heb-inline">מים ראשונים מצוה</span>&lrm;.</span> <span class="expanded"><strong>Verified</strong> (Sefaria). The weekly write-up gave the page as 106 in its text.</span> <a class="backref" href="#ref18" title="Return to text">&#x21A9;</a></li>
+<li id="fn19"><span class="short">Rambam, Hilchos Berachos 11.</span> <span class="expanded">The exchange is from the recording and was omitted in the weekly write-up. The Rambam (11:2, verified) classes the railing with the mezuzah among commandments that resemble a <span class="heb-inline">רשות</span>&lrm;, since no one is bound to live in a house that requires them, and they nevertheless have a blessing.</span> <a class="backref" href="#ref19" title="Return to text">&#x21A9;</a></li>
+<li id="fn20"><span class="short">Teshuvos HaRambam 182.</span> <span class="expanded">The number and the phrase <span class="heb-inline">רשות ולא מצוה</span>&lrm; are taken from two secondary studies; the responsum itself was not seen. The comparison with <span class="heb-inline">ציצית</span>&lrm; is the lecturer’s.</span> <a class="backref" href="#ref20" title="Return to text">&#x21A9;</a></li>
+<li id="fn21"><span class="short">The Rambam’s letter.</span> <span class="expanded">The lecturer’s account. The description matches the well-known letter to R’ Shmuel ibn Tibbon; it was not checked for this edition.</span> <a class="backref" href="#ref21" title="Return to text">&#x21A9;</a></li>
+<li id="fn22"><span class="short">Rambam, Hilchos Berachos 6:2; and 11:4.</span> <span class="expanded"><strong>Verified</strong> (Sefaria).</span> <a class="backref" href="#ref22" title="Return to text">&#x21A9;</a></li>
+<li id="fn23"><span class="short">Rambam, Hilchos Tefillah 7:1&ndash;2.</span> <span class="expanded"><strong>Verified</strong> (Sefaria). The observation that no harmful forces are mentioned there is editorial. That the Rambam did not hold them to be the reason is the lecturer’s suggestion, offered as such.</span> <a class="backref" href="#ref23" title="Return to text">&#x21A9;</a></li>
+<li id="fn24"><span class="short">Kaf HaChaim 239:3; Mishnah Berurah.</span> <span class="expanded">Kaf HaChaim: <span class="heb-inline">גם הנשים צריך ליזהר בק״ש שעל המטה</span>&lrm; (seen in an online text). For the Mishnah Berurah the ruling is cited from Sha’ar HaTziyun 239:16, following the Eliyah Rabbah and the Pri Megadim; this is a second-hand reference and was not checked. The Mishnah Berurah’s own notes to the siman do not mention women, and some authorities are cited as exempting them.</span> <a class="backref" href="#ref24" title="Return to text">&#x21A9;</a></li>
+<li id="fn25"><span class="short">Mishnah Berurah 239:6.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): to sit or stand is preferable; one already lying down may say it on his side; <span class="heb-inline">ואיסור גדול לשכב פרקדן</span>&lrm;. The recording is unclear where the lecturer speaks of his yeshivah days.</span> <a class="backref" href="#ref25" title="Return to text">&#x21A9;</a></li>
+<li id="fn26"><span class="short">Meiri, Berachos 4b; Bamidbar 2:20.</span> <span class="expanded"><strong>Verified</strong> (Sefaria). The pajamas are the lecturer’s illustration.</span> <a class="backref" href="#ref26" title="Return to text">&#x21A9;</a></li>
+<li id="fn27"><span class="short">Spoken, not thought.</span> <span class="expanded">The lecturer’s ruling in reply to a question; no source given. Omitted in the weekly write-up.</span> <a class="backref" href="#ref27" title="Return to text">&#x21A9;</a></li>
+<li id="fn28"><span class="short">Berachos 60b; Shulchan Aruch, Orach Chaim 239:1.</span> <span class="expanded"><strong>Verified</strong> (Sefaria).</span> <a class="backref" href="#ref28" title="Return to text">&#x21A9;</a></li>
+<li id="fn29"><span class="short">Mishnah Berurah 239:1; Shulchan Aruch and Rema 61:3.</span> <span class="expanded"><strong>Verified</strong> (Sefaria): <span class="heb-inline">וטוב לומר תמיד כל ק״ש שהיא רמ״ח תיבות</span>&lrm;. That <span class="heb-inline">אל מלך נאמן</span>&lrm; began with the bedtime Shema is the lecturer’s statement; <strong>no source located</strong>.</span> <a class="backref" href="#ref29" title="Return to text">&#x21A9;</a></li>
+<li id="fn30"><span class="short">Rema, Orach Chaim 239:1; Mishnah Berurah 239:7.</span> <span class="expanded"><strong>Verified</strong> (Sefaria). The Rema speaks of one who has said the Shema. <strong>Corrected</strong>: the weekly write-up made it a means of preserving the blessing of <span class="heb-inline">המפיל</span>&lrm;.</span> <a class="backref" href="#ref30" title="Return to text">&#x21A9;</a></li>
+<li id="fn31"><span class="short">Berachos 60b.</span> <span class="expanded"><strong>Verified</strong> (Sefaria). The blessing closes <span class="heb-inline">המאיר לעולם כולו בכבודו</span>&lrm;.</span> <a class="backref" href="#ref31" title="Return to text">&#x21A9;</a></li>
+<li id="fn32"><span class="short">Rav Pe’alim, part 1, Sod Yesharim 14; Kaf HaChaim 239:7&ndash;8; Ben Ish Chai, First Year, Pekudei 12.</span> <span class="expanded">The Ben Ish Chai, in his responsa <span class="heb-inline">רב פעלים</span>&lrm;: <span class="heb-inline">וכן אפילו אם ישן אחר חצות אינו מברך המפיל… וכן המנהג פשוט</span>&lrm;. <strong>Verified</strong> (<a href="https://hebrewbooks.org/pdfpager.aspx?req=1401&amp;pgnum=212">HebrewBooks scan</a>). Kaf HaChaim (<a href="https://hebrewbooks.org/pdfpager.aspx?req=14420&amp;pgnum=371">HebrewBooks scan</a>): after midnight <span class="heb-inline">אין מקום לברכת המפיל</span>&lrm;. The change of practice in 239:7 is that of the author of the <span class="heb-inline">יפה ללב</span>&lrm;, and it concerns saying the Name. In the work <em>Ben Ish Chai</em> (Sefaria) he says that the blessing was instituted <span class="heb-inline">בשם ומלכות</span>&lrm; but that many omit the Name for fear of interruption; he does not mention midnight there. The account of the Kaf HaChaim changing his own practice was <strong>not located</strong>.</span> <a class="backref" href="#ref32" title="Return to text">&#x21A9;</a></li>
+<li id="fn33"><span class="short">Mishnah Berurah 239:2, 4.</span> <span class="expanded">Checked (Sefaria). He also permits one who must drink or say something necessary after the Shema to do so, and to repeat the paragraph of <span class="heb-inline">שמע</span>&lrm;.</span> <a class="backref" href="#ref33" title="Return to text">&#x21A9;</a></li>
+<li id="fn34"><span class="short">Tosafos, Berachos 11b, s.v. <span class="heb-inline">שכבר נפטר</span>&lrm;.</span> <span class="expanded"><strong>Verified</strong> (Sefaria). His first answer is that the blessing on eating in the sukkah covers sleeping there. <strong>Corrected</strong>: the weekly write-up reported Tosafos as permitting such a blessing.</span> <a class="backref" href="#ref34" title="Return to text">&#x21A9;</a></li>
+</ol>
+</section>
+
+<section class="mareh openq">
+<h2>Editorial Notes &nbsp;&middot;&nbsp; Open Questions</h2>
+<ol>
+<li>Where does the <span class="heb-inline">כף החיים</span>&lrm; describe a change in his own practice after midnight, if anywhere (note 32)?</li>
+<li>Where does the Meiri discuss one who missed the blessings of the Shema (note 17)?</li>
+<li>If the bedtime Shema is a <span class="heb-inline">רשות</span>&lrm; for the Rambam, how does he explain Rabbi Yehoshua ben Levi’s word <span class="heb-inline">מצוה</span>&lrm; (notes 1 and 20)?</li>
+<li>What are the sources of the Vilna Gaon’s two sayings (note 8), and of the teaching of the <span class="heb-inline">בית ישראל</span>&lrm; (note 5)?</li>
+<li>Is the Rokeach’s Midrash the passage in Berachos 6a, or another (note 9)?</li>
+<li>On Rashi’s view, one who prayed early fulfils the commandment with his bedtime reading. Should he then not say a blessing? This is among the difficulties Tosafos raises.</li>
+<li>What is the source for the history of <span class="heb-inline">אל מלך נאמן</span>&lrm; (note 29)?</li>
+<li>Whether Tosafos’s concern about sleeping in the sukkah applies to <span class="heb-inline">המפיל</span>&lrm; depends on what kind of blessing <span class="heb-inline">המפיל</span>&lrm; is. The question was taken up in the discourse of the following week.</li>
+</ol>
+</section>
+
+<footer>
+  Sefer Edition of Rabbi Ephrati’s discourse on the bedtime Shema, 27 Tammuz 5786. The text follows the transcript of the recording; it incorporates the Shiur Review and the Editorial Review, presents the lecturer’s reports as reports, and marks each source as verified, corrected, or not located.
+</footer>
+
+</body>
+</html>

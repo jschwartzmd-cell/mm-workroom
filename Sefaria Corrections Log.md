@@ -1787,3 +1787,42 @@ Modified: final MM/2025-11-10 — תחנון, נפילת אפים, and the Origi
   Modified: final MM/2026-06-28 — וִיהִי נֹעַם, the Malach Duma, and the Three Goyrem Ra L'atzmo.html (original backed up at ~/tmpbuild/bak_2026-06-28.html). The styled docx in final MM was not changed and is now stale.
 
 ---
+
+## 2026-07-12 — קריאת שמע על המיטה, Mazikim, and the Machloikes on הַמַּפִּיל
+
+*Backfill batch 20, 27 December 2026. Text fetches from Sefaria through WebFetch (some served as stored copies and returned as short excerpts); other sites named where used. Footnote numbers are those of the shiur HTML.*
+
+- **fn1 (Rabbi Yehoshua ben Levi, "ברכות ה' ע״א")** — **CORRECTED** → Berachos **4b** — VERIFIED ("אף על פי שקרא אדם קריאת שמע בבית הכנסת, מצוה לקרותו על מטתו"). The Rav said "daf dalid omud beis". The mazikin line is Rabbi Yitzchak's, 5a — VERIFIED.
+- **fn2 (Tehillim 4:5)** — **VERIFIED**; brought by Rabbi Yosei (added).
+- **fn3 (Beis Yisrael)** — **UNCERTAIN**, not on Sefaria. **CORRECTED**: fourth Gerrer Rebbe, not third.
+- **fn4 (Meiri, דעות כוזבות)** — **VERIFIED**, Meiri on Berachos **4b** (draft: 5a). He means false beliefs ("שלא יטעה באמונות השניות"); the remarks on depression are the Rav's, not "the Meiri's own language" — CORRECTED.
+- **fn5 (Ben Ish Chai, killing the mazikin)** — **UNCERTAIN**. Compare Kaf HaChaim 239:4 (wiki.jewishbooks.org.il).
+- **fn6, fn7 (Vilna Gaon)** — **UNCERTAIN**, no source given.
+- **fn8 (Tosafos Berachos 2a)** — **VERIFIED**. **CORRECTED** (body): Rabbeinu Tam was Rashi's grandson, not great-grandson (Hebrew twin: "son").
+- **fn9 (Rashi Berachos 2a)** — **VERIFIED** and **CORRECTED**: Rashi says the first parasha at bedtime suffices; the draft had him require all three.
+- **fn10 (Mishnah Berurah 239:1)** — **VERIFIED** (כל הפרשיות for one who davened by day).
+- **fn11 (Tosafos Chullin)** — **CORRECTED** (body 106 → **105a**) and **VERIFIED**; Tosafos himself applies the rule to bedtime Shema in the name of Rabbeinu Yehudah. Rambam Berachos 6:2 and 11:4 VERIFIED.
+- **fn12 (Meiri, a brachah לקרוא את שמע)** — **CORRECTED**: on Berachos 2a the Meiri reports it from קצת גאונים for bedtime Shema and rejects it ("בטלה דעתם אצל רוב המפרשים"). The Rav's case (missed birchas krias shema) **UNCERTAIN**, not located.
+- **fn13 (Teshuvos HaRambam)** — siman **182** added from two secondary sources (betmidrash.org.il; etzion.org.il); the teshuvah itself not seen — **UNCERTAIN**. Rambam Tefillah 7:1–2 VERIFIED.
+- **fn14 (Tehillim 31:6; Berachos 5a, 57b)** — **VERIFIED**.
+- **fn15 (Zohar)** — **UNCERTAIN**.
+- **fn16 (Berachos 61b)** — **VERIFIED**.
+- **fn17 (Rashi Bamidbar 23:24)** — **VERIFIED** and **CORRECTED**: Rashi names bedtime Shema explicitly, on לא ישכב.
+- **fn18 (the operation's name)** — **CORRECTED** (not a Sefaria item): the operation named from this pasuk was June 2025, not July 2026. The Rav's "just last night started again" is about the renewed fighting.
+- **fn19 (Rokeach)** — **UNCERTAIN**; parallel in Berachos 6a VERIFIED. The plea "start tonight" is the Rav's — CORRECTED.
+- **fn20 (Meiri, סמוך)** — **VERIFIED**, Berachos 4b ("סמוך לשכיבתו", "דרך הדיוטות ובגלוי הראש"). MB 239:6 VERIFIED.
+- **fn21 (248 words)** — **VERIFIED**, MB 239:1; SA/Rema 61:3. That אל מלך נאמן began with bedtime Shema: **UNCERTAIN**.
+- **fn22 (women)** — Kaf HaChaim 239:3 seen (online text). Mishnah Berurah: cited second-hand (hidabroot.org) from Sha'ar HaTziyun 239:16 — **UNCERTAIN**; MB's own notes do not mention women.
+- **fn23 (Berachos 60b)** — **VERIFIED**. It also gives the amount, שמע to והיה אם שמוע; "the Gemara does not specify" (XIV) CORRECTED.
+- **fn24 (Ben Ish Chai after chatzos)** — **VERIFIED** (updated 29 December 2026; first logged as UNCERTAIN): שו״ת רב פעלים, part 1, Sod Yesharim 14, "וכן אפילו אם ישן אחר חצות אינו מברך המפיל… וכן המנהג פשוט" — HebrewBooks scan, https://hebrewbooks.org/pdfpager.aspx?req=1401&pgnum=212. The Rav's report is correct. Pekudei 12 (Sefaria) speaks only of omitting the Name for fear of hefsek.
+- **fn25 (Kaf HaChaim's change of mind)** — **UNCERTAIN / not borne out**: at 239:7 the one who changed is the author of the יפה ללב, about saying the Name; at 239:8 the Kaf HaChaim holds that after chatzos there is no place for המפיל. Confirmed 29 December 2026 in the HebrewBooks scan, https://hebrewbooks.org/pdfpager.aspx?req=14420&pgnum=371.
+- **fn26 (Rema 239:1)** — **VERIFIED** and **CORRECTED**: it concerns one who said Shema, not saving the brachah of המפיל.
+- **fn27 (Mishnah Berurah on hefsek)** — **VERIFIED**, 239:2 and 239:4.
+- **fn28 (Tosafos, sleeping in the sukkah)** — **CORRECTED**, the most serious error: Tosafos Berachos **11b** explains why there is NO brachah ("שמא לא יישן והוי ברכה לבטלה"). The draft said the reverse; the recording agrees with Tosafos.
+- **Other corrections:** Hebrew date כ״ו → כ״ז תמוז (computed: Rosh Chodesh Av 5786 = 15 July); the Yiddish given as "the Rambam's own words" is the Rav's; garbled words (אבירה, שוישש, פור for "pure", הוא ילך, bein hasumin).
+
+  Transcripts: "WhatsApp Audio 2026-07-12 at 10.55.20 AM-transcript.txt" (timestamped) and "-Full Transcript.txt". The "-Summary.txt" file is a copy of the transcript, so there was no summary. No Sofer.ai transcript for this date.
+
+  Modified: both final MM HTML files for 2026-07-12 (English and Hebrew). The two styled docx files in final MM were not changed and are now stale.
+
+---
