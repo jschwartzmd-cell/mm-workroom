@@ -1826,3 +1826,41 @@ Modified: final MM/2025-11-10 — תחנון, נפילת אפים, and the Origi
   Modified: both final MM HTML files for 2026-07-12 (English and Hebrew). The two styled docx files in final MM were not changed and are now stale.
 
 ---
+
+## 2026-12-27 — קדושת כתר and טועמיה
+
+*Weekly shiur, processed 29 December 2026. Sefaria through WebFetch; HebrewBooks through the connector (scanned text read on the page named). Footnote numbers are those of the shiur HTML.*
+
+- **fn2 (קדושה עילאה / קדושה רבה)** — **VERIFIED (HebrewBooks)**, שער הכולל 40:4, hebrewbooks.org/pdfpager.aspx?req=16002&pgnum=87; Tur 286 on Sefaria. Zohar not opened.
+- **fn3 (Arizal, neshamah yeseirah in stages)** — parallel **VERIFIED (HebrewBooks)**, ליקוטי אורות, hebrewbooks.org/pdfpager.aspx?req=51310&pgnum=161. Rav Chaim Vital's own words not opened — **UNCERTAIN**.
+- **fn4, fn8, fn26 (Aruch HaShulchan 286:2–3)** — **VERIFIED** (Sefaria; hebrewbooks.org/pdfpager.aspx?req=67694&pgnum=136).
+- **fn5 (Tosafos Sanhedrin 37b)** — **VERIFIED**.
+- **fn6 (six wings, קדוש)** — **CORRECTED**: Yeshayahu 6:2–3, not Yechezkel; ברוך כבוד is Yechezkel 3:12.
+- **fn7 (Kol Bo)** — **VERIFIED (HebrewBooks)**, hebrewbooks.org/pdfpager.aspx?req=42483&pgnum=87.
+- **fn8 (Chullin)** — **CORRECTED** 91a → **91b**, VERIFIED.
+- **fn9 (Arizal spread כתר)** — **UNCERTAIN**, the Rav's account.
+- **fn11, fn14 (dates)** — general reference works (Wikipedia): Rav Ashi d. c. 427; Yazdegerd II 438–457; Mar bar Rav Ashi d. 468. The Rav's "end of Mar bar Rav Ashi's life" does not fit these dates; noted in the text.
+- **fn12, fn16, fn19 (אגרת רב שרירא גאון)** — **VERIFIED**: decree against Shabbos, the serpent, טביומי. No mention of שמע.
+- **fn13 (Bava Basra 12b, Maharsha)** — **VERIFIED**.
+- **fn15 (Shabbos 21b, Rashi)** — **VERIFIED**.
+- **fn17 (decree on שמע)** — **VERIFIED**, Shibbolei HaLeket 45; Beis Yosef 423. "Rav Nachman bar Avuh" of the recording: probably Rav Nachman bar Rav Huna.
+- **fn18 (why Musaf)** — Rav Sar Shalom Gaon **VERIFIED as quoted** in משאת כפי 8, hebrewbooks.org/pdfpager.aspx?req=52522&pgnum=51. The soldiers discovering the hidden שמע: **UNCERTAIN**, not located.
+- **fn19 (midday / night)** — source has midday. The bite: not located.
+- **fn20 (Tur 46)** — **VERIFIED**.
+- **fn21 (כתר = 620)** — arithmetic **VERIFIED**. Attribution to the Abudraham disputed: hebrewbooks.org/pdfpager.aspx?req=13066&pgnum=153 (Recanati, Yisro).
+- **fn23 (the watch)** — **VERIFIED (HebrewBooks)**, עשר צחצחות no. 42, hebrewbooks.org/pdfpager.aspx?req=43372&pgnum=27.
+- **fn24 (Yerushalmi Berachos 2:4)** — **CORRECTED** names: Shmuel (chicks), R' Bun bar Chiya (rows).
+- **fn25 (Yesod V'shoresh HaAvodah)** — **UNCERTAIN**, words not located.
+- **fn27 (R' Yonasan Eybeschutz and the fish)** — story **VERIFIED** in a modern collection, hebrewbooks.org/pdfpager.aspx?req=60823&pgnum=36. Birthplace: Kraków in reference works.
+- **fn28 (tasting)** — Shibbolei HaLeket 82 and Kol Bo **VERIFIED**; Machzor Vitry 191 as quoted, hebrewbooks.org/pdfpager.aspx?req=64137&pgnum=105.
+- **fn29, fn30 (Shabbos 118a, 23b)** — **VERIFIED**.
+- **fn31 (Magen Avraham 250:1, MB 250:2)** — **VERIFIED**; שער הכוונות as quoted.
+- **fn32 (Minchas Elazar)** — **VERIFIED (HebrewBooks)**, נימוקי אורח חיים 250, hebrewbooks.org/pdfpager.aspx?req=7949&pgnum=114.
+- **fn33 (ברכה אחרונה)** — Chavos Yair 160, second-hand only, hebrewbooks.org/pdfpager.aspx?req=21315&pgnum=39 — **UNCERTAIN**.
+- **fn34 (Shulchan Aruch 249:2)** — **VERIFIED**; the prohibition is on a meal not usual on weekdays (wording added).
+- **fn35 (Noda BiYehudah)** — story **VERIFIED (HebrewBooks)**, hebrewbooks.org/pdfpager.aspx?req=7181&pgnum=373; Bereishis Rabbah 19:12 **VERIFIED**.
+- **fn36 (mekubalim)** — **UNCERTAIN**, not located.
+
+  Transcripts: Sofer.ai (primary), Plaud transcript, Plaud summary. Editorial Review corrections applied to English and Hebrew.
+
+---
